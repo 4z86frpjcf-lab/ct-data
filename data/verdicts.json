@@ -1,0 +1,114 @@
+{
+ "updated": "2026-12-24T07:31Z",
+ "outcomes": [
+  "Guilty at trial",
+  "Not guilty at trial",
+  "Negotiated plea deal",
+  "Other guilty plea",
+  "Convicted (plea or trial)",
+  "Dismissed or withdrawn",
+  "Diversion",
+  "Resolved with another case",
+  "Exonerated or won on appeal",
+  "Other"
+ ],
+ "cities": {
+  "san-francisco-ca": {
+   "data_through": "2026-12-18",
+   "week": {
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "cases": 96
+   },
+   "previous_week": {
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "cases": 110
+   },
+   "change_pct": -12.7,
+   "outcomes": {
+    "Convicted (plea or trial)": 40,
+    "Dismissed or withdrawn": 19,
+    "Diversion": 19,
+    "Resolved with another case": 18
+   },
+   "trial": null,
+   "offenses": {
+    "Burglary": 13,
+    "Assault and Battery": 12,
+    "Other": 10,
+    "DUI": 10,
+    "Petty Theft": 9,
+    "Assault": 7,
+    "Everything else": 35
+   },
+   "top_areas": [],
+   "name": "San Francisco, CA",
+   "source": "San Francisco District Attorney's Office, Case Resolutions",
+   "source_url": "https://data.sf.gov/d/ynfy-z5kt",
+   "collected": "2026-12-24T07:31Z"
+  },
+  "philadelphia-pa": {
+   "data_through": "2026-10-30",
+   "week": {
+    "start": "2026-10-24",
+    "end": "2026-10-30",
+    "cases": 539
+   },
+   "previous_week": {
+    "start": "2026-10-17",
+    "end": "2026-10-23",
+    "cases": 583
+   },
+   "change_pct": -7.5,
+   "outcomes": {
+    "Guilty at trial": 35,
+    "Not guilty at trial": 13,
+    "Negotiated plea deal": 78,
+    "Other guilty plea": 35,
+    "Dismissed or withdrawn": 303,
+    "Diversion": 43,
+    "Exonerated or won on appeal": 32
+   },
+   "trial": {
+    "guilty": 35,
+    "not_guilty": 13
+   },
+   "offenses": {
+    "Aggravated Assault": 97,
+    "Drug Sales": 82,
+    "Drug Possession": 33,
+    "Uncategorized Offenses": 30,
+    "Theft": 28,
+    "Retail Theft": 25,
+    "Everything else": 244
+   },
+   "top_areas": [
+    {
+     "area": "Police district 24",
+     "cases": 92
+    },
+    {
+     "area": "Police district 15",
+     "cases": 54
+    },
+    {
+     "area": "Police district 25",
+     "cases": 49
+    },
+    {
+     "area": "Police district 22",
+     "cases": 41
+    },
+    {
+     "area": "Police district 14",
+     "cases": 34
+    }
+   ],
+   "name": "Philadelphia, PA",
+   "source": "Philadelphia District Attorney's Office, Public Data Dashboard (case outcomes)",
+   "source_url": "https://data.philadao.com/",
+   "collected": "2026-12-24T07:31Z"
+  }
+ }
+}

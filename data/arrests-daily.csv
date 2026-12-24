@@ -1,0 +1,2764 @@
+city,date,type,calls
+austin-tx,2026-11-09,Drugs,8
+austin-tx,2026-11-09,Drunk or drugged driving,1
+austin-tx,2026-11-09,Other,13
+austin-tx,2026-11-09,Property,4
+austin-tx,2026-11-09,Public order,25
+austin-tx,2026-11-09,Traffic,0
+austin-tx,2026-11-09,Violence,16
+austin-tx,2026-11-09,Warrant,0
+austin-tx,2026-11-09,Weapons,0
+austin-tx,2026-11-10,Drugs,8
+austin-tx,2026-11-10,Drunk or drugged driving,7
+austin-tx,2026-11-10,Other,11
+austin-tx,2026-11-10,Property,4
+austin-tx,2026-11-10,Public order,14
+austin-tx,2026-11-10,Traffic,0
+austin-tx,2026-11-10,Violence,8
+austin-tx,2026-11-10,Warrant,0
+austin-tx,2026-11-10,Weapons,1
+austin-tx,2026-11-11,Drugs,9
+austin-tx,2026-11-11,Drunk or drugged driving,4
+austin-tx,2026-11-11,Other,13
+austin-tx,2026-11-11,Property,8
+austin-tx,2026-11-11,Public order,18
+austin-tx,2026-11-11,Traffic,1
+austin-tx,2026-11-11,Violence,12
+austin-tx,2026-11-11,Warrant,0
+austin-tx,2026-11-11,Weapons,0
+austin-tx,2026-11-12,Drugs,9
+austin-tx,2026-11-12,Drunk or drugged driving,8
+austin-tx,2026-11-12,Other,20
+austin-tx,2026-11-12,Property,7
+austin-tx,2026-11-12,Public order,19
+austin-tx,2026-11-12,Traffic,0
+austin-tx,2026-11-12,Violence,16
+austin-tx,2026-11-12,Warrant,0
+austin-tx,2026-11-12,Weapons,1
+austin-tx,2026-11-13,Drugs,7
+austin-tx,2026-11-13,Drunk or drugged driving,16
+austin-tx,2026-11-13,Other,17
+austin-tx,2026-11-13,Property,8
+austin-tx,2026-11-13,Public order,20
+austin-tx,2026-11-13,Traffic,2
+austin-tx,2026-11-13,Violence,13
+austin-tx,2026-11-13,Warrant,0
+austin-tx,2026-11-13,Weapons,1
+austin-tx,2026-11-14,Drugs,5
+austin-tx,2026-11-14,Drunk or drugged driving,14
+austin-tx,2026-11-14,Other,8
+austin-tx,2026-11-14,Property,2
+austin-tx,2026-11-14,Public order,20
+austin-tx,2026-11-14,Traffic,0
+austin-tx,2026-11-14,Violence,16
+austin-tx,2026-11-14,Warrant,0
+austin-tx,2026-11-14,Weapons,1
+austin-tx,2026-11-15,Drugs,1
+austin-tx,2026-11-15,Drunk or drugged driving,9
+austin-tx,2026-11-15,Other,13
+austin-tx,2026-11-15,Property,4
+austin-tx,2026-11-15,Public order,21
+austin-tx,2026-11-15,Traffic,0
+austin-tx,2026-11-15,Violence,13
+austin-tx,2026-11-15,Warrant,0
+austin-tx,2026-11-15,Weapons,1
+austin-tx,2026-11-16,Drugs,6
+austin-tx,2026-11-16,Drunk or drugged driving,5
+austin-tx,2026-11-16,Other,8
+austin-tx,2026-11-16,Property,8
+austin-tx,2026-11-16,Public order,30
+austin-tx,2026-11-16,Traffic,1
+austin-tx,2026-11-16,Violence,13
+austin-tx,2026-11-16,Warrant,0
+austin-tx,2026-11-16,Weapons,1
+austin-tx,2026-11-17,Drugs,10
+austin-tx,2026-11-17,Drunk or drugged driving,7
+austin-tx,2026-11-17,Other,27
+austin-tx,2026-11-17,Property,9
+austin-tx,2026-11-17,Public order,14
+austin-tx,2026-11-17,Traffic,0
+austin-tx,2026-11-17,Violence,16
+austin-tx,2026-11-17,Warrant,0
+austin-tx,2026-11-17,Weapons,0
+austin-tx,2026-11-18,Drugs,6
+austin-tx,2026-11-18,Drunk or drugged driving,4
+austin-tx,2026-11-18,Other,22
+austin-tx,2026-11-18,Property,5
+austin-tx,2026-11-18,Public order,17
+austin-tx,2026-11-18,Traffic,2
+austin-tx,2026-11-18,Violence,10
+austin-tx,2026-11-18,Warrant,0
+austin-tx,2026-11-18,Weapons,2
+austin-tx,2026-11-19,Drugs,8
+austin-tx,2026-11-19,Drunk or drugged driving,6
+austin-tx,2026-11-19,Other,18
+austin-tx,2026-11-19,Property,6
+austin-tx,2026-11-19,Public order,19
+austin-tx,2026-11-19,Traffic,0
+austin-tx,2026-11-19,Violence,8
+austin-tx,2026-11-19,Warrant,0
+austin-tx,2026-11-19,Weapons,1
+austin-tx,2026-11-20,Drugs,4
+austin-tx,2026-11-20,Drunk or drugged driving,10
+austin-tx,2026-11-20,Other,15
+austin-tx,2026-11-20,Property,5
+austin-tx,2026-11-20,Public order,25
+austin-tx,2026-11-20,Traffic,0
+austin-tx,2026-11-20,Violence,19
+austin-tx,2026-11-20,Warrant,0
+austin-tx,2026-11-20,Weapons,2
+austin-tx,2026-11-21,Drugs,7
+austin-tx,2026-11-21,Drunk or drugged driving,17
+austin-tx,2026-11-21,Other,10
+austin-tx,2026-11-21,Property,6
+austin-tx,2026-11-21,Public order,10
+austin-tx,2026-11-21,Traffic,1
+austin-tx,2026-11-21,Violence,7
+austin-tx,2026-11-21,Warrant,0
+austin-tx,2026-11-21,Weapons,2
+austin-tx,2026-11-22,Drugs,5
+austin-tx,2026-11-22,Drunk or drugged driving,11
+austin-tx,2026-11-22,Other,17
+austin-tx,2026-11-22,Property,4
+austin-tx,2026-11-22,Public order,17
+austin-tx,2026-11-22,Traffic,0
+austin-tx,2026-11-22,Violence,17
+austin-tx,2026-11-22,Warrant,0
+austin-tx,2026-11-22,Weapons,2
+austin-tx,2026-11-23,Drugs,7
+austin-tx,2026-11-23,Drunk or drugged driving,11
+austin-tx,2026-11-23,Other,22
+austin-tx,2026-11-23,Property,4
+austin-tx,2026-11-23,Public order,22
+austin-tx,2026-11-23,Traffic,0
+austin-tx,2026-11-23,Violence,11
+austin-tx,2026-11-23,Warrant,0
+austin-tx,2026-11-23,Weapons,0
+austin-tx,2026-11-24,Drugs,9
+austin-tx,2026-11-24,Drunk or drugged driving,8
+austin-tx,2026-11-24,Other,13
+austin-tx,2026-11-24,Property,10
+austin-tx,2026-11-24,Public order,19
+austin-tx,2026-11-24,Traffic,1
+austin-tx,2026-11-24,Violence,12
+austin-tx,2026-11-24,Warrant,0
+austin-tx,2026-11-24,Weapons,1
+austin-tx,2026-11-25,Drugs,8
+austin-tx,2026-11-25,Drunk or drugged driving,5
+austin-tx,2026-11-25,Other,15
+austin-tx,2026-11-25,Property,11
+austin-tx,2026-11-25,Public order,13
+austin-tx,2026-11-25,Traffic,1
+austin-tx,2026-11-25,Violence,15
+austin-tx,2026-11-25,Warrant,0
+austin-tx,2026-11-25,Weapons,0
+austin-tx,2026-11-26,Drugs,6
+austin-tx,2026-11-26,Drunk or drugged driving,10
+austin-tx,2026-11-26,Other,13
+austin-tx,2026-11-26,Property,1
+austin-tx,2026-11-26,Public order,12
+austin-tx,2026-11-26,Traffic,1
+austin-tx,2026-11-26,Violence,12
+austin-tx,2026-11-26,Warrant,0
+austin-tx,2026-11-26,Weapons,0
+austin-tx,2026-11-27,Drugs,4
+austin-tx,2026-11-27,Drunk or drugged driving,12
+austin-tx,2026-11-27,Other,7
+austin-tx,2026-11-27,Property,5
+austin-tx,2026-11-27,Public order,8
+austin-tx,2026-11-27,Traffic,0
+austin-tx,2026-11-27,Violence,16
+austin-tx,2026-11-27,Warrant,0
+austin-tx,2026-11-27,Weapons,1
+austin-tx,2026-11-28,Drugs,9
+austin-tx,2026-11-28,Drunk or drugged driving,14
+austin-tx,2026-11-28,Other,7
+austin-tx,2026-11-28,Property,5
+austin-tx,2026-11-28,Public order,24
+austin-tx,2026-11-28,Traffic,0
+austin-tx,2026-11-28,Violence,15
+austin-tx,2026-11-28,Warrant,0
+austin-tx,2026-11-28,Weapons,0
+austin-tx,2026-11-29,Drugs,8
+austin-tx,2026-11-29,Drunk or drugged driving,17
+austin-tx,2026-11-29,Other,9
+austin-tx,2026-11-29,Property,15
+austin-tx,2026-11-29,Public order,12
+austin-tx,2026-11-29,Traffic,0
+austin-tx,2026-11-29,Violence,11
+austin-tx,2026-11-29,Warrant,0
+austin-tx,2026-11-29,Weapons,0
+chicago-il,2026-11-09,Drugs,15
+chicago-il,2026-11-09,Drunk or drugged driving,3
+chicago-il,2026-11-09,Other,15
+chicago-il,2026-11-09,Property,11
+chicago-il,2026-11-09,Public order,6
+chicago-il,2026-11-09,Traffic,6
+chicago-il,2026-11-09,Violence,29
+chicago-il,2026-11-09,Warrant,20
+chicago-il,2026-11-09,Weapons,3
+chicago-il,2026-11-10,Drugs,12
+chicago-il,2026-11-10,Drunk or drugged driving,2
+chicago-il,2026-11-10,Other,13
+chicago-il,2026-11-10,Property,14
+chicago-il,2026-11-10,Public order,9
+chicago-il,2026-11-10,Traffic,5
+chicago-il,2026-11-10,Violence,33
+chicago-il,2026-11-10,Warrant,28
+chicago-il,2026-11-10,Weapons,1
+chicago-il,2026-11-11,Drugs,13
+chicago-il,2026-11-11,Drunk or drugged driving,3
+chicago-il,2026-11-11,Other,17
+chicago-il,2026-11-11,Property,26
+chicago-il,2026-11-11,Public order,10
+chicago-il,2026-11-11,Traffic,6
+chicago-il,2026-11-11,Violence,24
+chicago-il,2026-11-11,Warrant,18
+chicago-il,2026-11-11,Weapons,10
+chicago-il,2026-11-12,Drugs,9
+chicago-il,2026-11-12,Drunk or drugged driving,5
+chicago-il,2026-11-12,Other,20
+chicago-il,2026-11-12,Property,20
+chicago-il,2026-11-12,Public order,9
+chicago-il,2026-11-12,Traffic,4
+chicago-il,2026-11-12,Violence,30
+chicago-il,2026-11-12,Warrant,25
+chicago-il,2026-11-12,Weapons,5
+chicago-il,2026-11-13,Drugs,17
+chicago-il,2026-11-13,Drunk or drugged driving,5
+chicago-il,2026-11-13,Other,24
+chicago-il,2026-11-13,Property,15
+chicago-il,2026-11-13,Public order,15
+chicago-il,2026-11-13,Traffic,4
+chicago-il,2026-11-13,Violence,16
+chicago-il,2026-11-13,Warrant,20
+chicago-il,2026-11-13,Weapons,2
+chicago-il,2026-11-14,Drugs,13
+chicago-il,2026-11-14,Drunk or drugged driving,7
+chicago-il,2026-11-14,Other,12
+chicago-il,2026-11-14,Property,19
+chicago-il,2026-11-14,Public order,13
+chicago-il,2026-11-14,Traffic,10
+chicago-il,2026-11-14,Violence,21
+chicago-il,2026-11-14,Warrant,20
+chicago-il,2026-11-14,Weapons,9
+chicago-il,2026-11-15,Drugs,16
+chicago-il,2026-11-15,Drunk or drugged driving,7
+chicago-il,2026-11-15,Other,23
+chicago-il,2026-11-15,Property,13
+chicago-il,2026-11-15,Public order,10
+chicago-il,2026-11-15,Traffic,6
+chicago-il,2026-11-15,Violence,33
+chicago-il,2026-11-15,Warrant,15
+chicago-il,2026-11-15,Weapons,5
+chicago-il,2026-11-16,Drugs,20
+chicago-il,2026-11-16,Drunk or drugged driving,6
+chicago-il,2026-11-16,Other,14
+chicago-il,2026-11-16,Property,30
+chicago-il,2026-11-16,Public order,16
+chicago-il,2026-11-16,Traffic,5
+chicago-il,2026-11-16,Violence,34
+chicago-il,2026-11-16,Warrant,25
+chicago-il,2026-11-16,Weapons,6
+chicago-il,2026-11-17,Drugs,18
+chicago-il,2026-11-17,Drunk or drugged driving,6
+chicago-il,2026-11-17,Other,11
+chicago-il,2026-11-17,Property,17
+chicago-il,2026-11-17,Public order,10
+chicago-il,2026-11-17,Traffic,7
+chicago-il,2026-11-17,Violence,35
+chicago-il,2026-11-17,Warrant,31
+chicago-il,2026-11-17,Weapons,9
+chicago-il,2026-11-18,Drugs,14
+chicago-il,2026-11-18,Drunk or drugged driving,6
+chicago-il,2026-11-18,Other,18
+chicago-il,2026-11-18,Property,17
+chicago-il,2026-11-18,Public order,12
+chicago-il,2026-11-18,Traffic,6
+chicago-il,2026-11-18,Violence,23
+chicago-il,2026-11-18,Warrant,26
+chicago-il,2026-11-18,Weapons,9
+chicago-il,2026-11-19,Drugs,12
+chicago-il,2026-11-19,Drunk or drugged driving,6
+chicago-il,2026-11-19,Other,20
+chicago-il,2026-11-19,Property,20
+chicago-il,2026-11-19,Public order,11
+chicago-il,2026-11-19,Traffic,4
+chicago-il,2026-11-19,Violence,33
+chicago-il,2026-11-19,Warrant,23
+chicago-il,2026-11-19,Weapons,10
+chicago-il,2026-11-20,Drugs,14
+chicago-il,2026-11-20,Drunk or drugged driving,6
+chicago-il,2026-11-20,Other,18
+chicago-il,2026-11-20,Property,15
+chicago-il,2026-11-20,Public order,13
+chicago-il,2026-11-20,Traffic,1
+chicago-il,2026-11-20,Violence,31
+chicago-il,2026-11-20,Warrant,12
+chicago-il,2026-11-20,Weapons,9
+chicago-il,2026-11-21,Drugs,11
+chicago-il,2026-11-21,Drunk or drugged driving,8
+chicago-il,2026-11-21,Other,10
+chicago-il,2026-11-21,Property,14
+chicago-il,2026-11-21,Public order,11
+chicago-il,2026-11-21,Traffic,6
+chicago-il,2026-11-21,Violence,31
+chicago-il,2026-11-21,Warrant,18
+chicago-il,2026-11-21,Weapons,8
+chicago-il,2026-11-22,Drugs,13
+chicago-il,2026-11-22,Drunk or drugged driving,9
+chicago-il,2026-11-22,Other,11
+chicago-il,2026-11-22,Property,20
+chicago-il,2026-11-22,Public order,14
+chicago-il,2026-11-22,Traffic,6
+chicago-il,2026-11-22,Violence,38
+chicago-il,2026-11-22,Warrant,11
+chicago-il,2026-11-22,Weapons,7
+chicago-il,2026-11-23,Drugs,12
+chicago-il,2026-11-23,Drunk or drugged driving,7
+chicago-il,2026-11-23,Other,19
+chicago-il,2026-11-23,Property,14
+chicago-il,2026-11-23,Public order,16
+chicago-il,2026-11-23,Traffic,6
+chicago-il,2026-11-23,Violence,30
+chicago-il,2026-11-23,Warrant,20
+chicago-il,2026-11-23,Weapons,4
+chicago-il,2026-11-24,Drugs,16
+chicago-il,2026-11-24,Drunk or drugged driving,5
+chicago-il,2026-11-24,Other,14
+chicago-il,2026-11-24,Property,22
+chicago-il,2026-11-24,Public order,5
+chicago-il,2026-11-24,Traffic,3
+chicago-il,2026-11-24,Violence,22
+chicago-il,2026-11-24,Warrant,18
+chicago-il,2026-11-24,Weapons,3
+chicago-il,2026-11-25,Drugs,11
+chicago-il,2026-11-25,Drunk or drugged driving,7
+chicago-il,2026-11-25,Other,17
+chicago-il,2026-11-25,Property,16
+chicago-il,2026-11-25,Public order,12
+chicago-il,2026-11-25,Traffic,3
+chicago-il,2026-11-25,Violence,25
+chicago-il,2026-11-25,Warrant,14
+chicago-il,2026-11-25,Weapons,9
+chicago-il,2026-11-26,Drugs,1
+chicago-il,2026-11-26,Drunk or drugged driving,4
+chicago-il,2026-11-26,Other,4
+chicago-il,2026-11-26,Property,4
+chicago-il,2026-11-26,Public order,8
+chicago-il,2026-11-26,Traffic,3
+chicago-il,2026-11-26,Violence,20
+chicago-il,2026-11-26,Warrant,8
+chicago-il,2026-11-26,Weapons,4
+chicago-il,2026-11-27,Drugs,7
+chicago-il,2026-11-27,Drunk or drugged driving,9
+chicago-il,2026-11-27,Other,8
+chicago-il,2026-11-27,Property,14
+chicago-il,2026-11-27,Public order,13
+chicago-il,2026-11-27,Traffic,5
+chicago-il,2026-11-27,Violence,23
+chicago-il,2026-11-27,Warrant,11
+chicago-il,2026-11-27,Weapons,2
+chicago-il,2026-11-28,Drugs,11
+chicago-il,2026-11-28,Drunk or drugged driving,10
+chicago-il,2026-11-28,Other,14
+chicago-il,2026-11-28,Property,20
+chicago-il,2026-11-28,Public order,17
+chicago-il,2026-11-28,Traffic,8
+chicago-il,2026-11-28,Violence,38
+chicago-il,2026-11-28,Warrant,16
+chicago-il,2026-11-28,Weapons,4
+chicago-il,2026-11-29,Drugs,9
+chicago-il,2026-11-29,Drunk or drugged driving,4
+chicago-il,2026-11-29,Other,17
+chicago-il,2026-11-29,Property,18
+chicago-il,2026-11-29,Public order,7
+chicago-il,2026-11-29,Traffic,7
+chicago-il,2026-11-29,Violence,49
+chicago-il,2026-11-29,Warrant,21
+chicago-il,2026-11-29,Weapons,7
+chicago-il,2026-11-30,Drugs,15
+chicago-il,2026-11-30,Drunk or drugged driving,10
+chicago-il,2026-11-30,Other,11
+chicago-il,2026-11-30,Property,26
+chicago-il,2026-11-30,Public order,10
+chicago-il,2026-11-30,Traffic,8
+chicago-il,2026-11-30,Violence,25
+chicago-il,2026-11-30,Warrant,28
+chicago-il,2026-11-30,Weapons,7
+chicago-il,2026-12-01,Drugs,15
+chicago-il,2026-12-01,Drunk or drugged driving,3
+chicago-il,2026-12-01,Other,14
+chicago-il,2026-12-01,Property,23
+chicago-il,2026-12-01,Public order,19
+chicago-il,2026-12-01,Traffic,5
+chicago-il,2026-12-01,Violence,32
+chicago-il,2026-12-01,Warrant,26
+chicago-il,2026-12-01,Weapons,8
+chicago-il,2026-12-02,Drugs,10
+chicago-il,2026-12-02,Drunk or drugged driving,8
+chicago-il,2026-12-02,Other,17
+chicago-il,2026-12-02,Property,27
+chicago-il,2026-12-02,Public order,12
+chicago-il,2026-12-02,Traffic,6
+chicago-il,2026-12-02,Violence,27
+chicago-il,2026-12-02,Warrant,19
+chicago-il,2026-12-02,Weapons,8
+chicago-il,2026-12-03,Drugs,12
+chicago-il,2026-12-03,Drunk or drugged driving,6
+chicago-il,2026-12-03,Other,15
+chicago-il,2026-12-03,Property,17
+chicago-il,2026-12-03,Public order,21
+chicago-il,2026-12-03,Traffic,4
+chicago-il,2026-12-03,Violence,21
+chicago-il,2026-12-03,Warrant,28
+chicago-il,2026-12-03,Weapons,9
+chicago-il,2026-12-04,Drugs,20
+chicago-il,2026-12-04,Drunk or drugged driving,8
+chicago-il,2026-12-04,Other,20
+chicago-il,2026-12-04,Property,20
+chicago-il,2026-12-04,Public order,13
+chicago-il,2026-12-04,Traffic,9
+chicago-il,2026-12-04,Violence,36
+chicago-il,2026-12-04,Warrant,26
+chicago-il,2026-12-04,Weapons,6
+chicago-il,2026-12-05,Drugs,18
+chicago-il,2026-12-05,Drunk or drugged driving,12
+chicago-il,2026-12-05,Other,18
+chicago-il,2026-12-05,Property,19
+chicago-il,2026-12-05,Public order,11
+chicago-il,2026-12-05,Traffic,8
+chicago-il,2026-12-05,Violence,29
+chicago-il,2026-12-05,Warrant,20
+chicago-il,2026-12-05,Weapons,6
+chicago-il,2026-12-06,Drugs,11
+chicago-il,2026-12-06,Drunk or drugged driving,11
+chicago-il,2026-12-06,Other,20
+chicago-il,2026-12-06,Property,11
+chicago-il,2026-12-06,Public order,5
+chicago-il,2026-12-06,Traffic,0
+chicago-il,2026-12-06,Violence,36
+chicago-il,2026-12-06,Warrant,7
+chicago-il,2026-12-06,Weapons,6
+chicago-il,2026-12-07,Drugs,14
+chicago-il,2026-12-07,Drunk or drugged driving,4
+chicago-il,2026-12-07,Other,14
+chicago-il,2026-12-07,Property,22
+chicago-il,2026-12-07,Public order,12
+chicago-il,2026-12-07,Traffic,6
+chicago-il,2026-12-07,Violence,37
+chicago-il,2026-12-07,Warrant,34
+chicago-il,2026-12-07,Weapons,2
+chicago-il,2026-12-08,Drugs,9
+chicago-il,2026-12-08,Drunk or drugged driving,2
+chicago-il,2026-12-08,Other,17
+chicago-il,2026-12-08,Property,13
+chicago-il,2026-12-08,Public order,17
+chicago-il,2026-12-08,Traffic,4
+chicago-il,2026-12-08,Violence,28
+chicago-il,2026-12-08,Warrant,19
+chicago-il,2026-12-08,Weapons,9
+chicago-il,2026-12-09,Drugs,14
+chicago-il,2026-12-09,Drunk or drugged driving,5
+chicago-il,2026-12-09,Other,12
+chicago-il,2026-12-09,Property,11
+chicago-il,2026-12-09,Public order,16
+chicago-il,2026-12-09,Traffic,2
+chicago-il,2026-12-09,Violence,22
+chicago-il,2026-12-09,Warrant,21
+chicago-il,2026-12-09,Weapons,2
+chicago-il,2026-12-10,Drugs,10
+chicago-il,2026-12-10,Drunk or drugged driving,3
+chicago-il,2026-12-10,Other,7
+chicago-il,2026-12-10,Property,14
+chicago-il,2026-12-10,Public order,10
+chicago-il,2026-12-10,Traffic,6
+chicago-il,2026-12-10,Violence,24
+chicago-il,2026-12-10,Warrant,15
+chicago-il,2026-12-10,Weapons,2
+chicago-il,2026-12-11,Drugs,14
+chicago-il,2026-12-11,Drunk or drugged driving,2
+chicago-il,2026-12-11,Other,13
+chicago-il,2026-12-11,Property,20
+chicago-il,2026-12-11,Public order,9
+chicago-il,2026-12-11,Traffic,2
+chicago-il,2026-12-11,Violence,31
+chicago-il,2026-12-11,Warrant,15
+chicago-il,2026-12-11,Weapons,4
+chicago-il,2026-12-12,Drugs,13
+chicago-il,2026-12-12,Drunk or drugged driving,7
+chicago-il,2026-12-12,Other,15
+chicago-il,2026-12-12,Property,18
+chicago-il,2026-12-12,Public order,11
+chicago-il,2026-12-12,Traffic,4
+chicago-il,2026-12-12,Violence,22
+chicago-il,2026-12-12,Warrant,17
+chicago-il,2026-12-12,Weapons,6
+chicago-il,2026-12-13,Drugs,11
+chicago-il,2026-12-13,Drunk or drugged driving,12
+chicago-il,2026-12-13,Other,9
+chicago-il,2026-12-13,Property,18
+chicago-il,2026-12-13,Public order,17
+chicago-il,2026-12-13,Traffic,7
+chicago-il,2026-12-13,Violence,25
+chicago-il,2026-12-13,Warrant,12
+chicago-il,2026-12-13,Weapons,10
+chicago-il,2026-12-14,Drugs,9
+chicago-il,2026-12-14,Drunk or drugged driving,6
+chicago-il,2026-12-14,Other,4
+chicago-il,2026-12-14,Property,10
+chicago-il,2026-12-14,Public order,12
+chicago-il,2026-12-14,Traffic,3
+chicago-il,2026-12-14,Violence,31
+chicago-il,2026-12-14,Warrant,27
+chicago-il,2026-12-14,Weapons,4
+chicago-il,2026-12-15,Drugs,7
+chicago-il,2026-12-15,Drunk or drugged driving,5
+chicago-il,2026-12-15,Other,12
+chicago-il,2026-12-15,Property,16
+chicago-il,2026-12-15,Public order,10
+chicago-il,2026-12-15,Traffic,4
+chicago-il,2026-12-15,Violence,32
+chicago-il,2026-12-15,Warrant,21
+chicago-il,2026-12-15,Weapons,5
+chicago-il,2026-12-16,Drugs,12
+chicago-il,2026-12-16,Drunk or drugged driving,3
+chicago-il,2026-12-16,Other,17
+chicago-il,2026-12-16,Property,13
+chicago-il,2026-12-16,Public order,11
+chicago-il,2026-12-16,Traffic,5
+chicago-il,2026-12-16,Violence,21
+chicago-il,2026-12-16,Warrant,23
+chicago-il,2026-12-16,Weapons,4
+chicago-il,2026-12-17,Drugs,12
+chicago-il,2026-12-17,Drunk or drugged driving,5
+chicago-il,2026-12-17,Other,13
+chicago-il,2026-12-17,Property,14
+chicago-il,2026-12-17,Public order,12
+chicago-il,2026-12-17,Traffic,3
+chicago-il,2026-12-17,Violence,21
+chicago-il,2026-12-17,Warrant,15
+chicago-il,2026-12-17,Weapons,2
+chicago-il,2026-12-18,Drugs,12
+chicago-il,2026-12-18,Drunk or drugged driving,4
+chicago-il,2026-12-18,Other,12
+chicago-il,2026-12-18,Property,19
+chicago-il,2026-12-18,Public order,6
+chicago-il,2026-12-18,Traffic,5
+chicago-il,2026-12-18,Violence,25
+chicago-il,2026-12-18,Warrant,18
+chicago-il,2026-12-18,Weapons,3
+chicago-il,2026-12-19,Drugs,9
+chicago-il,2026-12-19,Drunk or drugged driving,5
+chicago-il,2026-12-19,Other,11
+chicago-il,2026-12-19,Property,19
+chicago-il,2026-12-19,Public order,11
+chicago-il,2026-12-19,Traffic,0
+chicago-il,2026-12-19,Violence,20
+chicago-il,2026-12-19,Warrant,17
+chicago-il,2026-12-19,Weapons,8
+dallas-tx,2026-11-09,Drugs,7
+dallas-tx,2026-11-09,Drunk or drugged driving,0
+dallas-tx,2026-11-09,Other,5
+dallas-tx,2026-11-09,Property,9
+dallas-tx,2026-11-09,Public order,11
+dallas-tx,2026-11-09,Traffic,4
+dallas-tx,2026-11-09,Violence,1
+dallas-tx,2026-11-09,Warrant,2
+dallas-tx,2026-11-09,Weapons,0
+dallas-tx,2026-11-10,Drugs,4
+dallas-tx,2026-11-10,Drunk or drugged driving,2
+dallas-tx,2026-11-10,Other,6
+dallas-tx,2026-11-10,Property,1
+dallas-tx,2026-11-10,Public order,4
+dallas-tx,2026-11-10,Traffic,3
+dallas-tx,2026-11-10,Violence,3
+dallas-tx,2026-11-10,Warrant,0
+dallas-tx,2026-11-10,Weapons,1
+dallas-tx,2026-11-11,Drugs,9
+dallas-tx,2026-11-11,Drunk or drugged driving,1
+dallas-tx,2026-11-11,Other,2
+dallas-tx,2026-11-11,Property,4
+dallas-tx,2026-11-11,Public order,3
+dallas-tx,2026-11-11,Traffic,1
+dallas-tx,2026-11-11,Violence,2
+dallas-tx,2026-11-11,Warrant,0
+dallas-tx,2026-11-11,Weapons,1
+dallas-tx,2026-11-12,Drugs,8
+dallas-tx,2026-11-12,Drunk or drugged driving,3
+dallas-tx,2026-11-12,Other,1
+dallas-tx,2026-11-12,Property,11
+dallas-tx,2026-11-12,Public order,5
+dallas-tx,2026-11-12,Traffic,2
+dallas-tx,2026-11-12,Violence,2
+dallas-tx,2026-11-12,Warrant,0
+dallas-tx,2026-11-12,Weapons,0
+dallas-tx,2026-11-13,Drugs,16
+dallas-tx,2026-11-13,Drunk or drugged driving,3
+dallas-tx,2026-11-13,Other,2
+dallas-tx,2026-11-13,Property,16
+dallas-tx,2026-11-13,Public order,5
+dallas-tx,2026-11-13,Traffic,5
+dallas-tx,2026-11-13,Violence,1
+dallas-tx,2026-11-13,Warrant,1
+dallas-tx,2026-11-13,Weapons,0
+dallas-tx,2026-11-14,Drugs,11
+dallas-tx,2026-11-14,Drunk or drugged driving,6
+dallas-tx,2026-11-14,Other,1
+dallas-tx,2026-11-14,Property,8
+dallas-tx,2026-11-14,Public order,14
+dallas-tx,2026-11-14,Traffic,9
+dallas-tx,2026-11-14,Violence,2
+dallas-tx,2026-11-14,Warrant,0
+dallas-tx,2026-11-14,Weapons,2
+dallas-tx,2026-11-15,Drugs,6
+dallas-tx,2026-11-15,Drunk or drugged driving,8
+dallas-tx,2026-11-15,Other,1
+dallas-tx,2026-11-15,Property,6
+dallas-tx,2026-11-15,Public order,20
+dallas-tx,2026-11-15,Traffic,0
+dallas-tx,2026-11-15,Violence,1
+dallas-tx,2026-11-15,Warrant,0
+dallas-tx,2026-11-15,Weapons,0
+dallas-tx,2026-11-16,Drugs,5
+dallas-tx,2026-11-16,Drunk or drugged driving,3
+dallas-tx,2026-11-16,Other,2
+dallas-tx,2026-11-16,Property,9
+dallas-tx,2026-11-16,Public order,5
+dallas-tx,2026-11-16,Traffic,1
+dallas-tx,2026-11-16,Violence,1
+dallas-tx,2026-11-16,Warrant,0
+dallas-tx,2026-11-16,Weapons,3
+dallas-tx,2026-11-17,Drugs,5
+dallas-tx,2026-11-17,Drunk or drugged driving,0
+dallas-tx,2026-11-17,Other,6
+dallas-tx,2026-11-17,Property,4
+dallas-tx,2026-11-17,Public order,2
+dallas-tx,2026-11-17,Traffic,1
+dallas-tx,2026-11-17,Violence,2
+dallas-tx,2026-11-17,Warrant,0
+dallas-tx,2026-11-17,Weapons,0
+dallas-tx,2026-11-18,Drugs,5
+dallas-tx,2026-11-18,Drunk or drugged driving,3
+dallas-tx,2026-11-18,Other,0
+dallas-tx,2026-11-18,Property,5
+dallas-tx,2026-11-18,Public order,6
+dallas-tx,2026-11-18,Traffic,0
+dallas-tx,2026-11-18,Violence,1
+dallas-tx,2026-11-18,Warrant,0
+dallas-tx,2026-11-18,Weapons,0
+dallas-tx,2026-11-19,Drugs,9
+dallas-tx,2026-11-19,Drunk or drugged driving,4
+dallas-tx,2026-11-19,Other,5
+dallas-tx,2026-11-19,Property,3
+dallas-tx,2026-11-19,Public order,8
+dallas-tx,2026-11-19,Traffic,3
+dallas-tx,2026-11-19,Violence,1
+dallas-tx,2026-11-19,Warrant,0
+dallas-tx,2026-11-19,Weapons,0
+dallas-tx,2026-11-20,Drugs,8
+dallas-tx,2026-11-20,Drunk or drugged driving,9
+dallas-tx,2026-11-20,Other,2
+dallas-tx,2026-11-20,Property,7
+dallas-tx,2026-11-20,Public order,2
+dallas-tx,2026-11-20,Traffic,4
+dallas-tx,2026-11-20,Violence,1
+dallas-tx,2026-11-20,Warrant,0
+dallas-tx,2026-11-20,Weapons,0
+dallas-tx,2026-11-21,Drugs,10
+dallas-tx,2026-11-21,Drunk or drugged driving,7
+dallas-tx,2026-11-21,Other,2
+dallas-tx,2026-11-21,Property,6
+dallas-tx,2026-11-21,Public order,12
+dallas-tx,2026-11-21,Traffic,2
+dallas-tx,2026-11-21,Violence,3
+dallas-tx,2026-11-21,Warrant,0
+dallas-tx,2026-11-21,Weapons,2
+dallas-tx,2026-11-22,Drugs,7
+dallas-tx,2026-11-22,Drunk or drugged driving,13
+dallas-tx,2026-11-22,Other,1
+dallas-tx,2026-11-22,Property,8
+dallas-tx,2026-11-22,Public order,6
+dallas-tx,2026-11-22,Traffic,4
+dallas-tx,2026-11-22,Violence,1
+dallas-tx,2026-11-22,Warrant,0
+dallas-tx,2026-11-22,Weapons,1
+dallas-tx,2026-11-23,Drugs,6
+dallas-tx,2026-11-23,Drunk or drugged driving,6
+dallas-tx,2026-11-23,Other,4
+dallas-tx,2026-11-23,Property,7
+dallas-tx,2026-11-23,Public order,10
+dallas-tx,2026-11-23,Traffic,2
+dallas-tx,2026-11-23,Violence,3
+dallas-tx,2026-11-23,Warrant,0
+dallas-tx,2026-11-23,Weapons,1
+dallas-tx,2026-11-24,Drugs,4
+dallas-tx,2026-11-24,Drunk or drugged driving,3
+dallas-tx,2026-11-24,Other,2
+dallas-tx,2026-11-24,Property,4
+dallas-tx,2026-11-24,Public order,3
+dallas-tx,2026-11-24,Traffic,2
+dallas-tx,2026-11-24,Violence,0
+dallas-tx,2026-11-24,Warrant,0
+dallas-tx,2026-11-24,Weapons,1
+dallas-tx,2026-11-25,Drugs,10
+dallas-tx,2026-11-25,Drunk or drugged driving,1
+dallas-tx,2026-11-25,Other,2
+dallas-tx,2026-11-25,Property,4
+dallas-tx,2026-11-25,Public order,5
+dallas-tx,2026-11-25,Traffic,2
+dallas-tx,2026-11-25,Violence,0
+dallas-tx,2026-11-25,Warrant,0
+dallas-tx,2026-11-25,Weapons,0
+dallas-tx,2026-11-26,Drugs,7
+dallas-tx,2026-11-26,Drunk or drugged driving,7
+dallas-tx,2026-11-26,Other,0
+dallas-tx,2026-11-26,Property,0
+dallas-tx,2026-11-26,Public order,5
+dallas-tx,2026-11-26,Traffic,0
+dallas-tx,2026-11-26,Violence,4
+dallas-tx,2026-11-26,Warrant,0
+dallas-tx,2026-11-26,Weapons,0
+dallas-tx,2026-11-27,Drugs,8
+dallas-tx,2026-11-27,Drunk or drugged driving,3
+dallas-tx,2026-11-27,Other,2
+dallas-tx,2026-11-27,Property,4
+dallas-tx,2026-11-27,Public order,3
+dallas-tx,2026-11-27,Traffic,1
+dallas-tx,2026-11-27,Violence,12
+dallas-tx,2026-11-27,Warrant,0
+dallas-tx,2026-11-27,Weapons,1
+dallas-tx,2026-11-28,Drugs,5
+dallas-tx,2026-11-28,Drunk or drugged driving,7
+dallas-tx,2026-11-28,Other,1
+dallas-tx,2026-11-28,Property,10
+dallas-tx,2026-11-28,Public order,9
+dallas-tx,2026-11-28,Traffic,2
+dallas-tx,2026-11-28,Violence,2
+dallas-tx,2026-11-28,Warrant,0
+dallas-tx,2026-11-28,Weapons,1
+dallas-tx,2026-11-29,Drugs,7
+dallas-tx,2026-11-29,Drunk or drugged driving,7
+dallas-tx,2026-11-29,Other,3
+dallas-tx,2026-11-29,Property,4
+dallas-tx,2026-11-29,Public order,6
+dallas-tx,2026-11-29,Traffic,3
+dallas-tx,2026-11-29,Violence,0
+dallas-tx,2026-11-29,Warrant,1
+dallas-tx,2026-11-29,Weapons,3
+dallas-tx,2026-11-30,Drugs,8
+dallas-tx,2026-11-30,Drunk or drugged driving,5
+dallas-tx,2026-11-30,Other,1
+dallas-tx,2026-11-30,Property,7
+dallas-tx,2026-11-30,Public order,3
+dallas-tx,2026-11-30,Traffic,0
+dallas-tx,2026-11-30,Violence,0
+dallas-tx,2026-11-30,Warrant,0
+dallas-tx,2026-11-30,Weapons,0
+dallas-tx,2026-12-01,Drugs,8
+dallas-tx,2026-12-01,Drunk or drugged driving,2
+dallas-tx,2026-12-01,Other,2
+dallas-tx,2026-12-01,Property,7
+dallas-tx,2026-12-01,Public order,3
+dallas-tx,2026-12-01,Traffic,1
+dallas-tx,2026-12-01,Violence,4
+dallas-tx,2026-12-01,Warrant,0
+dallas-tx,2026-12-01,Weapons,0
+dallas-tx,2026-12-02,Drugs,15
+dallas-tx,2026-12-02,Drunk or drugged driving,2
+dallas-tx,2026-12-02,Other,7
+dallas-tx,2026-12-02,Property,6
+dallas-tx,2026-12-02,Public order,4
+dallas-tx,2026-12-02,Traffic,2
+dallas-tx,2026-12-02,Violence,1
+dallas-tx,2026-12-02,Warrant,2
+dallas-tx,2026-12-02,Weapons,0
+dallas-tx,2026-12-03,Drugs,10
+dallas-tx,2026-12-03,Drunk or drugged driving,3
+dallas-tx,2026-12-03,Other,1
+dallas-tx,2026-12-03,Property,9
+dallas-tx,2026-12-03,Public order,2
+dallas-tx,2026-12-03,Traffic,1
+dallas-tx,2026-12-03,Violence,2
+dallas-tx,2026-12-03,Warrant,1
+dallas-tx,2026-12-03,Weapons,0
+dallas-tx,2026-12-04,Drugs,18
+dallas-tx,2026-12-04,Drunk or drugged driving,2
+dallas-tx,2026-12-04,Other,1
+dallas-tx,2026-12-04,Property,6
+dallas-tx,2026-12-04,Public order,5
+dallas-tx,2026-12-04,Traffic,5
+dallas-tx,2026-12-04,Violence,0
+dallas-tx,2026-12-04,Warrant,0
+dallas-tx,2026-12-04,Weapons,0
+dallas-tx,2026-12-05,Drugs,17
+dallas-tx,2026-12-05,Drunk or drugged driving,7
+dallas-tx,2026-12-05,Other,5
+dallas-tx,2026-12-05,Property,9
+dallas-tx,2026-12-05,Public order,10
+dallas-tx,2026-12-05,Traffic,2
+dallas-tx,2026-12-05,Violence,5
+dallas-tx,2026-12-05,Warrant,0
+dallas-tx,2026-12-05,Weapons,0
+dallas-tx,2026-12-06,Drugs,7
+dallas-tx,2026-12-06,Drunk or drugged driving,5
+dallas-tx,2026-12-06,Other,3
+dallas-tx,2026-12-06,Property,4
+dallas-tx,2026-12-06,Public order,5
+dallas-tx,2026-12-06,Traffic,2
+dallas-tx,2026-12-06,Violence,4
+dallas-tx,2026-12-06,Warrant,0
+dallas-tx,2026-12-06,Weapons,1
+dallas-tx,2026-12-07,Drugs,10
+dallas-tx,2026-12-07,Drunk or drugged driving,5
+dallas-tx,2026-12-07,Other,1
+dallas-tx,2026-12-07,Property,8
+dallas-tx,2026-12-07,Public order,7
+dallas-tx,2026-12-07,Traffic,2
+dallas-tx,2026-12-07,Violence,2
+dallas-tx,2026-12-07,Warrant,0
+dallas-tx,2026-12-07,Weapons,1
+dallas-tx,2026-12-08,Drugs,5
+dallas-tx,2026-12-08,Drunk or drugged driving,5
+dallas-tx,2026-12-08,Other,0
+dallas-tx,2026-12-08,Property,6
+dallas-tx,2026-12-08,Public order,2
+dallas-tx,2026-12-08,Traffic,0
+dallas-tx,2026-12-08,Violence,0
+dallas-tx,2026-12-08,Warrant,2
+dallas-tx,2026-12-08,Weapons,0
+dallas-tx,2026-12-09,Drugs,12
+dallas-tx,2026-12-09,Drunk or drugged driving,2
+dallas-tx,2026-12-09,Other,2
+dallas-tx,2026-12-09,Property,11
+dallas-tx,2026-12-09,Public order,4
+dallas-tx,2026-12-09,Traffic,4
+dallas-tx,2026-12-09,Violence,2
+dallas-tx,2026-12-09,Warrant,0
+dallas-tx,2026-12-09,Weapons,1
+dallas-tx,2026-12-10,Drugs,8
+dallas-tx,2026-12-10,Drunk or drugged driving,1
+dallas-tx,2026-12-10,Other,3
+dallas-tx,2026-12-10,Property,5
+dallas-tx,2026-12-10,Public order,10
+dallas-tx,2026-12-10,Traffic,4
+dallas-tx,2026-12-10,Violence,1
+dallas-tx,2026-12-10,Warrant,1
+dallas-tx,2026-12-10,Weapons,2
+dallas-tx,2026-12-11,Drugs,6
+dallas-tx,2026-12-11,Drunk or drugged driving,5
+dallas-tx,2026-12-11,Other,2
+dallas-tx,2026-12-11,Property,4
+dallas-tx,2026-12-11,Public order,2
+dallas-tx,2026-12-11,Traffic,4
+dallas-tx,2026-12-11,Violence,1
+dallas-tx,2026-12-11,Warrant,0
+dallas-tx,2026-12-11,Weapons,1
+dallas-tx,2026-12-12,Drugs,9
+dallas-tx,2026-12-12,Drunk or drugged driving,11
+dallas-tx,2026-12-12,Other,2
+dallas-tx,2026-12-12,Property,4
+dallas-tx,2026-12-12,Public order,11
+dallas-tx,2026-12-12,Traffic,0
+dallas-tx,2026-12-12,Violence,3
+dallas-tx,2026-12-12,Warrant,0
+dallas-tx,2026-12-12,Weapons,0
+dallas-tx,2026-12-13,Drugs,8
+dallas-tx,2026-12-13,Drunk or drugged driving,5
+dallas-tx,2026-12-13,Other,2
+dallas-tx,2026-12-13,Property,6
+dallas-tx,2026-12-13,Public order,5
+dallas-tx,2026-12-13,Traffic,0
+dallas-tx,2026-12-13,Violence,2
+dallas-tx,2026-12-13,Warrant,0
+dallas-tx,2026-12-13,Weapons,2
+dallas-tx,2026-12-14,Drugs,2
+dallas-tx,2026-12-14,Drunk or drugged driving,6
+dallas-tx,2026-12-14,Other,1
+dallas-tx,2026-12-14,Property,7
+dallas-tx,2026-12-14,Public order,6
+dallas-tx,2026-12-14,Traffic,3
+dallas-tx,2026-12-14,Violence,1
+dallas-tx,2026-12-14,Warrant,0
+dallas-tx,2026-12-14,Weapons,0
+dallas-tx,2026-12-15,Drugs,2
+dallas-tx,2026-12-15,Drunk or drugged driving,1
+dallas-tx,2026-12-15,Other,1
+dallas-tx,2026-12-15,Property,4
+dallas-tx,2026-12-15,Public order,2
+dallas-tx,2026-12-15,Traffic,0
+dallas-tx,2026-12-15,Violence,0
+dallas-tx,2026-12-15,Warrant,0
+dallas-tx,2026-12-15,Weapons,0
+dallas-tx,2026-12-16,Drugs,3
+dallas-tx,2026-12-16,Drunk or drugged driving,3
+dallas-tx,2026-12-16,Other,1
+dallas-tx,2026-12-16,Property,5
+dallas-tx,2026-12-16,Public order,6
+dallas-tx,2026-12-16,Traffic,2
+dallas-tx,2026-12-16,Violence,1
+dallas-tx,2026-12-16,Warrant,0
+dallas-tx,2026-12-16,Weapons,1
+dallas-tx,2026-12-17,Drugs,10
+dallas-tx,2026-12-17,Drunk or drugged driving,5
+dallas-tx,2026-12-17,Other,1
+dallas-tx,2026-12-17,Property,7
+dallas-tx,2026-12-17,Public order,5
+dallas-tx,2026-12-17,Traffic,1
+dallas-tx,2026-12-17,Violence,2
+dallas-tx,2026-12-17,Warrant,0
+dallas-tx,2026-12-17,Weapons,1
+dallas-tx,2026-12-18,Drugs,9
+dallas-tx,2026-12-18,Drunk or drugged driving,10
+dallas-tx,2026-12-18,Other,1
+dallas-tx,2026-12-18,Property,7
+dallas-tx,2026-12-18,Public order,13
+dallas-tx,2026-12-18,Traffic,7
+dallas-tx,2026-12-18,Violence,3
+dallas-tx,2026-12-18,Warrant,0
+dallas-tx,2026-12-18,Weapons,2
+dallas-tx,2026-12-19,Drugs,9
+dallas-tx,2026-12-19,Drunk or drugged driving,6
+dallas-tx,2026-12-19,Other,4
+dallas-tx,2026-12-19,Property,5
+dallas-tx,2026-12-19,Public order,12
+dallas-tx,2026-12-19,Traffic,6
+dallas-tx,2026-12-19,Violence,2
+dallas-tx,2026-12-19,Warrant,0
+dallas-tx,2026-12-19,Weapons,1
+dallas-tx,2026-12-20,Drugs,5
+dallas-tx,2026-12-20,Drunk or drugged driving,10
+dallas-tx,2026-12-20,Other,4
+dallas-tx,2026-12-20,Property,10
+dallas-tx,2026-12-20,Public order,16
+dallas-tx,2026-12-20,Traffic,2
+dallas-tx,2026-12-20,Violence,3
+dallas-tx,2026-12-20,Warrant,0
+dallas-tx,2026-12-20,Weapons,6
+dallas-tx,2026-12-21,Drugs,1
+dallas-tx,2026-12-21,Drunk or drugged driving,5
+dallas-tx,2026-12-21,Other,1
+dallas-tx,2026-12-21,Property,4
+dallas-tx,2026-12-21,Public order,6
+dallas-tx,2026-12-21,Traffic,2
+dallas-tx,2026-12-21,Violence,1
+dallas-tx,2026-12-21,Warrant,0
+dallas-tx,2026-12-21,Weapons,0
+dallas-tx,2026-12-22,Drugs,5
+dallas-tx,2026-12-22,Drunk or drugged driving,1
+dallas-tx,2026-12-22,Other,1
+dallas-tx,2026-12-22,Property,5
+dallas-tx,2026-12-22,Public order,3
+dallas-tx,2026-12-22,Traffic,1
+dallas-tx,2026-12-22,Violence,0
+dallas-tx,2026-12-22,Warrant,1
+dallas-tx,2026-12-22,Weapons,0
+gainesville-fl,2026-11-09,Drugs,0
+gainesville-fl,2026-11-09,Drunk or drugged driving,0
+gainesville-fl,2026-11-09,Other,0
+gainesville-fl,2026-11-09,Property,2
+gainesville-fl,2026-11-09,Public order,0
+gainesville-fl,2026-11-09,Traffic,0
+gainesville-fl,2026-11-09,Violence,3
+gainesville-fl,2026-11-09,Warrant,0
+gainesville-fl,2026-11-09,Weapons,0
+gainesville-fl,2026-11-11,Drugs,2
+gainesville-fl,2026-11-11,Drunk or drugged driving,0
+gainesville-fl,2026-11-11,Other,0
+gainesville-fl,2026-11-11,Property,2
+gainesville-fl,2026-11-11,Public order,0
+gainesville-fl,2026-11-11,Traffic,0
+gainesville-fl,2026-11-11,Violence,2
+gainesville-fl,2026-11-11,Warrant,0
+gainesville-fl,2026-11-11,Weapons,0
+gainesville-fl,2026-11-12,Drugs,0
+gainesville-fl,2026-11-12,Drunk or drugged driving,0
+gainesville-fl,2026-11-12,Other,1
+gainesville-fl,2026-11-12,Property,2
+gainesville-fl,2026-11-12,Public order,0
+gainesville-fl,2026-11-12,Traffic,0
+gainesville-fl,2026-11-12,Violence,1
+gainesville-fl,2026-11-12,Warrant,0
+gainesville-fl,2026-11-12,Weapons,0
+gainesville-fl,2026-11-13,Drugs,0
+gainesville-fl,2026-11-13,Drunk or drugged driving,0
+gainesville-fl,2026-11-13,Other,0
+gainesville-fl,2026-11-13,Property,0
+gainesville-fl,2026-11-13,Public order,1
+gainesville-fl,2026-11-13,Traffic,0
+gainesville-fl,2026-11-13,Violence,2
+gainesville-fl,2026-11-13,Warrant,0
+gainesville-fl,2026-11-13,Weapons,0
+gainesville-fl,2026-11-14,Drugs,0
+gainesville-fl,2026-11-14,Drunk or drugged driving,0
+gainesville-fl,2026-11-14,Other,0
+gainesville-fl,2026-11-14,Property,4
+gainesville-fl,2026-11-14,Public order,3
+gainesville-fl,2026-11-14,Traffic,0
+gainesville-fl,2026-11-14,Violence,0
+gainesville-fl,2026-11-14,Warrant,0
+gainesville-fl,2026-11-14,Weapons,0
+gainesville-fl,2026-11-15,Drugs,0
+gainesville-fl,2026-11-15,Drunk or drugged driving,0
+gainesville-fl,2026-11-15,Other,1
+gainesville-fl,2026-11-15,Property,3
+gainesville-fl,2026-11-15,Public order,0
+gainesville-fl,2026-11-15,Traffic,0
+gainesville-fl,2026-11-15,Violence,2
+gainesville-fl,2026-11-15,Warrant,0
+gainesville-fl,2026-11-15,Weapons,0
+gainesville-fl,2026-11-16,Drugs,0
+gainesville-fl,2026-11-16,Drunk or drugged driving,1
+gainesville-fl,2026-11-16,Other,0
+gainesville-fl,2026-11-16,Property,0
+gainesville-fl,2026-11-16,Public order,1
+gainesville-fl,2026-11-16,Traffic,0
+gainesville-fl,2026-11-16,Violence,1
+gainesville-fl,2026-11-16,Warrant,0
+gainesville-fl,2026-11-16,Weapons,0
+gainesville-fl,2026-11-18,Drugs,0
+gainesville-fl,2026-11-18,Drunk or drugged driving,1
+gainesville-fl,2026-11-18,Other,0
+gainesville-fl,2026-11-18,Property,0
+gainesville-fl,2026-11-18,Public order,0
+gainesville-fl,2026-11-18,Traffic,0
+gainesville-fl,2026-11-18,Violence,1
+gainesville-fl,2026-11-18,Warrant,0
+gainesville-fl,2026-11-18,Weapons,0
+gainesville-fl,2026-11-19,Drugs,0
+gainesville-fl,2026-11-19,Drunk or drugged driving,0
+gainesville-fl,2026-11-19,Other,0
+gainesville-fl,2026-11-19,Property,0
+gainesville-fl,2026-11-19,Public order,1
+gainesville-fl,2026-11-19,Traffic,0
+gainesville-fl,2026-11-19,Violence,0
+gainesville-fl,2026-11-19,Warrant,0
+gainesville-fl,2026-11-19,Weapons,0
+gainesville-fl,2026-11-20,Drugs,1
+gainesville-fl,2026-11-20,Drunk or drugged driving,0
+gainesville-fl,2026-11-20,Other,1
+gainesville-fl,2026-11-20,Property,2
+gainesville-fl,2026-11-20,Public order,0
+gainesville-fl,2026-11-20,Traffic,0
+gainesville-fl,2026-11-20,Violence,1
+gainesville-fl,2026-11-20,Warrant,0
+gainesville-fl,2026-11-20,Weapons,0
+gainesville-fl,2026-11-21,Drugs,0
+gainesville-fl,2026-11-21,Drunk or drugged driving,1
+gainesville-fl,2026-11-21,Other,1
+gainesville-fl,2026-11-21,Property,1
+gainesville-fl,2026-11-21,Public order,4
+gainesville-fl,2026-11-21,Traffic,0
+gainesville-fl,2026-11-21,Violence,0
+gainesville-fl,2026-11-21,Warrant,0
+gainesville-fl,2026-11-21,Weapons,0
+gainesville-fl,2026-11-22,Drugs,0
+gainesville-fl,2026-11-22,Drunk or drugged driving,0
+gainesville-fl,2026-11-22,Other,0
+gainesville-fl,2026-11-22,Property,0
+gainesville-fl,2026-11-22,Public order,1
+gainesville-fl,2026-11-22,Traffic,0
+gainesville-fl,2026-11-22,Violence,1
+gainesville-fl,2026-11-22,Warrant,0
+gainesville-fl,2026-11-22,Weapons,0
+gainesville-fl,2026-11-23,Drugs,1
+gainesville-fl,2026-11-23,Drunk or drugged driving,0
+gainesville-fl,2026-11-23,Other,0
+gainesville-fl,2026-11-23,Property,2
+gainesville-fl,2026-11-23,Public order,0
+gainesville-fl,2026-11-23,Traffic,0
+gainesville-fl,2026-11-23,Violence,2
+gainesville-fl,2026-11-23,Warrant,0
+gainesville-fl,2026-11-23,Weapons,0
+gainesville-fl,2026-11-25,Drugs,0
+gainesville-fl,2026-11-25,Drunk or drugged driving,0
+gainesville-fl,2026-11-25,Other,0
+gainesville-fl,2026-11-25,Property,1
+gainesville-fl,2026-11-25,Public order,0
+gainesville-fl,2026-11-25,Traffic,0
+gainesville-fl,2026-11-25,Violence,1
+gainesville-fl,2026-11-25,Warrant,0
+gainesville-fl,2026-11-25,Weapons,0
+gainesville-fl,2026-11-26,Drugs,0
+gainesville-fl,2026-11-26,Drunk or drugged driving,0
+gainesville-fl,2026-11-26,Other,0
+gainesville-fl,2026-11-26,Property,1
+gainesville-fl,2026-11-26,Public order,0
+gainesville-fl,2026-11-26,Traffic,0
+gainesville-fl,2026-11-26,Violence,3
+gainesville-fl,2026-11-26,Warrant,0
+gainesville-fl,2026-11-26,Weapons,0
+gainesville-fl,2026-11-27,Drugs,1
+gainesville-fl,2026-11-27,Drunk or drugged driving,2
+gainesville-fl,2026-11-27,Other,2
+gainesville-fl,2026-11-27,Property,0
+gainesville-fl,2026-11-27,Public order,0
+gainesville-fl,2026-11-27,Traffic,0
+gainesville-fl,2026-11-27,Violence,1
+gainesville-fl,2026-11-27,Warrant,0
+gainesville-fl,2026-11-27,Weapons,1
+gainesville-fl,2026-11-28,Drugs,0
+gainesville-fl,2026-11-28,Drunk or drugged driving,1
+gainesville-fl,2026-11-28,Other,0
+gainesville-fl,2026-11-28,Property,1
+gainesville-fl,2026-11-28,Public order,1
+gainesville-fl,2026-11-28,Traffic,0
+gainesville-fl,2026-11-28,Violence,3
+gainesville-fl,2026-11-28,Warrant,0
+gainesville-fl,2026-11-28,Weapons,1
+gainesville-fl,2026-11-29,Drugs,0
+gainesville-fl,2026-11-29,Drunk or drugged driving,0
+gainesville-fl,2026-11-29,Other,1
+gainesville-fl,2026-11-29,Property,1
+gainesville-fl,2026-11-29,Public order,0
+gainesville-fl,2026-11-29,Traffic,0
+gainesville-fl,2026-11-29,Violence,2
+gainesville-fl,2026-11-29,Warrant,0
+gainesville-fl,2026-11-29,Weapons,0
+gainesville-fl,2026-11-30,Drugs,1
+gainesville-fl,2026-11-30,Drunk or drugged driving,0
+gainesville-fl,2026-11-30,Other,2
+gainesville-fl,2026-11-30,Property,0
+gainesville-fl,2026-11-30,Public order,0
+gainesville-fl,2026-11-30,Traffic,0
+gainesville-fl,2026-11-30,Violence,0
+gainesville-fl,2026-11-30,Warrant,0
+gainesville-fl,2026-11-30,Weapons,0
+gainesville-fl,2026-12-01,Drugs,0
+gainesville-fl,2026-12-01,Drunk or drugged driving,0
+gainesville-fl,2026-12-01,Other,0
+gainesville-fl,2026-12-01,Property,0
+gainesville-fl,2026-12-01,Public order,0
+gainesville-fl,2026-12-01,Traffic,0
+gainesville-fl,2026-12-01,Violence,1
+gainesville-fl,2026-12-01,Warrant,0
+gainesville-fl,2026-12-01,Weapons,0
+gainesville-fl,2026-12-02,Drugs,1
+gainesville-fl,2026-12-02,Drunk or drugged driving,0
+gainesville-fl,2026-12-02,Other,0
+gainesville-fl,2026-12-02,Property,0
+gainesville-fl,2026-12-02,Public order,0
+gainesville-fl,2026-12-02,Traffic,0
+gainesville-fl,2026-12-02,Violence,2
+gainesville-fl,2026-12-02,Warrant,0
+gainesville-fl,2026-12-02,Weapons,0
+gainesville-fl,2026-12-03,Drugs,1
+gainesville-fl,2026-12-03,Drunk or drugged driving,0
+gainesville-fl,2026-12-03,Other,2
+gainesville-fl,2026-12-03,Property,2
+gainesville-fl,2026-12-03,Public order,2
+gainesville-fl,2026-12-03,Traffic,0
+gainesville-fl,2026-12-03,Violence,1
+gainesville-fl,2026-12-03,Warrant,0
+gainesville-fl,2026-12-03,Weapons,1
+gainesville-fl,2026-12-04,Drugs,0
+gainesville-fl,2026-12-04,Drunk or drugged driving,0
+gainesville-fl,2026-12-04,Other,0
+gainesville-fl,2026-12-04,Property,1
+gainesville-fl,2026-12-04,Public order,3
+gainesville-fl,2026-12-04,Traffic,0
+gainesville-fl,2026-12-04,Violence,6
+gainesville-fl,2026-12-04,Warrant,0
+gainesville-fl,2026-12-04,Weapons,0
+gainesville-fl,2026-12-05,Drugs,0
+gainesville-fl,2026-12-05,Drunk or drugged driving,3
+gainesville-fl,2026-12-05,Other,1
+gainesville-fl,2026-12-05,Property,0
+gainesville-fl,2026-12-05,Public order,0
+gainesville-fl,2026-12-05,Traffic,0
+gainesville-fl,2026-12-05,Violence,0
+gainesville-fl,2026-12-05,Warrant,0
+gainesville-fl,2026-12-05,Weapons,0
+gainesville-fl,2026-12-06,Drugs,1
+gainesville-fl,2026-12-06,Drunk or drugged driving,0
+gainesville-fl,2026-12-06,Other,0
+gainesville-fl,2026-12-06,Property,0
+gainesville-fl,2026-12-06,Public order,0
+gainesville-fl,2026-12-06,Traffic,1
+gainesville-fl,2026-12-06,Violence,0
+gainesville-fl,2026-12-06,Warrant,0
+gainesville-fl,2026-12-06,Weapons,0
+gainesville-fl,2026-12-07,Drugs,0
+gainesville-fl,2026-12-07,Drunk or drugged driving,0
+gainesville-fl,2026-12-07,Other,0
+gainesville-fl,2026-12-07,Property,3
+gainesville-fl,2026-12-07,Public order,1
+gainesville-fl,2026-12-07,Traffic,0
+gainesville-fl,2026-12-07,Violence,2
+gainesville-fl,2026-12-07,Warrant,0
+gainesville-fl,2026-12-07,Weapons,0
+gainesville-fl,2026-12-09,Drugs,0
+gainesville-fl,2026-12-09,Drunk or drugged driving,0
+gainesville-fl,2026-12-09,Other,1
+gainesville-fl,2026-12-09,Property,0
+gainesville-fl,2026-12-09,Public order,0
+gainesville-fl,2026-12-09,Traffic,0
+gainesville-fl,2026-12-09,Violence,3
+gainesville-fl,2026-12-09,Warrant,0
+gainesville-fl,2026-12-09,Weapons,0
+gainesville-fl,2026-12-10,Drugs,0
+gainesville-fl,2026-12-10,Drunk or drugged driving,0
+gainesville-fl,2026-12-10,Other,1
+gainesville-fl,2026-12-10,Property,0
+gainesville-fl,2026-12-10,Public order,1
+gainesville-fl,2026-12-10,Traffic,0
+gainesville-fl,2026-12-10,Violence,3
+gainesville-fl,2026-12-10,Warrant,0
+gainesville-fl,2026-12-10,Weapons,0
+gainesville-fl,2026-12-11,Drugs,0
+gainesville-fl,2026-12-11,Drunk or drugged driving,0
+gainesville-fl,2026-12-11,Other,2
+gainesville-fl,2026-12-11,Property,1
+gainesville-fl,2026-12-11,Public order,1
+gainesville-fl,2026-12-11,Traffic,0
+gainesville-fl,2026-12-11,Violence,2
+gainesville-fl,2026-12-11,Warrant,0
+gainesville-fl,2026-12-11,Weapons,0
+gainesville-fl,2026-12-12,Drugs,0
+gainesville-fl,2026-12-12,Drunk or drugged driving,1
+gainesville-fl,2026-12-12,Other,0
+gainesville-fl,2026-12-12,Property,0
+gainesville-fl,2026-12-12,Public order,0
+gainesville-fl,2026-12-12,Traffic,0
+gainesville-fl,2026-12-12,Violence,3
+gainesville-fl,2026-12-12,Warrant,0
+gainesville-fl,2026-12-12,Weapons,0
+gainesville-fl,2026-12-13,Drugs,0
+gainesville-fl,2026-12-13,Drunk or drugged driving,0
+gainesville-fl,2026-12-13,Other,0
+gainesville-fl,2026-12-13,Property,1
+gainesville-fl,2026-12-13,Public order,0
+gainesville-fl,2026-12-13,Traffic,0
+gainesville-fl,2026-12-13,Violence,1
+gainesville-fl,2026-12-13,Warrant,0
+gainesville-fl,2026-12-13,Weapons,0
+gainesville-fl,2026-12-14,Drugs,0
+gainesville-fl,2026-12-14,Drunk or drugged driving,0
+gainesville-fl,2026-12-14,Other,0
+gainesville-fl,2026-12-14,Property,0
+gainesville-fl,2026-12-14,Public order,0
+gainesville-fl,2026-12-14,Traffic,0
+gainesville-fl,2026-12-14,Violence,2
+gainesville-fl,2026-12-14,Warrant,0
+gainesville-fl,2026-12-14,Weapons,0
+gainesville-fl,2026-12-16,Drugs,0
+gainesville-fl,2026-12-16,Drunk or drugged driving,0
+gainesville-fl,2026-12-16,Other,1
+gainesville-fl,2026-12-16,Property,0
+gainesville-fl,2026-12-16,Public order,0
+gainesville-fl,2026-12-16,Traffic,0
+gainesville-fl,2026-12-16,Violence,1
+gainesville-fl,2026-12-16,Warrant,0
+gainesville-fl,2026-12-16,Weapons,0
+gainesville-fl,2026-12-17,Drugs,0
+gainesville-fl,2026-12-17,Drunk or drugged driving,1
+gainesville-fl,2026-12-17,Other,0
+gainesville-fl,2026-12-17,Property,0
+gainesville-fl,2026-12-17,Public order,1
+gainesville-fl,2026-12-17,Traffic,0
+gainesville-fl,2026-12-17,Violence,1
+gainesville-fl,2026-12-17,Warrant,0
+gainesville-fl,2026-12-17,Weapons,0
+gainesville-fl,2026-12-18,Drugs,1
+gainesville-fl,2026-12-18,Drunk or drugged driving,0
+gainesville-fl,2026-12-18,Other,1
+gainesville-fl,2026-12-18,Property,0
+gainesville-fl,2026-12-18,Public order,1
+gainesville-fl,2026-12-18,Traffic,0
+gainesville-fl,2026-12-18,Violence,3
+gainesville-fl,2026-12-18,Warrant,0
+gainesville-fl,2026-12-18,Weapons,0
+gainesville-fl,2026-12-19,Drugs,1
+gainesville-fl,2026-12-19,Drunk or drugged driving,0
+gainesville-fl,2026-12-19,Other,0
+gainesville-fl,2026-12-19,Property,0
+gainesville-fl,2026-12-19,Public order,0
+gainesville-fl,2026-12-19,Traffic,0
+gainesville-fl,2026-12-19,Violence,3
+gainesville-fl,2026-12-19,Warrant,0
+gainesville-fl,2026-12-19,Weapons,0
+gainesville-fl,2026-12-20,Drugs,0
+gainesville-fl,2026-12-20,Drunk or drugged driving,1
+gainesville-fl,2026-12-20,Other,0
+gainesville-fl,2026-12-20,Property,2
+gainesville-fl,2026-12-20,Public order,0
+gainesville-fl,2026-12-20,Traffic,0
+gainesville-fl,2026-12-20,Violence,4
+gainesville-fl,2026-12-20,Warrant,0
+gainesville-fl,2026-12-20,Weapons,0
+gainesville-fl,2026-12-21,Drugs,0
+gainesville-fl,2026-12-21,Drunk or drugged driving,0
+gainesville-fl,2026-12-21,Other,1
+gainesville-fl,2026-12-21,Property,1
+gainesville-fl,2026-12-21,Public order,2
+gainesville-fl,2026-12-21,Traffic,0
+gainesville-fl,2026-12-21,Violence,1
+gainesville-fl,2026-12-21,Warrant,0
+gainesville-fl,2026-12-21,Weapons,0
+montgomery-county-md,2026-11-22,Drugs,0
+montgomery-county-md,2026-11-22,Drunk or drugged driving,0
+montgomery-county-md,2026-11-22,Other,0
+montgomery-county-md,2026-11-22,Property,0
+montgomery-county-md,2026-11-22,Public order,0
+montgomery-county-md,2026-11-22,Traffic,0
+montgomery-county-md,2026-11-22,Violence,1
+montgomery-county-md,2026-11-22,Warrant,0
+montgomery-county-md,2026-11-22,Weapons,0
+montgomery-county-md,2026-11-23,Drugs,1
+montgomery-county-md,2026-11-23,Drunk or drugged driving,0
+montgomery-county-md,2026-11-23,Other,4
+montgomery-county-md,2026-11-23,Property,0
+montgomery-county-md,2026-11-23,Public order,0
+montgomery-county-md,2026-11-23,Traffic,0
+montgomery-county-md,2026-11-23,Violence,1
+montgomery-county-md,2026-11-23,Warrant,0
+montgomery-county-md,2026-11-23,Weapons,0
+montgomery-county-md,2026-11-24,Drugs,5
+montgomery-county-md,2026-11-24,Drunk or drugged driving,0
+montgomery-county-md,2026-11-24,Other,6
+montgomery-county-md,2026-11-24,Property,8
+montgomery-county-md,2026-11-24,Public order,2
+montgomery-county-md,2026-11-24,Traffic,3
+montgomery-county-md,2026-11-24,Violence,5
+montgomery-county-md,2026-11-24,Warrant,2
+montgomery-county-md,2026-11-24,Weapons,2
+montgomery-county-md,2026-11-25,Drugs,3
+montgomery-county-md,2026-11-25,Drunk or drugged driving,0
+montgomery-county-md,2026-11-25,Other,0
+montgomery-county-md,2026-11-25,Property,10
+montgomery-county-md,2026-11-25,Public order,1
+montgomery-county-md,2026-11-25,Traffic,2
+montgomery-county-md,2026-11-25,Violence,4
+montgomery-county-md,2026-11-25,Warrant,1
+montgomery-county-md,2026-11-25,Weapons,0
+montgomery-county-md,2026-11-26,Drugs,0
+montgomery-county-md,2026-11-26,Drunk or drugged driving,0
+montgomery-county-md,2026-11-26,Other,0
+montgomery-county-md,2026-11-26,Property,1
+montgomery-county-md,2026-11-26,Public order,0
+montgomery-county-md,2026-11-26,Traffic,0
+montgomery-county-md,2026-11-26,Violence,2
+montgomery-county-md,2026-11-26,Warrant,0
+montgomery-county-md,2026-11-26,Weapons,0
+montgomery-county-md,2026-11-27,Drugs,4
+montgomery-county-md,2026-11-27,Drunk or drugged driving,0
+montgomery-county-md,2026-11-27,Other,1
+montgomery-county-md,2026-11-27,Property,2
+montgomery-county-md,2026-11-27,Public order,0
+montgomery-county-md,2026-11-27,Traffic,1
+montgomery-county-md,2026-11-27,Violence,0
+montgomery-county-md,2026-11-27,Warrant,0
+montgomery-county-md,2026-11-27,Weapons,0
+montgomery-county-md,2026-11-28,Drugs,0
+montgomery-county-md,2026-11-28,Drunk or drugged driving,0
+montgomery-county-md,2026-11-28,Other,0
+montgomery-county-md,2026-11-28,Property,1
+montgomery-county-md,2026-11-28,Public order,1
+montgomery-county-md,2026-11-28,Traffic,0
+montgomery-county-md,2026-11-28,Violence,1
+montgomery-county-md,2026-11-28,Warrant,0
+montgomery-county-md,2026-11-28,Weapons,1
+montgomery-county-md,2026-11-29,Drugs,0
+montgomery-county-md,2026-11-29,Drunk or drugged driving,0
+montgomery-county-md,2026-11-29,Other,0
+montgomery-county-md,2026-11-29,Property,2
+montgomery-county-md,2026-11-29,Public order,1
+montgomery-county-md,2026-11-29,Traffic,2
+montgomery-county-md,2026-11-29,Violence,2
+montgomery-county-md,2026-11-29,Warrant,0
+montgomery-county-md,2026-11-29,Weapons,0
+montgomery-county-md,2026-11-30,Drugs,0
+montgomery-county-md,2026-11-30,Drunk or drugged driving,0
+montgomery-county-md,2026-11-30,Other,0
+montgomery-county-md,2026-11-30,Property,6
+montgomery-county-md,2026-11-30,Public order,1
+montgomery-county-md,2026-11-30,Traffic,3
+montgomery-county-md,2026-11-30,Violence,4
+montgomery-county-md,2026-11-30,Warrant,0
+montgomery-county-md,2026-11-30,Weapons,0
+montgomery-county-md,2026-12-01,Drugs,4
+montgomery-county-md,2026-12-01,Drunk or drugged driving,0
+montgomery-county-md,2026-12-01,Other,3
+montgomery-county-md,2026-12-01,Property,4
+montgomery-county-md,2026-12-01,Public order,1
+montgomery-county-md,2026-12-01,Traffic,2
+montgomery-county-md,2026-12-01,Violence,3
+montgomery-county-md,2026-12-01,Warrant,0
+montgomery-county-md,2026-12-01,Weapons,0
+montgomery-county-md,2026-12-02,Drugs,1
+montgomery-county-md,2026-12-02,Drunk or drugged driving,0
+montgomery-county-md,2026-12-02,Other,4
+montgomery-county-md,2026-12-02,Property,1
+montgomery-county-md,2026-12-02,Public order,1
+montgomery-county-md,2026-12-02,Traffic,1
+montgomery-county-md,2026-12-02,Violence,6
+montgomery-county-md,2026-12-02,Warrant,0
+montgomery-county-md,2026-12-02,Weapons,1
+montgomery-county-md,2026-12-03,Drugs,0
+montgomery-county-md,2026-12-03,Drunk or drugged driving,0
+montgomery-county-md,2026-12-03,Other,0
+montgomery-county-md,2026-12-03,Property,8
+montgomery-county-md,2026-12-03,Public order,2
+montgomery-county-md,2026-12-03,Traffic,3
+montgomery-county-md,2026-12-03,Violence,4
+montgomery-county-md,2026-12-03,Warrant,1
+montgomery-county-md,2026-12-03,Weapons,1
+montgomery-county-md,2026-12-04,Drugs,1
+montgomery-county-md,2026-12-04,Drunk or drugged driving,0
+montgomery-county-md,2026-12-04,Other,1
+montgomery-county-md,2026-12-04,Property,7
+montgomery-county-md,2026-12-04,Public order,0
+montgomery-county-md,2026-12-04,Traffic,1
+montgomery-county-md,2026-12-04,Violence,1
+montgomery-county-md,2026-12-04,Warrant,0
+montgomery-county-md,2026-12-04,Weapons,0
+montgomery-county-md,2026-12-05,Drugs,0
+montgomery-county-md,2026-12-05,Drunk or drugged driving,0
+montgomery-county-md,2026-12-05,Other,3
+montgomery-county-md,2026-12-05,Property,5
+montgomery-county-md,2026-12-05,Public order,1
+montgomery-county-md,2026-12-05,Traffic,1
+montgomery-county-md,2026-12-05,Violence,5
+montgomery-county-md,2026-12-05,Warrant,0
+montgomery-county-md,2026-12-05,Weapons,0
+montgomery-county-md,2026-12-06,Drugs,0
+montgomery-county-md,2026-12-06,Drunk or drugged driving,0
+montgomery-county-md,2026-12-06,Other,0
+montgomery-county-md,2026-12-06,Property,1
+montgomery-county-md,2026-12-06,Public order,1
+montgomery-county-md,2026-12-06,Traffic,2
+montgomery-county-md,2026-12-06,Violence,2
+montgomery-county-md,2026-12-06,Warrant,0
+montgomery-county-md,2026-12-06,Weapons,0
+montgomery-county-md,2026-12-07,Drugs,0
+montgomery-county-md,2026-12-07,Drunk or drugged driving,0
+montgomery-county-md,2026-12-07,Other,2
+montgomery-county-md,2026-12-07,Property,7
+montgomery-county-md,2026-12-07,Public order,0
+montgomery-county-md,2026-12-07,Traffic,2
+montgomery-county-md,2026-12-07,Violence,5
+montgomery-county-md,2026-12-07,Warrant,0
+montgomery-county-md,2026-12-07,Weapons,0
+montgomery-county-md,2026-12-08,Drugs,1
+montgomery-county-md,2026-12-08,Drunk or drugged driving,0
+montgomery-county-md,2026-12-08,Other,1
+montgomery-county-md,2026-12-08,Property,3
+montgomery-county-md,2026-12-08,Public order,1
+montgomery-county-md,2026-12-08,Traffic,1
+montgomery-county-md,2026-12-08,Violence,13
+montgomery-county-md,2026-12-08,Warrant,0
+montgomery-county-md,2026-12-08,Weapons,1
+montgomery-county-md,2026-12-09,Drugs,1
+montgomery-county-md,2026-12-09,Drunk or drugged driving,0
+montgomery-county-md,2026-12-09,Other,2
+montgomery-county-md,2026-12-09,Property,3
+montgomery-county-md,2026-12-09,Public order,2
+montgomery-county-md,2026-12-09,Traffic,1
+montgomery-county-md,2026-12-09,Violence,4
+montgomery-county-md,2026-12-09,Warrant,1
+montgomery-county-md,2026-12-09,Weapons,1
+montgomery-county-md,2026-12-10,Drugs,1
+montgomery-county-md,2026-12-10,Drunk or drugged driving,0
+montgomery-county-md,2026-12-10,Other,1
+montgomery-county-md,2026-12-10,Property,6
+montgomery-county-md,2026-12-10,Public order,3
+montgomery-county-md,2026-12-10,Traffic,1
+montgomery-county-md,2026-12-10,Violence,10
+montgomery-county-md,2026-12-10,Warrant,0
+montgomery-county-md,2026-12-10,Weapons,0
+montgomery-county-md,2026-12-11,Drugs,1
+montgomery-county-md,2026-12-11,Drunk or drugged driving,0
+montgomery-county-md,2026-12-11,Other,3
+montgomery-county-md,2026-12-11,Property,4
+montgomery-county-md,2026-12-11,Public order,0
+montgomery-county-md,2026-12-11,Traffic,0
+montgomery-county-md,2026-12-11,Violence,3
+montgomery-county-md,2026-12-11,Warrant,0
+montgomery-county-md,2026-12-11,Weapons,0
+montgomery-county-md,2026-12-12,Drugs,1
+montgomery-county-md,2026-12-12,Drunk or drugged driving,0
+montgomery-county-md,2026-12-12,Other,0
+montgomery-county-md,2026-12-12,Property,4
+montgomery-county-md,2026-12-12,Public order,1
+montgomery-county-md,2026-12-12,Traffic,1
+montgomery-county-md,2026-12-12,Violence,0
+montgomery-county-md,2026-12-12,Warrant,0
+montgomery-county-md,2026-12-12,Weapons,1
+montgomery-county-md,2026-12-13,Drugs,1
+montgomery-county-md,2026-12-13,Drunk or drugged driving,0
+montgomery-county-md,2026-12-13,Other,0
+montgomery-county-md,2026-12-13,Property,4
+montgomery-county-md,2026-12-13,Public order,1
+montgomery-county-md,2026-12-13,Traffic,0
+montgomery-county-md,2026-12-13,Violence,3
+montgomery-county-md,2026-12-13,Warrant,0
+montgomery-county-md,2026-12-13,Weapons,2
+montgomery-county-md,2026-12-14,Drugs,0
+montgomery-county-md,2026-12-14,Drunk or drugged driving,0
+montgomery-county-md,2026-12-14,Other,1
+montgomery-county-md,2026-12-14,Property,7
+montgomery-county-md,2026-12-14,Public order,1
+montgomery-county-md,2026-12-14,Traffic,1
+montgomery-county-md,2026-12-14,Violence,0
+montgomery-county-md,2026-12-14,Warrant,0
+montgomery-county-md,2026-12-14,Weapons,0
+montgomery-county-md,2026-12-15,Drugs,2
+montgomery-county-md,2026-12-15,Drunk or drugged driving,0
+montgomery-county-md,2026-12-15,Other,2
+montgomery-county-md,2026-12-15,Property,8
+montgomery-county-md,2026-12-15,Public order,3
+montgomery-county-md,2026-12-15,Traffic,0
+montgomery-county-md,2026-12-15,Violence,2
+montgomery-county-md,2026-12-15,Warrant,0
+montgomery-county-md,2026-12-15,Weapons,0
+montgomery-county-md,2026-12-16,Drugs,0
+montgomery-county-md,2026-12-16,Drunk or drugged driving,0
+montgomery-county-md,2026-12-16,Other,3
+montgomery-county-md,2026-12-16,Property,9
+montgomery-county-md,2026-12-16,Public order,1
+montgomery-county-md,2026-12-16,Traffic,2
+montgomery-county-md,2026-12-16,Violence,4
+montgomery-county-md,2026-12-16,Warrant,0
+montgomery-county-md,2026-12-16,Weapons,0
+montgomery-county-md,2026-12-17,Drugs,2
+montgomery-county-md,2026-12-17,Drunk or drugged driving,0
+montgomery-county-md,2026-12-17,Other,1
+montgomery-county-md,2026-12-17,Property,7
+montgomery-county-md,2026-12-17,Public order,1
+montgomery-county-md,2026-12-17,Traffic,0
+montgomery-county-md,2026-12-17,Violence,5
+montgomery-county-md,2026-12-17,Warrant,1
+montgomery-county-md,2026-12-17,Weapons,1
+montgomery-county-md,2026-12-18,Drugs,3
+montgomery-county-md,2026-12-18,Drunk or drugged driving,0
+montgomery-county-md,2026-12-18,Other,1
+montgomery-county-md,2026-12-18,Property,2
+montgomery-county-md,2026-12-18,Public order,1
+montgomery-county-md,2026-12-18,Traffic,1
+montgomery-county-md,2026-12-18,Violence,3
+montgomery-county-md,2026-12-18,Warrant,1
+montgomery-county-md,2026-12-18,Weapons,0
+montgomery-county-md,2026-12-19,Drugs,1
+montgomery-county-md,2026-12-19,Drunk or drugged driving,0
+montgomery-county-md,2026-12-19,Other,0
+montgomery-county-md,2026-12-19,Property,7
+montgomery-county-md,2026-12-19,Public order,0
+montgomery-county-md,2026-12-19,Traffic,0
+montgomery-county-md,2026-12-19,Violence,2
+montgomery-county-md,2026-12-19,Warrant,0
+montgomery-county-md,2026-12-19,Weapons,0
+montgomery-county-md,2026-12-20,Drugs,0
+montgomery-county-md,2026-12-20,Drunk or drugged driving,0
+montgomery-county-md,2026-12-20,Other,3
+montgomery-county-md,2026-12-20,Property,0
+montgomery-county-md,2026-12-20,Public order,0
+montgomery-county-md,2026-12-20,Traffic,0
+montgomery-county-md,2026-12-20,Violence,3
+montgomery-county-md,2026-12-20,Warrant,0
+montgomery-county-md,2026-12-20,Weapons,1
+montgomery-county-md,2026-12-21,Drugs,1
+montgomery-county-md,2026-12-21,Drunk or drugged driving,0
+montgomery-county-md,2026-12-21,Other,0
+montgomery-county-md,2026-12-21,Property,5
+montgomery-county-md,2026-12-21,Public order,0
+montgomery-county-md,2026-12-21,Traffic,1
+montgomery-county-md,2026-12-21,Violence,4
+montgomery-county-md,2026-12-21,Warrant,0
+montgomery-county-md,2026-12-21,Weapons,0
+montgomery-county-md,2026-12-22,Drugs,0
+montgomery-county-md,2026-12-22,Drunk or drugged driving,0
+montgomery-county-md,2026-12-22,Other,3
+montgomery-county-md,2026-12-22,Property,14
+montgomery-county-md,2026-12-22,Public order,1
+montgomery-county-md,2026-12-22,Traffic,0
+montgomery-county-md,2026-12-22,Violence,3
+montgomery-county-md,2026-12-22,Warrant,1
+montgomery-county-md,2026-12-22,Weapons,0
+providence-ri,2026-11-09,Drugs,0
+providence-ri,2026-11-09,Drunk or drugged driving,0
+providence-ri,2026-11-09,Other,0
+providence-ri,2026-11-09,Property,0
+providence-ri,2026-11-09,Public order,1
+providence-ri,2026-11-09,Traffic,1
+providence-ri,2026-11-09,Violence,0
+providence-ri,2026-11-09,Warrant,0
+providence-ri,2026-11-09,Weapons,0
+providence-ri,2026-11-10,Drugs,0
+providence-ri,2026-11-10,Drunk or drugged driving,0
+providence-ri,2026-11-10,Other,0
+providence-ri,2026-11-10,Property,0
+providence-ri,2026-11-10,Public order,4
+providence-ri,2026-11-10,Traffic,2
+providence-ri,2026-11-10,Violence,3
+providence-ri,2026-11-10,Warrant,2
+providence-ri,2026-11-10,Weapons,0
+providence-ri,2026-11-11,Drugs,0
+providence-ri,2026-11-11,Drunk or drugged driving,0
+providence-ri,2026-11-11,Other,0
+providence-ri,2026-11-11,Property,0
+providence-ri,2026-11-11,Public order,2
+providence-ri,2026-11-11,Traffic,0
+providence-ri,2026-11-11,Violence,1
+providence-ri,2026-11-11,Warrant,0
+providence-ri,2026-11-11,Weapons,0
+providence-ri,2026-11-12,Drugs,0
+providence-ri,2026-11-12,Drunk or drugged driving,0
+providence-ri,2026-11-12,Other,0
+providence-ri,2026-11-12,Property,0
+providence-ri,2026-11-12,Public order,3
+providence-ri,2026-11-12,Traffic,1
+providence-ri,2026-11-12,Violence,3
+providence-ri,2026-11-12,Warrant,2
+providence-ri,2026-11-12,Weapons,0
+providence-ri,2026-11-13,Drugs,0
+providence-ri,2026-11-13,Drunk or drugged driving,0
+providence-ri,2026-11-13,Other,0
+providence-ri,2026-11-13,Property,1
+providence-ri,2026-11-13,Public order,0
+providence-ri,2026-11-13,Traffic,1
+providence-ri,2026-11-13,Violence,0
+providence-ri,2026-11-13,Warrant,1
+providence-ri,2026-11-13,Weapons,0
+providence-ri,2026-11-14,Drugs,0
+providence-ri,2026-11-14,Drunk or drugged driving,0
+providence-ri,2026-11-14,Other,0
+providence-ri,2026-11-14,Property,0
+providence-ri,2026-11-14,Public order,0
+providence-ri,2026-11-14,Traffic,1
+providence-ri,2026-11-14,Violence,5
+providence-ri,2026-11-14,Warrant,3
+providence-ri,2026-11-14,Weapons,0
+providence-ri,2026-11-15,Drugs,0
+providence-ri,2026-11-15,Drunk or drugged driving,0
+providence-ri,2026-11-15,Other,0
+providence-ri,2026-11-15,Property,0
+providence-ri,2026-11-15,Public order,0
+providence-ri,2026-11-15,Traffic,0
+providence-ri,2026-11-15,Violence,2
+providence-ri,2026-11-15,Warrant,2
+providence-ri,2026-11-15,Weapons,0
+providence-ri,2026-11-16,Drugs,0
+providence-ri,2026-11-16,Drunk or drugged driving,0
+providence-ri,2026-11-16,Other,1
+providence-ri,2026-11-16,Property,1
+providence-ri,2026-11-16,Public order,1
+providence-ri,2026-11-16,Traffic,0
+providence-ri,2026-11-16,Violence,1
+providence-ri,2026-11-16,Warrant,3
+providence-ri,2026-11-16,Weapons,0
+providence-ri,2026-11-17,Drugs,0
+providence-ri,2026-11-17,Drunk or drugged driving,0
+providence-ri,2026-11-17,Other,1
+providence-ri,2026-11-17,Property,0
+providence-ri,2026-11-17,Public order,1
+providence-ri,2026-11-17,Traffic,0
+providence-ri,2026-11-17,Violence,3
+providence-ri,2026-11-17,Warrant,0
+providence-ri,2026-11-17,Weapons,0
+providence-ri,2026-11-18,Drugs,0
+providence-ri,2026-11-18,Drunk or drugged driving,0
+providence-ri,2026-11-18,Other,0
+providence-ri,2026-11-18,Property,1
+providence-ri,2026-11-18,Public order,0
+providence-ri,2026-11-18,Traffic,1
+providence-ri,2026-11-18,Violence,4
+providence-ri,2026-11-18,Warrant,1
+providence-ri,2026-11-18,Weapons,0
+providence-ri,2026-11-19,Drugs,0
+providence-ri,2026-11-19,Drunk or drugged driving,0
+providence-ri,2026-11-19,Other,1
+providence-ri,2026-11-19,Property,0
+providence-ri,2026-11-19,Public order,1
+providence-ri,2026-11-19,Traffic,0
+providence-ri,2026-11-19,Violence,3
+providence-ri,2026-11-19,Warrant,3
+providence-ri,2026-11-19,Weapons,1
+providence-ri,2026-11-20,Drugs,1
+providence-ri,2026-11-20,Drunk or drugged driving,0
+providence-ri,2026-11-20,Other,1
+providence-ri,2026-11-20,Property,0
+providence-ri,2026-11-20,Public order,2
+providence-ri,2026-11-20,Traffic,1
+providence-ri,2026-11-20,Violence,1
+providence-ri,2026-11-20,Warrant,2
+providence-ri,2026-11-20,Weapons,0
+providence-ri,2026-11-21,Drugs,0
+providence-ri,2026-11-21,Drunk or drugged driving,0
+providence-ri,2026-11-21,Other,1
+providence-ri,2026-11-21,Property,2
+providence-ri,2026-11-21,Public order,1
+providence-ri,2026-11-21,Traffic,1
+providence-ri,2026-11-21,Violence,4
+providence-ri,2026-11-21,Warrant,0
+providence-ri,2026-11-21,Weapons,0
+providence-ri,2026-11-22,Drugs,0
+providence-ri,2026-11-22,Drunk or drugged driving,0
+providence-ri,2026-11-22,Other,0
+providence-ri,2026-11-22,Property,0
+providence-ri,2026-11-22,Public order,1
+providence-ri,2026-11-22,Traffic,0
+providence-ri,2026-11-22,Violence,4
+providence-ri,2026-11-22,Warrant,1
+providence-ri,2026-11-22,Weapons,0
+providence-ri,2026-11-23,Drugs,0
+providence-ri,2026-11-23,Drunk or drugged driving,0
+providence-ri,2026-11-23,Other,1
+providence-ri,2026-11-23,Property,0
+providence-ri,2026-11-23,Public order,2
+providence-ri,2026-11-23,Traffic,0
+providence-ri,2026-11-23,Violence,3
+providence-ri,2026-11-23,Warrant,1
+providence-ri,2026-11-23,Weapons,0
+providence-ri,2026-11-24,Drugs,1
+providence-ri,2026-11-24,Drunk or drugged driving,0
+providence-ri,2026-11-24,Other,0
+providence-ri,2026-11-24,Property,1
+providence-ri,2026-11-24,Public order,1
+providence-ri,2026-11-24,Traffic,0
+providence-ri,2026-11-24,Violence,3
+providence-ri,2026-11-24,Warrant,3
+providence-ri,2026-11-24,Weapons,1
+providence-ri,2026-11-25,Drugs,1
+providence-ri,2026-11-25,Drunk or drugged driving,0
+providence-ri,2026-11-25,Other,0
+providence-ri,2026-11-25,Property,2
+providence-ri,2026-11-25,Public order,2
+providence-ri,2026-11-25,Traffic,0
+providence-ri,2026-11-25,Violence,2
+providence-ri,2026-11-25,Warrant,2
+providence-ri,2026-11-25,Weapons,0
+providence-ri,2026-11-26,Drugs,0
+providence-ri,2026-11-26,Drunk or drugged driving,0
+providence-ri,2026-11-26,Other,1
+providence-ri,2026-11-26,Property,0
+providence-ri,2026-11-26,Public order,0
+providence-ri,2026-11-26,Traffic,0
+providence-ri,2026-11-26,Violence,2
+providence-ri,2026-11-26,Warrant,0
+providence-ri,2026-11-26,Weapons,0
+providence-ri,2026-11-27,Drugs,0
+providence-ri,2026-11-27,Drunk or drugged driving,0
+providence-ri,2026-11-27,Other,0
+providence-ri,2026-11-27,Property,0
+providence-ri,2026-11-27,Public order,1
+providence-ri,2026-11-27,Traffic,0
+providence-ri,2026-11-27,Violence,1
+providence-ri,2026-11-27,Warrant,0
+providence-ri,2026-11-27,Weapons,0
+providence-ri,2026-11-28,Drugs,0
+providence-ri,2026-11-28,Drunk or drugged driving,0
+providence-ri,2026-11-28,Other,2
+providence-ri,2026-11-28,Property,0
+providence-ri,2026-11-28,Public order,2
+providence-ri,2026-11-28,Traffic,0
+providence-ri,2026-11-28,Violence,2
+providence-ri,2026-11-28,Warrant,2
+providence-ri,2026-11-28,Weapons,0
+providence-ri,2026-11-29,Drugs,0
+providence-ri,2026-11-29,Drunk or drugged driving,1
+providence-ri,2026-11-29,Other,0
+providence-ri,2026-11-29,Property,1
+providence-ri,2026-11-29,Public order,4
+providence-ri,2026-11-29,Traffic,0
+providence-ri,2026-11-29,Violence,0
+providence-ri,2026-11-29,Warrant,0
+providence-ri,2026-11-29,Weapons,0
+providence-ri,2026-11-30,Drugs,0
+providence-ri,2026-11-30,Drunk or drugged driving,0
+providence-ri,2026-11-30,Other,0
+providence-ri,2026-11-30,Property,2
+providence-ri,2026-11-30,Public order,6
+providence-ri,2026-11-30,Traffic,0
+providence-ri,2026-11-30,Violence,2
+providence-ri,2026-11-30,Warrant,1
+providence-ri,2026-11-30,Weapons,0
+providence-ri,2026-12-01,Drugs,0
+providence-ri,2026-12-01,Drunk or drugged driving,0
+providence-ri,2026-12-01,Other,0
+providence-ri,2026-12-01,Property,1
+providence-ri,2026-12-01,Public order,1
+providence-ri,2026-12-01,Traffic,0
+providence-ri,2026-12-01,Violence,2
+providence-ri,2026-12-01,Warrant,0
+providence-ri,2026-12-01,Weapons,0
+providence-ri,2026-12-02,Drugs,0
+providence-ri,2026-12-02,Drunk or drugged driving,0
+providence-ri,2026-12-02,Other,0
+providence-ri,2026-12-02,Property,0
+providence-ri,2026-12-02,Public order,0
+providence-ri,2026-12-02,Traffic,0
+providence-ri,2026-12-02,Violence,1
+providence-ri,2026-12-02,Warrant,0
+providence-ri,2026-12-02,Weapons,0
+providence-ri,2026-12-03,Drugs,1
+providence-ri,2026-12-03,Drunk or drugged driving,0
+providence-ri,2026-12-03,Other,0
+providence-ri,2026-12-03,Property,0
+providence-ri,2026-12-03,Public order,2
+providence-ri,2026-12-03,Traffic,0
+providence-ri,2026-12-03,Violence,3
+providence-ri,2026-12-03,Warrant,0
+providence-ri,2026-12-03,Weapons,0
+providence-ri,2026-12-04,Drugs,0
+providence-ri,2026-12-04,Drunk or drugged driving,0
+providence-ri,2026-12-04,Other,0
+providence-ri,2026-12-04,Property,0
+providence-ri,2026-12-04,Public order,0
+providence-ri,2026-12-04,Traffic,1
+providence-ri,2026-12-04,Violence,0
+providence-ri,2026-12-04,Warrant,2
+providence-ri,2026-12-04,Weapons,1
+providence-ri,2026-12-05,Drugs,0
+providence-ri,2026-12-05,Drunk or drugged driving,0
+providence-ri,2026-12-05,Other,0
+providence-ri,2026-12-05,Property,2
+providence-ri,2026-12-05,Public order,1
+providence-ri,2026-12-05,Traffic,1
+providence-ri,2026-12-05,Violence,1
+providence-ri,2026-12-05,Warrant,2
+providence-ri,2026-12-05,Weapons,0
+providence-ri,2026-12-06,Drugs,0
+providence-ri,2026-12-06,Drunk or drugged driving,0
+providence-ri,2026-12-06,Other,1
+providence-ri,2026-12-06,Property,0
+providence-ri,2026-12-06,Public order,0
+providence-ri,2026-12-06,Traffic,0
+providence-ri,2026-12-06,Violence,4
+providence-ri,2026-12-06,Warrant,1
+providence-ri,2026-12-06,Weapons,0
+providence-ri,2026-12-07,Drugs,0
+providence-ri,2026-12-07,Drunk or drugged driving,0
+providence-ri,2026-12-07,Other,0
+providence-ri,2026-12-07,Property,1
+providence-ri,2026-12-07,Public order,1
+providence-ri,2026-12-07,Traffic,0
+providence-ri,2026-12-07,Violence,3
+providence-ri,2026-12-07,Warrant,2
+providence-ri,2026-12-07,Weapons,0
+providence-ri,2026-12-08,Drugs,0
+providence-ri,2026-12-08,Drunk or drugged driving,0
+providence-ri,2026-12-08,Other,0
+providence-ri,2026-12-08,Property,0
+providence-ri,2026-12-08,Public order,3
+providence-ri,2026-12-08,Traffic,0
+providence-ri,2026-12-08,Violence,0
+providence-ri,2026-12-08,Warrant,1
+providence-ri,2026-12-08,Weapons,0
+providence-ri,2026-12-09,Drugs,0
+providence-ri,2026-12-09,Drunk or drugged driving,1
+providence-ri,2026-12-09,Other,1
+providence-ri,2026-12-09,Property,0
+providence-ri,2026-12-09,Public order,1
+providence-ri,2026-12-09,Traffic,0
+providence-ri,2026-12-09,Violence,4
+providence-ri,2026-12-09,Warrant,1
+providence-ri,2026-12-09,Weapons,0
+providence-ri,2026-12-10,Drugs,1
+providence-ri,2026-12-10,Drunk or drugged driving,0
+providence-ri,2026-12-10,Other,0
+providence-ri,2026-12-10,Property,0
+providence-ri,2026-12-10,Public order,1
+providence-ri,2026-12-10,Traffic,0
+providence-ri,2026-12-10,Violence,0
+providence-ri,2026-12-10,Warrant,1
+providence-ri,2026-12-10,Weapons,0
+providence-ri,2026-12-11,Drugs,0
+providence-ri,2026-12-11,Drunk or drugged driving,0
+providence-ri,2026-12-11,Other,1
+providence-ri,2026-12-11,Property,0
+providence-ri,2026-12-11,Public order,1
+providence-ri,2026-12-11,Traffic,0
+providence-ri,2026-12-11,Violence,1
+providence-ri,2026-12-11,Warrant,0
+providence-ri,2026-12-11,Weapons,0
+providence-ri,2026-12-12,Drugs,0
+providence-ri,2026-12-12,Drunk or drugged driving,1
+providence-ri,2026-12-12,Other,1
+providence-ri,2026-12-12,Property,1
+providence-ri,2026-12-12,Public order,5
+providence-ri,2026-12-12,Traffic,2
+providence-ri,2026-12-12,Violence,3
+providence-ri,2026-12-12,Warrant,0
+providence-ri,2026-12-12,Weapons,0
+providence-ri,2026-12-13,Drugs,0
+providence-ri,2026-12-13,Drunk or drugged driving,0
+providence-ri,2026-12-13,Other,0
+providence-ri,2026-12-13,Property,0
+providence-ri,2026-12-13,Public order,0
+providence-ri,2026-12-13,Traffic,0
+providence-ri,2026-12-13,Violence,1
+providence-ri,2026-12-13,Warrant,0
+providence-ri,2026-12-13,Weapons,0
+providence-ri,2026-12-14,Drugs,0
+providence-ri,2026-12-14,Drunk or drugged driving,0
+providence-ri,2026-12-14,Other,0
+providence-ri,2026-12-14,Property,0
+providence-ri,2026-12-14,Public order,0
+providence-ri,2026-12-14,Traffic,1
+providence-ri,2026-12-14,Violence,1
+providence-ri,2026-12-14,Warrant,3
+providence-ri,2026-12-14,Weapons,0
+providence-ri,2026-12-15,Drugs,0
+providence-ri,2026-12-15,Drunk or drugged driving,1
+providence-ri,2026-12-15,Other,0
+providence-ri,2026-12-15,Property,1
+providence-ri,2026-12-15,Public order,0
+providence-ri,2026-12-15,Traffic,0
+providence-ri,2026-12-15,Violence,4
+providence-ri,2026-12-15,Warrant,1
+providence-ri,2026-12-15,Weapons,0
+providence-ri,2026-12-16,Drugs,0
+providence-ri,2026-12-16,Drunk or drugged driving,0
+providence-ri,2026-12-16,Other,0
+providence-ri,2026-12-16,Property,2
+providence-ri,2026-12-16,Public order,0
+providence-ri,2026-12-16,Traffic,1
+providence-ri,2026-12-16,Violence,2
+providence-ri,2026-12-16,Warrant,1
+providence-ri,2026-12-16,Weapons,0
+providence-ri,2026-12-17,Drugs,0
+providence-ri,2026-12-17,Drunk or drugged driving,0
+providence-ri,2026-12-17,Other,0
+providence-ri,2026-12-17,Property,1
+providence-ri,2026-12-17,Public order,0
+providence-ri,2026-12-17,Traffic,0
+providence-ri,2026-12-17,Violence,3
+providence-ri,2026-12-17,Warrant,4
+providence-ri,2026-12-17,Weapons,1
+providence-ri,2026-12-18,Drugs,0
+providence-ri,2026-12-18,Drunk or drugged driving,0
+providence-ri,2026-12-18,Other,1
+providence-ri,2026-12-18,Property,0
+providence-ri,2026-12-18,Public order,0
+providence-ri,2026-12-18,Traffic,0
+providence-ri,2026-12-18,Violence,1
+providence-ri,2026-12-18,Warrant,0
+providence-ri,2026-12-18,Weapons,0
+providence-ri,2026-12-19,Drugs,0
+providence-ri,2026-12-19,Drunk or drugged driving,0
+providence-ri,2026-12-19,Other,0
+providence-ri,2026-12-19,Property,0
+providence-ri,2026-12-19,Public order,2
+providence-ri,2026-12-19,Traffic,0
+providence-ri,2026-12-19,Violence,2
+providence-ri,2026-12-19,Warrant,2
+providence-ri,2026-12-19,Weapons,0
+providence-ri,2026-12-20,Drugs,0
+providence-ri,2026-12-20,Drunk or drugged driving,0
+providence-ri,2026-12-20,Other,1
+providence-ri,2026-12-20,Property,1
+providence-ri,2026-12-20,Public order,1
+providence-ri,2026-12-20,Traffic,0
+providence-ri,2026-12-20,Violence,0
+providence-ri,2026-12-20,Warrant,0
+providence-ri,2026-12-20,Weapons,0
+providence-ri,2026-12-21,Drugs,0
+providence-ri,2026-12-21,Drunk or drugged driving,0
+providence-ri,2026-12-21,Other,0
+providence-ri,2026-12-21,Property,1
+providence-ri,2026-12-21,Public order,0
+providence-ri,2026-12-21,Traffic,0
+providence-ri,2026-12-21,Violence,0
+providence-ri,2026-12-21,Warrant,0
+providence-ri,2026-12-21,Weapons,0
+providence-ri,2026-12-22,Drugs,0
+providence-ri,2026-12-22,Drunk or drugged driving,1
+providence-ri,2026-12-22,Other,2
+providence-ri,2026-12-22,Property,0
+providence-ri,2026-12-22,Public order,0
+providence-ri,2026-12-22,Traffic,0
+providence-ri,2026-12-22,Violence,2
+providence-ri,2026-12-22,Warrant,0
+providence-ri,2026-12-22,Weapons,0
+richmond-ca,2026-11-08,Drugs,0
+richmond-ca,2026-11-08,Drunk or drugged driving,0
+richmond-ca,2026-11-08,Other,1
+richmond-ca,2026-11-08,Property,1
+richmond-ca,2026-11-08,Public order,0
+richmond-ca,2026-11-08,Traffic,0
+richmond-ca,2026-11-08,Violence,0
+richmond-ca,2026-11-08,Warrant,0
+richmond-ca,2026-11-08,Weapons,0
+richmond-ca,2026-11-09,Drugs,0
+richmond-ca,2026-11-09,Drunk or drugged driving,0
+richmond-ca,2026-11-09,Other,1
+richmond-ca,2026-11-09,Property,0
+richmond-ca,2026-11-09,Public order,0
+richmond-ca,2026-11-09,Traffic,0
+richmond-ca,2026-11-09,Violence,0
+richmond-ca,2026-11-09,Warrant,0
+richmond-ca,2026-11-09,Weapons,0
+richmond-ca,2026-11-10,Drugs,1
+richmond-ca,2026-11-10,Drunk or drugged driving,1
+richmond-ca,2026-11-10,Other,2
+richmond-ca,2026-11-10,Property,2
+richmond-ca,2026-11-10,Public order,0
+richmond-ca,2026-11-10,Traffic,0
+richmond-ca,2026-11-10,Violence,3
+richmond-ca,2026-11-10,Warrant,0
+richmond-ca,2026-11-10,Weapons,0
+richmond-ca,2026-11-11,Drugs,0
+richmond-ca,2026-11-11,Drunk or drugged driving,0
+richmond-ca,2026-11-11,Other,3
+richmond-ca,2026-11-11,Property,0
+richmond-ca,2026-11-11,Public order,0
+richmond-ca,2026-11-11,Traffic,0
+richmond-ca,2026-11-11,Violence,2
+richmond-ca,2026-11-11,Warrant,0
+richmond-ca,2026-11-11,Weapons,0
+richmond-ca,2026-11-12,Drugs,1
+richmond-ca,2026-11-12,Drunk or drugged driving,1
+richmond-ca,2026-11-12,Other,1
+richmond-ca,2026-11-12,Property,2
+richmond-ca,2026-11-12,Public order,0
+richmond-ca,2026-11-12,Traffic,0
+richmond-ca,2026-11-12,Violence,1
+richmond-ca,2026-11-12,Warrant,0
+richmond-ca,2026-11-12,Weapons,0
+richmond-ca,2026-11-13,Drugs,2
+richmond-ca,2026-11-13,Drunk or drugged driving,1
+richmond-ca,2026-11-13,Other,1
+richmond-ca,2026-11-13,Property,2
+richmond-ca,2026-11-13,Public order,0
+richmond-ca,2026-11-13,Traffic,0
+richmond-ca,2026-11-13,Violence,0
+richmond-ca,2026-11-13,Warrant,0
+richmond-ca,2026-11-13,Weapons,0
+richmond-ca,2026-11-14,Drugs,0
+richmond-ca,2026-11-14,Drunk or drugged driving,2
+richmond-ca,2026-11-14,Other,2
+richmond-ca,2026-11-14,Property,0
+richmond-ca,2026-11-14,Public order,0
+richmond-ca,2026-11-14,Traffic,0
+richmond-ca,2026-11-14,Violence,1
+richmond-ca,2026-11-14,Warrant,0
+richmond-ca,2026-11-14,Weapons,0
+richmond-ca,2026-11-15,Drugs,0
+richmond-ca,2026-11-15,Drunk or drugged driving,1
+richmond-ca,2026-11-15,Other,1
+richmond-ca,2026-11-15,Property,1
+richmond-ca,2026-11-15,Public order,0
+richmond-ca,2026-11-15,Traffic,0
+richmond-ca,2026-11-15,Violence,3
+richmond-ca,2026-11-15,Warrant,0
+richmond-ca,2026-11-15,Weapons,0
+richmond-ca,2026-11-16,Drugs,1
+richmond-ca,2026-11-16,Drunk or drugged driving,0
+richmond-ca,2026-11-16,Other,0
+richmond-ca,2026-11-16,Property,0
+richmond-ca,2026-11-16,Public order,0
+richmond-ca,2026-11-16,Traffic,0
+richmond-ca,2026-11-16,Violence,1
+richmond-ca,2026-11-16,Warrant,0
+richmond-ca,2026-11-16,Weapons,0
+richmond-ca,2026-11-17,Drugs,0
+richmond-ca,2026-11-17,Drunk or drugged driving,0
+richmond-ca,2026-11-17,Other,1
+richmond-ca,2026-11-17,Property,0
+richmond-ca,2026-11-17,Public order,0
+richmond-ca,2026-11-17,Traffic,0
+richmond-ca,2026-11-17,Violence,0
+richmond-ca,2026-11-17,Warrant,0
+richmond-ca,2026-11-17,Weapons,0
+richmond-ca,2026-11-18,Drugs,0
+richmond-ca,2026-11-18,Drunk or drugged driving,0
+richmond-ca,2026-11-18,Other,0
+richmond-ca,2026-11-18,Property,0
+richmond-ca,2026-11-18,Public order,0
+richmond-ca,2026-11-18,Traffic,0
+richmond-ca,2026-11-18,Violence,2
+richmond-ca,2026-11-18,Warrant,0
+richmond-ca,2026-11-18,Weapons,0
+richmond-ca,2026-11-19,Drugs,0
+richmond-ca,2026-11-19,Drunk or drugged driving,0
+richmond-ca,2026-11-19,Other,0
+richmond-ca,2026-11-19,Property,0
+richmond-ca,2026-11-19,Public order,0
+richmond-ca,2026-11-19,Traffic,0
+richmond-ca,2026-11-19,Violence,3
+richmond-ca,2026-11-19,Warrant,0
+richmond-ca,2026-11-19,Weapons,0
+richmond-ca,2026-11-20,Drugs,1
+richmond-ca,2026-11-20,Drunk or drugged driving,1
+richmond-ca,2026-11-20,Other,2
+richmond-ca,2026-11-20,Property,1
+richmond-ca,2026-11-20,Public order,0
+richmond-ca,2026-11-20,Traffic,0
+richmond-ca,2026-11-20,Violence,3
+richmond-ca,2026-11-20,Warrant,0
+richmond-ca,2026-11-20,Weapons,0
+richmond-ca,2026-11-21,Drugs,1
+richmond-ca,2026-11-21,Drunk or drugged driving,1
+richmond-ca,2026-11-21,Other,5
+richmond-ca,2026-11-21,Property,0
+richmond-ca,2026-11-21,Public order,0
+richmond-ca,2026-11-21,Traffic,0
+richmond-ca,2026-11-21,Violence,3
+richmond-ca,2026-11-21,Warrant,0
+richmond-ca,2026-11-21,Weapons,0
+richmond-ca,2026-11-22,Drugs,0
+richmond-ca,2026-11-22,Drunk or drugged driving,0
+richmond-ca,2026-11-22,Other,1
+richmond-ca,2026-11-22,Property,1
+richmond-ca,2026-11-22,Public order,0
+richmond-ca,2026-11-22,Traffic,0
+richmond-ca,2026-11-22,Violence,1
+richmond-ca,2026-11-22,Warrant,0
+richmond-ca,2026-11-22,Weapons,0
+richmond-ca,2026-11-23,Drugs,0
+richmond-ca,2026-11-23,Drunk or drugged driving,0
+richmond-ca,2026-11-23,Other,0
+richmond-ca,2026-11-23,Property,0
+richmond-ca,2026-11-23,Public order,0
+richmond-ca,2026-11-23,Traffic,0
+richmond-ca,2026-11-23,Violence,1
+richmond-ca,2026-11-23,Warrant,0
+richmond-ca,2026-11-23,Weapons,0
+richmond-ca,2026-11-24,Drugs,0
+richmond-ca,2026-11-24,Drunk or drugged driving,0
+richmond-ca,2026-11-24,Other,2
+richmond-ca,2026-11-24,Property,2
+richmond-ca,2026-11-24,Public order,0
+richmond-ca,2026-11-24,Traffic,0
+richmond-ca,2026-11-24,Violence,1
+richmond-ca,2026-11-24,Warrant,0
+richmond-ca,2026-11-24,Weapons,2
+richmond-ca,2026-11-25,Drugs,1
+richmond-ca,2026-11-25,Drunk or drugged driving,1
+richmond-ca,2026-11-25,Other,2
+richmond-ca,2026-11-25,Property,1
+richmond-ca,2026-11-25,Public order,0
+richmond-ca,2026-11-25,Traffic,0
+richmond-ca,2026-11-25,Violence,1
+richmond-ca,2026-11-25,Warrant,0
+richmond-ca,2026-11-25,Weapons,0
+richmond-ca,2026-11-26,Drugs,0
+richmond-ca,2026-11-26,Drunk or drugged driving,1
+richmond-ca,2026-11-26,Other,3
+richmond-ca,2026-11-26,Property,1
+richmond-ca,2026-11-26,Public order,0
+richmond-ca,2026-11-26,Traffic,0
+richmond-ca,2026-11-26,Violence,2
+richmond-ca,2026-11-26,Warrant,0
+richmond-ca,2026-11-26,Weapons,0
+richmond-ca,2026-11-27,Drugs,2
+richmond-ca,2026-11-27,Drunk or drugged driving,1
+richmond-ca,2026-11-27,Other,0
+richmond-ca,2026-11-27,Property,0
+richmond-ca,2026-11-27,Public order,0
+richmond-ca,2026-11-27,Traffic,0
+richmond-ca,2026-11-27,Violence,3
+richmond-ca,2026-11-27,Warrant,0
+richmond-ca,2026-11-27,Weapons,1
+richmond-ca,2026-11-28,Drugs,2
+richmond-ca,2026-11-28,Drunk or drugged driving,0
+richmond-ca,2026-11-28,Other,1
+richmond-ca,2026-11-28,Property,1
+richmond-ca,2026-11-28,Public order,0
+richmond-ca,2026-11-28,Traffic,0
+richmond-ca,2026-11-28,Violence,0
+richmond-ca,2026-11-28,Warrant,0
+richmond-ca,2026-11-28,Weapons,0
+richmond-ca,2026-11-29,Drugs,0
+richmond-ca,2026-11-29,Drunk or drugged driving,3
+richmond-ca,2026-11-29,Other,2
+richmond-ca,2026-11-29,Property,2
+richmond-ca,2026-11-29,Public order,0
+richmond-ca,2026-11-29,Traffic,0
+richmond-ca,2026-11-29,Violence,3
+richmond-ca,2026-11-29,Warrant,0
+richmond-ca,2026-11-29,Weapons,2
+richmond-ca,2026-11-30,Drugs,0
+richmond-ca,2026-11-30,Drunk or drugged driving,0
+richmond-ca,2026-11-30,Other,4
+richmond-ca,2026-11-30,Property,1
+richmond-ca,2026-11-30,Public order,0
+richmond-ca,2026-11-30,Traffic,0
+richmond-ca,2026-11-30,Violence,1
+richmond-ca,2026-11-30,Warrant,0
+richmond-ca,2026-11-30,Weapons,0
+richmond-ca,2026-12-01,Drugs,1
+richmond-ca,2026-12-01,Drunk or drugged driving,0
+richmond-ca,2026-12-01,Other,6
+richmond-ca,2026-12-01,Property,0
+richmond-ca,2026-12-01,Public order,0
+richmond-ca,2026-12-01,Traffic,0
+richmond-ca,2026-12-01,Violence,1
+richmond-ca,2026-12-01,Warrant,0
+richmond-ca,2026-12-01,Weapons,0
+richmond-ca,2026-12-02,Drugs,0
+richmond-ca,2026-12-02,Drunk or drugged driving,0
+richmond-ca,2026-12-02,Other,2
+richmond-ca,2026-12-02,Property,0
+richmond-ca,2026-12-02,Public order,0
+richmond-ca,2026-12-02,Traffic,0
+richmond-ca,2026-12-02,Violence,1
+richmond-ca,2026-12-02,Warrant,0
+richmond-ca,2026-12-02,Weapons,0
+richmond-ca,2026-12-03,Drugs,1
+richmond-ca,2026-12-03,Drunk or drugged driving,0
+richmond-ca,2026-12-03,Other,5
+richmond-ca,2026-12-03,Property,0
+richmond-ca,2026-12-03,Public order,0
+richmond-ca,2026-12-03,Traffic,0
+richmond-ca,2026-12-03,Violence,1
+richmond-ca,2026-12-03,Warrant,0
+richmond-ca,2026-12-03,Weapons,1
+richmond-ca,2026-12-04,Drugs,0
+richmond-ca,2026-12-04,Drunk or drugged driving,1
+richmond-ca,2026-12-04,Other,4
+richmond-ca,2026-12-04,Property,0
+richmond-ca,2026-12-04,Public order,0
+richmond-ca,2026-12-04,Traffic,0
+richmond-ca,2026-12-04,Violence,0
+richmond-ca,2026-12-04,Warrant,0
+richmond-ca,2026-12-04,Weapons,0
+richmond-ca,2026-12-05,Drugs,0
+richmond-ca,2026-12-05,Drunk or drugged driving,5
+richmond-ca,2026-12-05,Other,0
+richmond-ca,2026-12-05,Property,1
+richmond-ca,2026-12-05,Public order,0
+richmond-ca,2026-12-05,Traffic,0
+richmond-ca,2026-12-05,Violence,4
+richmond-ca,2026-12-05,Warrant,0
+richmond-ca,2026-12-05,Weapons,0
+richmond-ca,2026-12-06,Drugs,0
+richmond-ca,2026-12-06,Drunk or drugged driving,1
+richmond-ca,2026-12-06,Other,2
+richmond-ca,2026-12-06,Property,2
+richmond-ca,2026-12-06,Public order,0
+richmond-ca,2026-12-06,Traffic,0
+richmond-ca,2026-12-06,Violence,3
+richmond-ca,2026-12-06,Warrant,0
+richmond-ca,2026-12-06,Weapons,0
+richmond-ca,2026-12-07,Drugs,1
+richmond-ca,2026-12-07,Drunk or drugged driving,2
+richmond-ca,2026-12-07,Other,0
+richmond-ca,2026-12-07,Property,0
+richmond-ca,2026-12-07,Public order,0
+richmond-ca,2026-12-07,Traffic,0
+richmond-ca,2026-12-07,Violence,0
+richmond-ca,2026-12-07,Warrant,0
+richmond-ca,2026-12-07,Weapons,0
+richmond-ca,2026-12-08,Drugs,0
+richmond-ca,2026-12-08,Drunk or drugged driving,3
+richmond-ca,2026-12-08,Other,2
+richmond-ca,2026-12-08,Property,1
+richmond-ca,2026-12-08,Public order,0
+richmond-ca,2026-12-08,Traffic,0
+richmond-ca,2026-12-08,Violence,3
+richmond-ca,2026-12-08,Warrant,0
+richmond-ca,2026-12-08,Weapons,0
+richmond-ca,2026-12-09,Drugs,0
+richmond-ca,2026-12-09,Drunk or drugged driving,1
+richmond-ca,2026-12-09,Other,6
+richmond-ca,2026-12-09,Property,2
+richmond-ca,2026-12-09,Public order,0
+richmond-ca,2026-12-09,Traffic,0
+richmond-ca,2026-12-09,Violence,0
+richmond-ca,2026-12-09,Warrant,0
+richmond-ca,2026-12-09,Weapons,0
+richmond-ca,2026-12-10,Drugs,1
+richmond-ca,2026-12-10,Drunk or drugged driving,0
+richmond-ca,2026-12-10,Other,4
+richmond-ca,2026-12-10,Property,0
+richmond-ca,2026-12-10,Public order,0
+richmond-ca,2026-12-10,Traffic,0
+richmond-ca,2026-12-10,Violence,1
+richmond-ca,2026-12-10,Warrant,0
+richmond-ca,2026-12-10,Weapons,0
+richmond-ca,2026-12-11,Drugs,0
+richmond-ca,2026-12-11,Drunk or drugged driving,0
+richmond-ca,2026-12-11,Other,1
+richmond-ca,2026-12-11,Property,1
+richmond-ca,2026-12-11,Public order,0
+richmond-ca,2026-12-11,Traffic,0
+richmond-ca,2026-12-11,Violence,1
+richmond-ca,2026-12-11,Warrant,0
+richmond-ca,2026-12-11,Weapons,0
+richmond-ca,2026-12-12,Drugs,0
+richmond-ca,2026-12-12,Drunk or drugged driving,1
+richmond-ca,2026-12-12,Other,3
+richmond-ca,2026-12-12,Property,0
+richmond-ca,2026-12-12,Public order,0
+richmond-ca,2026-12-12,Traffic,0
+richmond-ca,2026-12-12,Violence,2
+richmond-ca,2026-12-12,Warrant,0
+richmond-ca,2026-12-12,Weapons,0
+richmond-ca,2026-12-13,Drugs,0
+richmond-ca,2026-12-13,Drunk or drugged driving,1
+richmond-ca,2026-12-13,Other,2
+richmond-ca,2026-12-13,Property,0
+richmond-ca,2026-12-13,Public order,0
+richmond-ca,2026-12-13,Traffic,0
+richmond-ca,2026-12-13,Violence,1
+richmond-ca,2026-12-13,Warrant,0
+richmond-ca,2026-12-13,Weapons,0
+richmond-ca,2026-12-14,Drugs,0
+richmond-ca,2026-12-14,Drunk or drugged driving,1
+richmond-ca,2026-12-14,Other,1
+richmond-ca,2026-12-14,Property,2
+richmond-ca,2026-12-14,Public order,0
+richmond-ca,2026-12-14,Traffic,0
+richmond-ca,2026-12-14,Violence,1
+richmond-ca,2026-12-14,Warrant,0
+richmond-ca,2026-12-14,Weapons,0
+richmond-ca,2026-12-15,Drugs,1
+richmond-ca,2026-12-15,Drunk or drugged driving,0
+richmond-ca,2026-12-15,Other,4
+richmond-ca,2026-12-15,Property,1
+richmond-ca,2026-12-15,Public order,0
+richmond-ca,2026-12-15,Traffic,0
+richmond-ca,2026-12-15,Violence,0
+richmond-ca,2026-12-15,Warrant,0
+richmond-ca,2026-12-15,Weapons,0
+richmond-ca,2026-12-16,Drugs,0
+richmond-ca,2026-12-16,Drunk or drugged driving,0
+richmond-ca,2026-12-16,Other,6
+richmond-ca,2026-12-16,Property,0
+richmond-ca,2026-12-16,Public order,0
+richmond-ca,2026-12-16,Traffic,0
+richmond-ca,2026-12-16,Violence,1
+richmond-ca,2026-12-16,Warrant,0
+richmond-ca,2026-12-16,Weapons,0
+richmond-ca,2026-12-17,Drugs,0
+richmond-ca,2026-12-17,Drunk or drugged driving,0
+richmond-ca,2026-12-17,Other,1
+richmond-ca,2026-12-17,Property,2
+richmond-ca,2026-12-17,Public order,1
+richmond-ca,2026-12-17,Traffic,0
+richmond-ca,2026-12-17,Violence,0
+richmond-ca,2026-12-17,Warrant,0
+richmond-ca,2026-12-17,Weapons,0
+richmond-ca,2026-12-18,Drugs,0
+richmond-ca,2026-12-18,Drunk or drugged driving,1
+richmond-ca,2026-12-18,Other,0
+richmond-ca,2026-12-18,Property,2
+richmond-ca,2026-12-18,Public order,0
+richmond-ca,2026-12-18,Traffic,0
+richmond-ca,2026-12-18,Violence,0
+richmond-ca,2026-12-18,Warrant,0
+richmond-ca,2026-12-18,Weapons,0
+richmond-ca,2026-12-19,Drugs,0
+richmond-ca,2026-12-19,Drunk or drugged driving,1
+richmond-ca,2026-12-19,Other,1
+richmond-ca,2026-12-19,Property,0
+richmond-ca,2026-12-19,Public order,0
+richmond-ca,2026-12-19,Traffic,0
+richmond-ca,2026-12-19,Violence,0
+richmond-ca,2026-12-19,Warrant,0
+richmond-ca,2026-12-19,Weapons,0
+richmond-ca,2026-12-20,Drugs,1
+richmond-ca,2026-12-20,Drunk or drugged driving,2
+richmond-ca,2026-12-20,Other,3
+richmond-ca,2026-12-20,Property,0
+richmond-ca,2026-12-20,Public order,0
+richmond-ca,2026-12-20,Traffic,0
+richmond-ca,2026-12-20,Violence,2
+richmond-ca,2026-12-20,Warrant,0
+richmond-ca,2026-12-20,Weapons,1
+richmond-ca,2026-12-21,Drugs,0
+richmond-ca,2026-12-21,Drunk or drugged driving,2
+richmond-ca,2026-12-21,Other,0
+richmond-ca,2026-12-21,Property,1
+richmond-ca,2026-12-21,Public order,0
+richmond-ca,2026-12-21,Traffic,0
+richmond-ca,2026-12-21,Violence,2
+richmond-ca,2026-12-21,Warrant,0
+richmond-ca,2026-12-21,Weapons,1
+richmond-ca,2026-12-22,Drugs,1
+richmond-ca,2026-12-22,Drunk or drugged driving,1
+richmond-ca,2026-12-22,Other,1
+richmond-ca,2026-12-22,Property,0
+richmond-ca,2026-12-22,Public order,0
+richmond-ca,2026-12-22,Traffic,0
+richmond-ca,2026-12-22,Violence,2
+richmond-ca,2026-12-22,Warrant,0
+richmond-ca,2026-12-22,Weapons,0
+seattle-wa,2026-11-09,Drugs,4
+seattle-wa,2026-11-09,Drunk or drugged driving,1
+seattle-wa,2026-11-09,Other,1
+seattle-wa,2026-11-09,Property,8
+seattle-wa,2026-11-09,Public order,3
+seattle-wa,2026-11-09,Traffic,1
+seattle-wa,2026-11-09,Violence,10
+seattle-wa,2026-11-09,Warrant,2
+seattle-wa,2026-11-09,Weapons,0
+seattle-wa,2026-11-10,Drugs,2
+seattle-wa,2026-11-10,Drunk or drugged driving,2
+seattle-wa,2026-11-10,Other,1
+seattle-wa,2026-11-10,Property,4
+seattle-wa,2026-11-10,Public order,1
+seattle-wa,2026-11-10,Traffic,0
+seattle-wa,2026-11-10,Violence,8
+seattle-wa,2026-11-10,Warrant,2
+seattle-wa,2026-11-10,Weapons,2
+seattle-wa,2026-11-11,Drugs,3
+seattle-wa,2026-11-11,Drunk or drugged driving,2
+seattle-wa,2026-11-11,Other,2
+seattle-wa,2026-11-11,Property,5
+seattle-wa,2026-11-11,Public order,3
+seattle-wa,2026-11-11,Traffic,0
+seattle-wa,2026-11-11,Violence,13
+seattle-wa,2026-11-11,Warrant,2
+seattle-wa,2026-11-11,Weapons,0
+seattle-wa,2026-11-12,Drugs,0
+seattle-wa,2026-11-12,Drunk or drugged driving,2
+seattle-wa,2026-11-12,Other,3
+seattle-wa,2026-11-12,Property,5
+seattle-wa,2026-11-12,Public order,3
+seattle-wa,2026-11-12,Traffic,1
+seattle-wa,2026-11-12,Violence,9
+seattle-wa,2026-11-12,Warrant,6
+seattle-wa,2026-11-12,Weapons,1
+seattle-wa,2026-11-13,Drugs,2
+seattle-wa,2026-11-13,Drunk or drugged driving,2
+seattle-wa,2026-11-13,Other,1
+seattle-wa,2026-11-13,Property,5
+seattle-wa,2026-11-13,Public order,1
+seattle-wa,2026-11-13,Traffic,0
+seattle-wa,2026-11-13,Violence,18
+seattle-wa,2026-11-13,Warrant,2
+seattle-wa,2026-11-13,Weapons,1
+seattle-wa,2026-11-14,Drugs,2
+seattle-wa,2026-11-14,Drunk or drugged driving,4
+seattle-wa,2026-11-14,Other,3
+seattle-wa,2026-11-14,Property,8
+seattle-wa,2026-11-14,Public order,2
+seattle-wa,2026-11-14,Traffic,0
+seattle-wa,2026-11-14,Violence,10
+seattle-wa,2026-11-14,Warrant,2
+seattle-wa,2026-11-14,Weapons,2
+seattle-wa,2026-11-15,Drugs,1
+seattle-wa,2026-11-15,Drunk or drugged driving,3
+seattle-wa,2026-11-15,Other,5
+seattle-wa,2026-11-15,Property,7
+seattle-wa,2026-11-15,Public order,1
+seattle-wa,2026-11-15,Traffic,0
+seattle-wa,2026-11-15,Violence,17
+seattle-wa,2026-11-15,Warrant,1
+seattle-wa,2026-11-15,Weapons,1
+seattle-wa,2026-11-16,Drugs,1
+seattle-wa,2026-11-16,Drunk or drugged driving,1
+seattle-wa,2026-11-16,Other,2
+seattle-wa,2026-11-16,Property,8
+seattle-wa,2026-11-16,Public order,2
+seattle-wa,2026-11-16,Traffic,1
+seattle-wa,2026-11-16,Violence,6
+seattle-wa,2026-11-16,Warrant,2
+seattle-wa,2026-11-16,Weapons,2
+seattle-wa,2026-11-17,Drugs,1
+seattle-wa,2026-11-17,Drunk or drugged driving,1
+seattle-wa,2026-11-17,Other,3
+seattle-wa,2026-11-17,Property,13
+seattle-wa,2026-11-17,Public order,0
+seattle-wa,2026-11-17,Traffic,0
+seattle-wa,2026-11-17,Violence,8
+seattle-wa,2026-11-17,Warrant,3
+seattle-wa,2026-11-17,Weapons,1
+seattle-wa,2026-11-18,Drugs,2
+seattle-wa,2026-11-18,Drunk or drugged driving,0
+seattle-wa,2026-11-18,Other,2
+seattle-wa,2026-11-18,Property,4
+seattle-wa,2026-11-18,Public order,3
+seattle-wa,2026-11-18,Traffic,0
+seattle-wa,2026-11-18,Violence,11
+seattle-wa,2026-11-18,Warrant,2
+seattle-wa,2026-11-18,Weapons,2
+seattle-wa,2026-11-19,Drugs,1
+seattle-wa,2026-11-19,Drunk or drugged driving,3
+seattle-wa,2026-11-19,Other,2
+seattle-wa,2026-11-19,Property,7
+seattle-wa,2026-11-19,Public order,5
+seattle-wa,2026-11-19,Traffic,0
+seattle-wa,2026-11-19,Violence,10
+seattle-wa,2026-11-19,Warrant,3
+seattle-wa,2026-11-19,Weapons,1
+seattle-wa,2026-11-20,Drugs,4
+seattle-wa,2026-11-20,Drunk or drugged driving,2
+seattle-wa,2026-11-20,Other,3
+seattle-wa,2026-11-20,Property,5
+seattle-wa,2026-11-20,Public order,1
+seattle-wa,2026-11-20,Traffic,0
+seattle-wa,2026-11-20,Violence,9
+seattle-wa,2026-11-20,Warrant,3
+seattle-wa,2026-11-20,Weapons,1
+seattle-wa,2026-11-21,Drugs,1
+seattle-wa,2026-11-21,Drunk or drugged driving,5
+seattle-wa,2026-11-21,Other,2
+seattle-wa,2026-11-21,Property,7
+seattle-wa,2026-11-21,Public order,0
+seattle-wa,2026-11-21,Traffic,0
+seattle-wa,2026-11-21,Violence,8
+seattle-wa,2026-11-21,Warrant,2
+seattle-wa,2026-11-21,Weapons,1
+seattle-wa,2026-11-22,Drugs,2
+seattle-wa,2026-11-22,Drunk or drugged driving,5
+seattle-wa,2026-11-22,Other,2
+seattle-wa,2026-11-22,Property,3
+seattle-wa,2026-11-22,Public order,2
+seattle-wa,2026-11-22,Traffic,0
+seattle-wa,2026-11-22,Violence,11
+seattle-wa,2026-11-22,Warrant,3
+seattle-wa,2026-11-22,Weapons,1
+seattle-wa,2026-11-23,Drugs,0
+seattle-wa,2026-11-23,Drunk or drugged driving,2
+seattle-wa,2026-11-23,Other,4
+seattle-wa,2026-11-23,Property,10
+seattle-wa,2026-11-23,Public order,3
+seattle-wa,2026-11-23,Traffic,0
+seattle-wa,2026-11-23,Violence,17
+seattle-wa,2026-11-23,Warrant,2
+seattle-wa,2026-11-23,Weapons,0
+seattle-wa,2026-11-24,Drugs,1
+seattle-wa,2026-11-24,Drunk or drugged driving,3
+seattle-wa,2026-11-24,Other,7
+seattle-wa,2026-11-24,Property,4
+seattle-wa,2026-11-24,Public order,2
+seattle-wa,2026-11-24,Traffic,1
+seattle-wa,2026-11-24,Violence,14
+seattle-wa,2026-11-24,Warrant,3
+seattle-wa,2026-11-24,Weapons,0
+seattle-wa,2026-11-25,Drugs,3
+seattle-wa,2026-11-25,Drunk or drugged driving,2
+seattle-wa,2026-11-25,Other,6
+seattle-wa,2026-11-25,Property,7
+seattle-wa,2026-11-25,Public order,3
+seattle-wa,2026-11-25,Traffic,0
+seattle-wa,2026-11-25,Violence,11
+seattle-wa,2026-11-25,Warrant,3
+seattle-wa,2026-11-25,Weapons,0
+seattle-wa,2026-11-26,Drugs,0
+seattle-wa,2026-11-26,Drunk or drugged driving,3
+seattle-wa,2026-11-26,Other,1
+seattle-wa,2026-11-26,Property,5
+seattle-wa,2026-11-26,Public order,1
+seattle-wa,2026-11-26,Traffic,1
+seattle-wa,2026-11-26,Violence,17
+seattle-wa,2026-11-26,Warrant,3
+seattle-wa,2026-11-26,Weapons,1
+seattle-wa,2026-11-27,Drugs,0
+seattle-wa,2026-11-27,Drunk or drugged driving,5
+seattle-wa,2026-11-27,Other,4
+seattle-wa,2026-11-27,Property,7
+seattle-wa,2026-11-27,Public order,2
+seattle-wa,2026-11-27,Traffic,0
+seattle-wa,2026-11-27,Violence,4
+seattle-wa,2026-11-27,Warrant,2
+seattle-wa,2026-11-27,Weapons,0
+seattle-wa,2026-11-28,Drugs,2
+seattle-wa,2026-11-28,Drunk or drugged driving,1
+seattle-wa,2026-11-28,Other,2
+seattle-wa,2026-11-28,Property,3
+seattle-wa,2026-11-28,Public order,3
+seattle-wa,2026-11-28,Traffic,0
+seattle-wa,2026-11-28,Violence,11
+seattle-wa,2026-11-28,Warrant,2
+seattle-wa,2026-11-28,Weapons,1
+seattle-wa,2026-11-29,Drugs,2
+seattle-wa,2026-11-29,Drunk or drugged driving,3
+seattle-wa,2026-11-29,Other,4
+seattle-wa,2026-11-29,Property,13
+seattle-wa,2026-11-29,Public order,0
+seattle-wa,2026-11-29,Traffic,0
+seattle-wa,2026-11-29,Violence,15
+seattle-wa,2026-11-29,Warrant,1
+seattle-wa,2026-11-29,Weapons,0
+seattle-wa,2026-11-30,Drugs,2
+seattle-wa,2026-11-30,Drunk or drugged driving,4
+seattle-wa,2026-11-30,Other,3
+seattle-wa,2026-11-30,Property,6
+seattle-wa,2026-11-30,Public order,2
+seattle-wa,2026-11-30,Traffic,0
+seattle-wa,2026-11-30,Violence,10
+seattle-wa,2026-11-30,Warrant,1
+seattle-wa,2026-11-30,Weapons,0
+seattle-wa,2026-12-01,Drugs,0
+seattle-wa,2026-12-01,Drunk or drugged driving,1
+seattle-wa,2026-12-01,Other,2
+seattle-wa,2026-12-01,Property,12
+seattle-wa,2026-12-01,Public order,4
+seattle-wa,2026-12-01,Traffic,2
+seattle-wa,2026-12-01,Violence,10
+seattle-wa,2026-12-01,Warrant,4
+seattle-wa,2026-12-01,Weapons,0
+seattle-wa,2026-12-02,Drugs,5
+seattle-wa,2026-12-02,Drunk or drugged driving,4
+seattle-wa,2026-12-02,Other,4
+seattle-wa,2026-12-02,Property,7
+seattle-wa,2026-12-02,Public order,3
+seattle-wa,2026-12-02,Traffic,0
+seattle-wa,2026-12-02,Violence,12
+seattle-wa,2026-12-02,Warrant,4
+seattle-wa,2026-12-02,Weapons,3
+seattle-wa,2026-12-03,Drugs,5
+seattle-wa,2026-12-03,Drunk or drugged driving,2
+seattle-wa,2026-12-03,Other,4
+seattle-wa,2026-12-03,Property,10
+seattle-wa,2026-12-03,Public order,4
+seattle-wa,2026-12-03,Traffic,0
+seattle-wa,2026-12-03,Violence,10
+seattle-wa,2026-12-03,Warrant,4
+seattle-wa,2026-12-03,Weapons,0
+seattle-wa,2026-12-04,Drugs,2
+seattle-wa,2026-12-04,Drunk or drugged driving,3
+seattle-wa,2026-12-04,Other,2
+seattle-wa,2026-12-04,Property,6
+seattle-wa,2026-12-04,Public order,5
+seattle-wa,2026-12-04,Traffic,1
+seattle-wa,2026-12-04,Violence,13
+seattle-wa,2026-12-04,Warrant,8
+seattle-wa,2026-12-04,Weapons,0
+seattle-wa,2026-12-05,Drugs,3
+seattle-wa,2026-12-05,Drunk or drugged driving,4
+seattle-wa,2026-12-05,Other,1
+seattle-wa,2026-12-05,Property,8
+seattle-wa,2026-12-05,Public order,0
+seattle-wa,2026-12-05,Traffic,0
+seattle-wa,2026-12-05,Violence,13
+seattle-wa,2026-12-05,Warrant,4
+seattle-wa,2026-12-05,Weapons,2
+seattle-wa,2026-12-06,Drugs,3
+seattle-wa,2026-12-06,Drunk or drugged driving,4
+seattle-wa,2026-12-06,Other,1
+seattle-wa,2026-12-06,Property,6
+seattle-wa,2026-12-06,Public order,4
+seattle-wa,2026-12-06,Traffic,0
+seattle-wa,2026-12-06,Violence,7
+seattle-wa,2026-12-06,Warrant,3
+seattle-wa,2026-12-06,Weapons,2
+seattle-wa,2026-12-07,Drugs,1
+seattle-wa,2026-12-07,Drunk or drugged driving,2
+seattle-wa,2026-12-07,Other,1
+seattle-wa,2026-12-07,Property,6
+seattle-wa,2026-12-07,Public order,3
+seattle-wa,2026-12-07,Traffic,0
+seattle-wa,2026-12-07,Violence,13
+seattle-wa,2026-12-07,Warrant,2
+seattle-wa,2026-12-07,Weapons,0
+seattle-wa,2026-12-08,Drugs,4
+seattle-wa,2026-12-08,Drunk or drugged driving,1
+seattle-wa,2026-12-08,Other,2
+seattle-wa,2026-12-08,Property,8
+seattle-wa,2026-12-08,Public order,8
+seattle-wa,2026-12-08,Traffic,1
+seattle-wa,2026-12-08,Violence,8
+seattle-wa,2026-12-08,Warrant,5
+seattle-wa,2026-12-08,Weapons,4
+seattle-wa,2026-12-09,Drugs,4
+seattle-wa,2026-12-09,Drunk or drugged driving,3
+seattle-wa,2026-12-09,Other,1
+seattle-wa,2026-12-09,Property,4
+seattle-wa,2026-12-09,Public order,3
+seattle-wa,2026-12-09,Traffic,2
+seattle-wa,2026-12-09,Violence,10
+seattle-wa,2026-12-09,Warrant,5
+seattle-wa,2026-12-09,Weapons,2
+seattle-wa,2026-12-10,Drugs,4
+seattle-wa,2026-12-10,Drunk or drugged driving,2
+seattle-wa,2026-12-10,Other,5
+seattle-wa,2026-12-10,Property,8
+seattle-wa,2026-12-10,Public order,4
+seattle-wa,2026-12-10,Traffic,0
+seattle-wa,2026-12-10,Violence,9
+seattle-wa,2026-12-10,Warrant,1
+seattle-wa,2026-12-10,Weapons,2
+seattle-wa,2026-12-11,Drugs,7
+seattle-wa,2026-12-11,Drunk or drugged driving,7
+seattle-wa,2026-12-11,Other,2
+seattle-wa,2026-12-11,Property,7
+seattle-wa,2026-12-11,Public order,3
+seattle-wa,2026-12-11,Traffic,1
+seattle-wa,2026-12-11,Violence,8
+seattle-wa,2026-12-11,Warrant,4
+seattle-wa,2026-12-11,Weapons,1
+seattle-wa,2026-12-12,Drugs,0
+seattle-wa,2026-12-12,Drunk or drugged driving,5
+seattle-wa,2026-12-12,Other,3
+seattle-wa,2026-12-12,Property,12
+seattle-wa,2026-12-12,Public order,2
+seattle-wa,2026-12-12,Traffic,0
+seattle-wa,2026-12-12,Violence,10
+seattle-wa,2026-12-12,Warrant,0
+seattle-wa,2026-12-12,Weapons,0
+seattle-wa,2026-12-13,Drugs,2
+seattle-wa,2026-12-13,Drunk or drugged driving,6
+seattle-wa,2026-12-13,Other,5
+seattle-wa,2026-12-13,Property,3
+seattle-wa,2026-12-13,Public order,1
+seattle-wa,2026-12-13,Traffic,0
+seattle-wa,2026-12-13,Violence,19
+seattle-wa,2026-12-13,Warrant,4
+seattle-wa,2026-12-13,Weapons,3
+seattle-wa,2026-12-14,Drugs,7
+seattle-wa,2026-12-14,Drunk or drugged driving,3
+seattle-wa,2026-12-14,Other,3
+seattle-wa,2026-12-14,Property,10
+seattle-wa,2026-12-14,Public order,3
+seattle-wa,2026-12-14,Traffic,0
+seattle-wa,2026-12-14,Violence,10
+seattle-wa,2026-12-14,Warrant,3
+seattle-wa,2026-12-14,Weapons,0
+seattle-wa,2026-12-15,Drugs,2
+seattle-wa,2026-12-15,Drunk or drugged driving,3
+seattle-wa,2026-12-15,Other,1
+seattle-wa,2026-12-15,Property,7
+seattle-wa,2026-12-15,Public order,1
+seattle-wa,2026-12-15,Traffic,0
+seattle-wa,2026-12-15,Violence,10
+seattle-wa,2026-12-15,Warrant,4
+seattle-wa,2026-12-15,Weapons,0
+seattle-wa,2026-12-16,Drugs,7
+seattle-wa,2026-12-16,Drunk or drugged driving,4
+seattle-wa,2026-12-16,Other,0
+seattle-wa,2026-12-16,Property,5
+seattle-wa,2026-12-16,Public order,3
+seattle-wa,2026-12-16,Traffic,1
+seattle-wa,2026-12-16,Violence,4
+seattle-wa,2026-12-16,Warrant,5
+seattle-wa,2026-12-16,Weapons,1
+seattle-wa,2026-12-17,Drugs,2
+seattle-wa,2026-12-17,Drunk or drugged driving,5
+seattle-wa,2026-12-17,Other,1
+seattle-wa,2026-12-17,Property,3
+seattle-wa,2026-12-17,Public order,0
+seattle-wa,2026-12-17,Traffic,0
+seattle-wa,2026-12-17,Violence,9
+seattle-wa,2026-12-17,Warrant,3
+seattle-wa,2026-12-17,Weapons,0
+seattle-wa,2026-12-18,Drugs,4
+seattle-wa,2026-12-18,Drunk or drugged driving,3
+seattle-wa,2026-12-18,Other,5
+seattle-wa,2026-12-18,Property,10
+seattle-wa,2026-12-18,Public order,2
+seattle-wa,2026-12-18,Traffic,0
+seattle-wa,2026-12-18,Violence,14
+seattle-wa,2026-12-18,Warrant,3
+seattle-wa,2026-12-18,Weapons,1
+seattle-wa,2026-12-19,Drugs,1
+seattle-wa,2026-12-19,Drunk or drugged driving,2
+seattle-wa,2026-12-19,Other,3
+seattle-wa,2026-12-19,Property,6
+seattle-wa,2026-12-19,Public order,6
+seattle-wa,2026-12-19,Traffic,0
+seattle-wa,2026-12-19,Violence,10
+seattle-wa,2026-12-19,Warrant,3
+seattle-wa,2026-12-19,Weapons,2
+seattle-wa,2026-12-20,Drugs,0
+seattle-wa,2026-12-20,Drunk or drugged driving,2
+seattle-wa,2026-12-20,Other,3
+seattle-wa,2026-12-20,Property,5
+seattle-wa,2026-12-20,Public order,2
+seattle-wa,2026-12-20,Traffic,0
+seattle-wa,2026-12-20,Violence,19
+seattle-wa,2026-12-20,Warrant,3
+seattle-wa,2026-12-20,Weapons,0
+seattle-wa,2026-12-21,Drugs,0
+seattle-wa,2026-12-21,Drunk or drugged driving,5
+seattle-wa,2026-12-21,Other,0
+seattle-wa,2026-12-21,Property,6
+seattle-wa,2026-12-21,Public order,1
+seattle-wa,2026-12-21,Traffic,0
+seattle-wa,2026-12-21,Violence,12
+seattle-wa,2026-12-21,Warrant,1
+seattle-wa,2026-12-21,Weapons,0

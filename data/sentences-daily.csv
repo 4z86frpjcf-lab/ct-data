@@ -1,0 +1,542 @@
+city,date,type,calls
+philadelphia-pa,2026-08-25,Guilty at trial,2
+philadelphia-pa,2026-08-25,Negotiated plea deal,18
+philadelphia-pa,2026-08-25,Open guilty plea,2
+philadelphia-pa,2026-08-26,Guilty at trial,0
+philadelphia-pa,2026-08-26,Negotiated plea deal,19
+philadelphia-pa,2026-08-26,Open guilty plea,20
+philadelphia-pa,2026-08-27,Guilty at trial,10
+philadelphia-pa,2026-08-27,Negotiated plea deal,15
+philadelphia-pa,2026-08-27,Open guilty plea,10
+philadelphia-pa,2026-08-28,Guilty at trial,4
+philadelphia-pa,2026-08-28,Negotiated plea deal,17
+philadelphia-pa,2026-08-28,Open guilty plea,5
+philadelphia-pa,2026-08-31,Guilty at trial,5
+philadelphia-pa,2026-08-31,Negotiated plea deal,19
+philadelphia-pa,2026-08-31,Open guilty plea,2
+philadelphia-pa,2026-09-01,Guilty at trial,7
+philadelphia-pa,2026-09-01,Negotiated plea deal,20
+philadelphia-pa,2026-09-01,Open guilty plea,5
+philadelphia-pa,2026-09-02,Guilty at trial,3
+philadelphia-pa,2026-09-02,Negotiated plea deal,12
+philadelphia-pa,2026-09-02,Open guilty plea,6
+philadelphia-pa,2026-09-03,Guilty at trial,6
+philadelphia-pa,2026-09-03,Negotiated plea deal,18
+philadelphia-pa,2026-09-03,Open guilty plea,3
+philadelphia-pa,2026-09-04,Guilty at trial,7
+philadelphia-pa,2026-09-04,Negotiated plea deal,5
+philadelphia-pa,2026-09-04,Open guilty plea,4
+philadelphia-pa,2026-09-08,Guilty at trial,3
+philadelphia-pa,2026-09-08,Negotiated plea deal,21
+philadelphia-pa,2026-09-08,Open guilty plea,8
+philadelphia-pa,2026-09-09,Guilty at trial,3
+philadelphia-pa,2026-09-09,Negotiated plea deal,15
+philadelphia-pa,2026-09-09,Open guilty plea,6
+philadelphia-pa,2026-09-10,Guilty at trial,9
+philadelphia-pa,2026-09-10,Negotiated plea deal,23
+philadelphia-pa,2026-09-10,Open guilty plea,15
+philadelphia-pa,2026-09-11,Guilty at trial,2
+philadelphia-pa,2026-09-11,Negotiated plea deal,28
+philadelphia-pa,2026-09-11,Open guilty plea,5
+philadelphia-pa,2026-09-14,Guilty at trial,2
+philadelphia-pa,2026-09-14,Negotiated plea deal,11
+philadelphia-pa,2026-09-14,Open guilty plea,5
+philadelphia-pa,2026-09-15,Guilty at trial,7
+philadelphia-pa,2026-09-15,Negotiated plea deal,29
+philadelphia-pa,2026-09-15,Open guilty plea,3
+philadelphia-pa,2026-09-16,Guilty at trial,3
+philadelphia-pa,2026-09-16,Negotiated plea deal,21
+philadelphia-pa,2026-09-16,Open guilty plea,6
+philadelphia-pa,2026-09-17,Guilty at trial,2
+philadelphia-pa,2026-09-17,Negotiated plea deal,15
+philadelphia-pa,2026-09-17,Open guilty plea,3
+philadelphia-pa,2026-09-18,Guilty at trial,1
+philadelphia-pa,2026-09-18,Negotiated plea deal,10
+philadelphia-pa,2026-09-18,Open guilty plea,0
+philadelphia-pa,2026-09-21,Guilty at trial,4
+philadelphia-pa,2026-09-21,Negotiated plea deal,16
+philadelphia-pa,2026-09-21,Open guilty plea,5
+philadelphia-pa,2026-09-22,Guilty at trial,1
+philadelphia-pa,2026-09-22,Negotiated plea deal,23
+philadelphia-pa,2026-09-22,Open guilty plea,10
+philadelphia-pa,2026-09-23,Guilty at trial,3
+philadelphia-pa,2026-09-23,Negotiated plea deal,13
+philadelphia-pa,2026-09-23,Open guilty plea,8
+philadelphia-pa,2026-09-24,Guilty at trial,8
+philadelphia-pa,2026-09-24,Negotiated plea deal,24
+philadelphia-pa,2026-09-24,Open guilty plea,6
+philadelphia-pa,2026-09-25,Guilty at trial,5
+philadelphia-pa,2026-09-25,Negotiated plea deal,15
+philadelphia-pa,2026-09-25,Open guilty plea,9
+philadelphia-pa,2026-09-28,Guilty at trial,6
+philadelphia-pa,2026-09-28,Negotiated plea deal,12
+philadelphia-pa,2026-09-28,Open guilty plea,15
+philadelphia-pa,2026-09-29,Guilty at trial,6
+philadelphia-pa,2026-09-29,Negotiated plea deal,28
+philadelphia-pa,2026-09-29,Open guilty plea,6
+philadelphia-pa,2026-09-30,Guilty at trial,7
+philadelphia-pa,2026-09-30,Negotiated plea deal,20
+philadelphia-pa,2026-09-30,Open guilty plea,5
+philadelphia-pa,2026-10-01,Guilty at trial,3
+philadelphia-pa,2026-10-01,Negotiated plea deal,14
+philadelphia-pa,2026-10-01,Open guilty plea,2
+philadelphia-pa,2026-10-02,Guilty at trial,7
+philadelphia-pa,2026-10-02,Negotiated plea deal,13
+philadelphia-pa,2026-10-02,Open guilty plea,5
+philadelphia-pa,2026-10-05,Guilty at trial,4
+philadelphia-pa,2026-10-05,Negotiated plea deal,14
+philadelphia-pa,2026-10-05,Open guilty plea,10
+philadelphia-pa,2026-10-06,Guilty at trial,10
+philadelphia-pa,2026-10-06,Negotiated plea deal,36
+philadelphia-pa,2026-10-06,Open guilty plea,7
+philadelphia-pa,2026-10-07,Guilty at trial,8
+philadelphia-pa,2026-10-07,Negotiated plea deal,21
+philadelphia-pa,2026-10-07,Open guilty plea,5
+philadelphia-pa,2026-10-08,Guilty at trial,6
+philadelphia-pa,2026-10-08,Negotiated plea deal,13
+philadelphia-pa,2026-10-08,Open guilty plea,13
+philadelphia-pa,2026-10-09,Guilty at trial,4
+philadelphia-pa,2026-10-09,Negotiated plea deal,15
+philadelphia-pa,2026-10-09,Open guilty plea,5
+philadelphia-pa,2026-10-13,Guilty at trial,3
+philadelphia-pa,2026-10-13,Negotiated plea deal,17
+philadelphia-pa,2026-10-13,Open guilty plea,7
+philadelphia-pa,2026-10-14,Guilty at trial,3
+philadelphia-pa,2026-10-14,Negotiated plea deal,26
+philadelphia-pa,2026-10-14,Open guilty plea,3
+philadelphia-pa,2026-10-15,Guilty at trial,6
+philadelphia-pa,2026-10-15,Negotiated plea deal,17
+philadelphia-pa,2026-10-15,Open guilty plea,5
+philadelphia-pa,2026-10-16,Guilty at trial,7
+philadelphia-pa,2026-10-16,Negotiated plea deal,5
+philadelphia-pa,2026-10-16,Open guilty plea,5
+philadelphia-pa,2026-10-19,Guilty at trial,2
+philadelphia-pa,2026-10-19,Negotiated plea deal,16
+philadelphia-pa,2026-10-19,Open guilty plea,5
+philadelphia-pa,2026-10-20,Guilty at trial,7
+philadelphia-pa,2026-10-20,Negotiated plea deal,31
+philadelphia-pa,2026-10-20,Open guilty plea,3
+philadelphia-pa,2026-10-21,Guilty at trial,4
+philadelphia-pa,2026-10-21,Negotiated plea deal,28
+philadelphia-pa,2026-10-21,Open guilty plea,2
+philadelphia-pa,2026-10-22,Guilty at trial,4
+philadelphia-pa,2026-10-22,Negotiated plea deal,18
+philadelphia-pa,2026-10-22,Open guilty plea,4
+philadelphia-pa,2026-10-23,Guilty at trial,8
+philadelphia-pa,2026-10-23,Negotiated plea deal,18
+philadelphia-pa,2026-10-23,Open guilty plea,7
+philadelphia-pa,2026-10-26,Guilty at trial,5
+philadelphia-pa,2026-10-26,Negotiated plea deal,14
+philadelphia-pa,2026-10-26,Open guilty plea,2
+philadelphia-pa,2026-10-27,Guilty at trial,9
+philadelphia-pa,2026-10-27,Negotiated plea deal,20
+philadelphia-pa,2026-10-27,Open guilty plea,6
+philadelphia-pa,2026-10-28,Guilty at trial,4
+philadelphia-pa,2026-10-28,Negotiated plea deal,20
+philadelphia-pa,2026-10-28,Open guilty plea,12
+philadelphia-pa,2026-10-29,Guilty at trial,9
+philadelphia-pa,2026-10-29,Negotiated plea deal,9
+philadelphia-pa,2026-10-29,Open guilty plea,5
+philadelphia-pa,2026-10-30,Guilty at trial,8
+philadelphia-pa,2026-10-30,Negotiated plea deal,15
+philadelphia-pa,2026-10-30,Open guilty plea,10
+san-francisco-ca,2026-08-25,County jail,0
+san-francisco-ca,2026-08-25,"Jail, then probation",6
+san-francisco-ca,2026-08-25,Other,0
+san-francisco-ca,2026-08-25,Probation only,0
+san-francisco-ca,2026-08-25,State prison,0
+san-francisco-ca,2026-08-26,County jail,1
+san-francisco-ca,2026-08-26,"Jail, then probation",12
+san-francisco-ca,2026-08-26,Other,0
+san-francisco-ca,2026-08-26,Probation only,0
+san-francisco-ca,2026-08-26,State prison,1
+san-francisco-ca,2026-08-27,County jail,0
+san-francisco-ca,2026-08-27,"Jail, then probation",7
+san-francisco-ca,2026-08-27,Other,0
+san-francisco-ca,2026-08-27,Probation only,0
+san-francisco-ca,2026-08-27,State prison,2
+san-francisco-ca,2026-08-28,County jail,0
+san-francisco-ca,2026-08-28,"Jail, then probation",4
+san-francisco-ca,2026-08-28,Other,0
+san-francisco-ca,2026-08-28,Probation only,0
+san-francisco-ca,2026-08-28,State prison,3
+san-francisco-ca,2026-08-31,County jail,0
+san-francisco-ca,2026-08-31,"Jail, then probation",8
+san-francisco-ca,2026-08-31,Other,0
+san-francisco-ca,2026-08-31,Probation only,0
+san-francisco-ca,2026-08-31,State prison,1
+san-francisco-ca,2026-09-01,County jail,0
+san-francisco-ca,2026-09-01,"Jail, then probation",6
+san-francisco-ca,2026-09-01,Other,0
+san-francisco-ca,2026-09-01,Probation only,0
+san-francisco-ca,2026-09-01,State prison,1
+san-francisco-ca,2026-09-02,County jail,0
+san-francisco-ca,2026-09-02,"Jail, then probation",16
+san-francisco-ca,2026-09-02,Other,0
+san-francisco-ca,2026-09-02,Probation only,0
+san-francisco-ca,2026-09-02,State prison,0
+san-francisco-ca,2026-09-03,County jail,3
+san-francisco-ca,2026-09-03,"Jail, then probation",8
+san-francisco-ca,2026-09-03,Other,0
+san-francisco-ca,2026-09-03,Probation only,0
+san-francisco-ca,2026-09-03,State prison,0
+san-francisco-ca,2026-09-04,County jail,4
+san-francisco-ca,2026-09-04,"Jail, then probation",7
+san-francisco-ca,2026-09-04,Other,0
+san-francisco-ca,2026-09-04,Probation only,0
+san-francisco-ca,2026-09-04,State prison,1
+san-francisco-ca,2026-09-08,County jail,0
+san-francisco-ca,2026-09-08,"Jail, then probation",5
+san-francisco-ca,2026-09-08,Other,0
+san-francisco-ca,2026-09-08,Probation only,0
+san-francisco-ca,2026-09-08,State prison,2
+san-francisco-ca,2026-09-09,County jail,0
+san-francisco-ca,2026-09-09,"Jail, then probation",10
+san-francisco-ca,2026-09-09,Other,0
+san-francisco-ca,2026-09-09,Probation only,0
+san-francisco-ca,2026-09-09,State prison,1
+san-francisco-ca,2026-09-10,County jail,1
+san-francisco-ca,2026-09-10,"Jail, then probation",15
+san-francisco-ca,2026-09-10,Other,0
+san-francisco-ca,2026-09-10,Probation only,0
+san-francisco-ca,2026-09-10,State prison,1
+san-francisco-ca,2026-09-11,County jail,0
+san-francisco-ca,2026-09-11,"Jail, then probation",6
+san-francisco-ca,2026-09-11,Other,0
+san-francisco-ca,2026-09-11,Probation only,0
+san-francisco-ca,2026-09-11,State prison,2
+san-francisco-ca,2026-09-13,County jail,0
+san-francisco-ca,2026-09-13,"Jail, then probation",1
+san-francisco-ca,2026-09-13,Other,0
+san-francisco-ca,2026-09-13,Probation only,0
+san-francisco-ca,2026-09-13,State prison,0
+san-francisco-ca,2026-09-14,County jail,0
+san-francisco-ca,2026-09-14,"Jail, then probation",4
+san-francisco-ca,2026-09-14,Other,0
+san-francisco-ca,2026-09-14,Probation only,0
+san-francisco-ca,2026-09-14,State prison,2
+san-francisco-ca,2026-09-15,County jail,1
+san-francisco-ca,2026-09-15,"Jail, then probation",2
+san-francisco-ca,2026-09-15,Other,0
+san-francisco-ca,2026-09-15,Probation only,0
+san-francisco-ca,2026-09-15,State prison,2
+san-francisco-ca,2026-09-16,County jail,0
+san-francisco-ca,2026-09-16,"Jail, then probation",10
+san-francisco-ca,2026-09-16,Other,0
+san-francisco-ca,2026-09-16,Probation only,0
+san-francisco-ca,2026-09-16,State prison,2
+san-francisco-ca,2026-09-17,County jail,2
+san-francisco-ca,2026-09-17,"Jail, then probation",10
+san-francisco-ca,2026-09-17,Other,0
+san-francisco-ca,2026-09-17,Probation only,0
+san-francisco-ca,2026-09-17,State prison,1
+san-francisco-ca,2026-09-18,County jail,4
+san-francisco-ca,2026-09-18,"Jail, then probation",5
+san-francisco-ca,2026-09-18,Other,0
+san-francisco-ca,2026-09-18,Probation only,0
+san-francisco-ca,2026-09-18,State prison,1
+san-francisco-ca,2026-09-21,County jail,0
+san-francisco-ca,2026-09-21,"Jail, then probation",6
+san-francisco-ca,2026-09-21,Other,0
+san-francisco-ca,2026-09-21,Probation only,0
+san-francisco-ca,2026-09-21,State prison,2
+san-francisco-ca,2026-09-22,County jail,1
+san-francisco-ca,2026-09-22,"Jail, then probation",4
+san-francisco-ca,2026-09-22,Other,0
+san-francisco-ca,2026-09-22,Probation only,0
+san-francisco-ca,2026-09-22,State prison,1
+san-francisco-ca,2026-09-23,County jail,0
+san-francisco-ca,2026-09-23,"Jail, then probation",7
+san-francisco-ca,2026-09-23,Other,0
+san-francisco-ca,2026-09-23,Probation only,0
+san-francisco-ca,2026-09-23,State prison,0
+san-francisco-ca,2026-09-24,County jail,3
+san-francisco-ca,2026-09-24,"Jail, then probation",8
+san-francisco-ca,2026-09-24,Other,0
+san-francisco-ca,2026-09-24,Probation only,0
+san-francisco-ca,2026-09-24,State prison,0
+san-francisco-ca,2026-09-28,County jail,1
+san-francisco-ca,2026-09-28,"Jail, then probation",2
+san-francisco-ca,2026-09-28,Other,0
+san-francisco-ca,2026-09-28,Probation only,0
+san-francisco-ca,2026-09-28,State prison,2
+san-francisco-ca,2026-09-29,County jail,3
+san-francisco-ca,2026-09-29,"Jail, then probation",5
+san-francisco-ca,2026-09-29,Other,0
+san-francisco-ca,2026-09-29,Probation only,0
+san-francisco-ca,2026-09-29,State prison,0
+san-francisco-ca,2026-09-30,County jail,1
+san-francisco-ca,2026-09-30,"Jail, then probation",20
+san-francisco-ca,2026-09-30,Other,0
+san-francisco-ca,2026-09-30,Probation only,0
+san-francisco-ca,2026-09-30,State prison,3
+san-francisco-ca,2026-10-01,County jail,1
+san-francisco-ca,2026-10-01,"Jail, then probation",5
+san-francisco-ca,2026-10-01,Other,0
+san-francisco-ca,2026-10-01,Probation only,0
+san-francisco-ca,2026-10-01,State prison,0
+san-francisco-ca,2026-10-02,County jail,3
+san-francisco-ca,2026-10-02,"Jail, then probation",5
+san-francisco-ca,2026-10-02,Other,0
+san-francisco-ca,2026-10-02,Probation only,0
+san-francisco-ca,2026-10-02,State prison,2
+san-francisco-ca,2026-10-05,County jail,0
+san-francisco-ca,2026-10-05,"Jail, then probation",10
+san-francisco-ca,2026-10-05,Other,0
+san-francisco-ca,2026-10-05,Probation only,0
+san-francisco-ca,2026-10-05,State prison,0
+san-francisco-ca,2026-10-06,County jail,0
+san-francisco-ca,2026-10-06,"Jail, then probation",4
+san-francisco-ca,2026-10-06,Other,0
+san-francisco-ca,2026-10-06,Probation only,0
+san-francisco-ca,2026-10-06,State prison,0
+san-francisco-ca,2026-10-07,County jail,0
+san-francisco-ca,2026-10-07,"Jail, then probation",5
+san-francisco-ca,2026-10-07,Other,0
+san-francisco-ca,2026-10-07,Probation only,0
+san-francisco-ca,2026-10-07,State prison,1
+san-francisco-ca,2026-10-08,County jail,2
+san-francisco-ca,2026-10-08,"Jail, then probation",2
+san-francisco-ca,2026-10-08,Other,0
+san-francisco-ca,2026-10-08,Probation only,0
+san-francisco-ca,2026-10-08,State prison,1
+san-francisco-ca,2026-10-09,County jail,1
+san-francisco-ca,2026-10-09,"Jail, then probation",0
+san-francisco-ca,2026-10-09,Other,0
+san-francisco-ca,2026-10-09,Probation only,0
+san-francisco-ca,2026-10-09,State prison,1
+san-francisco-ca,2026-10-12,County jail,1
+san-francisco-ca,2026-10-12,"Jail, then probation",6
+san-francisco-ca,2026-10-12,Other,0
+san-francisco-ca,2026-10-12,Probation only,0
+san-francisco-ca,2026-10-12,State prison,0
+san-francisco-ca,2026-10-13,County jail,0
+san-francisco-ca,2026-10-13,"Jail, then probation",7
+san-francisco-ca,2026-10-13,Other,0
+san-francisco-ca,2026-10-13,Probation only,0
+san-francisco-ca,2026-10-13,State prison,0
+san-francisco-ca,2026-10-14,County jail,0
+san-francisco-ca,2026-10-14,"Jail, then probation",15
+san-francisco-ca,2026-10-14,Other,0
+san-francisco-ca,2026-10-14,Probation only,0
+san-francisco-ca,2026-10-14,State prison,2
+san-francisco-ca,2026-10-15,County jail,0
+san-francisco-ca,2026-10-15,"Jail, then probation",7
+san-francisco-ca,2026-10-15,Other,0
+san-francisco-ca,2026-10-15,Probation only,0
+san-francisco-ca,2026-10-15,State prison,1
+san-francisco-ca,2026-10-16,County jail,0
+san-francisco-ca,2026-10-16,"Jail, then probation",5
+san-francisco-ca,2026-10-16,Other,0
+san-francisco-ca,2026-10-16,Probation only,0
+san-francisco-ca,2026-10-16,State prison,1
+san-francisco-ca,2026-10-19,County jail,0
+san-francisco-ca,2026-10-19,"Jail, then probation",8
+san-francisco-ca,2026-10-19,Other,0
+san-francisco-ca,2026-10-19,Probation only,1
+san-francisco-ca,2026-10-19,State prison,0
+san-francisco-ca,2026-10-20,County jail,0
+san-francisco-ca,2026-10-20,"Jail, then probation",4
+san-francisco-ca,2026-10-20,Other,0
+san-francisco-ca,2026-10-20,Probation only,0
+san-francisco-ca,2026-10-20,State prison,0
+san-francisco-ca,2026-10-21,County jail,1
+san-francisco-ca,2026-10-21,"Jail, then probation",8
+san-francisco-ca,2026-10-21,Other,0
+san-francisco-ca,2026-10-21,Probation only,0
+san-francisco-ca,2026-10-21,State prison,0
+san-francisco-ca,2026-10-22,County jail,2
+san-francisco-ca,2026-10-22,"Jail, then probation",5
+san-francisco-ca,2026-10-22,Other,0
+san-francisco-ca,2026-10-22,Probation only,0
+san-francisco-ca,2026-10-22,State prison,3
+san-francisco-ca,2026-10-23,County jail,0
+san-francisco-ca,2026-10-23,"Jail, then probation",6
+san-francisco-ca,2026-10-23,Other,0
+san-francisco-ca,2026-10-23,Probation only,0
+san-francisco-ca,2026-10-23,State prison,2
+san-francisco-ca,2026-10-26,County jail,0
+san-francisco-ca,2026-10-26,"Jail, then probation",4
+san-francisco-ca,2026-10-26,Other,0
+san-francisco-ca,2026-10-26,Probation only,0
+san-francisco-ca,2026-10-26,State prison,0
+san-francisco-ca,2026-10-27,County jail,0
+san-francisco-ca,2026-10-27,"Jail, then probation",11
+san-francisco-ca,2026-10-27,Other,0
+san-francisco-ca,2026-10-27,Probation only,0
+san-francisco-ca,2026-10-27,State prison,0
+san-francisco-ca,2026-10-28,County jail,0
+san-francisco-ca,2026-10-28,"Jail, then probation",16
+san-francisco-ca,2026-10-28,Other,1
+san-francisco-ca,2026-10-28,Probation only,0
+san-francisco-ca,2026-10-28,State prison,1
+san-francisco-ca,2026-10-29,County jail,2
+san-francisco-ca,2026-10-29,"Jail, then probation",6
+san-francisco-ca,2026-10-29,Other,0
+san-francisco-ca,2026-10-29,Probation only,1
+san-francisco-ca,2026-10-29,State prison,1
+san-francisco-ca,2026-10-30,County jail,1
+san-francisco-ca,2026-10-30,"Jail, then probation",3
+san-francisco-ca,2026-10-30,Other,0
+san-francisco-ca,2026-10-30,Probation only,0
+san-francisco-ca,2026-10-30,State prison,1
+san-francisco-ca,2026-11-02,County jail,2
+san-francisco-ca,2026-11-02,"Jail, then probation",8
+san-francisco-ca,2026-11-02,Other,0
+san-francisco-ca,2026-11-02,Probation only,0
+san-francisco-ca,2026-11-02,State prison,0
+san-francisco-ca,2026-11-03,County jail,2
+san-francisco-ca,2026-11-03,"Jail, then probation",2
+san-francisco-ca,2026-11-03,Other,0
+san-francisco-ca,2026-11-03,Probation only,0
+san-francisco-ca,2026-11-03,State prison,0
+san-francisco-ca,2026-11-04,County jail,0
+san-francisco-ca,2026-11-04,"Jail, then probation",5
+san-francisco-ca,2026-11-04,Other,0
+san-francisco-ca,2026-11-04,Probation only,1
+san-francisco-ca,2026-11-04,State prison,0
+san-francisco-ca,2026-11-05,County jail,1
+san-francisco-ca,2026-11-05,"Jail, then probation",15
+san-francisco-ca,2026-11-05,Other,0
+san-francisco-ca,2026-11-05,Probation only,0
+san-francisco-ca,2026-11-05,State prison,2
+san-francisco-ca,2026-11-06,County jail,0
+san-francisco-ca,2026-11-06,"Jail, then probation",4
+san-francisco-ca,2026-11-06,Other,0
+san-francisco-ca,2026-11-06,Probation only,0
+san-francisco-ca,2026-11-06,State prison,3
+san-francisco-ca,2026-11-09,County jail,4
+san-francisco-ca,2026-11-09,"Jail, then probation",6
+san-francisco-ca,2026-11-09,Other,0
+san-francisco-ca,2026-11-09,Probation only,0
+san-francisco-ca,2026-11-09,State prison,1
+san-francisco-ca,2026-11-10,County jail,0
+san-francisco-ca,2026-11-10,"Jail, then probation",0
+san-francisco-ca,2026-11-10,Other,0
+san-francisco-ca,2026-11-10,Probation only,0
+san-francisco-ca,2026-11-10,State prison,1
+san-francisco-ca,2026-11-12,County jail,1
+san-francisco-ca,2026-11-12,"Jail, then probation",7
+san-francisco-ca,2026-11-12,Other,0
+san-francisco-ca,2026-11-12,Probation only,2
+san-francisco-ca,2026-11-12,State prison,1
+san-francisco-ca,2026-11-13,County jail,0
+san-francisco-ca,2026-11-13,"Jail, then probation",6
+san-francisco-ca,2026-11-13,Other,0
+san-francisco-ca,2026-11-13,Probation only,0
+san-francisco-ca,2026-11-13,State prison,0
+san-francisco-ca,2026-11-16,County jail,0
+san-francisco-ca,2026-11-16,"Jail, then probation",6
+san-francisco-ca,2026-11-16,Other,0
+san-francisco-ca,2026-11-16,Probation only,0
+san-francisco-ca,2026-11-16,State prison,0
+san-francisco-ca,2026-11-17,County jail,0
+san-francisco-ca,2026-11-17,"Jail, then probation",7
+san-francisco-ca,2026-11-17,Other,0
+san-francisco-ca,2026-11-17,Probation only,0
+san-francisco-ca,2026-11-17,State prison,1
+san-francisco-ca,2026-11-18,County jail,1
+san-francisco-ca,2026-11-18,"Jail, then probation",8
+san-francisco-ca,2026-11-18,Other,0
+san-francisco-ca,2026-11-18,Probation only,0
+san-francisco-ca,2026-11-18,State prison,0
+san-francisco-ca,2026-11-19,County jail,0
+san-francisco-ca,2026-11-19,"Jail, then probation",5
+san-francisco-ca,2026-11-19,Other,0
+san-francisco-ca,2026-11-19,Probation only,0
+san-francisco-ca,2026-11-19,State prison,2
+san-francisco-ca,2026-11-20,County jail,1
+san-francisco-ca,2026-11-20,"Jail, then probation",2
+san-francisco-ca,2026-11-20,Other,0
+san-francisco-ca,2026-11-20,Probation only,0
+san-francisco-ca,2026-11-20,State prison,1
+san-francisco-ca,2026-11-23,County jail,2
+san-francisco-ca,2026-11-23,"Jail, then probation",6
+san-francisco-ca,2026-11-23,Other,0
+san-francisco-ca,2026-11-23,Probation only,0
+san-francisco-ca,2026-11-23,State prison,0
+san-francisco-ca,2026-11-24,County jail,1
+san-francisco-ca,2026-11-24,"Jail, then probation",1
+san-francisco-ca,2026-11-24,Other,0
+san-francisco-ca,2026-11-24,Probation only,0
+san-francisco-ca,2026-11-24,State prison,0
+san-francisco-ca,2026-11-25,County jail,2
+san-francisco-ca,2026-11-25,"Jail, then probation",6
+san-francisco-ca,2026-11-25,Other,0
+san-francisco-ca,2026-11-25,Probation only,0
+san-francisco-ca,2026-11-25,State prison,0
+san-francisco-ca,2026-11-30,County jail,0
+san-francisco-ca,2026-11-30,"Jail, then probation",7
+san-francisco-ca,2026-11-30,Other,0
+san-francisco-ca,2026-11-30,Probation only,0
+san-francisco-ca,2026-11-30,State prison,0
+san-francisco-ca,2026-12-01,County jail,0
+san-francisco-ca,2026-12-01,"Jail, then probation",4
+san-francisco-ca,2026-12-01,Other,0
+san-francisco-ca,2026-12-01,Probation only,0
+san-francisco-ca,2026-12-01,State prison,0
+san-francisco-ca,2026-12-02,County jail,0
+san-francisco-ca,2026-12-02,"Jail, then probation",9
+san-francisco-ca,2026-12-02,Other,0
+san-francisco-ca,2026-12-02,Probation only,0
+san-francisco-ca,2026-12-02,State prison,1
+san-francisco-ca,2026-12-03,County jail,0
+san-francisco-ca,2026-12-03,"Jail, then probation",5
+san-francisco-ca,2026-12-03,Other,0
+san-francisco-ca,2026-12-03,Probation only,0
+san-francisco-ca,2026-12-03,State prison,3
+san-francisco-ca,2026-12-04,County jail,2
+san-francisco-ca,2026-12-04,"Jail, then probation",6
+san-francisco-ca,2026-12-04,Other,0
+san-francisco-ca,2026-12-04,Probation only,0
+san-francisco-ca,2026-12-04,State prison,2
+san-francisco-ca,2026-12-07,County jail,1
+san-francisco-ca,2026-12-07,"Jail, then probation",9
+san-francisco-ca,2026-12-07,Other,0
+san-francisco-ca,2026-12-07,Probation only,0
+san-francisco-ca,2026-12-07,State prison,1
+san-francisco-ca,2026-12-08,County jail,0
+san-francisco-ca,2026-12-08,"Jail, then probation",7
+san-francisco-ca,2026-12-08,Other,0
+san-francisco-ca,2026-12-08,Probation only,0
+san-francisco-ca,2026-12-08,State prison,1
+san-francisco-ca,2026-12-09,County jail,0
+san-francisco-ca,2026-12-09,"Jail, then probation",8
+san-francisco-ca,2026-12-09,Other,0
+san-francisco-ca,2026-12-09,Probation only,0
+san-francisco-ca,2026-12-09,State prison,1
+san-francisco-ca,2026-12-10,County jail,0
+san-francisco-ca,2026-12-10,"Jail, then probation",7
+san-francisco-ca,2026-12-10,Other,0
+san-francisco-ca,2026-12-10,Probation only,0
+san-francisco-ca,2026-12-10,State prison,5
+san-francisco-ca,2026-12-11,County jail,0
+san-francisco-ca,2026-12-11,"Jail, then probation",4
+san-francisco-ca,2026-12-11,Other,0
+san-francisco-ca,2026-12-11,Probation only,0
+san-francisco-ca,2026-12-11,State prison,3
+san-francisco-ca,2026-12-14,County jail,0
+san-francisco-ca,2026-12-14,"Jail, then probation",7
+san-francisco-ca,2026-12-14,Other,0
+san-francisco-ca,2026-12-14,Probation only,2
+san-francisco-ca,2026-12-14,State prison,3
+san-francisco-ca,2026-12-15,County jail,0
+san-francisco-ca,2026-12-15,"Jail, then probation",4
+san-francisco-ca,2026-12-15,Other,0
+san-francisco-ca,2026-12-15,Probation only,0
+san-francisco-ca,2026-12-15,State prison,0
+san-francisco-ca,2026-12-16,County jail,1
+san-francisco-ca,2026-12-16,"Jail, then probation",10
+san-francisco-ca,2026-12-16,Other,0
+san-francisco-ca,2026-12-16,Probation only,0
+san-francisco-ca,2026-12-16,State prison,2
+san-francisco-ca,2026-12-17,County jail,0
+san-francisco-ca,2026-12-17,"Jail, then probation",5
+san-francisco-ca,2026-12-17,Other,0
+san-francisco-ca,2026-12-17,Probation only,0
+san-francisco-ca,2026-12-17,State prison,0
+san-francisco-ca,2026-12-18,County jail,0
+san-francisco-ca,2026-12-18,"Jail, then probation",2
+san-francisco-ca,2026-12-18,Other,0
+san-francisco-ca,2026-12-18,Probation only,0
+san-francisco-ca,2026-12-18,State prison,4

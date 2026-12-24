@@ -1,0 +1,250 @@
+{
+ "updated": "2026-12-24T07:32Z",
+ "california": {
+  "report_url": "https://www.cdcr.ca.gov/research/wp-content/uploads/sites/174/2026/12/Incident_Report_Public_d2611.pdf",
+  "months": [
+   "Nov25",
+   "Dec25",
+   "Jan26",
+   "Feb26",
+   "Mar26",
+   "Apr26",
+   "May26",
+   "Jun26",
+   "Jul26",
+   "Aug26",
+   "Sep26",
+   "Oct26",
+   "Nov26"
+  ],
+  "escapes": [
+   3,
+   1,
+   2,
+   2,
+   0,
+   2,
+   2,
+   2,
+   1,
+   0,
+   2,
+   0,
+   2
+  ],
+  "people": [
+   3,
+   1,
+   3,
+   2,
+   0,
+   2,
+   2,
+   2,
+   1,
+   0,
+   2,
+   0,
+   2
+  ],
+  "attempted": [
+   0,
+   3,
+   2,
+   2,
+   3,
+   3,
+   0,
+   0,
+   0,
+   2,
+   0,
+   1,
+   0
+  ]
+ },
+ "new_york": {
+  "by_year": {
+   "2014": 15,
+   "2015": 13,
+   "2016": 11,
+   "2017": 26,
+   "2018": 23,
+   "2019": 16,
+   "2020": 112,
+   "2021": 35,
+   "2022": 28,
+   "2023": 24,
+   "2024": 34,
+   "2025": 61
+  },
+  "by_month": {
+   "2023-12": 1,
+   "2024-01": 4,
+   "2024-02": 2,
+   "2024-03": 2,
+   "2024-04": 2,
+   "2024-06": 4,
+   "2024-07": 2,
+   "2024-08": 1,
+   "2024-09": 2,
+   "2024-10": 4,
+   "2024-11": 4,
+   "2024-12": 7,
+   "2025-01": 4,
+   "2025-02": 4,
+   "2025-03": 2,
+   "2025-04": 8,
+   "2025-05": 5,
+   "2025-06": 5,
+   "2025-07": 6,
+   "2025-08": 11,
+   "2025-09": 5,
+   "2025-10": 6,
+   "2025-11": 2,
+   "2025-12": 3
+  },
+  "kinds": {
+   "Absconder - res treatment": 125,
+   "Escape paraphernalia": 58,
+   "Absconder-work release": 51,
+   "Absconder - job search": 51,
+   "Absconder - furlough": 40,
+   "From facility": 24,
+   "Absconder - day reporting": 15,
+   "From outside hospital": 14,
+   "Absconder-other furlough": 7,
+   "In transit": 4,
+   "Absconder-weekend furlough": 3,
+   "From custody - uncuffed": 2,
+   "From custody - cuffed": 2,
+   "From outside work detail": 1,
+   "Other, from custody": 1
+  },
+  "latest_escape": "2025-12-18"
+ },
+ "montgomery": {
+  "by_year": {
+   "2010": 3,
+   "2011": 6,
+   "2012": 8,
+   "2013": 1,
+   "2014": 4,
+   "2015": 7,
+   "2016": 7,
+   "2017": 5,
+   "2018": 5,
+   "2019": 4,
+   "2023": 1,
+   "2024": 3,
+   "2025": 1,
+   "2026": 1
+  },
+  "latest": [
+   {
+    "date": "2026-03-16",
+    "type": "Escape from PRRS",
+    "days_to_capture": 38,
+    "n": 1
+   },
+   {
+    "date": "2025-08-25",
+    "type": "Escape from PRRS",
+    "days_to_capture": 134,
+    "n": 1
+   },
+   {
+    "date": "2024-10-21",
+    "type": "Escape from PRRS",
+    "days_to_capture": 11,
+    "n": 1
+   },
+   {
+    "date": "2024-07-29",
+    "type": "Escape from PRRS",
+    "days_to_capture": 7,
+    "n": 1
+   },
+   {
+    "date": "2024-03-31",
+    "type": "Escape from PRRS",
+    "days_to_capture": 15,
+    "n": 1
+   }
+  ],
+  "median_days_to_capture": 3,
+  "recaptured": 56,
+  "total": 56
+ },
+ "at_large": {
+  "Nevada": {
+   "at_large": 9,
+   "source_url": "https://www.doc.nv.gov/offender-info/escapes-home/",
+   "newest": [
+    "2026-12-10",
+    "2026-09-29",
+    "2026-09-08"
+   ],
+   "last_12_months": 7
+  },
+  "Arkansas": {
+   "at_large": 3,
+   "source_url": "https://app.ar.tylertech.com/doc/escapee/",
+   "newest": [
+    "2026-12-07",
+    "2026-03-23",
+    "2001-03-03"
+   ],
+   "last_12_months": 2
+  }
+ },
+ "news": {
+  "since": "2026-11-24",
+  "incidents_30d": 2,
+  "people_30d": 2,
+  "recaptured_30d": 2,
+  "by_custody": {
+   "Police custody": 1,
+   "Court or transport": 1
+  },
+  "by_state": {
+   "Georgia": 1,
+   "New Mexico": 1
+  },
+  "latest": [
+   {
+    "escape_date": "2026-12-18",
+    "state": "Georgia",
+    "place": "Atlanta",
+    "custody": "Police custody",
+    "number_escaped": "1",
+    "recaptured": "yes",
+    "summary": "Murder suspect escaped police guard while being treated at Grady Memorial Hospital; recaptured at the same hospital",
+    "source_url": "https://fox5atlanta.com/news/escaped-murder-suspect-considered-armed-dangerous-dekalb"
+   },
+   {
+    "escape_date": "2026-11-25",
+    "state": "New Mexico",
+    "place": "Albuquerque",
+    "custody": "Court or transport",
+    "number_escaped": "1",
+    "recaptured": "yes",
+    "summary": "Prisoner drove off in a corrections transport vehicle during a food stop on the way back from a medical appointment",
+    "source_url": "https://www.wsbtv.com/news/new-mexico/ZZL7R25SYM5LBAUX6NRE7WRVGU/"
+   },
+   {
+    "escape_date": "2026-10-25",
+    "state": "Tennessee",
+    "place": "Tiptonville",
+    "custody": "State or federal prison",
+    "number_escaped": "1",
+    "recaptured": "unknown",
+    "summary": "Inmate serving a life sentence for murder breached the perimeter fence of Northwest Correctional Complex and fled in a stolen truck later found in Illinois",
+    "source_url": "https://abc7.com/story/convicted-murderer-escapes-tennessee-prison-authorities/19981623/"
+   }
+  ],
+  "total_logged": 3,
+  "pending_review": 11,
+  "last_review": "2026-12-23T13:50Z"
+ }
+}

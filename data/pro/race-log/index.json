@@ -1,0 +1,16 @@
+{
+ "updated": "2026-12-24T07:32Z",
+ "header": [
+  "tracker",
+  "city",
+  "city_name",
+  "week_start",
+  "week_end",
+  "group",
+  "count",
+  "week_total"
+ ],
+ "files": [
+  "2026-11-23_arrests_austin-tx.enc"
+ ]
+}

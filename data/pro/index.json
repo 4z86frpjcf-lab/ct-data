@@ -1,0 +1,76 @@
+{
+ "updated": "2026-12-24T07:32Z",
+ "files": [
+  {
+   "file": "crime-history-monthly.csv",
+   "rows": 1347,
+   "description": "Reported crimes by month for each city, back to 2019 where records go that far"
+  },
+  {
+   "file": "crime-by-area-monthly.csv",
+   "rows": 8839,
+   "description": "Serious and violent crimes by month for each police district, precinct or neighborhood (last 3 years)"
+  },
+  {
+   "file": "hotspot-forecasts.csv",
+   "rows": 224,
+   "description": "Next month's forecast of serious and violent crime for each area, with its typical error"
+  },
+  {
+   "file": "race-weekly.csv",
+   "locked": true,
+   "weeks": 1,
+   "description": "Race of people arrested, stopped or frisked, by city and week (Monday to Sunday), as recorded by police. Builds up week by week."
+  },
+  {
+   "file": "../crimes-daily.csv",
+   "rows": 5824,
+   "description": "Reported crimes by city, day and crime group"
+  },
+  {
+   "file": "../911-daily.csv",
+   "rows": 1365,
+   "description": "911 calls by city, day and call type"
+  },
+  {
+   "file": "../arrests-daily.csv",
+   "rows": 2763,
+   "description": "Arrests by city, day and charge group"
+  },
+  {
+   "file": "../stops-daily.csv",
+   "rows": 1266,
+   "description": "Traffic and pedestrian stops by city, day and outcome"
+  },
+  {
+   "file": "../frisk-daily.csv",
+   "rows": 595,
+   "description": "Stop-and-frisk stops by city, day and outcome"
+  },
+  {
+   "file": "../summonses-daily.csv",
+   "rows": 148,
+   "description": "Summonses and citations by city, day and type"
+  },
+  {
+   "file": "../verdicts-daily.csv",
+   "rows": 1290,
+   "description": "Court verdicts by place, day and outcome"
+  },
+  {
+   "file": "../sentences-daily.csv",
+   "rows": 541,
+   "description": "Sentences and plea deals by place, day and type"
+  },
+  {
+   "file": "../shootings-log.csv",
+   "rows": 124,
+   "description": "Murders and shootings log"
+  },
+  {
+   "file": "../escapes-log.csv",
+   "rows": 3,
+   "description": "Escapes from prisons, jails and police custody"
+  }
+ ]
+}

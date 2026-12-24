@@ -1,0 +1,2281 @@
+{
+ "updated": "2026-12-24T07:21Z",
+ "groups": [
+  "Murder",
+  "Rape and sexual assault",
+  "Robbery",
+  "Aggravated assault",
+  "Burglary",
+  "Theft",
+  "Vehicle theft"
+ ],
+ "violent": [
+  "Murder",
+  "Rape and sexual assault",
+  "Robbery",
+  "Aggravated assault"
+ ],
+ "cities": {
+  "seattle-wa": {
+   "data_through": "2026-12-20",
+   "week": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "serious": 634,
+    "violent": 76,
+    "property": 558,
+    "other": 550
+   },
+   "previous_week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "serious": 737
+   },
+   "change_pct": -14.0,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 8,
+    "Robbery": 16,
+    "Aggravated assault": 52,
+    "Burglary": 126,
+    "Theft": 366,
+    "Vehicle theft": 66
+   },
+   "groups_previous": {
+    "Murder": 0,
+    "Rape and sexual assault": 16,
+    "Robbery": 17,
+    "Aggravated assault": 52,
+    "Burglary": 127,
+    "Theft": 440,
+    "Vehicle theft": 85
+   },
+   "trend": {
+    "start": "2026-11-23",
+    "serious": [
+     96,
+     98,
+     137,
+     105,
+     102,
+     112,
+     110,
+     130,
+     104,
+     106,
+     79,
+     138,
+     111,
+     99,
+     117,
+     91,
+     99,
+     122,
+     107,
+     105,
+     96,
+     86,
+     87,
+     96,
+     103,
+     95,
+     79,
+     88
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "North precinct",
+     "crimes": 177
+    },
+    {
+     "area": "West precinct",
+     "crimes": 170
+    },
+    {
+     "area": "South precinct",
+     "crimes": 87
+    },
+    {
+     "area": "Southwest precinct",
+     "crimes": 84
+    },
+    {
+     "area": "East precinct",
+     "crimes": 80
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-20",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "East precinct"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Burglary/Breaking & Entering",
+     "group": "Burglary",
+     "area": "North precinct"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Motor Vehicle Theft",
+     "group": "Vehicle theft",
+     "area": "Southwest precinct"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "All Other Larceny",
+     "group": "Theft",
+     "area": "North precinct"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Theft of Motor Vehicle Parts or Accessories",
+     "group": "Theft",
+     "area": "South precinct"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Burglary/Breaking & Entering",
+     "group": "Burglary",
+     "area": "North precinct"
+    }
+   ],
+   "not_published": [],
+   "name": "Seattle, WA",
+   "source": "Seattle Police Department, SPD Crime Data",
+   "source_url": "https://data.seattle.gov/d/tazs-3rd5",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "san-francisco-ca": {
+   "data_through": "2026-12-18",
+   "week": {
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "serious": 458,
+    "violent": 63,
+    "property": 395,
+    "other": 548
+   },
+   "previous_week": {
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "serious": 456
+   },
+   "change_pct": 0.4,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 1,
+    "Robbery": 27,
+    "Aggravated assault": 35,
+    "Burglary": 51,
+    "Theft": 286,
+    "Vehicle theft": 58
+   },
+   "groups_previous": {
+    "Murder": 0,
+    "Rape and sexual assault": 1,
+    "Robbery": 34,
+    "Aggravated assault": 35,
+    "Burglary": 51,
+    "Theft": 288,
+    "Vehicle theft": 47
+   },
+   "trend": {
+    "start": "2026-11-21",
+    "serious": [
+     71,
+     48,
+     68,
+     80,
+     75,
+     57,
+     92,
+     82,
+     73,
+     83,
+     90,
+     77,
+     72,
+     70,
+     72,
+     64,
+     43,
+     78,
+     54,
+     70,
+     75,
+     85,
+     56,
+     73,
+     70,
+     59,
+     56,
+     59
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Mission",
+     "crimes": 67
+    },
+    {
+     "area": "South of Market",
+     "crimes": 54
+    },
+    {
+     "area": "Tenderloin",
+     "crimes": 45
+    },
+    {
+     "area": "Financial District/South Beach",
+     "crimes": 27
+    },
+    {
+     "area": "Lakeshore",
+     "crimes": 21
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-18",
+     "offense": "Robbery, W/ Force",
+     "group": "Robbery",
+     "area": "Tenderloin"
+    },
+    {
+     "date": "2026-12-18",
+     "offense": "Theft, Other Property, $50-$200",
+     "group": "Theft",
+     "area": "Mission"
+    },
+    {
+     "date": "2026-12-18",
+     "offense": "Theft, Pickpocket, >$950",
+     "group": "Theft",
+     "area": "Haight Ashbury"
+    },
+    {
+     "date": "2026-12-18",
+     "offense": "Robbery, W/ Force",
+     "group": "Robbery",
+     "area": "West of Twin Peaks"
+    },
+    {
+     "date": "2026-12-18",
+     "offense": "Vehicle, Stolen, Truck",
+     "group": "Vehicle theft",
+     "area": "Glen Park"
+    },
+    {
+     "date": "2026-12-18",
+     "offense": "Theft, From Locked Vehicle, <$50",
+     "group": "Theft",
+     "area": "Twin Peaks"
+    }
+   ],
+   "not_published": [],
+   "name": "San Francisco, CA",
+   "source": "San Francisco Police Department, Police Incident Reports",
+   "source_url": "https://data.sf.gov/d/wg3w-h783",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "philadelphia-pa": {
+   "data_through": "2026-12-22",
+   "week": {
+    "start": "2026-12-16",
+    "end": "2026-12-22",
+    "serious": 1547,
+    "violent": 208,
+    "property": 1339,
+    "other": 1318
+   },
+   "previous_week": {
+    "start": "2026-12-09",
+    "end": "2026-12-15",
+    "serious": 1461
+   },
+   "change_pct": 5.9,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 9,
+    "Robbery": 71,
+    "Aggravated assault": 128,
+    "Burglary": 88,
+    "Theft": 975,
+    "Vehicle theft": 276
+   },
+   "groups_previous": {
+    "Murder": 4,
+    "Rape and sexual assault": 11,
+    "Robbery": 55,
+    "Aggravated assault": 140,
+    "Burglary": 86,
+    "Theft": 931,
+    "Vehicle theft": 234
+   },
+   "trend": {
+    "start": "2026-11-25",
+    "serious": [
+     224,
+     75,
+     175,
+     174,
+     207,
+     250,
+     224,
+     243,
+     208,
+     208,
+     183,
+     164,
+     210,
+     232,
+     243,
+     248,
+     219,
+     169,
+     170,
+     211,
+     201,
+     249,
+     235,
+     227,
+     209,
+     188,
+     217,
+     222
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "District 2",
+     "crimes": 140
+    },
+    {
+     "area": "District 15",
+     "crimes": 118
+    },
+    {
+     "area": "District 9",
+     "crimes": 115
+    },
+    {
+     "area": "District 24",
+     "crimes": 114
+    },
+    {
+     "area": "District 26",
+     "crimes": 106
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-22",
+     "offense": "Thefts",
+     "group": "Theft",
+     "area": "District 1"
+    },
+    {
+     "date": "2026-12-22",
+     "offense": "Theft from Vehicle",
+     "group": "Theft",
+     "area": "District 26"
+    },
+    {
+     "date": "2026-12-22",
+     "offense": "Thefts",
+     "group": "Theft",
+     "area": "District 17"
+    },
+    {
+     "date": "2026-12-22",
+     "offense": "Thefts",
+     "group": "Theft",
+     "area": "District 14"
+    },
+    {
+     "date": "2026-12-22",
+     "offense": "Motor Vehicle Theft",
+     "group": "Vehicle theft",
+     "area": "District 12"
+    },
+    {
+     "date": "2026-12-22",
+     "offense": "Thefts",
+     "group": "Theft",
+     "area": "District 12"
+    }
+   ],
+   "not_published": [],
+   "name": "Philadelphia, PA",
+   "source": "Philadelphia Police Department, Crime Incidents",
+   "source_url": "https://opendataphilly.org/datasets/crime-incidents/",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "dallas-tx": {
+   "data_through": "2026-12-21",
+   "week": {
+    "start": "2026-12-15",
+    "end": "2026-12-21",
+    "serious": 546,
+    "violent": 60,
+    "property": 486,
+    "other": 1039
+   },
+   "previous_week": {
+    "start": "2026-12-08",
+    "end": "2026-12-14",
+    "serious": 595
+   },
+   "change_pct": -8.2,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 0,
+    "Robbery": 26,
+    "Aggravated assault": 34,
+    "Burglary": 60,
+    "Theft": 330,
+    "Vehicle theft": 96
+   },
+   "groups_previous": {
+    "Murder": 1,
+    "Rape and sexual assault": 0,
+    "Robbery": 16,
+    "Aggravated assault": 20,
+    "Burglary": 64,
+    "Theft": 400,
+    "Vehicle theft": 94
+   },
+   "trend": {
+    "start": "2026-11-24",
+    "serious": [
+     68,
+     92,
+     80,
+     97,
+     119,
+     89,
+     85,
+     70,
+     71,
+     95,
+     114,
+     102,
+     108,
+     86,
+     78,
+     78,
+     74,
+     105,
+     91,
+     85,
+     84,
+     75,
+     96,
+     70,
+     82,
+     68,
+     85,
+     70
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "North Central division",
+     "crimes": 91
+    },
+    {
+     "area": "Southwest division",
+     "crimes": 86
+    },
+    {
+     "area": "Northwest division",
+     "crimes": 82
+    },
+    {
+     "area": "Northeast division",
+     "crimes": 78
+    },
+    {
+     "area": "Central division",
+     "crimes": 78
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-21",
+     "offense": "Burglary-residence",
+     "group": "Burglary",
+     "area": "North Central division"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "All other larceny",
+     "group": "Theft",
+     "area": "Southeast division"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Burglary-residence",
+     "group": "Burglary",
+     "area": "North Central division"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Theft of motor vehicle parts or accessories",
+     "group": "Theft",
+     "area": "Southeast division"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Theft from motor vehicle",
+     "group": "Theft",
+     "area": "Southwest division"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Theft from motor vehicle",
+     "group": "Theft",
+     "area": "Southeast division"
+    }
+   ],
+   "not_published": [
+    "Rape and sexual assault"
+   ],
+   "name": "Dallas, TX",
+   "source": "Dallas Police Department, Police Incidents",
+   "source_url": "https://www.dallasopendata.com/d/qv6i-rri7",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "austin-tx": {
+   "data_through": "2026-12-13",
+   "week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "serious": 521,
+    "violent": 57,
+    "property": 464,
+    "other": 912
+   },
+   "previous_week": {
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "serious": 614
+   },
+   "change_pct": -15.1,
+   "groups": {
+    "Murder": 1,
+    "Rape and sexual assault": 12,
+    "Robbery": 9,
+    "Aggravated assault": 35,
+    "Burglary": 55,
+    "Theft": 348,
+    "Vehicle theft": 61
+   },
+   "groups_previous": {
+    "Murder": 0,
+    "Rape and sexual assault": 10,
+    "Robbery": 20,
+    "Aggravated assault": 28,
+    "Burglary": 74,
+    "Theft": 417,
+    "Vehicle theft": 65
+   },
+   "trend": {
+    "start": "2026-11-16",
+    "serious": [
+     78,
+     74,
+     91,
+     73,
+     74,
+     104,
+     79,
+     65,
+     59,
+     85,
+     48,
+     70,
+     80,
+     76,
+     88,
+     69,
+     84,
+     96,
+     81,
+     93,
+     103,
+     85,
+     81,
+     72,
+     65,
+     91,
+     52,
+     75
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Council district 3",
+     "crimes": 97
+    },
+    {
+     "area": "Council district 7",
+     "crimes": 75
+    },
+    {
+     "area": "Council district 9",
+     "crimes": 73
+    },
+    {
+     "area": "Council district 4",
+     "crimes": 61
+    },
+    {
+     "area": "Council district 1",
+     "crimes": 55
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-13",
+     "offense": "Agg assault",
+     "group": "Aggravated assault",
+     "area": "Council district 4"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Auto theft",
+     "group": "Vehicle theft",
+     "area": "Council district 3"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Burglary of vehicle",
+     "group": "Theft",
+     "area": "Council district 4"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Burglary of vehicle",
+     "group": "Theft",
+     "area": "Council district 10"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Theft",
+     "group": "Theft",
+     "area": "Council district 3"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Theft of license plate",
+     "group": "Theft",
+     "area": "Council district 3"
+    }
+   ],
+   "not_published": [],
+   "name": "Austin, TX",
+   "source": "Austin Police Department, Crime Reports",
+   "source_url": "https://data.austintexas.gov/d/fdj4-gpfu",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "chicago-il": {
+   "data_through": "2026-12-13",
+   "week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "serious": 1698,
+    "violent": 388,
+    "property": 1310,
+    "other": 1926
+   },
+   "previous_week": {
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "serious": 1913
+   },
+   "change_pct": -11.2,
+   "groups": {
+    "Murder": 9,
+    "Rape and sexual assault": 34,
+    "Robbery": 104,
+    "Aggravated assault": 241,
+    "Burglary": 91,
+    "Theft": 955,
+    "Vehicle theft": 264
+   },
+   "groups_previous": {
+    "Murder": 7,
+    "Rape and sexual assault": 27,
+    "Robbery": 97,
+    "Aggravated assault": 244,
+    "Burglary": 128,
+    "Theft": 1107,
+    "Vehicle theft": 303
+   },
+   "trend": {
+    "start": "2026-11-16",
+    "serious": [
+     287,
+     264,
+     236,
+     276,
+     296,
+     298,
+     303,
+     269,
+     277,
+     300,
+     165,
+     286,
+     309,
+     233,
+     241,
+     258,
+     277,
+     287,
+     283,
+     319,
+     248,
+     225,
+     249,
+     231,
+     240,
+     255,
+     251,
+     247
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "District 18",
+     "crimes": 125
+    },
+    {
+     "area": "District 1",
+     "crimes": 115
+    },
+    {
+     "area": "District 19",
+     "crimes": 108
+    },
+    {
+     "area": "District 2",
+     "crimes": 105
+    },
+    {
+     "area": "District 9",
+     "crimes": 105
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-13",
+     "offense": "Burglary",
+     "group": "Burglary",
+     "area": "District 19"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Motor vehicle theft",
+     "group": "Vehicle theft",
+     "area": "District 11"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Burglary",
+     "group": "Theft",
+     "area": "District 14"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Robbery",
+     "group": "Robbery",
+     "area": "District 11"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Robbery",
+     "group": "Robbery",
+     "area": "District 11"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Theft",
+     "group": "Theft",
+     "area": "District 6"
+    }
+   ],
+   "not_published": [],
+   "name": "Chicago, IL",
+   "source": "Chicago Police Department, Crimes - 2001 to Present",
+   "source_url": "https://data.cityofchicago.org/d/ijzp-q8t2",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "denver-co": {
+   "data_through": "2026-12-17",
+   "week": {
+    "start": "2026-12-11",
+    "end": "2026-12-17",
+    "serious": 529,
+    "violent": 49,
+    "property": 480,
+    "other": 504
+   },
+   "previous_week": {
+    "start": "2026-12-04",
+    "end": "2026-12-10",
+    "serious": 536
+   },
+   "change_pct": -1.3,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 0,
+    "Robbery": 13,
+    "Aggravated assault": 36,
+    "Burglary": 64,
+    "Theft": 351,
+    "Vehicle theft": 65
+   },
+   "groups_previous": {
+    "Murder": 1,
+    "Rape and sexual assault": 0,
+    "Robbery": 13,
+    "Aggravated assault": 42,
+    "Burglary": 72,
+    "Theft": 332,
+    "Vehicle theft": 76
+   },
+   "trend": {
+    "start": "2026-11-20",
+    "serious": [
+     77,
+     70,
+     52,
+     89,
+     89,
+     78,
+     27,
+     59,
+     79,
+     75,
+     101,
+     86,
+     86,
+     59,
+     83,
+     54,
+     50,
+     101,
+     91,
+     78,
+     79,
+     81,
+     58,
+     43,
+     93,
+     83,
+     79,
+     92
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "District 3",
+     "crimes": 113
+    },
+    {
+     "area": "District 2",
+     "crimes": 105
+    },
+    {
+     "area": "District 1",
+     "crimes": 102
+    },
+    {
+     "area": "District 6",
+     "crimes": 85
+    },
+    {
+     "area": "District 5",
+     "crimes": 66
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-17",
+     "offense": "burglary residence by force",
+     "group": "Burglary",
+     "area": "District 2"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "agg aslt shoot",
+     "group": "Aggravated assault",
+     "area": "District 1"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "agg aslt shoot",
+     "group": "Aggravated assault",
+     "area": "District 4"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "burglary residence no force",
+     "group": "Burglary",
+     "area": "District 5"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "theft other",
+     "group": "Theft",
+     "area": "District 2"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "theft items from vehicle",
+     "group": "Theft",
+     "area": "District 1"
+    }
+   ],
+   "not_published": [
+    "Rape and sexual assault"
+   ],
+   "name": "Denver, CO",
+   "source": "Denver Police Department, Crime",
+   "source_url": "https://opendata-geospatialdenver.hub.arcgis.com/datasets/geospatialDenver::crime",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "los-angeles-ca": {
+   "data_through": "2026-12-11",
+   "week": {
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "serious": 1512,
+    "violent": 357,
+    "property": 1155,
+    "other": 1748
+   },
+   "previous_week": {
+    "start": "2026-11-28",
+    "end": "2026-12-04",
+    "serious": 1721
+   },
+   "change_pct": -12.1,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 30,
+    "Robbery": 96,
+    "Aggravated assault": 231,
+    "Burglary": 148,
+    "Theft": 730,
+    "Vehicle theft": 277
+   },
+   "groups_previous": {
+    "Murder": 2,
+    "Rape and sexual assault": 27,
+    "Robbery": 120,
+    "Aggravated assault": 209,
+    "Burglary": 144,
+    "Theft": 932,
+    "Vehicle theft": 287
+   },
+   "trend": {
+    "start": "2026-11-14",
+    "serious": [
+     299,
+     273,
+     251,
+     248,
+     253,
+     229,
+     276,
+     235,
+     244,
+     252,
+     234,
+     268,
+     205,
+     267,
+     254,
+     240,
+     255,
+     232,
+     253,
+     225,
+     262,
+     262,
+     237,
+     184,
+     226,
+     195,
+     192,
+     216
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Central area",
+     "crimes": 124
+    },
+    {
+     "area": "Rampart area",
+     "crimes": 115
+    },
+    {
+     "area": "Olympic area",
+     "crimes": 88
+    },
+    {
+     "area": "Pacific area",
+     "crimes": 84
+    },
+    {
+     "area": "77th Street area",
+     "crimes": 83
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-11",
+     "offense": "Theft Of Personal Property",
+     "group": "Theft",
+     "area": "Southwest area"
+    },
+    {
+     "date": "2026-12-11",
+     "offense": "Grand Theft",
+     "group": "Theft",
+     "area": "Hollywood area"
+    },
+    {
+     "date": "2026-12-11",
+     "offense": "(Agg Assault Non-Firearm)",
+     "group": "Aggravated assault",
+     "area": "Hollenbeck area"
+    },
+    {
+     "date": "2026-12-11",
+     "offense": "Robbery",
+     "group": "Robbery",
+     "area": "Mission area"
+    },
+    {
+     "date": "2026-12-11",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "Southwest area"
+    },
+    {
+     "date": "2026-12-11",
+     "offense": "Grand Theft From Person",
+     "group": "Theft",
+     "area": "Hollywood area"
+    }
+   ],
+   "not_published": [],
+   "name": "Los Angeles, CA",
+   "source": "Los Angeles Police Department, NIBRS Offenses",
+   "source_url": "https://data.lacity.org/d/k7nn-b2ep",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "kansas-city-mo": {
+   "data_through": "2026-12-17",
+   "week": {
+    "start": "2026-12-11",
+    "end": "2026-12-17",
+    "serious": 335,
+    "violent": 94,
+    "property": 241,
+    "other": 594
+   },
+   "previous_week": {
+    "start": "2026-12-04",
+    "end": "2026-12-10",
+    "serious": 320
+   },
+   "change_pct": 4.7,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 9,
+    "Robbery": 16,
+    "Aggravated assault": 69,
+    "Burglary": 29,
+    "Theft": 146,
+    "Vehicle theft": 66
+   },
+   "groups_previous": {
+    "Murder": 5,
+    "Rape and sexual assault": 9,
+    "Robbery": 13,
+    "Aggravated assault": 55,
+    "Burglary": 36,
+    "Theft": 145,
+    "Vehicle theft": 57
+   },
+   "trend": {
+    "start": "2026-11-20",
+    "serious": [
+     60,
+     74,
+     49,
+     52,
+     57,
+     47,
+     35,
+     56,
+     66,
+     63,
+     51,
+     62,
+     57,
+     47,
+     65,
+     42,
+     41,
+     40,
+     43,
+     45,
+     44,
+     58,
+     50,
+     49,
+     45,
+     49,
+     44,
+     40
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Central patrol",
+     "crimes": 90
+    },
+    {
+     "area": "East patrol",
+     "crimes": 74
+    },
+    {
+     "area": "Metro patrol",
+     "crimes": 73
+    },
+    {
+     "area": "South patrol",
+     "crimes": 45
+    },
+    {
+     "area": "Shoal Creek patrol",
+     "crimes": 27
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-17",
+     "offense": "Theft From Motor Vehicle",
+     "group": "Theft",
+     "area": "South patrol"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "Motor Vehicle Theft",
+     "group": "Vehicle theft",
+     "area": "East patrol"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "Motor Vehicle Theft",
+     "group": "Vehicle theft",
+     "area": "Central patrol"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "Central patrol"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "Motor Vehicle Theft",
+     "group": "Vehicle theft",
+     "area": "Shoal Creek patrol"
+    },
+    {
+     "date": "2026-12-17",
+     "offense": "All Other Larceny",
+     "group": "Theft",
+     "area": "Central patrol"
+    }
+   ],
+   "not_published": [],
+   "name": "Kansas City, MO",
+   "source": "Kansas City Police Department, KCPD Crime Data",
+   "source_url": "https://data.kcmo.org/d/f7wj-ckmw",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "baton-rouge-la": {
+   "data_through": "2026-12-13",
+   "week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "serious": 190,
+    "violent": 33,
+    "property": 157,
+    "other": 304
+   },
+   "previous_week": {
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "serious": 214
+   },
+   "change_pct": -11.2,
+   "groups": {
+    "Murder": 1,
+    "Rape and sexual assault": 4,
+    "Robbery": 3,
+    "Aggravated assault": 25,
+    "Burglary": 25,
+    "Theft": 111,
+    "Vehicle theft": 21
+   },
+   "groups_previous": {
+    "Murder": 0,
+    "Rape and sexual assault": 4,
+    "Robbery": 8,
+    "Aggravated assault": 26,
+    "Burglary": 31,
+    "Theft": 124,
+    "Vehicle theft": 21
+   },
+   "trend": {
+    "start": "2026-11-16",
+    "serious": [
+     17,
+     28,
+     30,
+     33,
+     33,
+     37,
+     47,
+     50,
+     28,
+     30,
+     28,
+     27,
+     29,
+     28,
+     35,
+     24,
+     25,
+     26,
+     20,
+     41,
+     43,
+     22,
+     32,
+     24,
+     26,
+     26,
+     32,
+     28
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "District 4",
+     "crimes": 55
+    },
+    {
+     "area": "District 1",
+     "crimes": 52
+    },
+    {
+     "area": "District 3",
+     "crimes": 47
+    },
+    {
+     "area": "District 2",
+     "crimes": 32
+    },
+    {
+     "area": "District 5",
+     "crimes": 3
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-13",
+     "offense": "Shoplifting",
+     "group": "Theft",
+     "area": "District 4"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Aggravated assault",
+     "group": "Aggravated assault",
+     "area": "District 4"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Aggravated assault",
+     "group": "Aggravated assault",
+     "area": "District 4"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Shoplifting",
+     "group": "Theft",
+     "area": "District 1"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Aggravated assault",
+     "group": "Aggravated assault",
+     "area": "District 4"
+    },
+    {
+     "date": "2026-12-13",
+     "offense": "Shoplifting",
+     "group": "Theft",
+     "area": "District 4"
+    }
+   ],
+   "not_published": [],
+   "name": "Baton Rouge, LA",
+   "source": "Baton Rouge Police Department, Crime Incidents",
+   "source_url": "https://data.brla.gov/d/pbin-pcm7",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "montgomery-county-md": {
+   "data_through": "2026-12-10",
+   "week": {
+    "start": "2026-12-04",
+    "end": "2026-12-10",
+    "serious": 298,
+    "violent": 37,
+    "property": 261,
+    "other": 490
+   },
+   "previous_week": {
+    "start": "2026-11-27",
+    "end": "2026-12-03",
+    "serious": 323
+   },
+   "change_pct": -7.7,
+   "groups": {
+    "Murder": 1,
+    "Rape and sexual assault": 7,
+    "Robbery": 16,
+    "Aggravated assault": 13,
+    "Burglary": 13,
+    "Theft": 207,
+    "Vehicle theft": 41
+   },
+   "groups_previous": {
+    "Murder": 0,
+    "Rape and sexual assault": 11,
+    "Robbery": 11,
+    "Aggravated assault": 10,
+    "Burglary": 16,
+    "Theft": 216,
+    "Vehicle theft": 59
+   },
+   "trend": {
+    "start": "2026-11-13",
+    "serious": [
+     44,
+     49,
+     41,
+     41,
+     39,
+     37,
+     32,
+     51,
+     40,
+     50,
+     36,
+     51,
+     53,
+     32,
+     50,
+     39,
+     49,
+     47,
+     53,
+     41,
+     44,
+     50,
+     42,
+     27,
+     56,
+     36,
+     32,
+     55
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Silver Spring",
+     "crimes": 71
+    },
+    {
+     "area": "Wheaton",
+     "crimes": 56
+    },
+    {
+     "area": "Bethesda",
+     "crimes": 48
+    },
+    {
+     "area": "Montgomery Village",
+     "crimes": 44
+    },
+    {
+     "area": "Germantown",
+     "crimes": 34
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-10",
+     "offense": "Larceny (describe offense)",
+     "group": "Theft",
+     "area": "Montgomery Village"
+    },
+    {
+     "date": "2026-12-10",
+     "offense": "Burglary - forced entry-residential",
+     "group": "Burglary",
+     "area": "Germantown"
+    },
+    {
+     "date": "2026-12-10",
+     "offense": "Larceny - from auto",
+     "group": "Theft",
+     "area": "Silver Spring"
+    },
+    {
+     "date": "2026-12-10",
+     "offense": "Larceny - from auto",
+     "group": "Theft",
+     "area": "Montgomery Village"
+    },
+    {
+     "date": "2026-12-10",
+     "offense": "Larceny - from auto",
+     "group": "Theft",
+     "area": "Montgomery Village"
+    },
+    {
+     "date": "2026-12-10",
+     "offense": "Larceny - auto parts",
+     "group": "Theft",
+     "area": "Silver Spring"
+    }
+   ],
+   "not_published": [],
+   "name": "Montgomery County, MD",
+   "source": "Montgomery County Police, Crime",
+   "source_url": "https://data.montgomerycountymd.gov/d/icn6-v9z3",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "colorado-springs-co": {
+   "data_through": "2026-12-20",
+   "week": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "serious": 215,
+    "violent": 42,
+    "property": 173,
+    "other": 295
+   },
+   "previous_week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "serious": 245
+   },
+   "change_pct": -12.2,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 3,
+    "Robbery": 8,
+    "Aggravated assault": 31,
+    "Burglary": 19,
+    "Theft": 143,
+    "Vehicle theft": 11
+   },
+   "groups_previous": {
+    "Murder": 0,
+    "Rape and sexual assault": 3,
+    "Robbery": 5,
+    "Aggravated assault": 23,
+    "Burglary": 19,
+    "Theft": 176,
+    "Vehicle theft": 19
+   },
+   "trend": {
+    "start": "2026-11-23",
+    "serious": [
+     46,
+     48,
+     46,
+     32,
+     57,
+     46,
+     48,
+     44,
+     49,
+     33,
+     38,
+     56,
+     38,
+     39,
+     42,
+     35,
+     37,
+     38,
+     31,
+     31,
+     31,
+     32,
+     32,
+     33,
+     27,
+     31,
+     27,
+     33
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Stetson Hills division",
+     "crimes": 65
+    },
+    {
+     "area": "Gold Hill division",
+     "crimes": 56
+    },
+    {
+     "area": "Falcon division",
+     "crimes": 45
+    },
+    {
+     "area": "Sand Creek division",
+     "crimes": 42
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-20",
+     "offense": "All Other Larceny",
+     "group": "Theft",
+     "area": "Stetson Hills division"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "All Other Larceny",
+     "group": "Theft",
+     "area": "Stetson Hills division"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Burglary/Breaking & Entering",
+     "group": "Burglary",
+     "area": "Gold Hill division"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "Gold Hill division"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Shoplifting",
+     "group": "Theft",
+     "area": "Gold Hill division"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Theft From Motor Vehicle",
+     "group": "Theft",
+     "area": "Gold Hill division"
+    }
+   ],
+   "not_published": [],
+   "name": "Colorado Springs, CO",
+   "source": "Colorado Springs Police, Crime Level Data",
+   "source_url": "https://policedata.coloradosprings.gov/d/bc88-hemr",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "cincinnati-oh": {
+   "data_through": "2026-12-16",
+   "week": {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "serious": 216,
+    "violent": 22,
+    "property": 194,
+    "other": 182
+   },
+   "previous_week": {
+    "start": "2026-12-03",
+    "end": "2026-12-09",
+    "serious": 217
+   },
+   "change_pct": -0.5,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 3,
+    "Robbery": 11,
+    "Aggravated assault": 8,
+    "Burglary": 18,
+    "Theft": 139,
+    "Vehicle theft": 37
+   },
+   "groups_previous": {
+    "Murder": 1,
+    "Rape and sexual assault": 3,
+    "Robbery": 11,
+    "Aggravated assault": 12,
+    "Burglary": 21,
+    "Theft": 132,
+    "Vehicle theft": 37
+   },
+   "trend": {
+    "start": "2026-11-19",
+    "serious": [
+     31,
+     44,
+     35,
+     23,
+     35,
+     41,
+     31,
+     22,
+     34,
+     49,
+     47,
+     23,
+     48,
+     31,
+     29,
+     40,
+     39,
+     26,
+     31,
+     27,
+     25,
+     30,
+     29,
+     44,
+     42,
+     24,
+     20,
+     27
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Westwood",
+     "crimes": 22
+    },
+    {
+     "area": "Downtown",
+     "crimes": 20
+    },
+    {
+     "area": "East Price Hill",
+     "crimes": 16
+    },
+    {
+     "area": "Walnut Hills",
+     "crimes": 10
+    },
+    {
+     "area": "West Price Hill",
+     "crimes": 10
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-16",
+     "offense": "Personal/Other Theft",
+     "group": "Theft",
+     "area": "Corryville"
+    },
+    {
+     "date": "2026-12-16",
+     "offense": "Theft from Auto",
+     "group": "Theft",
+     "area": "Downtown"
+    },
+    {
+     "date": "2026-12-16",
+     "offense": "Burglary/BE",
+     "group": "Burglary",
+     "area": "South Cumminsville"
+    },
+    {
+     "date": "2026-12-16",
+     "offense": "Theft from Auto",
+     "group": "Theft",
+     "area": "West End"
+    },
+    {
+     "date": "2026-12-16",
+     "offense": "Theft from Auto",
+     "group": "Theft",
+     "area": "Mt. Washington"
+    },
+    {
+     "date": "2026-12-16",
+     "offense": "Personal/Other Theft",
+     "group": "Theft",
+     "area": "Avondale"
+    }
+   ],
+   "not_published": [],
+   "name": "Cincinnati, OH",
+   "source": "Cincinnati Police Department, Reported Crime",
+   "source_url": "https://data.cincinnati-oh.gov/d/t9kw-3jfx",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "atlanta-ga": {
+   "data_through": "2026-12-20",
+   "week": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "serious": 285,
+    "violent": 58,
+    "property": 227,
+    "other": 499
+   },
+   "previous_week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "serious": 333
+   },
+   "change_pct": -14.4,
+   "groups": {
+    "Murder": 3,
+    "Rape and sexual assault": 5,
+    "Robbery": 9,
+    "Aggravated assault": 41,
+    "Burglary": 21,
+    "Theft": 178,
+    "Vehicle theft": 28
+   },
+   "groups_previous": {
+    "Murder": 1,
+    "Rape and sexual assault": 5,
+    "Robbery": 8,
+    "Aggravated assault": 43,
+    "Burglary": 25,
+    "Theft": 217,
+    "Vehicle theft": 34
+   },
+   "trend": {
+    "start": "2026-11-23",
+    "serious": [
+     48,
+     39,
+     39,
+     31,
+     42,
+     41,
+     41,
+     57,
+     51,
+     47,
+     44,
+     58,
+     52,
+     68,
+     45,
+     51,
+     47,
+     30,
+     45,
+     59,
+     56,
+     40,
+     35,
+     44,
+     41,
+     41,
+     43,
+     41
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Zone 6",
+     "crimes": 55
+    },
+    {
+     "area": "Zone 3",
+     "crimes": 53
+    },
+    {
+     "area": "Zone 2",
+     "crimes": 45
+    },
+    {
+     "area": "Zone 1",
+     "crimes": 44
+    },
+    {
+     "area": "Zone 5",
+     "crimes": 40
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-20",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "Zone 1"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Motor Vehicle Theft",
+     "group": "Vehicle theft",
+     "area": "Zone 4"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Murder & Nonnegligent Manslaughter",
+     "group": "Murder",
+     "area": "Zone 1"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "Zone 4"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Burglary/Breaking & Entering",
+     "group": "Burglary",
+     "area": "Zone 1"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "Zone 3"
+    }
+   ],
+   "not_published": [],
+   "name": "Atlanta, GA",
+   "source": "Atlanta Police Department, Crime Data",
+   "source_url": "https://opendata.atlantapd.org/",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "baltimore-md": {
+   "data_through": "2026-12-20",
+   "week": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "serious": 459,
+    "violent": 102,
+    "property": 357,
+    "other": 287
+   },
+   "previous_week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "serious": 516
+   },
+   "change_pct": -11.0,
+   "groups": {
+    "Murder": 3,
+    "Rape and sexual assault": 6,
+    "Robbery": 34,
+    "Aggravated assault": 59,
+    "Burglary": 36,
+    "Theft": 260,
+    "Vehicle theft": 61
+   },
+   "groups_previous": {
+    "Murder": 2,
+    "Rape and sexual assault": 7,
+    "Robbery": 33,
+    "Aggravated assault": 64,
+    "Burglary": 33,
+    "Theft": 299,
+    "Vehicle theft": 78
+   },
+   "trend": {
+    "start": "2026-11-23",
+    "serious": [
+     94,
+     76,
+     72,
+     70,
+     82,
+     100,
+     73,
+     83,
+     117,
+     69,
+     70,
+     69,
+     87,
+     85,
+     65,
+     63,
+     71,
+     96,
+     82,
+     71,
+     68,
+     66,
+     70,
+     64,
+     50,
+     74,
+     73,
+     62
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Central district",
+     "crimes": 72
+    },
+    {
+     "area": "Southeast district",
+     "crimes": 67
+    },
+    {
+     "area": "Northwest district",
+     "crimes": 57
+    },
+    {
+     "area": "Southern district",
+     "crimes": 53
+    },
+    {
+     "area": "Northern district",
+     "crimes": 46
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-20",
+     "offense": "Auto theft",
+     "group": "Vehicle theft",
+     "area": "Central district"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Larceny",
+     "group": "Theft",
+     "area": "Eastern district"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Robbery",
+     "group": "Robbery",
+     "area": "Central district"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Larceny",
+     "group": "Theft",
+     "area": "Southeast district"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Robbery",
+     "group": "Robbery",
+     "area": "Central district"
+    },
+    {
+     "date": "2026-12-20",
+     "offense": "Robbery",
+     "group": "Robbery",
+     "area": "Central district"
+    }
+   ],
+   "not_published": [],
+   "name": "Baltimore, MD",
+   "source": "Baltimore Police Department, NIBRS Group A Crime Data",
+   "source_url": "https://data.baltimorecity.gov/",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "minneapolis-mn": {
+   "data_through": "2026-12-14",
+   "week": {
+    "start": "2026-12-08",
+    "end": "2026-12-14",
+    "serious": 373,
+    "violent": 70,
+    "property": 303,
+    "other": 332
+   },
+   "previous_week": {
+    "start": "2026-12-01",
+    "end": "2026-12-07",
+    "serious": 394
+   },
+   "change_pct": -5.3,
+   "groups": {
+    "Murder": 0,
+    "Rape and sexual assault": 12,
+    "Robbery": 13,
+    "Aggravated assault": 45,
+    "Burglary": 31,
+    "Theft": 216,
+    "Vehicle theft": 56
+   },
+   "groups_previous": {
+    "Murder": 2,
+    "Rape and sexual assault": 17,
+    "Robbery": 16,
+    "Aggravated assault": 33,
+    "Burglary": 40,
+    "Theft": 238,
+    "Vehicle theft": 48
+   },
+   "trend": {
+    "start": "2026-11-17",
+    "serious": [
+     59,
+     49,
+     59,
+     82,
+     46,
+     74,
+     56,
+     49,
+     41,
+     38,
+     53,
+     56,
+     60,
+     62,
+     51,
+     51,
+     59,
+     58,
+     60,
+     56,
+     59,
+     61,
+     51,
+     62,
+     56,
+     58,
+     31,
+     54
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Precinct 3",
+     "crimes": 94
+    },
+    {
+     "area": "Precinct 5",
+     "crimes": 86
+    },
+    {
+     "area": "Precinct 4",
+     "crimes": 67
+    },
+    {
+     "area": "Precinct 1",
+     "crimes": 66
+    },
+    {
+     "area": "Precinct 2",
+     "crimes": 56
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-14",
+     "offense": "Burglary/Breaking & Entering",
+     "group": "Burglary",
+     "area": "Precinct 4"
+    },
+    {
+     "date": "2026-12-14",
+     "offense": "Aggravated Assault",
+     "group": "Aggravated assault",
+     "area": "Precinct 2"
+    },
+    {
+     "date": "2026-12-14",
+     "offense": "Theft From Motor Vehicle",
+     "group": "Theft",
+     "area": "Precinct 5"
+    },
+    {
+     "date": "2026-12-14",
+     "offense": "Burglary/Breaking & Entering",
+     "group": "Burglary",
+     "area": "Precinct 4"
+    },
+    {
+     "date": "2026-12-14",
+     "offense": "All Other Larceny",
+     "group": "Theft",
+     "area": "Precinct 2"
+    },
+    {
+     "date": "2026-12-14",
+     "offense": "Motor Vehicle Theft",
+     "group": "Vehicle theft",
+     "area": "Precinct 4"
+    }
+   ],
+   "not_published": [],
+   "name": "Minneapolis, MN",
+   "source": "Minneapolis Police Department, Crime Data",
+   "source_url": "https://opendata.minneapolismn.gov/",
+   "collected": "2026-12-24T07:21Z"
+  },
+  "detroit-mi": {
+   "data_through": "2026-12-21",
+   "week": {
+    "start": "2026-12-15",
+    "end": "2026-12-21",
+    "serious": 548,
+    "violent": 145,
+    "property": 403,
+    "other": 730
+   },
+   "previous_week": {
+    "start": "2026-12-08",
+    "end": "2026-12-14",
+    "serious": 627
+   },
+   "change_pct": -12.6,
+   "groups": {
+    "Murder": 1,
+    "Rape and sexual assault": 9,
+    "Robbery": 17,
+    "Aggravated assault": 118,
+    "Burglary": 98,
+    "Theft": 211,
+    "Vehicle theft": 94
+   },
+   "groups_previous": {
+    "Murder": 4,
+    "Rape and sexual assault": 6,
+    "Robbery": 20,
+    "Aggravated assault": 118,
+    "Burglary": 92,
+    "Theft": 280,
+    "Vehicle theft": 107
+   },
+   "trend": {
+    "start": "2026-11-24",
+    "serious": [
+     89,
+     84,
+     76,
+     84,
+     82,
+     102,
+     129,
+     88,
+     82,
+     92,
+     107,
+     100,
+     79,
+     95,
+     82,
+     90,
+     76,
+     106,
+     105,
+     89,
+     79,
+     66,
+     65,
+     87,
+     83,
+     87,
+     86,
+     74
+    ]
+   },
+   "top_areas": [
+    {
+     "area": "Precinct 3",
+     "crimes": 82
+    },
+    {
+     "area": "Precinct 8",
+     "crimes": 62
+    },
+    {
+     "area": "Precinct 12",
+     "crimes": 60
+    },
+    {
+     "area": "Precinct 10",
+     "crimes": 52
+    },
+    {
+     "area": "Precinct 6",
+     "crimes": 52
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-21",
+     "offense": "Larceny - other",
+     "group": "Theft",
+     "area": "Precinct 9"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Robbery",
+     "group": "Robbery",
+     "area": "Precinct 2"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Burglary - forced entry",
+     "group": "Burglary",
+     "area": "Precinct 9"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Aggravated / felonious assault",
+     "group": "Aggravated assault",
+     "area": "Precinct 9"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Larceny - theft of motor vehicle parts / accessories",
+     "group": "Theft",
+     "area": "Precinct 6"
+    },
+    {
+     "date": "2026-12-21",
+     "offense": "Aggravated / felonious assault",
+     "group": "Aggravated assault",
+     "area": "Precinct 10"
+    }
+   ],
+   "not_published": [],
+   "name": "Detroit, MI",
+   "source": "Detroit Police Department, RMS Crime Incidents",
+   "source_url": "https://data.detroitmi.gov/",
+   "collected": "2026-12-24T07:21Z"
+  }
+ }
+}

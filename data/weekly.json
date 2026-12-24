@@ -1,0 +1,28 @@
+{
+ "title": "Weekly Crime Report: December 14 to 20, 2026",
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "intro": "This is the Crimetracker Live weekly report for the week of December 14 to 20, 2026.",
+ "sections": [
+  {
+   "heading": "Reported crimes",
+   "text": "Across the 17 cities and counties we follow, police recorded 10,364 serious crimes in their latest full week of figures, 8 percent fewer than the week before. Of these, 1,861 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults. The biggest fall was in Austin, down 15 percent."
+  },
+  {
+   "heading": "911 calls",
+   "text": "In the 9 cities and counties whose 911 records we follow, people made 52,616 calls to police in the latest week, 6 percent fewer than the week before."
+  },
+  {
+   "heading": "Arrests",
+   "text": "Police in the 8 cities and counties we follow made 1,874 arrests in the latest week, 4 percent fewer than the week before."
+  },
+  {
+   "heading": "Escapes",
+   "text": "We logged one escape from custody this week, involving one person, in Georgia. The person has already been caught."
+  }
+ ],
+ "outro": "These figures come from city open data and news reports we have checked. Each city publishes on its own timetable, so some figures run a few days behind. You can look up your own city at crimetracker.live.",
+ "script": "This is the Crimetracker Live weekly report for the week of December 14 to 20, 2026. Across the 17 cities and counties we follow, police recorded 10,364 serious crimes in their latest full week of figures, 8 percent fewer than the week before. Of these, 1,861 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults. The biggest fall was in Austin, down 15 percent. In the 9 cities and counties whose 911 records we follow, people made 52,616 calls to police in the latest week, 6 percent fewer than the week before. Police in the 8 cities and counties we follow made 1,874 arrests in the latest week, 4 percent fewer than the week before. We logged one escape from custody this week, involving one person, in Georgia. The person has already been caught. These figures come from city open data and news reports we have checked. Each city publishes on its own timetable, so some figures run a few days behind. You can look up your own city at crimetracker.live.",
+ "words": 174,
+ "built": "2026-12-23T21:30Z"
+}

@@ -1,0 +1,482 @@
+{
+  "75773800db27": {
+    "decision": "rejected",
+    "reason": "Georgia prison escape; escape date not given in report",
+    "at": "2026-12-22T05:32Z"
+  },
+  "39de47255963": {
+    "decision": "confirmed",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "4207ea82148e": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "2671feee49bb": {
+    "decision": "rejected",
+    "reason": "2023 Pennsylvania escape, story recirculated",
+    "at": "2026-12-22T05:32Z"
+  },
+  "7d65cc4c891d": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "7440f412f0b4": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "58299ad0c22b": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "855c7352f5ba": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "2bd41595a314": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "da37815ffc44": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "4b8b5faca64b": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "426c849ec5b4": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "34a2a847e007": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "ef15fd1d2925": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "458bc1acd3da": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "482a7cede27e": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "5feb22b990bb": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "01c83f9f7005": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "c0a038a59394": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "907eb178b4af": {
+    "decision": "confirmed",
+    "incident_id": "2026-NM-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "f4d494d7ba5e": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "cabe5682bb00": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "ea53ca2d13f6": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "4e53d1d24685": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "a753a5d8de72": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "e710276ee00f": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "b92304e3db3e": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "94a4e07a6534": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "133169e88608": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "62404c662673": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "9137f6bfe9b1": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "0d8b0dd6ea4b": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "f473e576cc93": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "5c1eb62f31b2": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "949fe95915ba": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "63b0daa560cc": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "8b1ca429ee04": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "a4a4b8dbe7ef": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "973132e2c382": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "6aaac2834892": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "01f79bb8609e": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "ecafd5c88c5d": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "a437795c9329": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "f072c67095c4": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "fe57518403dc": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "968eed63169a": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "bc1556be0162": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "0ce04379d85e": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "d1033edb3d29": {
+    "decision": "rejected",
+    "reason": "outside the US, not an escape, or an old story",
+    "at": "2026-12-22T05:32Z"
+  },
+  "55a1b2659219": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "f62992da4ec2": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "34e0506af04b": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "d5f88cb967ec": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "b573b8c6f821": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "9aabee3ae3b1": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "5521f0d669a5": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "d40f398bc9e9": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-22T05:32Z"
+  },
+  "aa326f93c849": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "reason": "Same Grady Memorial Hospital escape by DeKalb murder suspect, already logged",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "c95e787534c0": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "reason": "Same Grady Memorial Hospital escape by DeKalb murder suspect, already logged",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "c7129bedf4b7": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "reason": "Same Grady Memorial Hospital escape by DeKalb murder suspect, already logged",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "960b91fe4eae": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "reason": "Same Grady Memorial Hospital escape by DeKalb murder suspect, already logged",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "9062e9534cc1": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "reason": "Same Grady Memorial Hospital escape by DeKalb murder suspect, already logged",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "14f55fd23394": {
+    "decision": "rejected",
+    "reason": "Foreign escape (Philippines)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "1eba2f123926": {
+    "decision": "rejected",
+    "reason": "Not an escape from custody (video game)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "356fc6ce64d0": {
+    "decision": "rejected",
+    "reason": "Foreign escape (Philippines)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "4659c35dca9a": {
+    "decision": "rejected",
+    "reason": "Foreign escape (Poland)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "2477a306a60a": {
+    "decision": "rejected",
+    "reason": "Foreign escape (South Korea)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "3605d916004a": {
+    "decision": "rejected",
+    "reason": "Foreign escape (Germany/Netherlands)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "930d3e348ca9": {
+    "decision": "rejected",
+    "reason": "Foreign escape (India)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "e30728113107": {
+    "decision": "rejected",
+    "reason": "Not an escape from custody (unrelated story)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "baa09cdf9e2c": {
+    "decision": "rejected",
+    "reason": "Foreign escape (Canada)",
+    "at": "2026-12-22T18:38:05Z"
+  },
+  "7ea3d3e25295": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-23T13:50Z"
+  },
+  "a7b02eb2da48": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-23T13:50Z"
+  },
+  "5be0d32f164c": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-23T13:50Z"
+  },
+  "ea299efea1e6": {
+    "decision": "rejected",
+    "reason": "sports, not an escape",
+    "at": "2026-12-23T13:50Z"
+  },
+  "9ea1f79b2177": {
+    "decision": "rejected",
+    "reason": "not an escape from custody",
+    "at": "2026-12-23T13:50Z"
+  },
+  "edb74cb8f39b": {
+    "decision": "rejected",
+    "reason": "not an escape from custody",
+    "at": "2026-12-23T13:50Z"
+  },
+  "3ca8a66439f3": {
+    "decision": "rejected",
+    "reason": "missing person, not an escape from custody",
+    "at": "2026-12-23T13:50Z"
+  },
+  "b47e84a1349a": {
+    "decision": "rejected",
+    "reason": "video game, not an escape",
+    "at": "2026-12-23T13:50Z"
+  },
+  "1dd9a15e57a7": {
+    "decision": "rejected",
+    "reason": "interview about an old escape attempt",
+    "at": "2026-12-23T13:50Z"
+  },
+  "a65f1f52415d": {
+    "decision": "rejected",
+    "reason": "escape attempt only (inmate caught inside prison fences)",
+    "at": "2026-12-23T13:50Z"
+  },
+  "6ae19723cc83": {
+    "decision": "rejected",
+    "reason": "escape attempt only (inmate caught inside prison fences)",
+    "at": "2026-12-23T13:50Z"
+  },
+  "7c4e3eeeb1e7": {
+    "decision": "rejected",
+    "reason": "escape attempt only (inmate caught inside prison fences)",
+    "at": "2026-12-23T13:50Z"
+  },
+  "27cbf198ad1c": {
+    "decision": "rejected",
+    "reason": "escape from 1990; not a current incident",
+    "at": "2026-12-23T13:50Z"
+  },
+  "552c3f8d47e2": {
+    "decision": "rejected",
+    "reason": "escape from 1990; not a current incident",
+    "at": "2026-12-23T13:50Z"
+  },
+  "13eed3466859": {
+    "decision": "confirmed",
+    "incident_id": "2026-TN-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "caec1f0d55c3": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "972bd492e799": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "a8ab50167f71": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "d68eff65f8ba": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "3e784cab8844": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "ed97b4599be6": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "eda93560484f": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "aab8df48e60a": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  },
+  "295db26cd9ee": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-23T13:50Z"
+  }
+}

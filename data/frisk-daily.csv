@@ -1,0 +1,596 @@
+city,date,type,calls
+minneapolis-mn,2026-11-07,Arrest,1
+minneapolis-mn,2026-11-07,Citation,0
+minneapolis-mn,2026-11-07,No arrest,9
+minneapolis-mn,2026-11-07,Not recorded,0
+minneapolis-mn,2026-11-07,Report written,0
+minneapolis-mn,2026-11-08,Arrest,2
+minneapolis-mn,2026-11-08,Citation,0
+minneapolis-mn,2026-11-08,No arrest,3
+minneapolis-mn,2026-11-08,Not recorded,0
+minneapolis-mn,2026-11-08,Report written,1
+minneapolis-mn,2026-11-09,Arrest,1
+minneapolis-mn,2026-11-09,Citation,1
+minneapolis-mn,2026-11-09,No arrest,7
+minneapolis-mn,2026-11-09,Not recorded,0
+minneapolis-mn,2026-11-09,Report written,0
+minneapolis-mn,2026-11-10,Arrest,4
+minneapolis-mn,2026-11-10,Citation,0
+minneapolis-mn,2026-11-10,No arrest,5
+minneapolis-mn,2026-11-10,Not recorded,0
+minneapolis-mn,2026-11-10,Report written,0
+minneapolis-mn,2026-11-11,Arrest,3
+minneapolis-mn,2026-11-11,Citation,0
+minneapolis-mn,2026-11-11,No arrest,3
+minneapolis-mn,2026-11-11,Not recorded,0
+minneapolis-mn,2026-11-11,Report written,2
+minneapolis-mn,2026-11-12,Arrest,1
+minneapolis-mn,2026-11-12,Citation,0
+minneapolis-mn,2026-11-12,No arrest,12
+minneapolis-mn,2026-11-12,Not recorded,0
+minneapolis-mn,2026-11-12,Report written,1
+minneapolis-mn,2026-11-13,Arrest,1
+minneapolis-mn,2026-11-13,Citation,2
+minneapolis-mn,2026-11-13,No arrest,8
+minneapolis-mn,2026-11-13,Not recorded,0
+minneapolis-mn,2026-11-13,Report written,1
+minneapolis-mn,2026-11-14,Arrest,2
+minneapolis-mn,2026-11-14,Citation,2
+minneapolis-mn,2026-11-14,No arrest,4
+minneapolis-mn,2026-11-14,Not recorded,0
+minneapolis-mn,2026-11-14,Report written,2
+minneapolis-mn,2026-11-15,Arrest,0
+minneapolis-mn,2026-11-15,Citation,0
+minneapolis-mn,2026-11-15,No arrest,3
+minneapolis-mn,2026-11-15,Not recorded,0
+minneapolis-mn,2026-11-15,Report written,2
+minneapolis-mn,2026-11-16,Arrest,2
+minneapolis-mn,2026-11-16,Citation,1
+minneapolis-mn,2026-11-16,No arrest,7
+minneapolis-mn,2026-11-16,Not recorded,0
+minneapolis-mn,2026-11-16,Report written,1
+minneapolis-mn,2026-11-17,Arrest,3
+minneapolis-mn,2026-11-17,Citation,0
+minneapolis-mn,2026-11-17,No arrest,8
+minneapolis-mn,2026-11-17,Not recorded,0
+minneapolis-mn,2026-11-17,Report written,2
+minneapolis-mn,2026-11-18,Arrest,5
+minneapolis-mn,2026-11-18,Citation,1
+minneapolis-mn,2026-11-18,No arrest,9
+minneapolis-mn,2026-11-18,Not recorded,0
+minneapolis-mn,2026-11-18,Report written,3
+minneapolis-mn,2026-11-19,Arrest,1
+minneapolis-mn,2026-11-19,Citation,0
+minneapolis-mn,2026-11-19,No arrest,5
+minneapolis-mn,2026-11-19,Not recorded,0
+minneapolis-mn,2026-11-19,Report written,0
+minneapolis-mn,2026-11-20,Arrest,0
+minneapolis-mn,2026-11-20,Citation,0
+minneapolis-mn,2026-11-20,No arrest,9
+minneapolis-mn,2026-11-20,Not recorded,0
+minneapolis-mn,2026-11-20,Report written,3
+minneapolis-mn,2026-11-21,Arrest,2
+minneapolis-mn,2026-11-21,Citation,0
+minneapolis-mn,2026-11-21,No arrest,5
+minneapolis-mn,2026-11-21,Not recorded,0
+minneapolis-mn,2026-11-21,Report written,0
+minneapolis-mn,2026-11-22,Arrest,1
+minneapolis-mn,2026-11-22,Citation,0
+minneapolis-mn,2026-11-22,No arrest,4
+minneapolis-mn,2026-11-22,Not recorded,0
+minneapolis-mn,2026-11-22,Report written,0
+minneapolis-mn,2026-11-23,Arrest,3
+minneapolis-mn,2026-11-23,Citation,0
+minneapolis-mn,2026-11-23,No arrest,6
+minneapolis-mn,2026-11-23,Not recorded,0
+minneapolis-mn,2026-11-23,Report written,0
+minneapolis-mn,2026-11-24,Arrest,2
+minneapolis-mn,2026-11-24,Citation,1
+minneapolis-mn,2026-11-24,No arrest,7
+minneapolis-mn,2026-11-24,Not recorded,0
+minneapolis-mn,2026-11-24,Report written,0
+minneapolis-mn,2026-11-25,Arrest,0
+minneapolis-mn,2026-11-25,Citation,0
+minneapolis-mn,2026-11-25,No arrest,3
+minneapolis-mn,2026-11-25,Not recorded,0
+minneapolis-mn,2026-11-25,Report written,0
+minneapolis-mn,2026-11-26,Arrest,0
+minneapolis-mn,2026-11-26,Citation,1
+minneapolis-mn,2026-11-26,No arrest,7
+minneapolis-mn,2026-11-26,Not recorded,0
+minneapolis-mn,2026-11-26,Report written,1
+minneapolis-mn,2026-11-27,Arrest,0
+minneapolis-mn,2026-11-27,Citation,0
+minneapolis-mn,2026-11-27,No arrest,3
+minneapolis-mn,2026-11-27,Not recorded,0
+minneapolis-mn,2026-11-27,Report written,2
+minneapolis-mn,2026-11-28,Arrest,0
+minneapolis-mn,2026-11-28,Citation,0
+minneapolis-mn,2026-11-28,No arrest,5
+minneapolis-mn,2026-11-28,Not recorded,0
+minneapolis-mn,2026-11-28,Report written,0
+minneapolis-mn,2026-11-29,Arrest,0
+minneapolis-mn,2026-11-29,Citation,0
+minneapolis-mn,2026-11-29,No arrest,9
+minneapolis-mn,2026-11-29,Not recorded,0
+minneapolis-mn,2026-11-29,Report written,0
+minneapolis-mn,2026-11-30,Arrest,3
+minneapolis-mn,2026-11-30,Citation,0
+minneapolis-mn,2026-11-30,No arrest,8
+minneapolis-mn,2026-11-30,Not recorded,0
+minneapolis-mn,2026-11-30,Report written,1
+minneapolis-mn,2026-12-01,Arrest,3
+minneapolis-mn,2026-12-01,Citation,2
+minneapolis-mn,2026-12-01,No arrest,8
+minneapolis-mn,2026-12-01,Not recorded,0
+minneapolis-mn,2026-12-01,Report written,2
+minneapolis-mn,2026-12-02,Arrest,2
+minneapolis-mn,2026-12-02,Citation,1
+minneapolis-mn,2026-12-02,No arrest,5
+minneapolis-mn,2026-12-02,Not recorded,0
+minneapolis-mn,2026-12-02,Report written,2
+minneapolis-mn,2026-12-03,Arrest,3
+minneapolis-mn,2026-12-03,Citation,4
+minneapolis-mn,2026-12-03,No arrest,18
+minneapolis-mn,2026-12-03,Not recorded,0
+minneapolis-mn,2026-12-03,Report written,0
+minneapolis-mn,2026-12-04,Arrest,0
+minneapolis-mn,2026-12-04,Citation,1
+minneapolis-mn,2026-12-04,No arrest,7
+minneapolis-mn,2026-12-04,Not recorded,0
+minneapolis-mn,2026-12-04,Report written,1
+minneapolis-mn,2026-12-05,Arrest,1
+minneapolis-mn,2026-12-05,Citation,0
+minneapolis-mn,2026-12-05,No arrest,4
+minneapolis-mn,2026-12-05,Not recorded,0
+minneapolis-mn,2026-12-05,Report written,2
+minneapolis-mn,2026-12-06,Arrest,3
+minneapolis-mn,2026-12-06,Citation,0
+minneapolis-mn,2026-12-06,No arrest,8
+minneapolis-mn,2026-12-06,Not recorded,0
+minneapolis-mn,2026-12-06,Report written,0
+minneapolis-mn,2026-12-07,Arrest,4
+minneapolis-mn,2026-12-07,Citation,0
+minneapolis-mn,2026-12-07,No arrest,2
+minneapolis-mn,2026-12-07,Not recorded,0
+minneapolis-mn,2026-12-07,Report written,1
+minneapolis-mn,2026-12-08,Arrest,1
+minneapolis-mn,2026-12-08,Citation,3
+minneapolis-mn,2026-12-08,No arrest,9
+minneapolis-mn,2026-12-08,Not recorded,0
+minneapolis-mn,2026-12-08,Report written,1
+minneapolis-mn,2026-12-09,Arrest,2
+minneapolis-mn,2026-12-09,Citation,0
+minneapolis-mn,2026-12-09,No arrest,5
+minneapolis-mn,2026-12-09,Not recorded,0
+minneapolis-mn,2026-12-09,Report written,2
+minneapolis-mn,2026-12-10,Arrest,1
+minneapolis-mn,2026-12-10,Citation,0
+minneapolis-mn,2026-12-10,No arrest,6
+minneapolis-mn,2026-12-10,Not recorded,0
+minneapolis-mn,2026-12-10,Report written,0
+minneapolis-mn,2026-12-11,Arrest,2
+minneapolis-mn,2026-12-11,Citation,1
+minneapolis-mn,2026-12-11,No arrest,4
+minneapolis-mn,2026-12-11,Not recorded,0
+minneapolis-mn,2026-12-11,Report written,2
+minneapolis-mn,2026-12-12,Arrest,1
+minneapolis-mn,2026-12-12,Citation,2
+minneapolis-mn,2026-12-12,No arrest,6
+minneapolis-mn,2026-12-12,Not recorded,0
+minneapolis-mn,2026-12-12,Report written,1
+minneapolis-mn,2026-12-13,Arrest,0
+minneapolis-mn,2026-12-13,Citation,0
+minneapolis-mn,2026-12-13,No arrest,6
+minneapolis-mn,2026-12-13,Not recorded,0
+minneapolis-mn,2026-12-13,Report written,2
+minneapolis-mn,2026-12-14,Arrest,1
+minneapolis-mn,2026-12-14,Citation,0
+minneapolis-mn,2026-12-14,No arrest,5
+minneapolis-mn,2026-12-14,Not recorded,0
+minneapolis-mn,2026-12-14,Report written,0
+minneapolis-mn,2026-12-15,Arrest,3
+minneapolis-mn,2026-12-15,Citation,0
+minneapolis-mn,2026-12-15,No arrest,4
+minneapolis-mn,2026-12-15,Not recorded,0
+minneapolis-mn,2026-12-15,Report written,3
+minneapolis-mn,2026-12-16,Arrest,1
+minneapolis-mn,2026-12-16,Citation,1
+minneapolis-mn,2026-12-16,No arrest,5
+minneapolis-mn,2026-12-16,Not recorded,0
+minneapolis-mn,2026-12-16,Report written,1
+minneapolis-mn,2026-12-17,Arrest,0
+minneapolis-mn,2026-12-17,Citation,1
+minneapolis-mn,2026-12-17,No arrest,4
+minneapolis-mn,2026-12-17,Not recorded,0
+minneapolis-mn,2026-12-17,Report written,1
+minneapolis-mn,2026-12-18,Arrest,1
+minneapolis-mn,2026-12-18,Citation,1
+minneapolis-mn,2026-12-18,No arrest,8
+minneapolis-mn,2026-12-18,Not recorded,0
+minneapolis-mn,2026-12-18,Report written,1
+minneapolis-mn,2026-12-19,Arrest,0
+minneapolis-mn,2026-12-19,Citation,2
+minneapolis-mn,2026-12-19,No arrest,7
+minneapolis-mn,2026-12-19,Not recorded,0
+minneapolis-mn,2026-12-19,Report written,1
+minneapolis-mn,2026-12-20,Arrest,2
+minneapolis-mn,2026-12-20,Citation,0
+minneapolis-mn,2026-12-20,No arrest,4
+minneapolis-mn,2026-12-20,Not recorded,0
+minneapolis-mn,2026-12-20,Report written,0
+minneapolis-mn,2026-12-21,Arrest,1
+minneapolis-mn,2026-12-21,Citation,1
+minneapolis-mn,2026-12-21,No arrest,6
+minneapolis-mn,2026-12-21,Not recorded,0
+minneapolis-mn,2026-12-21,Report written,2
+minneapolis-mn,2026-12-22,Arrest,1
+minneapolis-mn,2026-12-22,Citation,0
+minneapolis-mn,2026-12-22,No arrest,9
+minneapolis-mn,2026-12-22,Not recorded,0
+minneapolis-mn,2026-12-22,Report written,2
+philadelphia-pa,2026-11-07,Arrest,8
+philadelphia-pa,2026-11-07,Citation,0
+philadelphia-pa,2026-11-07,No arrest,18
+philadelphia-pa,2026-11-07,Not recorded,0
+philadelphia-pa,2026-11-07,Report written,0
+philadelphia-pa,2026-11-08,Arrest,8
+philadelphia-pa,2026-11-08,Citation,0
+philadelphia-pa,2026-11-08,No arrest,16
+philadelphia-pa,2026-11-08,Not recorded,0
+philadelphia-pa,2026-11-08,Report written,0
+philadelphia-pa,2026-11-09,Arrest,10
+philadelphia-pa,2026-11-09,Citation,0
+philadelphia-pa,2026-11-09,No arrest,39
+philadelphia-pa,2026-11-09,Not recorded,0
+philadelphia-pa,2026-11-09,Report written,0
+philadelphia-pa,2026-11-10,Arrest,16
+philadelphia-pa,2026-11-10,Citation,0
+philadelphia-pa,2026-11-10,No arrest,30
+philadelphia-pa,2026-11-10,Not recorded,0
+philadelphia-pa,2026-11-10,Report written,0
+philadelphia-pa,2026-11-11,Arrest,9
+philadelphia-pa,2026-11-11,Citation,0
+philadelphia-pa,2026-11-11,No arrest,33
+philadelphia-pa,2026-11-11,Not recorded,0
+philadelphia-pa,2026-11-11,Report written,0
+philadelphia-pa,2026-11-12,Arrest,18
+philadelphia-pa,2026-11-12,Citation,0
+philadelphia-pa,2026-11-12,No arrest,21
+philadelphia-pa,2026-11-12,Not recorded,0
+philadelphia-pa,2026-11-12,Report written,0
+philadelphia-pa,2026-11-13,Arrest,12
+philadelphia-pa,2026-11-13,Citation,0
+philadelphia-pa,2026-11-13,No arrest,27
+philadelphia-pa,2026-11-13,Not recorded,0
+philadelphia-pa,2026-11-13,Report written,0
+philadelphia-pa,2026-11-14,Arrest,9
+philadelphia-pa,2026-11-14,Citation,0
+philadelphia-pa,2026-11-14,No arrest,19
+philadelphia-pa,2026-11-14,Not recorded,0
+philadelphia-pa,2026-11-14,Report written,0
+philadelphia-pa,2026-11-15,Arrest,9
+philadelphia-pa,2026-11-15,Citation,0
+philadelphia-pa,2026-11-15,No arrest,16
+philadelphia-pa,2026-11-15,Not recorded,0
+philadelphia-pa,2026-11-15,Report written,0
+philadelphia-pa,2026-11-16,Arrest,7
+philadelphia-pa,2026-11-16,Citation,0
+philadelphia-pa,2026-11-16,No arrest,9
+philadelphia-pa,2026-11-16,Not recorded,0
+philadelphia-pa,2026-11-16,Report written,0
+philadelphia-pa,2026-11-17,Arrest,14
+philadelphia-pa,2026-11-17,Citation,0
+philadelphia-pa,2026-11-17,No arrest,19
+philadelphia-pa,2026-11-17,Not recorded,0
+philadelphia-pa,2026-11-17,Report written,0
+philadelphia-pa,2026-11-18,Arrest,7
+philadelphia-pa,2026-11-18,Citation,0
+philadelphia-pa,2026-11-18,No arrest,27
+philadelphia-pa,2026-11-18,Not recorded,0
+philadelphia-pa,2026-11-18,Report written,0
+philadelphia-pa,2026-11-19,Arrest,14
+philadelphia-pa,2026-11-19,Citation,0
+philadelphia-pa,2026-11-19,No arrest,31
+philadelphia-pa,2026-11-19,Not recorded,0
+philadelphia-pa,2026-11-19,Report written,0
+philadelphia-pa,2026-11-20,Arrest,10
+philadelphia-pa,2026-11-20,Citation,0
+philadelphia-pa,2026-11-20,No arrest,13
+philadelphia-pa,2026-11-20,Not recorded,0
+philadelphia-pa,2026-11-20,Report written,0
+philadelphia-pa,2026-11-21,Arrest,14
+philadelphia-pa,2026-11-21,Citation,0
+philadelphia-pa,2026-11-21,No arrest,27
+philadelphia-pa,2026-11-21,Not recorded,0
+philadelphia-pa,2026-11-21,Report written,0
+philadelphia-pa,2026-11-22,Arrest,5
+philadelphia-pa,2026-11-22,Citation,0
+philadelphia-pa,2026-11-22,No arrest,13
+philadelphia-pa,2026-11-22,Not recorded,0
+philadelphia-pa,2026-11-22,Report written,0
+philadelphia-pa,2026-11-23,Arrest,4
+philadelphia-pa,2026-11-23,Citation,0
+philadelphia-pa,2026-11-23,No arrest,13
+philadelphia-pa,2026-11-23,Not recorded,0
+philadelphia-pa,2026-11-23,Report written,0
+philadelphia-pa,2026-11-24,Arrest,6
+philadelphia-pa,2026-11-24,Citation,0
+philadelphia-pa,2026-11-24,No arrest,21
+philadelphia-pa,2026-11-24,Not recorded,0
+philadelphia-pa,2026-11-24,Report written,0
+philadelphia-pa,2026-11-25,Arrest,5
+philadelphia-pa,2026-11-25,Citation,0
+philadelphia-pa,2026-11-25,No arrest,18
+philadelphia-pa,2026-11-25,Not recorded,0
+philadelphia-pa,2026-11-25,Report written,0
+philadelphia-pa,2026-11-26,Arrest,1
+philadelphia-pa,2026-11-26,Citation,0
+philadelphia-pa,2026-11-26,No arrest,5
+philadelphia-pa,2026-11-26,Not recorded,0
+philadelphia-pa,2026-11-26,Report written,0
+philadelphia-pa,2026-11-27,Arrest,6
+philadelphia-pa,2026-11-27,Citation,0
+philadelphia-pa,2026-11-27,No arrest,13
+philadelphia-pa,2026-11-27,Not recorded,0
+philadelphia-pa,2026-11-27,Report written,0
+philadelphia-pa,2026-11-28,Arrest,6
+philadelphia-pa,2026-11-28,Citation,0
+philadelphia-pa,2026-11-28,No arrest,27
+philadelphia-pa,2026-11-28,Not recorded,0
+philadelphia-pa,2026-11-28,Report written,0
+philadelphia-pa,2026-11-29,Arrest,11
+philadelphia-pa,2026-11-29,Citation,0
+philadelphia-pa,2026-11-29,No arrest,27
+philadelphia-pa,2026-11-29,Not recorded,0
+philadelphia-pa,2026-11-29,Report written,0
+philadelphia-pa,2026-11-30,Arrest,5
+philadelphia-pa,2026-11-30,Citation,0
+philadelphia-pa,2026-11-30,No arrest,12
+philadelphia-pa,2026-11-30,Not recorded,0
+philadelphia-pa,2026-11-30,Report written,0
+philadelphia-pa,2026-12-01,Arrest,9
+philadelphia-pa,2026-12-01,Citation,0
+philadelphia-pa,2026-12-01,No arrest,25
+philadelphia-pa,2026-12-01,Not recorded,0
+philadelphia-pa,2026-12-01,Report written,0
+philadelphia-pa,2026-12-02,Arrest,13
+philadelphia-pa,2026-12-02,Citation,0
+philadelphia-pa,2026-12-02,No arrest,24
+philadelphia-pa,2026-12-02,Not recorded,0
+philadelphia-pa,2026-12-02,Report written,0
+philadelphia-pa,2026-12-03,Arrest,24
+philadelphia-pa,2026-12-03,Citation,0
+philadelphia-pa,2026-12-03,No arrest,19
+philadelphia-pa,2026-12-03,Not recorded,0
+philadelphia-pa,2026-12-03,Report written,0
+philadelphia-pa,2026-12-04,Arrest,17
+philadelphia-pa,2026-12-04,Citation,0
+philadelphia-pa,2026-12-04,No arrest,15
+philadelphia-pa,2026-12-04,Not recorded,0
+philadelphia-pa,2026-12-04,Report written,0
+seattle-wa,2026-11-07,Arrest,3
+seattle-wa,2026-11-07,Citation,1
+seattle-wa,2026-11-07,No arrest,7
+seattle-wa,2026-11-07,Not recorded,0
+seattle-wa,2026-11-07,Report written,0
+seattle-wa,2026-11-08,Arrest,0
+seattle-wa,2026-11-08,Citation,0
+seattle-wa,2026-11-08,No arrest,10
+seattle-wa,2026-11-08,Not recorded,0
+seattle-wa,2026-11-08,Report written,1
+seattle-wa,2026-11-09,Arrest,4
+seattle-wa,2026-11-09,Citation,0
+seattle-wa,2026-11-09,No arrest,10
+seattle-wa,2026-11-09,Not recorded,0
+seattle-wa,2026-11-09,Report written,1
+seattle-wa,2026-11-10,Arrest,3
+seattle-wa,2026-11-10,Citation,0
+seattle-wa,2026-11-10,No arrest,6
+seattle-wa,2026-11-10,Not recorded,0
+seattle-wa,2026-11-10,Report written,1
+seattle-wa,2026-11-11,Arrest,3
+seattle-wa,2026-11-11,Citation,0
+seattle-wa,2026-11-11,No arrest,9
+seattle-wa,2026-11-11,Not recorded,0
+seattle-wa,2026-11-11,Report written,0
+seattle-wa,2026-11-12,Arrest,2
+seattle-wa,2026-11-12,Citation,0
+seattle-wa,2026-11-12,No arrest,5
+seattle-wa,2026-11-12,Not recorded,0
+seattle-wa,2026-11-12,Report written,0
+seattle-wa,2026-11-13,Arrest,4
+seattle-wa,2026-11-13,Citation,0
+seattle-wa,2026-11-13,No arrest,8
+seattle-wa,2026-11-13,Not recorded,0
+seattle-wa,2026-11-13,Report written,1
+seattle-wa,2026-11-14,Arrest,0
+seattle-wa,2026-11-14,Citation,0
+seattle-wa,2026-11-14,No arrest,6
+seattle-wa,2026-11-14,Not recorded,0
+seattle-wa,2026-11-14,Report written,0
+seattle-wa,2026-11-15,Arrest,1
+seattle-wa,2026-11-15,Citation,0
+seattle-wa,2026-11-15,No arrest,12
+seattle-wa,2026-11-15,Not recorded,0
+seattle-wa,2026-11-15,Report written,0
+seattle-wa,2026-11-16,Arrest,2
+seattle-wa,2026-11-16,Citation,0
+seattle-wa,2026-11-16,No arrest,12
+seattle-wa,2026-11-16,Not recorded,0
+seattle-wa,2026-11-16,Report written,0
+seattle-wa,2026-11-17,Arrest,1
+seattle-wa,2026-11-17,Citation,0
+seattle-wa,2026-11-17,No arrest,6
+seattle-wa,2026-11-17,Not recorded,0
+seattle-wa,2026-11-17,Report written,0
+seattle-wa,2026-11-18,Arrest,4
+seattle-wa,2026-11-18,Citation,0
+seattle-wa,2026-11-18,No arrest,7
+seattle-wa,2026-11-18,Not recorded,0
+seattle-wa,2026-11-18,Report written,0
+seattle-wa,2026-11-19,Arrest,0
+seattle-wa,2026-11-19,Citation,0
+seattle-wa,2026-11-19,No arrest,3
+seattle-wa,2026-11-19,Not recorded,0
+seattle-wa,2026-11-19,Report written,4
+seattle-wa,2026-11-20,Arrest,2
+seattle-wa,2026-11-20,Citation,0
+seattle-wa,2026-11-20,No arrest,18
+seattle-wa,2026-11-20,Not recorded,0
+seattle-wa,2026-11-20,Report written,0
+seattle-wa,2026-11-21,Arrest,1
+seattle-wa,2026-11-21,Citation,0
+seattle-wa,2026-11-21,No arrest,8
+seattle-wa,2026-11-21,Not recorded,0
+seattle-wa,2026-11-21,Report written,0
+seattle-wa,2026-11-22,Arrest,2
+seattle-wa,2026-11-22,Citation,0
+seattle-wa,2026-11-22,No arrest,15
+seattle-wa,2026-11-22,Not recorded,0
+seattle-wa,2026-11-22,Report written,0
+seattle-wa,2026-11-23,Arrest,0
+seattle-wa,2026-11-23,Citation,0
+seattle-wa,2026-11-23,No arrest,4
+seattle-wa,2026-11-23,Not recorded,0
+seattle-wa,2026-11-23,Report written,0
+seattle-wa,2026-11-24,Arrest,2
+seattle-wa,2026-11-24,Citation,0
+seattle-wa,2026-11-24,No arrest,11
+seattle-wa,2026-11-24,Not recorded,0
+seattle-wa,2026-11-24,Report written,0
+seattle-wa,2026-11-25,Arrest,3
+seattle-wa,2026-11-25,Citation,0
+seattle-wa,2026-11-25,No arrest,14
+seattle-wa,2026-11-25,Not recorded,0
+seattle-wa,2026-11-25,Report written,0
+seattle-wa,2026-11-26,Arrest,1
+seattle-wa,2026-11-26,Citation,0
+seattle-wa,2026-11-26,No arrest,3
+seattle-wa,2026-11-26,Not recorded,0
+seattle-wa,2026-11-26,Report written,0
+seattle-wa,2026-11-27,Arrest,2
+seattle-wa,2026-11-27,Citation,0
+seattle-wa,2026-11-27,No arrest,4
+seattle-wa,2026-11-27,Not recorded,0
+seattle-wa,2026-11-27,Report written,0
+seattle-wa,2026-11-28,Arrest,0
+seattle-wa,2026-11-28,Citation,0
+seattle-wa,2026-11-28,No arrest,10
+seattle-wa,2026-11-28,Not recorded,0
+seattle-wa,2026-11-28,Report written,0
+seattle-wa,2026-11-29,Arrest,2
+seattle-wa,2026-11-29,Citation,0
+seattle-wa,2026-11-29,No arrest,5
+seattle-wa,2026-11-29,Not recorded,0
+seattle-wa,2026-11-29,Report written,1
+seattle-wa,2026-11-30,Arrest,1
+seattle-wa,2026-11-30,Citation,0
+seattle-wa,2026-11-30,No arrest,7
+seattle-wa,2026-11-30,Not recorded,0
+seattle-wa,2026-11-30,Report written,2
+seattle-wa,2026-12-01,Arrest,1
+seattle-wa,2026-12-01,Citation,0
+seattle-wa,2026-12-01,No arrest,5
+seattle-wa,2026-12-01,Not recorded,0
+seattle-wa,2026-12-01,Report written,0
+seattle-wa,2026-12-02,Arrest,4
+seattle-wa,2026-12-02,Citation,0
+seattle-wa,2026-12-02,No arrest,11
+seattle-wa,2026-12-02,Not recorded,0
+seattle-wa,2026-12-02,Report written,0
+seattle-wa,2026-12-03,Arrest,1
+seattle-wa,2026-12-03,Citation,0
+seattle-wa,2026-12-03,No arrest,6
+seattle-wa,2026-12-03,Not recorded,0
+seattle-wa,2026-12-03,Report written,1
+seattle-wa,2026-12-04,Arrest,2
+seattle-wa,2026-12-04,Citation,0
+seattle-wa,2026-12-04,No arrest,15
+seattle-wa,2026-12-04,Not recorded,0
+seattle-wa,2026-12-04,Report written,1
+seattle-wa,2026-12-05,Arrest,2
+seattle-wa,2026-12-05,Citation,0
+seattle-wa,2026-12-05,No arrest,6
+seattle-wa,2026-12-05,Not recorded,0
+seattle-wa,2026-12-05,Report written,1
+seattle-wa,2026-12-06,Arrest,1
+seattle-wa,2026-12-06,Citation,1
+seattle-wa,2026-12-06,No arrest,15
+seattle-wa,2026-12-06,Not recorded,0
+seattle-wa,2026-12-06,Report written,0
+seattle-wa,2026-12-07,Arrest,2
+seattle-wa,2026-12-07,Citation,0
+seattle-wa,2026-12-07,No arrest,10
+seattle-wa,2026-12-07,Not recorded,0
+seattle-wa,2026-12-07,Report written,1
+seattle-wa,2026-12-08,Arrest,1
+seattle-wa,2026-12-08,Citation,0
+seattle-wa,2026-12-08,No arrest,12
+seattle-wa,2026-12-08,Not recorded,0
+seattle-wa,2026-12-08,Report written,1
+seattle-wa,2026-12-09,Arrest,4
+seattle-wa,2026-12-09,Citation,0
+seattle-wa,2026-12-09,No arrest,5
+seattle-wa,2026-12-09,Not recorded,0
+seattle-wa,2026-12-09,Report written,1
+seattle-wa,2026-12-10,Arrest,3
+seattle-wa,2026-12-10,Citation,0
+seattle-wa,2026-12-10,No arrest,14
+seattle-wa,2026-12-10,Not recorded,0
+seattle-wa,2026-12-10,Report written,0
+seattle-wa,2026-12-11,Arrest,2
+seattle-wa,2026-12-11,Citation,0
+seattle-wa,2026-12-11,No arrest,8
+seattle-wa,2026-12-11,Not recorded,0
+seattle-wa,2026-12-11,Report written,3
+seattle-wa,2026-12-12,Arrest,1
+seattle-wa,2026-12-12,Citation,0
+seattle-wa,2026-12-12,No arrest,8
+seattle-wa,2026-12-12,Not recorded,0
+seattle-wa,2026-12-12,Report written,1
+seattle-wa,2026-12-13,Arrest,1
+seattle-wa,2026-12-13,Citation,0
+seattle-wa,2026-12-13,No arrest,8
+seattle-wa,2026-12-13,Not recorded,0
+seattle-wa,2026-12-13,Report written,0
+seattle-wa,2026-12-14,Arrest,3
+seattle-wa,2026-12-14,Citation,0
+seattle-wa,2026-12-14,No arrest,9
+seattle-wa,2026-12-14,Not recorded,0
+seattle-wa,2026-12-14,Report written,0
+seattle-wa,2026-12-15,Arrest,1
+seattle-wa,2026-12-15,Citation,0
+seattle-wa,2026-12-15,No arrest,12
+seattle-wa,2026-12-15,Not recorded,0
+seattle-wa,2026-12-15,Report written,0
+seattle-wa,2026-12-16,Arrest,6
+seattle-wa,2026-12-16,Citation,0
+seattle-wa,2026-12-16,No arrest,14
+seattle-wa,2026-12-16,Not recorded,0
+seattle-wa,2026-12-16,Report written,0
+seattle-wa,2026-12-17,Arrest,1
+seattle-wa,2026-12-17,Citation,0
+seattle-wa,2026-12-17,No arrest,6
+seattle-wa,2026-12-17,Not recorded,0
+seattle-wa,2026-12-17,Report written,0
+seattle-wa,2026-12-18,Arrest,2
+seattle-wa,2026-12-18,Citation,0
+seattle-wa,2026-12-18,No arrest,4
+seattle-wa,2026-12-18,Not recorded,0
+seattle-wa,2026-12-18,Report written,0
+seattle-wa,2026-12-19,Arrest,2
+seattle-wa,2026-12-19,Citation,0
+seattle-wa,2026-12-19,No arrest,7
+seattle-wa,2026-12-19,Not recorded,0
+seattle-wa,2026-12-19,Report written,0
+seattle-wa,2026-12-20,Arrest,2
+seattle-wa,2026-12-20,Citation,0
+seattle-wa,2026-12-20,No arrest,9
+seattle-wa,2026-12-20,Not recorded,0
+seattle-wa,2026-12-20,Report written,1
+seattle-wa,2026-12-21,Arrest,0
+seattle-wa,2026-12-21,Citation,0
+seattle-wa,2026-12-21,No arrest,1
+seattle-wa,2026-12-21,Not recorded,0
+seattle-wa,2026-12-21,Report written,0

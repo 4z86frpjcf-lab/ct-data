@@ -1,0 +1,1366 @@
+city,date,type,calls
+baltimore-md,2026-11-19,Disturbance,257
+baltimore-md,2026-11-19,Other,851
+baltimore-md,2026-11-19,Theft or break-in,98
+baltimore-md,2026-11-19,Traffic,127
+baltimore-md,2026-11-19,Violence or threats,124
+baltimore-md,2026-11-20,Disturbance,276
+baltimore-md,2026-11-20,Other,808
+baltimore-md,2026-11-20,Theft or break-in,139
+baltimore-md,2026-11-20,Traffic,173
+baltimore-md,2026-11-20,Violence or threats,153
+baltimore-md,2026-11-21,Disturbance,281
+baltimore-md,2026-11-21,Other,763
+baltimore-md,2026-11-21,Theft or break-in,104
+baltimore-md,2026-11-21,Traffic,141
+baltimore-md,2026-11-21,Violence or threats,166
+baltimore-md,2026-11-22,Disturbance,268
+baltimore-md,2026-11-22,Other,704
+baltimore-md,2026-11-22,Theft or break-in,112
+baltimore-md,2026-11-22,Traffic,120
+baltimore-md,2026-11-22,Violence or threats,138
+baltimore-md,2026-11-23,Disturbance,300
+baltimore-md,2026-11-23,Other,815
+baltimore-md,2026-11-23,Theft or break-in,164
+baltimore-md,2026-11-23,Traffic,148
+baltimore-md,2026-11-23,Violence or threats,161
+baltimore-md,2026-11-24,Disturbance,253
+baltimore-md,2026-11-24,Other,837
+baltimore-md,2026-11-24,Theft or break-in,124
+baltimore-md,2026-11-24,Traffic,153
+baltimore-md,2026-11-24,Violence or threats,111
+baltimore-md,2026-11-25,Disturbance,243
+baltimore-md,2026-11-25,Other,756
+baltimore-md,2026-11-25,Theft or break-in,113
+baltimore-md,2026-11-25,Traffic,112
+baltimore-md,2026-11-25,Violence or threats,106
+baltimore-md,2026-11-26,Disturbance,239
+baltimore-md,2026-11-26,Other,888
+baltimore-md,2026-11-26,Theft or break-in,87
+baltimore-md,2026-11-26,Traffic,186
+baltimore-md,2026-11-26,Violence or threats,77
+baltimore-md,2026-11-27,Disturbance,274
+baltimore-md,2026-11-27,Other,711
+baltimore-md,2026-11-27,Theft or break-in,97
+baltimore-md,2026-11-27,Traffic,129
+baltimore-md,2026-11-27,Violence or threats,78
+baltimore-md,2026-11-28,Disturbance,237
+baltimore-md,2026-11-28,Other,698
+baltimore-md,2026-11-28,Theft or break-in,113
+baltimore-md,2026-11-28,Traffic,122
+baltimore-md,2026-11-28,Violence or threats,113
+baltimore-md,2026-11-29,Disturbance,283
+baltimore-md,2026-11-29,Other,644
+baltimore-md,2026-11-29,Theft or break-in,104
+baltimore-md,2026-11-29,Traffic,109
+baltimore-md,2026-11-29,Violence or threats,107
+baltimore-md,2026-11-30,Disturbance,242
+baltimore-md,2026-11-30,Other,784
+baltimore-md,2026-11-30,Theft or break-in,157
+baltimore-md,2026-11-30,Traffic,199
+baltimore-md,2026-11-30,Violence or threats,116
+baltimore-md,2026-12-01,Disturbance,243
+baltimore-md,2026-12-01,Other,781
+baltimore-md,2026-12-01,Theft or break-in,160
+baltimore-md,2026-12-01,Traffic,114
+baltimore-md,2026-12-01,Violence or threats,100
+baltimore-md,2026-12-02,Disturbance,253
+baltimore-md,2026-12-02,Other,754
+baltimore-md,2026-12-02,Theft or break-in,122
+baltimore-md,2026-12-02,Traffic,158
+baltimore-md,2026-12-02,Violence or threats,96
+baltimore-md,2026-12-03,Disturbance,244
+baltimore-md,2026-12-03,Other,769
+baltimore-md,2026-12-03,Theft or break-in,130
+baltimore-md,2026-12-03,Traffic,134
+baltimore-md,2026-12-03,Violence or threats,115
+baltimore-md,2026-12-04,Disturbance,294
+baltimore-md,2026-12-04,Other,893
+baltimore-md,2026-12-04,Theft or break-in,112
+baltimore-md,2026-12-04,Traffic,222
+baltimore-md,2026-12-04,Violence or threats,110
+baltimore-md,2026-12-05,Disturbance,314
+baltimore-md,2026-12-05,Other,851
+baltimore-md,2026-12-05,Theft or break-in,104
+baltimore-md,2026-12-05,Traffic,148
+baltimore-md,2026-12-05,Violence or threats,105
+baltimore-md,2026-12-06,Disturbance,280
+baltimore-md,2026-12-06,Other,713
+baltimore-md,2026-12-06,Theft or break-in,88
+baltimore-md,2026-12-06,Traffic,135
+baltimore-md,2026-12-06,Violence or threats,107
+baltimore-md,2026-12-07,Disturbance,220
+baltimore-md,2026-12-07,Other,907
+baltimore-md,2026-12-07,Theft or break-in,124
+baltimore-md,2026-12-07,Traffic,212
+baltimore-md,2026-12-07,Violence or threats,113
+baltimore-md,2026-12-08,Disturbance,243
+baltimore-md,2026-12-08,Other,785
+baltimore-md,2026-12-08,Theft or break-in,103
+baltimore-md,2026-12-08,Traffic,170
+baltimore-md,2026-12-08,Violence or threats,118
+baltimore-md,2026-12-09,Disturbance,267
+baltimore-md,2026-12-09,Other,763
+baltimore-md,2026-12-09,Theft or break-in,97
+baltimore-md,2026-12-09,Traffic,161
+baltimore-md,2026-12-09,Violence or threats,111
+baltimore-md,2026-12-10,Disturbance,259
+baltimore-md,2026-12-10,Other,741
+baltimore-md,2026-12-10,Theft or break-in,132
+baltimore-md,2026-12-10,Traffic,152
+baltimore-md,2026-12-10,Violence or threats,116
+baltimore-md,2026-12-11,Disturbance,317
+baltimore-md,2026-12-11,Other,810
+baltimore-md,2026-12-11,Theft or break-in,117
+baltimore-md,2026-12-11,Traffic,176
+baltimore-md,2026-12-11,Violence or threats,132
+baltimore-md,2026-12-12,Disturbance,323
+baltimore-md,2026-12-12,Other,805
+baltimore-md,2026-12-12,Theft or break-in,75
+baltimore-md,2026-12-12,Traffic,154
+baltimore-md,2026-12-12,Violence or threats,117
+baltimore-md,2026-12-13,Disturbance,303
+baltimore-md,2026-12-13,Other,728
+baltimore-md,2026-12-13,Theft or break-in,104
+baltimore-md,2026-12-13,Traffic,127
+baltimore-md,2026-12-13,Violence or threats,109
+baltimore-md,2026-12-14,Disturbance,257
+baltimore-md,2026-12-14,Other,694
+baltimore-md,2026-12-14,Theft or break-in,111
+baltimore-md,2026-12-14,Traffic,218
+baltimore-md,2026-12-14,Violence or threats,99
+baltimore-md,2026-12-15,Disturbance,273
+baltimore-md,2026-12-15,Other,695
+baltimore-md,2026-12-15,Theft or break-in,106
+baltimore-md,2026-12-15,Traffic,174
+baltimore-md,2026-12-15,Violence or threats,133
+baltimore-md,2026-12-16,Disturbance,294
+baltimore-md,2026-12-16,Other,681
+baltimore-md,2026-12-16,Theft or break-in,124
+baltimore-md,2026-12-16,Traffic,155
+baltimore-md,2026-12-16,Violence or threats,111
+baltimore-md,2026-12-17,Disturbance,267
+baltimore-md,2026-12-17,Other,738
+baltimore-md,2026-12-17,Theft or break-in,95
+baltimore-md,2026-12-17,Traffic,142
+baltimore-md,2026-12-17,Violence or threats,108
+baltimore-md,2026-12-18,Disturbance,280
+baltimore-md,2026-12-18,Other,755
+baltimore-md,2026-12-18,Theft or break-in,118
+baltimore-md,2026-12-18,Traffic,201
+baltimore-md,2026-12-18,Violence or threats,111
+baltimore-md,2026-12-19,Disturbance,272
+baltimore-md,2026-12-19,Other,735
+baltimore-md,2026-12-19,Theft or break-in,121
+baltimore-md,2026-12-19,Traffic,125
+baltimore-md,2026-12-19,Violence or threats,97
+baltimore-md,2026-12-20,Disturbance,271
+baltimore-md,2026-12-20,Other,669
+baltimore-md,2026-12-20,Theft or break-in,95
+baltimore-md,2026-12-20,Traffic,132
+baltimore-md,2026-12-20,Violence or threats,98
+baltimore-md,2026-12-21,Disturbance,258
+baltimore-md,2026-12-21,Other,761
+baltimore-md,2026-12-21,Theft or break-in,125
+baltimore-md,2026-12-21,Traffic,134
+baltimore-md,2026-12-21,Violence or threats,101
+baltimore-md,2026-12-22,Disturbance,273
+baltimore-md,2026-12-22,Other,733
+baltimore-md,2026-12-22,Theft or break-in,127
+baltimore-md,2026-12-22,Traffic,132
+baltimore-md,2026-12-22,Violence or threats,111
+cincinnati-oh,2026-11-19,Disturbance,83
+cincinnati-oh,2026-11-19,Other,234
+cincinnati-oh,2026-11-19,Theft or break-in,27
+cincinnati-oh,2026-11-19,Traffic,52
+cincinnati-oh,2026-11-19,Violence or threats,83
+cincinnati-oh,2026-11-20,Disturbance,98
+cincinnati-oh,2026-11-20,Other,239
+cincinnati-oh,2026-11-20,Theft or break-in,30
+cincinnati-oh,2026-11-20,Traffic,42
+cincinnati-oh,2026-11-20,Violence or threats,75
+cincinnati-oh,2026-11-21,Disturbance,105
+cincinnati-oh,2026-11-21,Other,204
+cincinnati-oh,2026-11-21,Theft or break-in,31
+cincinnati-oh,2026-11-21,Traffic,55
+cincinnati-oh,2026-11-21,Violence or threats,106
+cincinnati-oh,2026-11-22,Disturbance,107
+cincinnati-oh,2026-11-22,Other,209
+cincinnati-oh,2026-11-22,Theft or break-in,29
+cincinnati-oh,2026-11-22,Traffic,32
+cincinnati-oh,2026-11-22,Violence or threats,81
+cincinnati-oh,2026-11-23,Disturbance,82
+cincinnati-oh,2026-11-23,Other,225
+cincinnati-oh,2026-11-23,Theft or break-in,41
+cincinnati-oh,2026-11-23,Traffic,54
+cincinnati-oh,2026-11-23,Violence or threats,67
+cincinnati-oh,2026-11-24,Disturbance,85
+cincinnati-oh,2026-11-24,Other,252
+cincinnati-oh,2026-11-24,Theft or break-in,35
+cincinnati-oh,2026-11-24,Traffic,30
+cincinnati-oh,2026-11-24,Violence or threats,63
+cincinnati-oh,2026-11-25,Disturbance,71
+cincinnati-oh,2026-11-25,Other,224
+cincinnati-oh,2026-11-25,Theft or break-in,43
+cincinnati-oh,2026-11-25,Traffic,31
+cincinnati-oh,2026-11-25,Violence or threats,74
+cincinnati-oh,2026-11-26,Disturbance,67
+cincinnati-oh,2026-11-26,Other,174
+cincinnati-oh,2026-11-26,Theft or break-in,11
+cincinnati-oh,2026-11-26,Traffic,61
+cincinnati-oh,2026-11-26,Violence or threats,81
+cincinnati-oh,2026-11-27,Disturbance,84
+cincinnati-oh,2026-11-27,Other,238
+cincinnati-oh,2026-11-27,Theft or break-in,33
+cincinnati-oh,2026-11-27,Traffic,58
+cincinnati-oh,2026-11-27,Violence or threats,80
+cincinnati-oh,2026-11-28,Disturbance,75
+cincinnati-oh,2026-11-28,Other,169
+cincinnati-oh,2026-11-28,Theft or break-in,49
+cincinnati-oh,2026-11-28,Traffic,30
+cincinnati-oh,2026-11-28,Violence or threats,75
+cincinnati-oh,2026-11-29,Disturbance,70
+cincinnati-oh,2026-11-29,Other,183
+cincinnati-oh,2026-11-29,Theft or break-in,46
+cincinnati-oh,2026-11-29,Traffic,47
+cincinnati-oh,2026-11-29,Violence or threats,79
+cincinnati-oh,2026-11-30,Disturbance,90
+cincinnati-oh,2026-11-30,Other,240
+cincinnati-oh,2026-11-30,Theft or break-in,38
+cincinnati-oh,2026-11-30,Traffic,51
+cincinnati-oh,2026-11-30,Violence or threats,68
+cincinnati-oh,2026-12-01,Disturbance,64
+cincinnati-oh,2026-12-01,Other,221
+cincinnati-oh,2026-12-01,Theft or break-in,38
+cincinnati-oh,2026-12-01,Traffic,41
+cincinnati-oh,2026-12-01,Violence or threats,64
+cincinnati-oh,2026-12-02,Disturbance,63
+cincinnati-oh,2026-12-02,Other,225
+cincinnati-oh,2026-12-02,Theft or break-in,37
+cincinnati-oh,2026-12-02,Traffic,31
+cincinnati-oh,2026-12-02,Violence or threats,73
+cincinnati-oh,2026-12-03,Disturbance,106
+cincinnati-oh,2026-12-03,Other,208
+cincinnati-oh,2026-12-03,Theft or break-in,40
+cincinnati-oh,2026-12-03,Traffic,43
+cincinnati-oh,2026-12-03,Violence or threats,89
+cincinnati-oh,2026-12-04,Disturbance,72
+cincinnati-oh,2026-12-04,Other,249
+cincinnati-oh,2026-12-04,Theft or break-in,38
+cincinnati-oh,2026-12-04,Traffic,59
+cincinnati-oh,2026-12-04,Violence or threats,80
+cincinnati-oh,2026-12-05,Disturbance,118
+cincinnati-oh,2026-12-05,Other,244
+cincinnati-oh,2026-12-05,Theft or break-in,45
+cincinnati-oh,2026-12-05,Traffic,50
+cincinnati-oh,2026-12-05,Violence or threats,89
+cincinnati-oh,2026-12-06,Disturbance,83
+cincinnati-oh,2026-12-06,Other,199
+cincinnati-oh,2026-12-06,Theft or break-in,35
+cincinnati-oh,2026-12-06,Traffic,42
+cincinnati-oh,2026-12-06,Violence or threats,88
+cincinnati-oh,2026-12-07,Disturbance,75
+cincinnati-oh,2026-12-07,Other,208
+cincinnati-oh,2026-12-07,Theft or break-in,37
+cincinnati-oh,2026-12-07,Traffic,36
+cincinnati-oh,2026-12-07,Violence or threats,72
+cincinnati-oh,2026-12-08,Disturbance,73
+cincinnati-oh,2026-12-08,Other,232
+cincinnati-oh,2026-12-08,Theft or break-in,41
+cincinnati-oh,2026-12-08,Traffic,43
+cincinnati-oh,2026-12-08,Violence or threats,75
+cincinnati-oh,2026-12-09,Disturbance,84
+cincinnati-oh,2026-12-09,Other,213
+cincinnati-oh,2026-12-09,Theft or break-in,31
+cincinnati-oh,2026-12-09,Traffic,43
+cincinnati-oh,2026-12-09,Violence or threats,64
+cincinnati-oh,2026-12-10,Disturbance,96
+cincinnati-oh,2026-12-10,Other,203
+cincinnati-oh,2026-12-10,Theft or break-in,36
+cincinnati-oh,2026-12-10,Traffic,33
+cincinnati-oh,2026-12-10,Violence or threats,75
+cincinnati-oh,2026-12-11,Disturbance,82
+cincinnati-oh,2026-12-11,Other,244
+cincinnati-oh,2026-12-11,Theft or break-in,26
+cincinnati-oh,2026-12-11,Traffic,43
+cincinnati-oh,2026-12-11,Violence or threats,67
+cincinnati-oh,2026-12-12,Disturbance,111
+cincinnati-oh,2026-12-12,Other,230
+cincinnati-oh,2026-12-12,Theft or break-in,37
+cincinnati-oh,2026-12-12,Traffic,33
+cincinnati-oh,2026-12-12,Violence or threats,83
+cincinnati-oh,2026-12-13,Disturbance,91
+cincinnati-oh,2026-12-13,Other,187
+cincinnati-oh,2026-12-13,Theft or break-in,39
+cincinnati-oh,2026-12-13,Traffic,52
+cincinnati-oh,2026-12-13,Violence or threats,89
+cincinnati-oh,2026-12-14,Disturbance,77
+cincinnati-oh,2026-12-14,Other,249
+cincinnati-oh,2026-12-14,Theft or break-in,26
+cincinnati-oh,2026-12-14,Traffic,48
+cincinnati-oh,2026-12-14,Violence or threats,61
+cincinnati-oh,2026-12-15,Disturbance,84
+cincinnati-oh,2026-12-15,Other,199
+cincinnati-oh,2026-12-15,Theft or break-in,21
+cincinnati-oh,2026-12-15,Traffic,30
+cincinnati-oh,2026-12-15,Violence or threats,72
+cincinnati-oh,2026-12-16,Disturbance,54
+cincinnati-oh,2026-12-16,Other,228
+cincinnati-oh,2026-12-16,Theft or break-in,32
+cincinnati-oh,2026-12-16,Traffic,38
+cincinnati-oh,2026-12-16,Violence or threats,66
+cincinnati-oh,2026-12-17,Disturbance,74
+cincinnati-oh,2026-12-17,Other,205
+cincinnati-oh,2026-12-17,Theft or break-in,32
+cincinnati-oh,2026-12-17,Traffic,39
+cincinnati-oh,2026-12-17,Violence or threats,66
+cincinnati-oh,2026-12-18,Disturbance,93
+cincinnati-oh,2026-12-18,Other,220
+cincinnati-oh,2026-12-18,Theft or break-in,29
+cincinnati-oh,2026-12-18,Traffic,35
+cincinnati-oh,2026-12-18,Violence or threats,88
+cincinnati-oh,2026-12-19,Disturbance,90
+cincinnati-oh,2026-12-19,Other,214
+cincinnati-oh,2026-12-19,Theft or break-in,35
+cincinnati-oh,2026-12-19,Traffic,35
+cincinnati-oh,2026-12-19,Violence or threats,90
+cincinnati-oh,2026-12-20,Disturbance,100
+cincinnati-oh,2026-12-20,Other,192
+cincinnati-oh,2026-12-20,Theft or break-in,34
+cincinnati-oh,2026-12-20,Traffic,23
+cincinnati-oh,2026-12-20,Violence or threats,77
+cincinnati-oh,2026-12-21,Disturbance,84
+cincinnati-oh,2026-12-21,Other,187
+cincinnati-oh,2026-12-21,Theft or break-in,40
+cincinnati-oh,2026-12-21,Traffic,33
+cincinnati-oh,2026-12-21,Violence or threats,74
+kansas-city-mo,2026-11-19,Disturbance,199
+kansas-city-mo,2026-11-19,Other,146
+kansas-city-mo,2026-11-19,Theft or break-in,3
+kansas-city-mo,2026-11-19,Traffic,46
+kansas-city-mo,2026-11-19,Violence or threats,32
+kansas-city-mo,2026-11-20,Disturbance,216
+kansas-city-mo,2026-11-20,Other,143
+kansas-city-mo,2026-11-20,Theft or break-in,2
+kansas-city-mo,2026-11-20,Traffic,55
+kansas-city-mo,2026-11-20,Violence or threats,27
+kansas-city-mo,2026-11-21,Disturbance,226
+kansas-city-mo,2026-11-21,Other,140
+kansas-city-mo,2026-11-21,Theft or break-in,1
+kansas-city-mo,2026-11-21,Traffic,39
+kansas-city-mo,2026-11-21,Violence or threats,44
+kansas-city-mo,2026-11-22,Disturbance,226
+kansas-city-mo,2026-11-22,Other,147
+kansas-city-mo,2026-11-22,Theft or break-in,0
+kansas-city-mo,2026-11-22,Traffic,34
+kansas-city-mo,2026-11-22,Violence or threats,37
+kansas-city-mo,2026-11-23,Disturbance,192
+kansas-city-mo,2026-11-23,Other,156
+kansas-city-mo,2026-11-23,Theft or break-in,1
+kansas-city-mo,2026-11-23,Traffic,43
+kansas-city-mo,2026-11-23,Violence or threats,22
+kansas-city-mo,2026-11-24,Disturbance,200
+kansas-city-mo,2026-11-24,Other,137
+kansas-city-mo,2026-11-24,Theft or break-in,1
+kansas-city-mo,2026-11-24,Traffic,49
+kansas-city-mo,2026-11-24,Violence or threats,13
+kansas-city-mo,2026-11-25,Disturbance,199
+kansas-city-mo,2026-11-25,Other,157
+kansas-city-mo,2026-11-25,Theft or break-in,0
+kansas-city-mo,2026-11-25,Traffic,46
+kansas-city-mo,2026-11-25,Violence or threats,10
+kansas-city-mo,2026-11-26,Disturbance,207
+kansas-city-mo,2026-11-26,Other,118
+kansas-city-mo,2026-11-26,Theft or break-in,0
+kansas-city-mo,2026-11-26,Traffic,20
+kansas-city-mo,2026-11-26,Violence or threats,28
+kansas-city-mo,2026-11-27,Disturbance,218
+kansas-city-mo,2026-11-27,Other,128
+kansas-city-mo,2026-11-27,Theft or break-in,1
+kansas-city-mo,2026-11-27,Traffic,31
+kansas-city-mo,2026-11-27,Violence or threats,28
+kansas-city-mo,2026-11-28,Disturbance,246
+kansas-city-mo,2026-11-28,Other,146
+kansas-city-mo,2026-11-28,Theft or break-in,1
+kansas-city-mo,2026-11-28,Traffic,47
+kansas-city-mo,2026-11-28,Violence or threats,40
+kansas-city-mo,2026-11-29,Disturbance,225
+kansas-city-mo,2026-11-29,Other,157
+kansas-city-mo,2026-11-29,Theft or break-in,2
+kansas-city-mo,2026-11-29,Traffic,48
+kansas-city-mo,2026-11-29,Violence or threats,34
+kansas-city-mo,2026-11-30,Disturbance,223
+kansas-city-mo,2026-11-30,Other,165
+kansas-city-mo,2026-11-30,Theft or break-in,2
+kansas-city-mo,2026-11-30,Traffic,49
+kansas-city-mo,2026-11-30,Violence or threats,22
+kansas-city-mo,2026-12-01,Disturbance,192
+kansas-city-mo,2026-12-01,Other,168
+kansas-city-mo,2026-12-01,Theft or break-in,3
+kansas-city-mo,2026-12-01,Traffic,45
+kansas-city-mo,2026-12-01,Violence or threats,17
+kansas-city-mo,2026-12-02,Disturbance,208
+kansas-city-mo,2026-12-02,Other,161
+kansas-city-mo,2026-12-02,Theft or break-in,0
+kansas-city-mo,2026-12-02,Traffic,48
+kansas-city-mo,2026-12-02,Violence or threats,25
+kansas-city-mo,2026-12-03,Disturbance,203
+kansas-city-mo,2026-12-03,Other,161
+kansas-city-mo,2026-12-03,Theft or break-in,0
+kansas-city-mo,2026-12-03,Traffic,70
+kansas-city-mo,2026-12-03,Violence or threats,34
+kansas-city-mo,2026-12-04,Disturbance,255
+kansas-city-mo,2026-12-04,Other,145
+kansas-city-mo,2026-12-04,Theft or break-in,0
+kansas-city-mo,2026-12-04,Traffic,50
+kansas-city-mo,2026-12-04,Violence or threats,28
+los-angeles-ca,2026-11-19,Disturbance,89
+los-angeles-ca,2026-11-19,Other,1411
+los-angeles-ca,2026-11-19,Theft or break-in,7
+los-angeles-ca,2026-11-19,Traffic,15
+los-angeles-ca,2026-11-19,Violence or threats,82
+los-angeles-ca,2026-11-20,Disturbance,120
+los-angeles-ca,2026-11-20,Other,1580
+los-angeles-ca,2026-11-20,Theft or break-in,11
+los-angeles-ca,2026-11-20,Traffic,18
+los-angeles-ca,2026-11-20,Violence or threats,78
+los-angeles-ca,2026-11-21,Disturbance,204
+los-angeles-ca,2026-11-21,Other,1675
+los-angeles-ca,2026-11-21,Theft or break-in,16
+los-angeles-ca,2026-11-21,Traffic,26
+los-angeles-ca,2026-11-21,Violence or threats,91
+los-angeles-ca,2026-11-22,Disturbance,188
+los-angeles-ca,2026-11-22,Other,1647
+los-angeles-ca,2026-11-22,Theft or break-in,8
+los-angeles-ca,2026-11-22,Traffic,31
+los-angeles-ca,2026-11-22,Violence or threats,70
+los-angeles-ca,2026-11-23,Disturbance,102
+los-angeles-ca,2026-11-23,Other,1523
+los-angeles-ca,2026-11-23,Theft or break-in,15
+los-angeles-ca,2026-11-23,Traffic,17
+los-angeles-ca,2026-11-23,Violence or threats,79
+los-angeles-ca,2026-11-24,Disturbance,99
+los-angeles-ca,2026-11-24,Other,1430
+los-angeles-ca,2026-11-24,Theft or break-in,13
+los-angeles-ca,2026-11-24,Traffic,18
+los-angeles-ca,2026-11-24,Violence or threats,74
+los-angeles-ca,2026-11-25,Disturbance,108
+los-angeles-ca,2026-11-25,Other,1550
+los-angeles-ca,2026-11-25,Theft or break-in,16
+los-angeles-ca,2026-11-25,Traffic,23
+los-angeles-ca,2026-11-25,Violence or threats,81
+los-angeles-ca,2026-11-26,Disturbance,154
+los-angeles-ca,2026-11-26,Other,1711
+los-angeles-ca,2026-11-26,Theft or break-in,7
+los-angeles-ca,2026-11-26,Traffic,36
+los-angeles-ca,2026-11-26,Violence or threats,123
+los-angeles-ca,2026-11-27,Disturbance,169
+los-angeles-ca,2026-11-27,Other,1694
+los-angeles-ca,2026-11-27,Theft or break-in,14
+los-angeles-ca,2026-11-27,Traffic,22
+los-angeles-ca,2026-11-27,Violence or threats,104
+los-angeles-ca,2026-11-28,Disturbance,154
+los-angeles-ca,2026-11-28,Other,1596
+los-angeles-ca,2026-11-28,Theft or break-in,15
+los-angeles-ca,2026-11-28,Traffic,27
+los-angeles-ca,2026-11-28,Violence or threats,82
+los-angeles-ca,2026-11-29,Disturbance,171
+los-angeles-ca,2026-11-29,Other,1576
+los-angeles-ca,2026-11-29,Theft or break-in,13
+los-angeles-ca,2026-11-29,Traffic,20
+los-angeles-ca,2026-11-29,Violence or threats,102
+los-angeles-ca,2026-11-30,Disturbance,76
+los-angeles-ca,2026-11-30,Other,1488
+los-angeles-ca,2026-11-30,Theft or break-in,17
+los-angeles-ca,2026-11-30,Traffic,15
+los-angeles-ca,2026-11-30,Violence or threats,101
+los-angeles-ca,2026-12-01,Disturbance,89
+los-angeles-ca,2026-12-01,Other,1411
+los-angeles-ca,2026-12-01,Theft or break-in,12
+los-angeles-ca,2026-12-01,Traffic,19
+los-angeles-ca,2026-12-01,Violence or threats,73
+los-angeles-ca,2026-12-02,Disturbance,74
+los-angeles-ca,2026-12-02,Other,1443
+los-angeles-ca,2026-12-02,Theft or break-in,17
+los-angeles-ca,2026-12-02,Traffic,15
+los-angeles-ca,2026-12-02,Violence or threats,81
+los-angeles-ca,2026-12-03,Disturbance,112
+los-angeles-ca,2026-12-03,Other,1467
+los-angeles-ca,2026-12-03,Theft or break-in,17
+los-angeles-ca,2026-12-03,Traffic,13
+los-angeles-ca,2026-12-03,Violence or threats,76
+los-angeles-ca,2026-12-04,Disturbance,114
+los-angeles-ca,2026-12-04,Other,1584
+los-angeles-ca,2026-12-04,Theft or break-in,19
+los-angeles-ca,2026-12-04,Traffic,24
+los-angeles-ca,2026-12-04,Violence or threats,83
+los-angeles-ca,2026-12-05,Disturbance,225
+los-angeles-ca,2026-12-05,Other,1679
+los-angeles-ca,2026-12-05,Theft or break-in,16
+los-angeles-ca,2026-12-05,Traffic,29
+los-angeles-ca,2026-12-05,Violence or threats,108
+los-angeles-ca,2026-12-06,Disturbance,151
+los-angeles-ca,2026-12-06,Other,1646
+los-angeles-ca,2026-12-06,Theft or break-in,15
+los-angeles-ca,2026-12-06,Traffic,32
+los-angeles-ca,2026-12-06,Violence or threats,67
+los-angeles-ca,2026-12-07,Disturbance,112
+los-angeles-ca,2026-12-07,Other,1432
+los-angeles-ca,2026-12-07,Theft or break-in,13
+los-angeles-ca,2026-12-07,Traffic,16
+los-angeles-ca,2026-12-07,Violence or threats,74
+los-angeles-ca,2026-12-08,Disturbance,84
+los-angeles-ca,2026-12-08,Other,1424
+los-angeles-ca,2026-12-08,Theft or break-in,16
+los-angeles-ca,2026-12-08,Traffic,11
+los-angeles-ca,2026-12-08,Violence or threats,65
+los-angeles-ca,2026-12-09,Disturbance,103
+los-angeles-ca,2026-12-09,Other,1435
+los-angeles-ca,2026-12-09,Theft or break-in,10
+los-angeles-ca,2026-12-09,Traffic,14
+los-angeles-ca,2026-12-09,Violence or threats,81
+los-angeles-ca,2026-12-10,Disturbance,102
+los-angeles-ca,2026-12-10,Other,1546
+los-angeles-ca,2026-12-10,Theft or break-in,19
+los-angeles-ca,2026-12-10,Traffic,18
+los-angeles-ca,2026-12-10,Violence or threats,85
+los-angeles-ca,2026-12-11,Disturbance,109
+los-angeles-ca,2026-12-11,Other,1571
+los-angeles-ca,2026-12-11,Theft or break-in,19
+los-angeles-ca,2026-12-11,Traffic,20
+los-angeles-ca,2026-12-11,Violence or threats,82
+los-angeles-ca,2026-12-12,Disturbance,184
+los-angeles-ca,2026-12-12,Other,1638
+los-angeles-ca,2026-12-12,Theft or break-in,15
+los-angeles-ca,2026-12-12,Traffic,18
+los-angeles-ca,2026-12-12,Violence or threats,86
+los-angeles-ca,2026-12-13,Disturbance,153
+los-angeles-ca,2026-12-13,Other,1664
+los-angeles-ca,2026-12-13,Theft or break-in,7
+los-angeles-ca,2026-12-13,Traffic,24
+los-angeles-ca,2026-12-13,Violence or threats,94
+los-angeles-ca,2026-12-14,Disturbance,101
+los-angeles-ca,2026-12-14,Other,1534
+los-angeles-ca,2026-12-14,Theft or break-in,13
+los-angeles-ca,2026-12-14,Traffic,20
+los-angeles-ca,2026-12-14,Violence or threats,75
+los-angeles-ca,2026-12-15,Disturbance,71
+los-angeles-ca,2026-12-15,Other,1478
+los-angeles-ca,2026-12-15,Theft or break-in,25
+los-angeles-ca,2026-12-15,Traffic,20
+los-angeles-ca,2026-12-15,Violence or threats,82
+los-angeles-ca,2026-12-16,Disturbance,94
+los-angeles-ca,2026-12-16,Other,1443
+los-angeles-ca,2026-12-16,Theft or break-in,10
+los-angeles-ca,2026-12-16,Traffic,21
+los-angeles-ca,2026-12-16,Violence or threats,69
+los-angeles-ca,2026-12-17,Disturbance,85
+los-angeles-ca,2026-12-17,Other,1443
+los-angeles-ca,2026-12-17,Theft or break-in,18
+los-angeles-ca,2026-12-17,Traffic,18
+los-angeles-ca,2026-12-17,Violence or threats,73
+los-angeles-ca,2026-12-18,Disturbance,93
+los-angeles-ca,2026-12-18,Other,1336
+los-angeles-ca,2026-12-18,Theft or break-in,13
+los-angeles-ca,2026-12-18,Traffic,17
+los-angeles-ca,2026-12-18,Violence or threats,92
+montgomery-county-md,2026-11-19,Disturbance,75
+montgomery-county-md,2026-11-19,Other,194
+montgomery-county-md,2026-11-19,Theft or break-in,58
+montgomery-county-md,2026-11-19,Traffic,108
+montgomery-county-md,2026-11-19,Violence or threats,60
+montgomery-county-md,2026-11-20,Disturbance,93
+montgomery-county-md,2026-11-20,Other,199
+montgomery-county-md,2026-11-20,Theft or break-in,68
+montgomery-county-md,2026-11-20,Traffic,111
+montgomery-county-md,2026-11-20,Violence or threats,66
+montgomery-county-md,2026-11-21,Disturbance,124
+montgomery-county-md,2026-11-21,Other,165
+montgomery-county-md,2026-11-21,Theft or break-in,57
+montgomery-county-md,2026-11-21,Traffic,89
+montgomery-county-md,2026-11-21,Violence or threats,83
+montgomery-county-md,2026-11-22,Disturbance,99
+montgomery-county-md,2026-11-22,Other,129
+montgomery-county-md,2026-11-22,Theft or break-in,64
+montgomery-county-md,2026-11-22,Traffic,88
+montgomery-county-md,2026-11-22,Violence or threats,74
+montgomery-county-md,2026-11-23,Disturbance,96
+montgomery-county-md,2026-11-23,Other,189
+montgomery-county-md,2026-11-23,Theft or break-in,77
+montgomery-county-md,2026-11-23,Traffic,89
+montgomery-county-md,2026-11-23,Violence or threats,72
+montgomery-county-md,2026-11-24,Disturbance,74
+montgomery-county-md,2026-11-24,Other,170
+montgomery-county-md,2026-11-24,Theft or break-in,75
+montgomery-county-md,2026-11-24,Traffic,98
+montgomery-county-md,2026-11-24,Violence or threats,52
+montgomery-county-md,2026-11-25,Disturbance,103
+montgomery-county-md,2026-11-25,Other,197
+montgomery-county-md,2026-11-25,Theft or break-in,103
+montgomery-county-md,2026-11-25,Traffic,82
+montgomery-county-md,2026-11-25,Violence or threats,70
+montgomery-county-md,2026-11-26,Disturbance,95
+montgomery-county-md,2026-11-26,Other,198
+montgomery-county-md,2026-11-26,Theft or break-in,38
+montgomery-county-md,2026-11-26,Traffic,329
+montgomery-county-md,2026-11-26,Violence or threats,55
+montgomery-county-md,2026-11-27,Disturbance,105
+montgomery-county-md,2026-11-27,Other,178
+montgomery-county-md,2026-11-27,Theft or break-in,68
+montgomery-county-md,2026-11-27,Traffic,93
+montgomery-county-md,2026-11-27,Violence or threats,60
+montgomery-county-md,2026-11-28,Disturbance,98
+montgomery-county-md,2026-11-28,Other,180
+montgomery-county-md,2026-11-28,Theft or break-in,54
+montgomery-county-md,2026-11-28,Traffic,73
+montgomery-county-md,2026-11-28,Violence or threats,64
+montgomery-county-md,2026-11-29,Disturbance,105
+montgomery-county-md,2026-11-29,Other,169
+montgomery-county-md,2026-11-29,Theft or break-in,61
+montgomery-county-md,2026-11-29,Traffic,71
+montgomery-county-md,2026-11-29,Violence or threats,73
+montgomery-county-md,2026-11-30,Disturbance,79
+montgomery-county-md,2026-11-30,Other,199
+montgomery-county-md,2026-11-30,Theft or break-in,84
+montgomery-county-md,2026-11-30,Traffic,115
+montgomery-county-md,2026-11-30,Violence or threats,75
+montgomery-county-md,2026-12-01,Disturbance,91
+montgomery-county-md,2026-12-01,Other,176
+montgomery-county-md,2026-12-01,Theft or break-in,106
+montgomery-county-md,2026-12-01,Traffic,91
+montgomery-county-md,2026-12-01,Violence or threats,69
+montgomery-county-md,2026-12-02,Disturbance,98
+montgomery-county-md,2026-12-02,Other,203
+montgomery-county-md,2026-12-02,Theft or break-in,82
+montgomery-county-md,2026-12-02,Traffic,105
+montgomery-county-md,2026-12-02,Violence or threats,75
+montgomery-county-md,2026-12-03,Disturbance,103
+montgomery-county-md,2026-12-03,Other,184
+montgomery-county-md,2026-12-03,Theft or break-in,59
+montgomery-county-md,2026-12-03,Traffic,109
+montgomery-county-md,2026-12-03,Violence or threats,56
+montgomery-county-md,2026-12-04,Disturbance,111
+montgomery-county-md,2026-12-04,Other,167
+montgomery-county-md,2026-12-04,Theft or break-in,97
+montgomery-county-md,2026-12-04,Traffic,109
+montgomery-county-md,2026-12-04,Violence or threats,93
+montgomery-county-md,2026-12-05,Disturbance,136
+montgomery-county-md,2026-12-05,Other,164
+montgomery-county-md,2026-12-05,Theft or break-in,63
+montgomery-county-md,2026-12-05,Traffic,85
+montgomery-county-md,2026-12-05,Violence or threats,80
+montgomery-county-md,2026-12-06,Disturbance,108
+montgomery-county-md,2026-12-06,Other,158
+montgomery-county-md,2026-12-06,Theft or break-in,59
+montgomery-county-md,2026-12-06,Traffic,82
+montgomery-county-md,2026-12-06,Violence or threats,62
+montgomery-county-md,2026-12-07,Disturbance,74
+montgomery-county-md,2026-12-07,Other,169
+montgomery-county-md,2026-12-07,Theft or break-in,71
+montgomery-county-md,2026-12-07,Traffic,120
+montgomery-county-md,2026-12-07,Violence or threats,61
+montgomery-county-md,2026-12-08,Disturbance,62
+montgomery-county-md,2026-12-08,Other,180
+montgomery-county-md,2026-12-08,Theft or break-in,95
+montgomery-county-md,2026-12-08,Traffic,96
+montgomery-county-md,2026-12-08,Violence or threats,75
+montgomery-county-md,2026-12-09,Disturbance,92
+montgomery-county-md,2026-12-09,Other,183
+montgomery-county-md,2026-12-09,Theft or break-in,67
+montgomery-county-md,2026-12-09,Traffic,110
+montgomery-county-md,2026-12-09,Violence or threats,56
+montgomery-county-md,2026-12-10,Disturbance,90
+montgomery-county-md,2026-12-10,Other,192
+montgomery-county-md,2026-12-10,Theft or break-in,86
+montgomery-county-md,2026-12-10,Traffic,71
+montgomery-county-md,2026-12-10,Violence or threats,66
+montgomery-county-md,2026-12-11,Disturbance,85
+montgomery-county-md,2026-12-11,Other,163
+montgomery-county-md,2026-12-11,Theft or break-in,71
+montgomery-county-md,2026-12-11,Traffic,73
+montgomery-county-md,2026-12-11,Violence or threats,61
+montgomery-county-md,2026-12-12,Disturbance,139
+montgomery-county-md,2026-12-12,Other,145
+montgomery-county-md,2026-12-12,Theft or break-in,70
+montgomery-county-md,2026-12-12,Traffic,80
+montgomery-county-md,2026-12-12,Violence or threats,60
+montgomery-county-md,2026-12-13,Disturbance,95
+montgomery-county-md,2026-12-13,Other,152
+montgomery-county-md,2026-12-13,Theft or break-in,55
+montgomery-county-md,2026-12-13,Traffic,61
+montgomery-county-md,2026-12-13,Violence or threats,56
+montgomery-county-md,2026-12-14,Disturbance,70
+montgomery-county-md,2026-12-14,Other,146
+montgomery-county-md,2026-12-14,Theft or break-in,60
+montgomery-county-md,2026-12-14,Traffic,133
+montgomery-county-md,2026-12-14,Violence or threats,53
+montgomery-county-md,2026-12-15,Disturbance,88
+montgomery-county-md,2026-12-15,Other,164
+montgomery-county-md,2026-12-15,Theft or break-in,81
+montgomery-county-md,2026-12-15,Traffic,94
+montgomery-county-md,2026-12-15,Violence or threats,72
+montgomery-county-md,2026-12-16,Disturbance,84
+montgomery-county-md,2026-12-16,Other,169
+montgomery-county-md,2026-12-16,Theft or break-in,65
+montgomery-county-md,2026-12-16,Traffic,112
+montgomery-county-md,2026-12-16,Violence or threats,67
+montgomery-county-md,2026-12-17,Disturbance,73
+montgomery-county-md,2026-12-17,Other,160
+montgomery-county-md,2026-12-17,Theft or break-in,64
+montgomery-county-md,2026-12-17,Traffic,106
+montgomery-county-md,2026-12-17,Violence or threats,58
+montgomery-county-md,2026-12-18,Disturbance,94
+montgomery-county-md,2026-12-18,Other,193
+montgomery-county-md,2026-12-18,Theft or break-in,52
+montgomery-county-md,2026-12-18,Traffic,92
+montgomery-county-md,2026-12-18,Violence or threats,80
+montgomery-county-md,2026-12-19,Disturbance,85
+montgomery-county-md,2026-12-19,Other,156
+montgomery-county-md,2026-12-19,Theft or break-in,78
+montgomery-county-md,2026-12-19,Traffic,74
+montgomery-county-md,2026-12-19,Violence or threats,49
+montgomery-county-md,2026-12-20,Disturbance,91
+montgomery-county-md,2026-12-20,Other,148
+montgomery-county-md,2026-12-20,Theft or break-in,33
+montgomery-county-md,2026-12-20,Traffic,85
+montgomery-county-md,2026-12-20,Violence or threats,83
+montgomery-county-md,2026-12-21,Disturbance,89
+montgomery-county-md,2026-12-21,Other,191
+montgomery-county-md,2026-12-21,Theft or break-in,54
+montgomery-county-md,2026-12-21,Traffic,91
+montgomery-county-md,2026-12-21,Violence or threats,69
+montgomery-county-md,2026-12-22,Disturbance,91
+montgomery-county-md,2026-12-22,Other,156
+montgomery-county-md,2026-12-22,Theft or break-in,92
+montgomery-county-md,2026-12-22,Traffic,73
+montgomery-county-md,2026-12-22,Violence or threats,53
+new-orleans-la,2026-11-19,Disturbance,105
+new-orleans-la,2026-11-19,Other,331
+new-orleans-la,2026-11-19,Theft or break-in,44
+new-orleans-la,2026-11-19,Traffic,72
+new-orleans-la,2026-11-19,Violence or threats,67
+new-orleans-la,2026-11-20,Disturbance,112
+new-orleans-la,2026-11-20,Other,272
+new-orleans-la,2026-11-20,Theft or break-in,49
+new-orleans-la,2026-11-20,Traffic,98
+new-orleans-la,2026-11-20,Violence or threats,60
+new-orleans-la,2026-11-21,Disturbance,118
+new-orleans-la,2026-11-21,Other,267
+new-orleans-la,2026-11-21,Theft or break-in,42
+new-orleans-la,2026-11-21,Traffic,99
+new-orleans-la,2026-11-21,Violence or threats,79
+new-orleans-la,2026-11-22,Disturbance,82
+new-orleans-la,2026-11-22,Other,294
+new-orleans-la,2026-11-22,Theft or break-in,35
+new-orleans-la,2026-11-22,Traffic,134
+new-orleans-la,2026-11-22,Violence or threats,88
+new-orleans-la,2026-11-23,Disturbance,115
+new-orleans-la,2026-11-23,Other,277
+new-orleans-la,2026-11-23,Theft or break-in,45
+new-orleans-la,2026-11-23,Traffic,84
+new-orleans-la,2026-11-23,Violence or threats,69
+new-orleans-la,2026-11-24,Disturbance,96
+new-orleans-la,2026-11-24,Other,255
+new-orleans-la,2026-11-24,Theft or break-in,45
+new-orleans-la,2026-11-24,Traffic,62
+new-orleans-la,2026-11-24,Violence or threats,57
+new-orleans-la,2026-11-25,Disturbance,79
+new-orleans-la,2026-11-25,Other,268
+new-orleans-la,2026-11-25,Theft or break-in,44
+new-orleans-la,2026-11-25,Traffic,84
+new-orleans-la,2026-11-25,Violence or threats,63
+new-orleans-la,2026-11-26,Disturbance,78
+new-orleans-la,2026-11-26,Other,280
+new-orleans-la,2026-11-26,Theft or break-in,22
+new-orleans-la,2026-11-26,Traffic,64
+new-orleans-la,2026-11-26,Violence or threats,68
+new-orleans-la,2026-11-27,Disturbance,87
+new-orleans-la,2026-11-27,Other,274
+new-orleans-la,2026-11-27,Theft or break-in,31
+new-orleans-la,2026-11-27,Traffic,85
+new-orleans-la,2026-11-27,Violence or threats,56
+new-orleans-la,2026-11-28,Disturbance,115
+new-orleans-la,2026-11-28,Other,250
+new-orleans-la,2026-11-28,Theft or break-in,50
+new-orleans-la,2026-11-28,Traffic,107
+new-orleans-la,2026-11-28,Violence or threats,61
+new-orleans-la,2026-11-29,Disturbance,112
+new-orleans-la,2026-11-29,Other,269
+new-orleans-la,2026-11-29,Theft or break-in,65
+new-orleans-la,2026-11-29,Traffic,105
+new-orleans-la,2026-11-29,Violence or threats,68
+new-orleans-la,2026-11-30,Disturbance,98
+new-orleans-la,2026-11-30,Other,280
+new-orleans-la,2026-11-30,Theft or break-in,48
+new-orleans-la,2026-11-30,Traffic,71
+new-orleans-la,2026-11-30,Violence or threats,65
+new-orleans-la,2026-12-01,Disturbance,102
+new-orleans-la,2026-12-01,Other,287
+new-orleans-la,2026-12-01,Theft or break-in,41
+new-orleans-la,2026-12-01,Traffic,89
+new-orleans-la,2026-12-01,Violence or threats,60
+new-orleans-la,2026-12-02,Disturbance,101
+new-orleans-la,2026-12-02,Other,218
+new-orleans-la,2026-12-02,Theft or break-in,35
+new-orleans-la,2026-12-02,Traffic,67
+new-orleans-la,2026-12-02,Violence or threats,55
+new-orleans-la,2026-12-03,Disturbance,101
+new-orleans-la,2026-12-03,Other,293
+new-orleans-la,2026-12-03,Theft or break-in,38
+new-orleans-la,2026-12-03,Traffic,109
+new-orleans-la,2026-12-03,Violence or threats,66
+new-orleans-la,2026-12-04,Disturbance,109
+new-orleans-la,2026-12-04,Other,313
+new-orleans-la,2026-12-04,Theft or break-in,48
+new-orleans-la,2026-12-04,Traffic,113
+new-orleans-la,2026-12-04,Violence or threats,68
+new-orleans-la,2026-12-05,Disturbance,104
+new-orleans-la,2026-12-05,Other,315
+new-orleans-la,2026-12-05,Theft or break-in,39
+new-orleans-la,2026-12-05,Traffic,103
+new-orleans-la,2026-12-05,Violence or threats,70
+new-orleans-la,2026-12-06,Disturbance,82
+new-orleans-la,2026-12-06,Other,297
+new-orleans-la,2026-12-06,Theft or break-in,56
+new-orleans-la,2026-12-06,Traffic,86
+new-orleans-la,2026-12-06,Violence or threats,71
+new-orleans-la,2026-12-07,Disturbance,88
+new-orleans-la,2026-12-07,Other,290
+new-orleans-la,2026-12-07,Theft or break-in,54
+new-orleans-la,2026-12-07,Traffic,100
+new-orleans-la,2026-12-07,Violence or threats,65
+new-orleans-la,2026-12-08,Disturbance,103
+new-orleans-la,2026-12-08,Other,338
+new-orleans-la,2026-12-08,Theft or break-in,48
+new-orleans-la,2026-12-08,Traffic,99
+new-orleans-la,2026-12-08,Violence or threats,68
+new-orleans-la,2026-12-09,Disturbance,96
+new-orleans-la,2026-12-09,Other,275
+new-orleans-la,2026-12-09,Theft or break-in,34
+new-orleans-la,2026-12-09,Traffic,93
+new-orleans-la,2026-12-09,Violence or threats,61
+new-orleans-la,2026-12-10,Disturbance,82
+new-orleans-la,2026-12-10,Other,243
+new-orleans-la,2026-12-10,Theft or break-in,57
+new-orleans-la,2026-12-10,Traffic,148
+new-orleans-la,2026-12-10,Violence or threats,56
+new-orleans-la,2026-12-11,Disturbance,86
+new-orleans-la,2026-12-11,Other,272
+new-orleans-la,2026-12-11,Theft or break-in,41
+new-orleans-la,2026-12-11,Traffic,116
+new-orleans-la,2026-12-11,Violence or threats,77
+new-orleans-la,2026-12-12,Disturbance,93
+new-orleans-la,2026-12-12,Other,258
+new-orleans-la,2026-12-12,Theft or break-in,45
+new-orleans-la,2026-12-12,Traffic,91
+new-orleans-la,2026-12-12,Violence or threats,56
+new-orleans-la,2026-12-13,Disturbance,70
+new-orleans-la,2026-12-13,Other,222
+new-orleans-la,2026-12-13,Theft or break-in,33
+new-orleans-la,2026-12-13,Traffic,104
+new-orleans-la,2026-12-13,Violence or threats,54
+new-orleans-la,2026-12-14,Disturbance,87
+new-orleans-la,2026-12-14,Other,276
+new-orleans-la,2026-12-14,Theft or break-in,38
+new-orleans-la,2026-12-14,Traffic,98
+new-orleans-la,2026-12-14,Violence or threats,68
+new-orleans-la,2026-12-15,Disturbance,102
+new-orleans-la,2026-12-15,Other,315
+new-orleans-la,2026-12-15,Theft or break-in,46
+new-orleans-la,2026-12-15,Traffic,77
+new-orleans-la,2026-12-15,Violence or threats,75
+new-orleans-la,2026-12-16,Disturbance,81
+new-orleans-la,2026-12-16,Other,282
+new-orleans-la,2026-12-16,Theft or break-in,34
+new-orleans-la,2026-12-16,Traffic,97
+new-orleans-la,2026-12-16,Violence or threats,61
+new-orleans-la,2026-12-17,Disturbance,96
+new-orleans-la,2026-12-17,Other,269
+new-orleans-la,2026-12-17,Theft or break-in,38
+new-orleans-la,2026-12-17,Traffic,109
+new-orleans-la,2026-12-17,Violence or threats,42
+new-orleans-la,2026-12-19,Disturbance,4
+new-orleans-la,2026-12-19,Other,11
+new-orleans-la,2026-12-19,Theft or break-in,6
+new-orleans-la,2026-12-19,Traffic,7
+new-orleans-la,2026-12-19,Violence or threats,12
+new-orleans-la,2026-12-20,Disturbance,91
+new-orleans-la,2026-12-20,Other,218
+new-orleans-la,2026-12-20,Theft or break-in,40
+new-orleans-la,2026-12-20,Traffic,89
+new-orleans-la,2026-12-20,Violence or threats,92
+new-orleans-la,2026-12-21,Disturbance,94
+new-orleans-la,2026-12-21,Other,266
+new-orleans-la,2026-12-21,Theft or break-in,52
+new-orleans-la,2026-12-21,Traffic,77
+new-orleans-la,2026-12-21,Violence or threats,57
+new-orleans-la,2026-12-22,Disturbance,95
+new-orleans-la,2026-12-22,Other,264
+new-orleans-la,2026-12-22,Theft or break-in,61
+new-orleans-la,2026-12-22,Traffic,94
+new-orleans-la,2026-12-22,Violence or threats,62
+phoenix-az,2026-11-19,Disturbance,290
+phoenix-az,2026-11-19,Other,470
+phoenix-az,2026-11-19,Theft or break-in,169
+phoenix-az,2026-11-19,Traffic,226
+phoenix-az,2026-11-19,Violence or threats,267
+phoenix-az,2026-11-20,Disturbance,347
+phoenix-az,2026-11-20,Other,529
+phoenix-az,2026-11-20,Theft or break-in,176
+phoenix-az,2026-11-20,Traffic,273
+phoenix-az,2026-11-20,Violence or threats,307
+phoenix-az,2026-11-21,Disturbance,440
+phoenix-az,2026-11-21,Other,497
+phoenix-az,2026-11-21,Theft or break-in,136
+phoenix-az,2026-11-21,Traffic,206
+phoenix-az,2026-11-21,Violence or threats,292
+phoenix-az,2026-11-22,Disturbance,386
+phoenix-az,2026-11-22,Other,443
+phoenix-az,2026-11-22,Theft or break-in,137
+phoenix-az,2026-11-22,Traffic,141
+phoenix-az,2026-11-22,Violence or threats,336
+phoenix-az,2026-11-23,Disturbance,315
+phoenix-az,2026-11-23,Other,524
+phoenix-az,2026-11-23,Theft or break-in,174
+phoenix-az,2026-11-23,Traffic,233
+phoenix-az,2026-11-23,Violence or threats,311
+phoenix-az,2026-11-24,Disturbance,359
+phoenix-az,2026-11-24,Other,535
+phoenix-az,2026-11-24,Theft or break-in,166
+phoenix-az,2026-11-24,Traffic,221
+phoenix-az,2026-11-24,Violence or threats,255
+phoenix-az,2026-11-25,Disturbance,345
+phoenix-az,2026-11-25,Other,451
+phoenix-az,2026-11-25,Theft or break-in,144
+phoenix-az,2026-11-25,Traffic,240
+phoenix-az,2026-11-25,Violence or threats,263
+phoenix-az,2026-11-26,Disturbance,348
+phoenix-az,2026-11-26,Other,407
+phoenix-az,2026-11-26,Theft or break-in,108
+phoenix-az,2026-11-26,Traffic,144
+phoenix-az,2026-11-26,Violence or threats,270
+phoenix-az,2026-11-27,Disturbance,349
+phoenix-az,2026-11-27,Other,454
+phoenix-az,2026-11-27,Theft or break-in,145
+phoenix-az,2026-11-27,Traffic,173
+phoenix-az,2026-11-27,Violence or threats,293
+phoenix-az,2026-11-28,Disturbance,423
+phoenix-az,2026-11-28,Other,423
+phoenix-az,2026-11-28,Theft or break-in,141
+phoenix-az,2026-11-28,Traffic,162
+phoenix-az,2026-11-28,Violence or threats,319
+phoenix-az,2026-11-29,Disturbance,374
+phoenix-az,2026-11-29,Other,429
+phoenix-az,2026-11-29,Theft or break-in,145
+phoenix-az,2026-11-29,Traffic,155
+phoenix-az,2026-11-29,Violence or threats,298
+phoenix-az,2026-11-30,Disturbance,299
+phoenix-az,2026-11-30,Other,465
+phoenix-az,2026-11-30,Theft or break-in,162
+phoenix-az,2026-11-30,Traffic,236
+phoenix-az,2026-11-30,Violence or threats,279
+phoenix-az,2026-12-01,Disturbance,341
+phoenix-az,2026-12-01,Other,623
+phoenix-az,2026-12-01,Theft or break-in,176
+phoenix-az,2026-12-01,Traffic,254
+phoenix-az,2026-12-01,Violence or threats,299
+phoenix-az,2026-12-02,Disturbance,343
+phoenix-az,2026-12-02,Other,453
+phoenix-az,2026-12-02,Theft or break-in,151
+phoenix-az,2026-12-02,Traffic,278
+phoenix-az,2026-12-02,Violence or threats,264
+phoenix-az,2026-12-03,Disturbance,344
+phoenix-az,2026-12-03,Other,552
+phoenix-az,2026-12-03,Theft or break-in,143
+phoenix-az,2026-12-03,Traffic,266
+phoenix-az,2026-12-03,Violence or threats,287
+phoenix-az,2026-12-04,Disturbance,388
+phoenix-az,2026-12-04,Other,544
+phoenix-az,2026-12-04,Theft or break-in,168
+phoenix-az,2026-12-04,Traffic,217
+phoenix-az,2026-12-04,Violence or threats,354
+phoenix-az,2026-12-05,Disturbance,441
+phoenix-az,2026-12-05,Other,501
+phoenix-az,2026-12-05,Theft or break-in,146
+phoenix-az,2026-12-05,Traffic,186
+phoenix-az,2026-12-05,Violence or threats,291
+phoenix-az,2026-12-06,Disturbance,350
+phoenix-az,2026-12-06,Other,438
+phoenix-az,2026-12-06,Theft or break-in,164
+phoenix-az,2026-12-06,Traffic,186
+phoenix-az,2026-12-06,Violence or threats,307
+phoenix-az,2026-12-07,Disturbance,366
+phoenix-az,2026-12-07,Other,481
+phoenix-az,2026-12-07,Theft or break-in,177
+phoenix-az,2026-12-07,Traffic,233
+phoenix-az,2026-12-07,Violence or threats,308
+phoenix-az,2026-12-08,Disturbance,335
+phoenix-az,2026-12-08,Other,482
+phoenix-az,2026-12-08,Theft or break-in,173
+phoenix-az,2026-12-08,Traffic,237
+phoenix-az,2026-12-08,Violence or threats,285
+phoenix-az,2026-12-09,Disturbance,294
+phoenix-az,2026-12-09,Other,522
+phoenix-az,2026-12-09,Theft or break-in,155
+phoenix-az,2026-12-09,Traffic,258
+phoenix-az,2026-12-09,Violence or threats,229
+phoenix-az,2026-12-10,Disturbance,327
+phoenix-az,2026-12-10,Other,460
+phoenix-az,2026-12-10,Theft or break-in,142
+phoenix-az,2026-12-10,Traffic,259
+phoenix-az,2026-12-10,Violence or threats,287
+phoenix-az,2026-12-11,Disturbance,373
+phoenix-az,2026-12-11,Other,507
+phoenix-az,2026-12-11,Theft or break-in,144
+phoenix-az,2026-12-11,Traffic,222
+phoenix-az,2026-12-11,Violence or threats,325
+phoenix-az,2026-12-12,Disturbance,392
+phoenix-az,2026-12-12,Other,446
+phoenix-az,2026-12-12,Theft or break-in,148
+phoenix-az,2026-12-12,Traffic,191
+phoenix-az,2026-12-12,Violence or threats,304
+phoenix-az,2026-12-13,Disturbance,330
+phoenix-az,2026-12-13,Other,452
+phoenix-az,2026-12-13,Theft or break-in,131
+phoenix-az,2026-12-13,Traffic,167
+phoenix-az,2026-12-13,Violence or threats,321
+phoenix-az,2026-12-14,Disturbance,305
+phoenix-az,2026-12-14,Other,510
+phoenix-az,2026-12-14,Theft or break-in,166
+phoenix-az,2026-12-14,Traffic,239
+phoenix-az,2026-12-14,Violence or threats,250
+phoenix-az,2026-12-15,Disturbance,320
+phoenix-az,2026-12-15,Other,538
+phoenix-az,2026-12-15,Theft or break-in,145
+phoenix-az,2026-12-15,Traffic,250
+phoenix-az,2026-12-15,Violence or threats,294
+san-francisco-ca,2026-11-19,Disturbance,13
+san-francisco-ca,2026-11-19,Other,9
+san-francisco-ca,2026-11-19,Theft or break-in,4
+san-francisco-ca,2026-11-19,Traffic,10
+san-francisco-ca,2026-11-19,Violence or threats,9
+san-francisco-ca,2026-11-20,Disturbance,163
+san-francisco-ca,2026-11-20,Other,195
+san-francisco-ca,2026-11-20,Theft or break-in,44
+san-francisco-ca,2026-11-20,Traffic,36
+san-francisco-ca,2026-11-20,Violence or threats,134
+san-francisco-ca,2026-11-21,Disturbance,207
+san-francisco-ca,2026-11-21,Other,217
+san-francisco-ca,2026-11-21,Theft or break-in,51
+san-francisco-ca,2026-11-21,Traffic,44
+san-francisco-ca,2026-11-21,Violence or threats,180
+san-francisco-ca,2026-11-22,Disturbance,183
+san-francisco-ca,2026-11-22,Other,182
+san-francisco-ca,2026-11-22,Theft or break-in,41
+san-francisco-ca,2026-11-22,Traffic,29
+san-francisco-ca,2026-11-22,Violence or threats,180
+san-francisco-ca,2026-11-23,Disturbance,165
+san-francisco-ca,2026-11-23,Other,215
+san-francisco-ca,2026-11-23,Theft or break-in,49
+san-francisco-ca,2026-11-23,Traffic,25
+san-francisco-ca,2026-11-23,Violence or threats,150
+san-francisco-ca,2026-11-24,Disturbance,150
+san-francisco-ca,2026-11-24,Other,198
+san-francisco-ca,2026-11-24,Theft or break-in,53
+san-francisco-ca,2026-11-24,Traffic,19
+san-francisco-ca,2026-11-24,Violence or threats,169
+san-francisco-ca,2026-11-25,Disturbance,145
+san-francisco-ca,2026-11-25,Other,210
+san-francisco-ca,2026-11-25,Theft or break-in,46
+san-francisco-ca,2026-11-25,Traffic,27
+san-francisco-ca,2026-11-25,Violence or threats,128
+san-francisco-ca,2026-11-26,Disturbance,147
+san-francisco-ca,2026-11-26,Other,192
+san-francisco-ca,2026-11-26,Theft or break-in,40
+san-francisco-ca,2026-11-26,Traffic,22
+san-francisco-ca,2026-11-26,Violence or threats,143
+san-francisco-ca,2026-11-27,Disturbance,168
+san-francisco-ca,2026-11-27,Other,195
+san-francisco-ca,2026-11-27,Theft or break-in,48
+san-francisco-ca,2026-11-27,Traffic,19
+san-francisco-ca,2026-11-27,Violence or threats,154
+san-francisco-ca,2026-11-28,Disturbance,172
+san-francisco-ca,2026-11-28,Other,213
+san-francisco-ca,2026-11-28,Theft or break-in,47
+san-francisco-ca,2026-11-28,Traffic,21
+san-francisco-ca,2026-11-28,Violence or threats,157
+san-francisco-ca,2026-11-29,Disturbance,143
+san-francisco-ca,2026-11-29,Other,222
+san-francisco-ca,2026-11-29,Theft or break-in,49
+san-francisco-ca,2026-11-29,Traffic,13
+san-francisco-ca,2026-11-29,Violence or threats,139
+san-francisco-ca,2026-11-30,Disturbance,131
+san-francisco-ca,2026-11-30,Other,217
+san-francisco-ca,2026-11-30,Theft or break-in,57
+san-francisco-ca,2026-11-30,Traffic,16
+san-francisco-ca,2026-11-30,Violence or threats,159
+san-francisco-ca,2026-12-01,Disturbance,159
+san-francisco-ca,2026-12-01,Other,208
+san-francisco-ca,2026-12-01,Theft or break-in,67
+san-francisco-ca,2026-12-01,Traffic,29
+san-francisco-ca,2026-12-01,Violence or threats,155
+san-francisco-ca,2026-12-02,Disturbance,163
+san-francisco-ca,2026-12-02,Other,209
+san-francisco-ca,2026-12-02,Theft or break-in,49
+san-francisco-ca,2026-12-02,Traffic,34
+san-francisco-ca,2026-12-02,Violence or threats,151
+san-francisco-ca,2026-12-03,Disturbance,179
+san-francisco-ca,2026-12-03,Other,220
+san-francisco-ca,2026-12-03,Theft or break-in,42
+san-francisco-ca,2026-12-03,Traffic,27
+san-francisco-ca,2026-12-03,Violence or threats,144
+san-francisco-ca,2026-12-04,Disturbance,185
+san-francisco-ca,2026-12-04,Other,222
+san-francisco-ca,2026-12-04,Theft or break-in,40
+san-francisco-ca,2026-12-04,Traffic,32
+san-francisco-ca,2026-12-04,Violence or threats,188
+san-francisco-ca,2026-12-05,Disturbance,231
+san-francisco-ca,2026-12-05,Other,210
+san-francisco-ca,2026-12-05,Theft or break-in,53
+san-francisco-ca,2026-12-05,Traffic,51
+san-francisco-ca,2026-12-05,Violence or threats,182
+san-francisco-ca,2026-12-06,Disturbance,173
+san-francisco-ca,2026-12-06,Other,190
+san-francisco-ca,2026-12-06,Theft or break-in,38
+san-francisco-ca,2026-12-06,Traffic,33
+san-francisco-ca,2026-12-06,Violence or threats,157
+san-francisco-ca,2026-12-07,Disturbance,173
+san-francisco-ca,2026-12-07,Other,239
+san-francisco-ca,2026-12-07,Theft or break-in,42
+san-francisco-ca,2026-12-07,Traffic,26
+san-francisco-ca,2026-12-07,Violence or threats,135
+san-francisco-ca,2026-12-08,Disturbance,155
+san-francisco-ca,2026-12-08,Other,208
+san-francisco-ca,2026-12-08,Theft or break-in,48
+san-francisco-ca,2026-12-08,Traffic,32
+san-francisco-ca,2026-12-08,Violence or threats,133
+san-francisco-ca,2026-12-09,Disturbance,147
+san-francisco-ca,2026-12-09,Other,194
+san-francisco-ca,2026-12-09,Theft or break-in,50
+san-francisco-ca,2026-12-09,Traffic,25
+san-francisco-ca,2026-12-09,Violence or threats,169
+san-francisco-ca,2026-12-10,Disturbance,181
+san-francisco-ca,2026-12-10,Other,164
+san-francisco-ca,2026-12-10,Theft or break-in,51
+san-francisco-ca,2026-12-10,Traffic,33
+san-francisco-ca,2026-12-10,Violence or threats,188
+san-francisco-ca,2026-12-11,Disturbance,186
+san-francisco-ca,2026-12-11,Other,211
+san-francisco-ca,2026-12-11,Theft or break-in,42
+san-francisco-ca,2026-12-11,Traffic,34
+san-francisco-ca,2026-12-11,Violence or threats,163
+san-francisco-ca,2026-12-12,Disturbance,215
+san-francisco-ca,2026-12-12,Other,226
+san-francisco-ca,2026-12-12,Theft or break-in,54
+san-francisco-ca,2026-12-12,Traffic,55
+san-francisco-ca,2026-12-12,Violence or threats,228
+san-francisco-ca,2026-12-13,Disturbance,191
+san-francisco-ca,2026-12-13,Other,214
+san-francisco-ca,2026-12-13,Theft or break-in,45
+san-francisco-ca,2026-12-13,Traffic,22
+san-francisco-ca,2026-12-13,Violence or threats,174
+san-francisco-ca,2026-12-14,Disturbance,150
+san-francisco-ca,2026-12-14,Other,220
+san-francisco-ca,2026-12-14,Theft or break-in,57
+san-francisco-ca,2026-12-14,Traffic,29
+san-francisco-ca,2026-12-14,Violence or threats,153
+san-francisco-ca,2026-12-15,Disturbance,156
+san-francisco-ca,2026-12-15,Other,202
+san-francisco-ca,2026-12-15,Theft or break-in,45
+san-francisco-ca,2026-12-15,Traffic,21
+san-francisco-ca,2026-12-15,Violence or threats,152
+san-francisco-ca,2026-12-16,Disturbance,153
+san-francisco-ca,2026-12-16,Other,216
+san-francisco-ca,2026-12-16,Theft or break-in,43
+san-francisco-ca,2026-12-16,Traffic,25
+san-francisco-ca,2026-12-16,Violence or threats,145
+san-francisco-ca,2026-12-17,Disturbance,160
+san-francisco-ca,2026-12-17,Other,210
+san-francisco-ca,2026-12-17,Theft or break-in,43
+san-francisco-ca,2026-12-17,Traffic,28
+san-francisco-ca,2026-12-17,Violence or threats,151
+san-francisco-ca,2026-12-18,Disturbance,169
+san-francisco-ca,2026-12-18,Other,229
+san-francisco-ca,2026-12-18,Theft or break-in,46
+san-francisco-ca,2026-12-18,Traffic,49
+san-francisco-ca,2026-12-18,Violence or threats,163
+san-francisco-ca,2026-12-19,Disturbance,192
+san-francisco-ca,2026-12-19,Other,216
+san-francisco-ca,2026-12-19,Theft or break-in,38
+san-francisco-ca,2026-12-19,Traffic,38
+san-francisco-ca,2026-12-19,Violence or threats,167
+san-francisco-ca,2026-12-20,Disturbance,148
+san-francisco-ca,2026-12-20,Other,206
+san-francisco-ca,2026-12-20,Theft or break-in,34
+san-francisco-ca,2026-12-20,Traffic,28
+san-francisco-ca,2026-12-20,Violence or threats,148
+san-francisco-ca,2026-12-21,Disturbance,14
+san-francisco-ca,2026-12-21,Other,16
+san-francisco-ca,2026-12-21,Theft or break-in,3
+san-francisco-ca,2026-12-21,Traffic,4
+san-francisco-ca,2026-12-21,Violence or threats,10
+san-francisco-ca,2026-12-22,Disturbance,140
+san-francisco-ca,2026-12-22,Other,206
+san-francisco-ca,2026-12-22,Theft or break-in,54
+san-francisco-ca,2026-12-22,Traffic,17
+san-francisco-ca,2026-12-22,Violence or threats,139
+seattle-wa,2026-11-19,Disturbance,200
+seattle-wa,2026-11-19,Other,218
+seattle-wa,2026-11-19,Theft or break-in,84
+seattle-wa,2026-11-19,Traffic,148
+seattle-wa,2026-11-19,Violence or threats,63
+seattle-wa,2026-11-20,Disturbance,199
+seattle-wa,2026-11-20,Other,192
+seattle-wa,2026-11-20,Theft or break-in,80
+seattle-wa,2026-11-20,Traffic,131
+seattle-wa,2026-11-20,Violence or threats,59
+seattle-wa,2026-11-21,Disturbance,241
+seattle-wa,2026-11-21,Other,147
+seattle-wa,2026-11-21,Theft or break-in,72
+seattle-wa,2026-11-21,Traffic,109
+seattle-wa,2026-11-21,Violence or threats,57
+seattle-wa,2026-11-22,Disturbance,213
+seattle-wa,2026-11-22,Other,157
+seattle-wa,2026-11-22,Theft or break-in,58
+seattle-wa,2026-11-22,Traffic,82
+seattle-wa,2026-11-22,Violence or threats,76
+seattle-wa,2026-11-23,Disturbance,214
+seattle-wa,2026-11-23,Other,207
+seattle-wa,2026-11-23,Theft or break-in,90
+seattle-wa,2026-11-23,Traffic,126
+seattle-wa,2026-11-23,Violence or threats,62
+seattle-wa,2026-11-24,Disturbance,214
+seattle-wa,2026-11-24,Other,194
+seattle-wa,2026-11-24,Theft or break-in,81
+seattle-wa,2026-11-24,Traffic,116
+seattle-wa,2026-11-24,Violence or threats,53
+seattle-wa,2026-11-25,Disturbance,203
+seattle-wa,2026-11-25,Other,196
+seattle-wa,2026-11-25,Theft or break-in,72
+seattle-wa,2026-11-25,Traffic,129
+seattle-wa,2026-11-25,Violence or threats,72
+seattle-wa,2026-11-26,Disturbance,150
+seattle-wa,2026-11-26,Other,155
+seattle-wa,2026-11-26,Theft or break-in,56
+seattle-wa,2026-11-26,Traffic,54
+seattle-wa,2026-11-26,Violence or threats,53
+seattle-wa,2026-11-27,Disturbance,189
+seattle-wa,2026-11-27,Other,147
+seattle-wa,2026-11-27,Theft or break-in,88
+seattle-wa,2026-11-27,Traffic,64
+seattle-wa,2026-11-27,Violence or threats,43
+seattle-wa,2026-11-28,Disturbance,211
+seattle-wa,2026-11-28,Other,172
+seattle-wa,2026-11-28,Theft or break-in,81
+seattle-wa,2026-11-28,Traffic,96
+seattle-wa,2026-11-28,Violence or threats,61
+seattle-wa,2026-11-29,Disturbance,202
+seattle-wa,2026-11-29,Other,149
+seattle-wa,2026-11-29,Theft or break-in,67
+seattle-wa,2026-11-29,Traffic,89
+seattle-wa,2026-11-29,Violence or threats,69
+seattle-wa,2026-11-30,Disturbance,185
+seattle-wa,2026-11-30,Other,226
+seattle-wa,2026-11-30,Theft or break-in,84
+seattle-wa,2026-11-30,Traffic,108
+seattle-wa,2026-11-30,Violence or threats,76
+seattle-wa,2026-12-01,Disturbance,218
+seattle-wa,2026-12-01,Other,175
+seattle-wa,2026-12-01,Theft or break-in,94
+seattle-wa,2026-12-01,Traffic,153
+seattle-wa,2026-12-01,Violence or threats,61
+seattle-wa,2026-12-02,Disturbance,203
+seattle-wa,2026-12-02,Other,202
+seattle-wa,2026-12-02,Theft or break-in,77
+seattle-wa,2026-12-02,Traffic,135
+seattle-wa,2026-12-02,Violence or threats,73
+seattle-wa,2026-12-03,Disturbance,200
+seattle-wa,2026-12-03,Other,187
+seattle-wa,2026-12-03,Theft or break-in,72
+seattle-wa,2026-12-03,Traffic,161
+seattle-wa,2026-12-03,Violence or threats,62
+seattle-wa,2026-12-04,Disturbance,241
+seattle-wa,2026-12-04,Other,177
+seattle-wa,2026-12-04,Theft or break-in,78
+seattle-wa,2026-12-04,Traffic,157
+seattle-wa,2026-12-04,Violence or threats,70
+seattle-wa,2026-12-05,Disturbance,221
+seattle-wa,2026-12-05,Other,172
+seattle-wa,2026-12-05,Theft or break-in,57
+seattle-wa,2026-12-05,Traffic,129
+seattle-wa,2026-12-05,Violence or threats,68
+seattle-wa,2026-12-06,Disturbance,240
+seattle-wa,2026-12-06,Other,160
+seattle-wa,2026-12-06,Theft or break-in,66
+seattle-wa,2026-12-06,Traffic,83
+seattle-wa,2026-12-06,Violence or threats,70
+seattle-wa,2026-12-07,Disturbance,229
+seattle-wa,2026-12-07,Other,208
+seattle-wa,2026-12-07,Theft or break-in,77
+seattle-wa,2026-12-07,Traffic,153
+seattle-wa,2026-12-07,Violence or threats,68
+seattle-wa,2026-12-08,Disturbance,223
+seattle-wa,2026-12-08,Other,246
+seattle-wa,2026-12-08,Theft or break-in,62
+seattle-wa,2026-12-08,Traffic,136
+seattle-wa,2026-12-08,Violence or threats,58
+seattle-wa,2026-12-09,Disturbance,211
+seattle-wa,2026-12-09,Other,196
+seattle-wa,2026-12-09,Theft or break-in,74
+seattle-wa,2026-12-09,Traffic,136
+seattle-wa,2026-12-09,Violence or threats,78
+seattle-wa,2026-12-10,Disturbance,218
+seattle-wa,2026-12-10,Other,177
+seattle-wa,2026-12-10,Theft or break-in,76
+seattle-wa,2026-12-10,Traffic,126
+seattle-wa,2026-12-10,Violence or threats,43
+seattle-wa,2026-12-11,Disturbance,207
+seattle-wa,2026-12-11,Other,180
+seattle-wa,2026-12-11,Theft or break-in,84
+seattle-wa,2026-12-11,Traffic,153
+seattle-wa,2026-12-11,Violence or threats,53
+seattle-wa,2026-12-12,Disturbance,223
+seattle-wa,2026-12-12,Other,148
+seattle-wa,2026-12-12,Theft or break-in,60
+seattle-wa,2026-12-12,Traffic,112
+seattle-wa,2026-12-12,Violence or threats,66
+seattle-wa,2026-12-13,Disturbance,228
+seattle-wa,2026-12-13,Other,124
+seattle-wa,2026-12-13,Theft or break-in,53
+seattle-wa,2026-12-13,Traffic,94
+seattle-wa,2026-12-13,Violence or threats,64
+seattle-wa,2026-12-14,Disturbance,233
+seattle-wa,2026-12-14,Other,196
+seattle-wa,2026-12-14,Theft or break-in,97
+seattle-wa,2026-12-14,Traffic,140
+seattle-wa,2026-12-14,Violence or threats,53
+seattle-wa,2026-12-15,Disturbance,206
+seattle-wa,2026-12-15,Other,182
+seattle-wa,2026-12-15,Theft or break-in,70
+seattle-wa,2026-12-15,Traffic,126
+seattle-wa,2026-12-15,Violence or threats,54
+seattle-wa,2026-12-16,Disturbance,197
+seattle-wa,2026-12-16,Other,180
+seattle-wa,2026-12-16,Theft or break-in,79
+seattle-wa,2026-12-16,Traffic,121
+seattle-wa,2026-12-16,Violence or threats,51
+seattle-wa,2026-12-17,Disturbance,216
+seattle-wa,2026-12-17,Other,203
+seattle-wa,2026-12-17,Theft or break-in,82
+seattle-wa,2026-12-17,Traffic,130
+seattle-wa,2026-12-17,Violence or threats,59
+seattle-wa,2026-12-18,Disturbance,238
+seattle-wa,2026-12-18,Other,172
+seattle-wa,2026-12-18,Theft or break-in,85
+seattle-wa,2026-12-18,Traffic,148
+seattle-wa,2026-12-18,Violence or threats,56
+seattle-wa,2026-12-19,Disturbance,220
+seattle-wa,2026-12-19,Other,171
+seattle-wa,2026-12-19,Theft or break-in,66
+seattle-wa,2026-12-19,Traffic,89
+seattle-wa,2026-12-19,Violence or threats,61
+seattle-wa,2026-12-20,Disturbance,182
+seattle-wa,2026-12-20,Other,540
+seattle-wa,2026-12-20,Theft or break-in,60
+seattle-wa,2026-12-20,Traffic,72
+seattle-wa,2026-12-20,Violence or threats,58

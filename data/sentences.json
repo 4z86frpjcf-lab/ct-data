@@ -1,0 +1,104 @@
+{
+ "updated": "2026-12-24T07:32Z",
+ "how": [
+  "Negotiated plea deal",
+  "Open guilty plea",
+  "Guilty at trial"
+ ],
+ "sentence_types": [
+  "State prison",
+  "County jail",
+  "Jail, then probation",
+  "Probation only",
+  "Other"
+ ],
+ "cities": {
+  "philadelphia-pa": {
+   "data_through": "2026-10-30",
+   "week": {
+    "start": "2026-10-24",
+    "end": "2026-10-30",
+    "convictions": 148
+   },
+   "previous_week": {
+    "start": "2026-10-17",
+    "end": "2026-10-23",
+    "convictions": 157
+   },
+   "change_pct": -5.7,
+   "how_convicted": {
+    "Negotiated plea deal": 78,
+    "Open guilty plea": 35,
+    "Guilty at trial": 35
+   },
+   "plea_share": 76,
+   "sentences": null,
+   "years": {
+    "prison_or_jail": 122.0,
+    "probation_or_parole": 344.0
+   },
+   "years_by_offense": [
+    {
+     "offense": "Aggravated Assault",
+     "years": 22.0
+    },
+    {
+     "offense": "Rape",
+     "years": 20.0
+    },
+    {
+     "offense": "Firearm Possession by a Prohibited Person",
+     "years": 18.0
+    },
+    {
+     "offense": "Non-Fatal Shooting",
+     "years": 17.0
+    },
+    {
+     "offense": "Homicide: Shooting",
+     "years": 13.0
+    },
+    {
+     "offense": "Drug Sales",
+     "years": 12.0
+    },
+    {
+     "offense": "Everything else",
+     "years": 20.0
+    }
+   ],
+   "name": "Philadelphia, PA",
+   "source": "Philadelphia District Attorney's Office, Public Data Dashboard (case outcomes, future years of incarceration and supervision)",
+   "source_url": "https://data.philadao.com/",
+   "collected": "2026-12-24T07:32Z"
+  },
+  "san-francisco-ca": {
+   "data_through": "2026-12-18",
+   "week": {
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "convictions": 40
+   },
+   "previous_week": {
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "convictions": 47
+   },
+   "change_pct": -14.9,
+   "how_convicted": null,
+   "plea_share": null,
+   "sentences": {
+    "State prison": 9,
+    "County jail": 1,
+    "Jail, then probation": 28,
+    "Probation only": 2
+   },
+   "years": null,
+   "years_by_offense": [],
+   "name": "San Francisco, CA",
+   "source": "San Francisco District Attorney's Office, Case Resolutions",
+   "source_url": "https://data.sf.gov/d/ynfy-z5kt",
+   "collected": "2026-12-24T07:32Z"
+  }
+ }
+}

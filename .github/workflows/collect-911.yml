@@ -1,0 +1,101 @@
+name: Collect crime tracker data
+
+on:
+  schedule:
+    # Every day at 14:17 UTC (about 9am US Eastern, 1am Melbourne)
+    - cron: "17 14 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-911
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Murders and shootings (news log)
+        run: python collect_shootings.py
+        continue-on-error: true
+
+      - name: Reported crimes
+        run: python collect_crimes.py
+        continue-on-error: true
+
+      - name: Crime history (monthly, members)
+        run: python history_crimes.py
+        continue-on-error: true
+
+      - name: Crime by area and hot-spot forecasts (members)
+        run: python history_areas.py
+        continue-on-error: true
+
+      - name: 911 calls
+        run: python collect_911.py
+        continue-on-error: true
+
+      - name: Traffic stops
+        run: python collect_stops.py
+        continue-on-error: true
+
+      - name: Stop and frisk
+        run: python collect_frisk.py
+        continue-on-error: true
+
+      - name: Arrests
+        run: python collect_arrests.py
+        continue-on-error: true
+
+      - name: Summonses
+        run: python collect_summonses.py
+        continue-on-error: true
+
+      - name: Verdicts
+        run: python collect_verdicts.py
+        continue-on-error: true
+
+      - name: Sentences and plea deals
+        run: python collect_sentences.py
+        continue-on-error: true
+
+      - name: Escapes
+        run: |
+          pip install -q pypdf
+          python collect_escapes.py
+        continue-on-error: true
+
+      - name: Weekly Crime Report
+        run: python make_weekly.py
+        continue-on-error: true
+
+      - name: Professional data package
+        run: |
+          pip install --quiet cryptography
+          python make_pro.py
+        continue-on-error: true
+
+      - name: Remove race from the public files
+        run: python strip_race.py
+
+      - name: Save results
+        run: |
+          git config user.name "ct-data bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Tracker data $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main || true
+            git push
+          fi
