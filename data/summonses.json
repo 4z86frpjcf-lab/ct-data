@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:37Z",
+ "updated": "2026-12-24T15:10Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-06",
@@ -10,32 +10,32 @@
    "week": {
     "start": "2026-11-30",
     "end": "2026-12-06",
-    "summonses": 941
+    "summonses": 927
    },
    "previous_week": {
     "start": "2026-11-23",
     "end": "2026-11-29",
-    "summonses": 1215
+    "summonses": 1197
    },
    "change_pct": -22.6,
    "offenses": {
-    "Open container consumption of alcohol on streets": 437,
-    "Public urination": 84,
+    "Open container consumption of alcohol on streets": 425,
+    "Public urination": 83,
     "Not recorded": 82,
     "Unlicensed general vendor including cont d unlicensed activity": 35,
     "Right of way - failure to yield, physical injury": 32,
     "Unlawful bicycle riding on sidewalk": 31,
-    "Everything else": 240
+    "Everything else": 239
    },
    "typical_fine": 25,
    "top_areas": [
     {
      "area": "Brooklyn",
-     "summonses": 321
+     "summonses": 310
     },
     {
      "area": "Manhattan",
-     "summonses": 278
+     "summonses": 276
     },
     {
      "area": "Queens",
@@ -43,7 +43,7 @@
     },
     {
      "area": "Bronx",
-     "summonses": 82
+     "summonses": 81
     },
     {
      "area": "Staten Island",
@@ -80,7 +80,7 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-24T09:37Z"
+   "collected": "2026-12-24T15:10Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-15",
@@ -151,7 +151,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-24T09:37Z"
+   "collected": "2026-12-24T15:10Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-22",
@@ -228,7 +228,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-24T09:37Z"
+   "collected": "2026-12-24T15:10Z"
   }
  }
 }

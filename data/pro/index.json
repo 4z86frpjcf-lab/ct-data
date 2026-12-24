@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:38Z",
+ "updated": "2026-12-24T15:11Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -19,27 +19,27 @@
   {
    "file": "race-weekly.csv",
    "locked": true,
-   "weeks": 1,
+   "weeks": 2,
    "description": "Race of people arrested, stopped or frisked, by city and week (Monday to Sunday), as recorded by police. Builds up week by week."
   },
   {
    "file": "../crimes-daily.csv",
-   "rows": 5824,
+   "rows": 5904,
    "description": "Reported crimes by city, day and crime group"
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1375,
+   "rows": 1395,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 2763,
+   "rows": 2790,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1266,
+   "rows": 1302,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {

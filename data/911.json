@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:36Z",
+ "updated": "2026-12-24T15:07Z",
  "categories": [
   "Violence or threats",
   "Theft or break-in",
@@ -67,7 +67,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, Call Data",
    "source_url": "https://data.seattle.gov/d/33kz-ixgy",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "phoenix-az": {
    "data_through": "2026-12-15",
@@ -128,129 +128,129 @@
    "name": "Phoenix, AZ",
    "source": "Phoenix Police Department, Calls for Service",
    "source_url": "https://www.phoenixopendata.com/dataset/calls-for-service",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "san-francisco-ca": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-23",
    "latest_day": {
-    "date": "2026-12-22",
-    "calls": 556
+    "date": "2026-12-23",
+    "calls": 562
    },
    "week": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "calls": 3648
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "calls": 3659
    },
    "previous_week": {
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "calls": 4447
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "calls": 4444
    },
-   "change_pct": -18.0,
+   "change_pct": -17.7,
    "by_type": {
-    "Violence or threats": 923,
-    "Theft or break-in": 261,
-    "Disturbance": 976,
-    "Traffic": 189,
-    "Other": 1299
+    "Violence or threats": 925,
+    "Theft or break-in": 269,
+    "Disturbance": 966,
+    "Traffic": 199,
+    "Other": 1300
    },
    "latest_calls": [
     {
-     "time": "2026-12-22T23:40",
-     "type": "Audible alarm",
-     "category": "Other",
-     "area": "Bayview Hunters Point"
-    },
-    {
-     "time": "2026-12-22T23:35",
-     "type": "Assault / battery",
+     "time": "2026-12-23T23:34",
+     "type": "Fight no weapon",
      "category": "Violence or threats",
-     "area": "Hayes Valley"
+     "area": "Excelsior"
     },
     {
-     "time": "2026-12-22T23:23",
+     "time": "2026-12-23T23:33",
      "type": "Noise nuisance",
      "category": "Disturbance",
-     "area": "Mission"
+     "area": "Inner Sunset"
     },
     {
-     "time": "2026-12-22T23:20",
-     "type": "Audible alarm",
-     "category": "Other",
+     "time": "2026-12-23T23:31",
+     "type": "Suspicious vehicle",
+     "category": "Disturbance",
+     "area": "Treasure Island"
+    },
+    {
+     "time": "2026-12-23T23:29",
+     "type": "Drunk driver",
+     "category": "Traffic",
      "area": "Bayview Hunters Point"
     },
     {
-     "time": "2026-12-22T23:11",
-     "type": "Noise nuisance",
-     "category": "Disturbance",
-     "area": "Tenderloin"
+     "time": "2026-12-23T23:18",
+     "type": "Fight no weapon",
+     "category": "Violence or threats",
+     "area": "Inner Sunset"
     }
    ],
    "name": "San Francisco, CA",
    "source": "SF Dept. of Emergency Management, Dispatched Calls for Service (Closed)",
    "source_url": "https://data.sf.gov/d/2zdj-bwza",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "baltimore-md": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-23",
    "latest_day": {
-    "date": "2026-12-22",
-    "calls": 1376
+    "date": "2026-12-23",
+    "calls": 1347
    },
    "week": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "calls": 9550
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "calls": 9532
    },
    "previous_week": {
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "calls": 9956
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "calls": 9922
    },
-   "change_pct": -4.1,
+   "change_pct": -3.9,
    "by_type": {
-    "Violence or threats": 737,
+    "Violence or threats": 720,
     "Theft or break-in": 805,
-    "Disturbance": 1915,
-    "Traffic": 1021,
-    "Other": 5072
+    "Disturbance": 1906,
+    "Traffic": 1005,
+    "Other": 5096
    },
    "latest_calls": [
     {
-     "time": "2026-12-22T23:59",
-     "type": "Dwi",
-     "category": "Traffic",
-     "area": "Washington Hill"
+     "time": "2026-12-23T23:59",
+     "type": "Water rescue",
+     "category": "Other",
+     "area": "Druid Hill Park"
     },
     {
-     "time": "2026-12-22T23:56",
+     "time": "2026-12-23T23:59",
      "type": "911/no voice",
      "category": "Other",
-     "area": "Upton"
+     "area": "Mondawmin"
     },
     {
-     "time": "2026-12-22T23:52",
+     "time": "2026-12-23T23:59",
      "type": "Disorderly",
      "category": "Disturbance",
-     "area": "East Baltimore Midway"
+     "area": "Central Park Heights"
     },
     {
-     "time": "2026-12-22T23:52",
-     "type": "911/no voice",
-     "category": "Other",
-     "area": "Frankford"
+     "time": "2026-12-23T23:59",
+     "type": "Disorderly",
+     "category": "Disturbance",
+     "area": "Care"
     },
     {
-     "time": "2026-12-22T23:49",
-     "type": "911/no voice",
+     "time": "2026-12-23T23:58",
+     "type": "Audible alarm",
      "category": "Other",
-     "area": "Upton"
+     "area": "Carroll - Camden Industrial Area"
     }
    ],
    "name": "Baltimore, MD",
    "source": "Baltimore Police, 911 Calls for Service",
    "source_url": "https://data.baltimorecity.gov/",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "new-orleans-la": {
    "data_through": "2026-12-23",
@@ -311,7 +311,7 @@
    "name": "New Orleans, LA",
    "source": "New Orleans Police Department, Calls for Service",
    "source_url": "https://data.nola.gov/d/es9j-6y5d",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "los-angeles-ca": {
    "data_through": "2026-12-18",
@@ -372,68 +372,68 @@
    "name": "Los Angeles, CA",
    "source": "Los Angeles Police Department, Calls for Service",
    "source_url": "https://data.lacity.org/d/xjgu-z4ju",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "cincinnati-oh": {
-   "data_through": "2026-12-21",
+   "data_through": "2026-12-23",
    "latest_day": {
-    "date": "2026-12-21",
-    "calls": 418
+    "date": "2026-12-23",
+    "calls": 442
    },
    "week": {
-    "start": "2026-12-15",
-    "end": "2026-12-21",
-    "calls": 3013
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "calls": 3033
    },
    "previous_week": {
-    "start": "2026-12-08",
-    "end": "2026-12-14",
-    "calls": 3217
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "calls": 3142
    },
-   "change_pct": -6.3,
+   "change_pct": -3.5,
    "by_type": {
-    "Violence or threats": 533,
-    "Theft or break-in": 223,
-    "Disturbance": 579,
-    "Traffic": 233,
-    "Other": 1445
+    "Violence or threats": 535,
+    "Theft or break-in": 237,
+    "Disturbance": 586,
+    "Traffic": 236,
+    "Other": 1439
    },
    "latest_calls": [
     {
-     "time": "2026-12-21T23:51",
+     "time": "2026-12-23T23:55",
+     "type": "911 Open Line",
+     "category": "Other",
+     "area": "Millvale"
+    },
+    {
+     "time": "2026-12-23T23:47",
+     "type": "Disorderly Conduct",
+     "category": "Disturbance",
+     "area": "West End"
+    },
+    {
+     "time": "2026-12-23T23:41",
      "type": "Emotional Distress - General",
      "category": "Other",
-     "area": "Downtown"
+     "area": "Bond Hill"
     },
     {
-     "time": "2026-12-21T23:42",
+     "time": "2026-12-23T23:41",
      "type": "Disorderly Conduct",
      "category": "Disturbance",
-     "area": "Downtown"
+     "area": "Spring Grove Village"
     },
     {
-     "time": "2026-12-21T23:40",
-     "type": "Other - Not Specified",
-     "category": "Other",
-     "area": "Downtown"
-    },
-    {
-     "time": "2026-12-21T23:33",
-     "type": "Assault",
-     "category": "Violence or threats",
-     "area": "CUF"
-    },
-    {
-     "time": "2026-12-21T23:32",
-     "type": "Disorderly Conduct",
-     "category": "Disturbance",
-     "area": "North Avondale"
+     "time": "2026-12-23T23:40",
+     "type": "Fraud",
+     "category": "Theft or break-in",
+     "area": "West Price Hill"
     }
    ],
    "name": "Cincinnati, OH",
    "source": "Cincinnati Police Department, Calls for Service",
    "source_url": "https://data.cincinnati-oh.gov/d/y8vb-stgi",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "kansas-city-mo": {
    "data_through": "2026-12-04",
@@ -494,33 +494,45 @@
    "name": "Kansas City, MO",
    "source": "Kansas City Police Department, 911 Calls for Service",
    "source_url": "https://data.kcmo.org/d/4cef-rqti",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   },
   "montgomery-county-md": {
    "data_through": "2026-12-23",
    "latest_day": {
     "date": "2026-12-23",
-    "calls": 528
+    "calls": 536
    },
    "week": {
     "start": "2026-12-17",
     "end": "2026-12-23",
-    "calls": 3341
+    "calls": 3349
    },
    "previous_week": {
     "start": "2026-12-10",
     "end": "2026-12-16",
     "calls": 3329
    },
-   "change_pct": 0.4,
+   "change_pct": 0.6,
    "by_type": {
-    "Violence or threats": 462,
+    "Violence or threats": 466,
     "Theft or break-in": 433,
     "Disturbance": 622,
-    "Traffic": 641,
-    "Other": 1183
+    "Traffic": 644,
+    "Other": 1184
    },
    "latest_calls": [
+    {
+     "time": "2026-12-23T23:59",
+     "type": "Traffic/transportation incident",
+     "category": "Traffic",
+     "area": "District 3"
+    },
+    {
+     "time": "2026-12-23T23:51",
+     "type": "Alarmrb - residential burglary/intrusion",
+     "category": "Other",
+     "area": "District 1"
+    },
     {
      "time": "2026-12-23T23:51",
      "type": "Traffic assist for frs",
@@ -538,24 +550,12 @@
      "type": "Alarmrb - residential burglary/intrusion",
      "category": "Other",
      "area": "District 2"
-    },
-    {
-     "time": "2026-12-23T23:42",
-     "type": "Alarmrb - residential burglary/intrusion",
-     "category": "Other",
-     "area": "District 2"
-    },
-    {
-     "time": "2026-12-23T23:38",
-     "type": "Alarmrb - alarm commercial burglary/intrusion",
-     "category": "Other",
-     "area": "District 1"
     }
    ],
    "name": "Montgomery County, MD",
    "source": "Montgomery County Police, Dispatched Incidents",
    "source_url": "https://data.montgomerycountymd.gov/d/98cc-bc7d",
-   "collected": "2026-12-24T09:36Z"
+   "collected": "2026-12-24T15:07Z"
   }
  }
 }

@@ -62,14 +62,14 @@ philadelphia-pa,"Philadelphia, PA",2026-12,District 1,149,15,143,153.2,-3,2.4,8
 philadelphia-pa,"Philadelphia, PA",2026-12,District 7,144,10,154,155.1,-7,2.4,8
 philadelphia-pa,"Philadelphia, PA",2026-12,District 5,90,4,113,94.6,-4,1.5,8
 philadelphia-pa,"Philadelphia, PA",2026-12,District 77,50,1,34,49.3,2,0.8,8
-dallas-tx,"Dallas, TX",2026-12,Northwest division,553,33,474,556.9,-1,17.5,9
-dallas-tx,"Dallas, TX",2026-12,Central division,519,31,384,552.2,-6,16.5,9
-dallas-tx,"Dallas, TX",2026-12,Northeast division,518,34,424,553.2,-6,16.4,9
-dallas-tx,"Dallas, TX",2026-12,Southwest division,476,40,448,486.0,-2,15.1,9
-dallas-tx,"Dallas, TX",2026-12,North Central division,342,18,392,373.8,-9,10.9,9
-dallas-tx,"Dallas, TX",2026-12,South Central division,327,46,305,327.6,0,10.4,9
-dallas-tx,"Dallas, TX",2026-12,Southeast division,316,42,272,347.1,-9,10.0,9
-dallas-tx,"Dallas, TX",2026-12,Cbd division,100,6,71,106.5,-6,3.2,9
+dallas-tx,"Dallas, TX",2026-12,Northwest division,553,33,474,557.0,-1,17.5,9
+dallas-tx,"Dallas, TX",2026-12,Central division,519,31,385,552.2,-6,16.5,9
+dallas-tx,"Dallas, TX",2026-12,Northeast division,519,34,423,553.5,-6,16.5,9
+dallas-tx,"Dallas, TX",2026-12,Southwest division,476,40,446,486.0,-2,15.1,9
+dallas-tx,"Dallas, TX",2026-12,North Central division,343,18,394,374.2,-8,10.9,9
+dallas-tx,"Dallas, TX",2026-12,South Central division,328,46,306,327.7,0,10.4,9
+dallas-tx,"Dallas, TX",2026-12,Southeast division,316,42,272,347.0,-9,10.0,9
+dallas-tx,"Dallas, TX",2026-12,Cbd division,100,6,71,106.6,-6,3.2,9
 austin-tx,"Austin, TX",2026-12,Council district 3,428,50,356,415.2,3,17.2,10
 austin-tx,"Austin, TX",2026-12,Council district 9,413,38,435,433.0,-5,16.6,10
 austin-tx,"Austin, TX",2026-12,Council district 7,324,27,279,296.0,9,13.0,10
@@ -81,23 +81,23 @@ austin-tx,"Austin, TX",2026-12,Council district 10,116,6,112,145.3,-20,4.7,10
 austin-tx,"Austin, TX",2026-12,Council district 8,111,6,104,126.3,-13,4.5,10
 austin-tx,"Austin, TX",2026-12,Council district 6,109,8,115,128.6,-15,4.4,10
 chicago-il,"Chicago, IL",2026-12,District 18,601,59,640,593.7,1,7.3,6
-chicago-il,"Chicago, IL",2026-12,District 12,576,68,574,649.4,-11,7.0,6
+chicago-il,"Chicago, IL",2026-12,District 12,576,68,575,649.5,-11,7.0,6
 chicago-il,"Chicago, IL",2026-12,District 1,528,58,509,540.2,-2,6.4,6
-chicago-il,"Chicago, IL",2026-12,District 19,520,35,486,568.3,-8,6.3,6
+chicago-il,"Chicago, IL",2026-12,District 19,521,35,487,568.4,-8,6.3,6
 chicago-il,"Chicago, IL",2026-12,District 8,510,95,541,515.0,-1,6.2,6
-chicago-il,"Chicago, IL",2026-12,District 2,477,82,433,484.2,-2,5.8,6
+chicago-il,"Chicago, IL",2026-12,District 2,477,82,435,484.4,-1,5.8,6
 chicago-il,"Chicago, IL",2026-12,District 6,450,131,481,450.7,0,5.5,6
 chicago-il,"Chicago, IL",2026-12,District 3,435,127,433,445.1,-2,5.3,6
-chicago-il,"Chicago, IL",2026-12,District 4,411,108,390,443.7,-7,5.0,6
-chicago-il,"Chicago, IL",2026-12,District 9,411,91,412,412.1,0,5.0,6
-chicago-il,"Chicago, IL",2026-12,District 25,406,73,385,433.5,-6,4.9,6
+chicago-il,"Chicago, IL",2026-12,District 4,412,108,391,443.9,-7,5.0,6
+chicago-il,"Chicago, IL",2026-12,District 9,411,91,411,412.0,0,5.0,6
+chicago-il,"Chicago, IL",2026-12,District 25,405,73,385,433.4,-6,4.9,6
 chicago-il,"Chicago, IL",2026-12,District 14,375,31,357,393.6,-5,4.5,6
 chicago-il,"Chicago, IL",2026-12,District 11,364,111,326,374.6,-3,4.4,6
-chicago-il,"Chicago, IL",2026-12,District 7,288,91,313,300.5,-4,3.5,6
+chicago-il,"Chicago, IL",2026-12,District 7,288,91,314,300.7,-4,3.5,6
 chicago-il,"Chicago, IL",2026-12,District 10,273,72,284,270.0,1,3.3,6
 chicago-il,"Chicago, IL",2026-12,District 17,262,31,252,266.6,-2,3.2,6
-chicago-il,"Chicago, IL",2026-12,District 5,260,68,268,281.5,-8,3.2,6
-chicago-il,"Chicago, IL",2026-12,District 16,252,29,244,254.3,-1,3.1,6
+chicago-il,"Chicago, IL",2026-12,District 5,260,68,269,281.6,-8,3.2,6
+chicago-il,"Chicago, IL",2026-12,District 16,253,29,245,254.4,-1,3.1,6
 chicago-il,"Chicago, IL",2026-12,District 24,230,42,259,241.2,-5,2.8,6
 chicago-il,"Chicago, IL",2026-12,District 22,220,49,207,226.6,-3,2.7,6
 chicago-il,"Chicago, IL",2026-12,District 15,214,71,225,241.7,-12,2.6,6
@@ -137,17 +137,17 @@ kansas-city-mo,"Kansas City, MO",2026-12,Metro patrol,348,100,310,349.0,0,19.6,7
 kansas-city-mo,"Kansas City, MO",2026-12,South patrol,223,52,215,211.8,5,12.6,7
 kansas-city-mo,"Kansas City, MO",2026-12,Shoal Creek patrol,132,19,141,152.5,-13,7.5,7
 kansas-city-mo,"Kansas City, MO",2026-12,North patrol,124,19,119,153.4,-19,7.0,7
-baton-rouge-la,"Baton Rouge, LA",2026-12,District 3,255,34,224,263.1,-3,27.3,8
-baton-rouge-la,"Baton Rouge, LA",2026-12,District 1,235,58,236,251.7,-7,25.2,8
-baton-rouge-la,"Baton Rouge, LA",2026-12,District 4,233,53,270,247.6,-6,24.9,8
-baton-rouge-la,"Baton Rouge, LA",2026-12,District 2,185,24,194,214.0,-14,19.8,8
+baton-rouge-la,"Baton Rouge, LA",2026-12,District 3,254,34,222,262.8,-3,27.3,8
+baton-rouge-la,"Baton Rouge, LA",2026-12,District 1,235,58,236,251.8,-7,25.2,8
+baton-rouge-la,"Baton Rouge, LA",2026-12,District 4,232,52,269,247.2,-6,24.9,8
+baton-rouge-la,"Baton Rouge, LA",2026-12,District 2,185,24,194,214.1,-14,19.8,8
 baton-rouge-la,"Baton Rouge, LA",2026-12,District 5,26,2,18,23.5,12,2.8,8
-montgomery-county-md,"Montgomery County, MD",2026-12,Silver Spring,329,26,338,357.8,-8,25.9,10
-montgomery-county-md,"Montgomery County, MD",2026-12,Wheaton,224,32,279,246.9,-9,17.6,10
-montgomery-county-md,"Montgomery County, MD",2026-12,Bethesda,206,15,175,217.4,-5,16.2,10
+montgomery-county-md,"Montgomery County, MD",2026-12,Silver Spring,329,26,339,357.9,-8,25.8,10
+montgomery-county-md,"Montgomery County, MD",2026-12,Wheaton,225,32,282,247.2,-9,17.7,10
+montgomery-county-md,"Montgomery County, MD",2026-12,Bethesda,206,15,176,217.5,-5,16.2,10
 montgomery-county-md,"Montgomery County, MD",2026-12,Rockville,168,17,175,177.2,-5,13.2,10
-montgomery-county-md,"Montgomery County, MD",2026-12,Germantown,160,20,159,177.0,-9,12.6,10
-montgomery-county-md,"Montgomery County, MD",2026-12,Montgomery Village,154,21,166,192.9,-20,12.1,10
+montgomery-county-md,"Montgomery County, MD",2026-12,Germantown,160,20,160,177.1,-9,12.6,10
+montgomery-county-md,"Montgomery County, MD",2026-12,Montgomery Village,155,21,167,193.0,-20,12.2,10
 montgomery-county-md,"Montgomery County, MD",2026-12,Takoma Park,30,2,34,36.8,-18,2.4,10
 colorado-springs-co,"Colorado Springs, CO",2026-12,Stetson Hills division,343,66,335,317.6,8,27.4,14
 colorado-springs-co,"Colorado Springs, CO",2026-12,Gold Hill division,325,77,345,333.8,-3,26.0,14
@@ -212,13 +212,13 @@ minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 5,372,59,418,424.9,-13,21.0,9
 minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 1,338,56,316,346.5,-3,19.1,9
 minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 2,300,26,224,339.6,-12,16.9,9
 minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 4,290,84,269,323.6,-10,16.4,9
-detroit-mi,"Detroit, MI",2026-12,Precinct 3,375,70,402,374.5,0,14.1,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 8,314,78,308,336.8,-7,11.8,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 3,376,70,403,374.6,0,14.1,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 8,314,78,309,336.9,-7,11.8,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 9,305,95,305,314.1,-3,11.4,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 12,275,62,301,300.6,-8,10.3,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 10,246,79,269,253.2,-3,9.2,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 6,242,68,268,254.2,-5,9.1,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 2,227,69,219,243.5,-7,8.5,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 2,227,69,220,243.7,-7,8.5,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 11,194,62,207,211.6,-8,7.3,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 7,182,36,196,194.9,-7,6.8,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 5,168,52,181,181.8,-7,6.3,8

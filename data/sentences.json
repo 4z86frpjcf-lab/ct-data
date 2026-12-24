@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:38Z",
+ "updated": "2026-12-24T15:10Z",
  "how": [
   "Negotiated plea deal",
   "Open guilty plea",
@@ -70,7 +70,7 @@
    "name": "Philadelphia, PA",
    "source": "Philadelphia District Attorney's Office, Public Data Dashboard (case outcomes, future years of incarceration and supervision)",
    "source_url": "https://data.philadao.com/",
-   "collected": "2026-12-24T09:38Z"
+   "collected": "2026-12-24T15:10Z"
   },
   "san-francisco-ca": {
    "data_through": "2026-12-18",
@@ -98,7 +98,7 @@
    "name": "San Francisco, CA",
    "source": "San Francisco District Attorney's Office, Case Resolutions",
    "source_url": "https://data.sf.gov/d/ynfy-z5kt",
-   "collected": "2026-12-24T09:38Z"
+   "collected": "2026-12-24T15:10Z"
   }
  }
 }

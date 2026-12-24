@@ -2730,37 +2730,37 @@ dallas-tx,2026-08,South Central division,331,50
 dallas-tx,2026-08,Southeast division,322,54
 dallas-tx,2026-08,Southwest division,483,35
 dallas-tx,2026-09,Cbd division,60,2
-dallas-tx,2026-09,Central division,505,30
-dallas-tx,2026-09,North Central division,329,18
+dallas-tx,2026-09,Central division,504,30
+dallas-tx,2026-09,North Central division,331,18
 dallas-tx,2026-09,Northeast division,459,26
-dallas-tx,2026-09,Northwest division,472,26
+dallas-tx,2026-09,Northwest division,473,27
 dallas-tx,2026-09,South Central division,310,53
-dallas-tx,2026-09,Southeast division,320,45
-dallas-tx,2026-09,Southwest division,432,36
-dallas-tx,2026-10,Cbd division,117,10
-dallas-tx,2026-10,Central division,507,26
-dallas-tx,2026-10,North Central division,367,22
-dallas-tx,2026-10,Northeast division,486,35
+dallas-tx,2026-09,Southeast division,319,45
+dallas-tx,2026-09,Southwest division,433,37
+dallas-tx,2026-10,Cbd division,118,10
+dallas-tx,2026-10,Central division,506,26
+dallas-tx,2026-10,North Central division,368,22
+dallas-tx,2026-10,Northeast division,490,35
 dallas-tx,2026-10,Northwest division,513,32
 dallas-tx,2026-10,South Central division,282,43
 dallas-tx,2026-10,Southeast division,326,46
-dallas-tx,2026-10,Southwest division,508,59
+dallas-tx,2026-10,Southwest division,509,60
 dallas-tx,2026-11,Cbd division,71,9
-dallas-tx,2026-11,Central division,384,16
-dallas-tx,2026-11,North Central division,392,20
-dallas-tx,2026-11,Northeast division,424,31
+dallas-tx,2026-11,Central division,385,16
+dallas-tx,2026-11,North Central division,394,20
+dallas-tx,2026-11,Northeast division,423,31
 dallas-tx,2026-11,Northwest division,474,36
-dallas-tx,2026-11,South Central division,305,55
+dallas-tx,2026-11,South Central division,306,55
 dallas-tx,2026-11,Southeast division,272,40
-dallas-tx,2026-11,Southwest division,448,34
-dallas-tx,2026-12,Cbd division,50,2
-dallas-tx,2026-12,Central division,259,20
-dallas-tx,2026-12,North Central division,258,16
-dallas-tx,2026-12,Northeast division,273,14
-dallas-tx,2026-12,Northwest division,307,18
-dallas-tx,2026-12,South Central division,185,22
-dallas-tx,2026-12,Southeast division,151,24
-dallas-tx,2026-12,Southwest division,325,38
+dallas-tx,2026-11,Southwest division,446,34
+dallas-tx,2026-12,Cbd division,52,2
+dallas-tx,2026-12,Central division,273,22
+dallas-tx,2026-12,North Central division,266,16
+dallas-tx,2026-12,Northeast division,282,14
+dallas-tx,2026-12,Northwest division,336,18
+dallas-tx,2026-12,South Central division,195,23
+dallas-tx,2026-12,Southeast division,158,24
+dallas-tx,2026-12,Southwest division,348,38
 austin-tx,2023-12,Council district 1,347,35
 austin-tx,2023-12,Council district 10,179,10
 austin-tx,2023-12,Council district 2,327,43
@@ -3913,14 +3913,14 @@ chicago-il,2026-09,District 2,503,110
 chicago-il,2026-09,District 20,195,30
 chicago-il,2026-09,District 22,239,51
 chicago-il,2026-09,District 24,263,52
-chicago-il,2026-09,District 25,433,78
+chicago-il,2026-09,District 25,432,77
 chicago-il,2026-09,District 3,510,172
 chicago-il,2026-09,District 31,5,5
 chicago-il,2026-09,District 4,462,134
 chicago-il,2026-09,District 5,280,83
 chicago-il,2026-09,District 6,488,145
 chicago-il,2026-09,District 61,25,25
-chicago-il,2026-09,District 7,284,93
+chicago-il,2026-09,District 7,285,93
 chicago-il,2026-09,District 8,522,96
 chicago-il,2026-09,District 9,466,97
 chicago-il,2026-10,District 1,605,70
@@ -3940,7 +3940,7 @@ chicago-il,2026-10,District 24,254,42
 chicago-il,2026-10,District 25,441,87
 chicago-il,2026-10,District 3,432,129
 chicago-il,2026-10,District 31,3,3
-chicago-il,2026-10,District 4,467,137
+chicago-il,2026-10,District 4,469,138
 chicago-il,2026-10,District 5,259,76
 chicago-il,2026-10,District 6,502,148
 chicago-il,2026-10,District 61,27,25
@@ -3950,50 +3950,50 @@ chicago-il,2026-10,District 9,392,88
 chicago-il,2026-11,District 1,509,56
 chicago-il,2026-11,District 10,284,77
 chicago-il,2026-11,District 11,326,107
-chicago-il,2026-11,District 12,574,87
+chicago-il,2026-11,District 12,575,87
 chicago-il,2026-11,District 14,357,43
 chicago-il,2026-11,District 15,225,67
-chicago-il,2026-11,District 16,244,28
+chicago-il,2026-11,District 16,245,29
 chicago-il,2026-11,District 17,252,31
 chicago-il,2026-11,District 18,640,51
-chicago-il,2026-11,District 19,486,34
-chicago-il,2026-11,District 2,433,79
+chicago-il,2026-11,District 19,487,34
+chicago-il,2026-11,District 2,435,80
 chicago-il,2026-11,District 20,164,36
 chicago-il,2026-11,District 22,207,46
 chicago-il,2026-11,District 24,259,53
 chicago-il,2026-11,District 25,385,78
 chicago-il,2026-11,District 3,433,121
 chicago-il,2026-11,District 31,2,2
-chicago-il,2026-11,District 4,390,93
-chicago-il,2026-11,District 5,268,68
+chicago-il,2026-11,District 4,391,93
+chicago-il,2026-11,District 5,269,68
 chicago-il,2026-11,District 6,481,126
 chicago-il,2026-11,District 61,23,23
-chicago-il,2026-11,District 7,313,98
+chicago-il,2026-11,District 7,314,98
 chicago-il,2026-11,District 8,541,109
-chicago-il,2026-11,District 9,412,86
-chicago-il,2026-12,District 1,240,20
-chicago-il,2026-12,District 10,93,27
-chicago-il,2026-12,District 11,150,63
-chicago-il,2026-12,District 12,256,33
-chicago-il,2026-12,District 14,164,19
-chicago-il,2026-12,District 15,143,52
-chicago-il,2026-12,District 16,92,7
-chicago-il,2026-12,District 17,107,23
-chicago-il,2026-12,District 18,239,28
-chicago-il,2026-12,District 19,212,24
-chicago-il,2026-12,District 2,202,28
-chicago-il,2026-12,District 20,91,17
-chicago-il,2026-12,District 22,83,28
-chicago-il,2026-12,District 24,105,20
-chicago-il,2026-12,District 25,179,37
-chicago-il,2026-12,District 3,177,69
-chicago-il,2026-12,District 4,180,53
-chicago-il,2026-12,District 5,96,18
-chicago-il,2026-12,District 6,204,54
+chicago-il,2026-11,District 9,411,86
+chicago-il,2026-12,District 1,251,20
+chicago-il,2026-12,District 10,104,30
+chicago-il,2026-12,District 11,162,65
+chicago-il,2026-12,District 12,272,37
+chicago-il,2026-12,District 14,172,21
+chicago-il,2026-12,District 15,150,54
+chicago-il,2026-12,District 16,96,9
+chicago-il,2026-12,District 17,114,25
+chicago-il,2026-12,District 18,255,29
+chicago-il,2026-12,District 19,224,24
+chicago-il,2026-12,District 2,217,29
+chicago-il,2026-12,District 20,95,17
+chicago-il,2026-12,District 22,87,28
+chicago-il,2026-12,District 24,112,20
+chicago-il,2026-12,District 25,189,40
+chicago-il,2026-12,District 3,197,75
+chicago-il,2026-12,District 4,190,54
+chicago-il,2026-12,District 5,102,20
+chicago-il,2026-12,District 6,212,55
 chicago-il,2026-12,District 61,3,3
-chicago-il,2026-12,District 7,107,36
-chicago-il,2026-12,District 8,238,52
-chicago-il,2026-12,District 9,231,56
+chicago-il,2026-12,District 7,111,38
+chicago-il,2026-12,District 8,257,54
+chicago-il,2026-12,District 9,239,60
 denver-co,2023-12,District 1,517,58
 denver-co,2023-12,District 2,567,63
 denver-co,2023-12,District 3,913,49
@@ -4246,13 +4246,13 @@ denver-co,2026-11,District 4,198,12
 denver-co,2026-11,District 5,314,34
 denver-co,2026-11,District 6,446,56
 denver-co,2026-11,District 7,26,0
-denver-co,2026-12,District 1,254,22
-denver-co,2026-12,District 2,223,26
-denver-co,2026-12,District 3,333,29
-denver-co,2026-12,District 4,139,21
-denver-co,2026-12,District 5,191,11
-denver-co,2026-12,District 6,250,35
-denver-co,2026-12,District 7,32,0
+denver-co,2026-12,District 1,264,24
+denver-co,2026-12,District 2,232,27
+denver-co,2026-12,District 3,352,31
+denver-co,2026-12,District 4,141,20
+denver-co,2026-12,District 5,201,11
+denver-co,2026-12,District 6,266,37
+denver-co,2026-12,District 7,34,0
 los-angeles-ca,2023-12,77th Street area,7,5
 los-angeles-ca,2023-12,Central area,9,4
 los-angeles-ca,2023-12,Devonshire area,3,0
@@ -5368,26 +5368,26 @@ baton-rouge-la,2026-08,District 2,236,38
 baton-rouge-la,2026-08,District 3,263,53
 baton-rouge-la,2026-08,District 4,270,64
 baton-rouge-la,2026-08,District 5,12,2
-baton-rouge-la,2026-09,District 1,272,63
+baton-rouge-la,2026-09,District 1,273,64
 baton-rouge-la,2026-09,District 2,228,27
 baton-rouge-la,2026-09,District 3,283,45
-baton-rouge-la,2026-09,District 4,280,66
+baton-rouge-la,2026-09,District 4,278,66
 baton-rouge-la,2026-09,District 5,38,5
 baton-rouge-la,2026-10,District 1,213,55
-baton-rouge-la,2026-10,District 2,213,32
-baton-rouge-la,2026-10,District 3,250,38
-baton-rouge-la,2026-10,District 4,265,78
+baton-rouge-la,2026-10,District 2,214,33
+baton-rouge-la,2026-10,District 3,249,38
+baton-rouge-la,2026-10,District 4,264,77
 baton-rouge-la,2026-10,District 5,19,3
 baton-rouge-la,2026-11,District 1,236,42
 baton-rouge-la,2026-11,District 2,194,22
-baton-rouge-la,2026-11,District 3,224,40
-baton-rouge-la,2026-11,District 4,270,47
+baton-rouge-la,2026-11,District 3,222,39
+baton-rouge-la,2026-11,District 4,269,46
 baton-rouge-la,2026-11,District 5,18,3
-baton-rouge-la,2026-12,District 1,124,23
-baton-rouge-la,2026-12,District 2,107,14
-baton-rouge-la,2026-12,District 3,115,20
-baton-rouge-la,2026-12,District 4,140,32
-baton-rouge-la,2026-12,District 5,5,0
+baton-rouge-la,2026-12,District 1,142,28
+baton-rouge-la,2026-12,District 2,114,15
+baton-rouge-la,2026-12,District 3,132,24
+baton-rouge-la,2026-12,District 4,154,38
+baton-rouge-la,2026-12,District 5,6,0
 montgomery-county-md,2023-12,Bethesda,264,16
 montgomery-county-md,2023-12,Germantown,233,34
 montgomery-county-md,2023-12,Montgomery Village,290,45
@@ -5633,20 +5633,20 @@ montgomery-county-md,2026-10,Rockville,176,25
 montgomery-county-md,2026-10,Silver Spring,343,30
 montgomery-county-md,2026-10,Takoma Park,30,4
 montgomery-county-md,2026-10,Wheaton,221,39
-montgomery-county-md,2026-11,Bethesda,175,11
-montgomery-county-md,2026-11,Germantown,159,20
-montgomery-county-md,2026-11,Montgomery Village,166,27
+montgomery-county-md,2026-11,Bethesda,176,11
+montgomery-county-md,2026-11,Germantown,160,20
+montgomery-county-md,2026-11,Montgomery Village,167,27
 montgomery-county-md,2026-11,Rockville,175,20
-montgomery-county-md,2026-11,Silver Spring,338,33
+montgomery-county-md,2026-11,Silver Spring,339,33
 montgomery-county-md,2026-11,Takoma Park,34,3
-montgomery-county-md,2026-11,Wheaton,279,26
-montgomery-county-md,2026-12,Bethesda,116,7
-montgomery-county-md,2026-12,Germantown,73,11
-montgomery-county-md,2026-12,Montgomery Village,106,18
-montgomery-county-md,2026-12,Rockville,86,13
-montgomery-county-md,2026-12,Silver Spring,160,13
-montgomery-county-md,2026-12,Takoma Park,24,3
-montgomery-county-md,2026-12,Wheaton,143,18
+montgomery-county-md,2026-11,Wheaton,282,26
+montgomery-county-md,2026-12,Bethesda,123,7
+montgomery-county-md,2026-12,Germantown,81,11
+montgomery-county-md,2026-12,Montgomery Village,121,20
+montgomery-county-md,2026-12,Rockville,90,13
+montgomery-county-md,2026-12,Silver Spring,173,13
+montgomery-county-md,2026-12,Takoma Park,30,3
+montgomery-county-md,2026-12,Wheaton,148,19
 colorado-springs-co,2023-12,Falcon division,325,31
 colorado-springs-co,2023-12,Gold Hill division,390,62
 colorado-springs-co,2023-12,Sand Creek division,514,95
@@ -8805,7 +8805,7 @@ detroit-mi,2026-10,Precinct ,4,2
 detroit-mi,2026-10,Precinct 10,295,82
 detroit-mi,2026-10,Precinct 11,249,73
 detroit-mi,2026-10,Precinct 12,376,76
-detroit-mi,2026-10,Precinct 2,260,78
+detroit-mi,2026-10,Precinct 2,261,78
 detroit-mi,2026-10,Precinct 3,481,76
 detroit-mi,2026-10,Precinct 4,164,28
 detroit-mi,2026-10,Precinct 5,200,61
@@ -8819,22 +8819,22 @@ detroit-mi,2026-11,Precinct ,3,0
 detroit-mi,2026-11,Precinct 10,269,93
 detroit-mi,2026-11,Precinct 11,207,67
 detroit-mi,2026-11,Precinct 12,301,65
-detroit-mi,2026-11,Precinct 2,219,69
-detroit-mi,2026-11,Precinct 3,402,81
+detroit-mi,2026-11,Precinct 2,220,69
+detroit-mi,2026-11,Precinct 3,403,82
 detroit-mi,2026-11,Precinct 4,147,24
 detroit-mi,2026-11,Precinct 5,181,59
 detroit-mi,2026-11,Precinct 6,268,85
 detroit-mi,2026-11,Precinct 7,196,37
-detroit-mi,2026-11,Precinct 8,308,77
+detroit-mi,2026-11,Precinct 8,309,77
 detroit-mi,2026-11,Precinct 9,305,93
-detroit-mi,2026-12,Precinct 10,180,52
-detroit-mi,2026-12,Precinct 11,131,36
-detroit-mi,2026-12,Precinct 12,231,48
-detroit-mi,2026-12,Precinct 2,152,43
-detroit-mi,2026-12,Precinct 3,257,50
-detroit-mi,2026-12,Precinct 4,92,24
-detroit-mi,2026-12,Precinct 5,119,33
-detroit-mi,2026-12,Precinct 6,148,44
-detroit-mi,2026-12,Precinct 7,133,26
-detroit-mi,2026-12,Precinct 8,231,55
-detroit-mi,2026-12,Precinct 9,198,56
+detroit-mi,2026-12,Precinct 10,182,54
+detroit-mi,2026-12,Precinct 11,140,38
+detroit-mi,2026-12,Precinct 12,243,51
+detroit-mi,2026-12,Precinct 2,161,47
+detroit-mi,2026-12,Precinct 3,275,59
+detroit-mi,2026-12,Precinct 4,97,27
+detroit-mi,2026-12,Precinct 5,123,33
+detroit-mi,2026-12,Precinct 6,158,46
+detroit-mi,2026-12,Precinct 7,137,28
+detroit-mi,2026-12,Precinct 8,247,59
+detroit-mi,2026-12,Precinct 9,211,60
