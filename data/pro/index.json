@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:32Z",
+ "updated": "2026-12-24T09:38Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -29,7 +29,7 @@
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1365,
+   "rows": 1375,
    "description": "911 calls by city, day and call type"
   },
   {

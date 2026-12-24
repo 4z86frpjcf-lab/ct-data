@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:28Z",
+ "updated": "2026-12-24T09:36Z",
  "categories": [
   "Violence or threats",
   "Theft or break-in",
@@ -67,7 +67,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, Call Data",
    "source_url": "https://data.seattle.gov/d/33kz-ixgy",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "phoenix-az": {
    "data_through": "2026-12-15",
@@ -128,7 +128,7 @@
    "name": "Phoenix, AZ",
    "source": "Phoenix Police Department, Calls for Service",
    "source_url": "https://www.phoenixopendata.com/dataset/calls-for-service",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "san-francisco-ca": {
    "data_through": "2026-12-22",
@@ -189,7 +189,7 @@
    "name": "San Francisco, CA",
    "source": "SF Dept. of Emergency Management, Dispatched Calls for Service (Closed)",
    "source_url": "https://data.sf.gov/d/2zdj-bwza",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "baltimore-md": {
    "data_through": "2026-12-22",
@@ -250,68 +250,68 @@
    "name": "Baltimore, MD",
    "source": "Baltimore Police, 911 Calls for Service",
    "source_url": "https://data.baltimorecity.gov/",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "new-orleans-la": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-23",
    "latest_day": {
-    "date": "2026-12-22",
-    "calls": 576
+    "date": "2026-12-23",
+    "calls": 605
    },
    "week": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "calls": 2801
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "calls": 2851
    },
    "previous_week": {
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "calls": 3945
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "calls": 3941
    },
-   "change_pct": -29.0,
+   "change_pct": -27.7,
    "by_type": {
-    "Violence or threats": 326,
-    "Theft or break-in": 231,
-    "Disturbance": 461,
-    "Traffic": 473,
-    "Other": 1310
+    "Violence or threats": 334,
+    "Theft or break-in": 235,
+    "Disturbance": 485,
+    "Traffic": 460,
+    "Other": 1337
    },
    "latest_calls": [
     {
-     "time": "2026-12-22T23:58",
-     "type": "Complaint other",
-     "category": "Other",
-     "area": "Police District 4"
-    },
-    {
-     "time": "2026-12-22T23:56",
-     "type": "Burglar alarm, silent",
-     "category": "Other",
-     "area": "Police District 8"
-    },
-    {
-     "time": "2026-12-22T23:50",
-     "type": "Complaint other",
-     "category": "Other",
-     "area": "Police District 2"
-    },
-    {
-     "time": "2026-12-22T23:49",
-     "type": "Disturbance (other)",
+     "time": "2026-12-23T23:53",
+     "type": "Noise complaint",
      "category": "Disturbance",
      "area": "Police District 5"
     },
     {
-     "time": "2026-12-22T23:48",
-     "type": "Auto accident",
-     "category": "Traffic",
+     "time": "2026-12-23T23:52",
+     "type": "Complaint other",
+     "category": "Other",
+     "area": "Police District 7"
+    },
+    {
+     "time": "2026-12-23T23:49",
+     "type": "Burglar alarm, silent",
+     "category": "Other",
+     "area": "Police District 5"
+    },
+    {
+     "time": "2026-12-23T23:47",
+     "type": "Simple battery",
+     "category": "Violence or threats",
      "area": "Police District 6"
+    },
+    {
+     "time": "2026-12-23T23:43",
+     "type": "Noise complaint",
+     "category": "Disturbance",
+     "area": "Police District 2"
     }
    ],
    "name": "New Orleans, LA",
    "source": "New Orleans Police Department, Calls for Service",
    "source_url": "https://data.nola.gov/d/es9j-6y5d",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "los-angeles-ca": {
    "data_through": "2026-12-18",
@@ -372,7 +372,7 @@
    "name": "Los Angeles, CA",
    "source": "Los Angeles Police Department, Calls for Service",
    "source_url": "https://data.lacity.org/d/xjgu-z4ju",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "cincinnati-oh": {
    "data_through": "2026-12-21",
@@ -433,7 +433,7 @@
    "name": "Cincinnati, OH",
    "source": "Cincinnati Police Department, Calls for Service",
    "source_url": "https://data.cincinnati-oh.gov/d/y8vb-stgi",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "kansas-city-mo": {
    "data_through": "2026-12-04",
@@ -494,68 +494,68 @@
    "name": "Kansas City, MO",
    "source": "Kansas City Police Department, 911 Calls for Service",
    "source_url": "https://data.kcmo.org/d/4cef-rqti",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   },
   "montgomery-county-md": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-23",
    "latest_day": {
-    "date": "2026-12-22",
-    "calls": 465
+    "date": "2026-12-23",
+    "calls": 528
    },
    "week": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "calls": 3310
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "calls": 3341
    },
    "previous_week": {
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "calls": 3340
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "calls": 3329
    },
-   "change_pct": -0.9,
+   "change_pct": 0.4,
    "by_type": {
-    "Violence or threats": 459,
-    "Theft or break-in": 438,
-    "Disturbance": 607,
-    "Traffic": 633,
-    "Other": 1173
+    "Violence or threats": 462,
+    "Theft or break-in": 433,
+    "Disturbance": 622,
+    "Traffic": 641,
+    "Other": 1183
    },
    "latest_calls": [
     {
-     "time": "2026-12-22T23:48",
+     "time": "2026-12-23T23:51",
+     "type": "Traffic assist for frs",
+     "category": "Traffic",
+     "area": "District 2"
+    },
+    {
+     "time": "2026-12-23T23:48",
+     "type": "Alarmrb - residential burglary/intrusion",
+     "category": "Other",
+     "area": "District 1"
+    },
+    {
+     "time": "2026-12-23T23:44",
      "type": "Alarmrb - residential burglary/intrusion",
      "category": "Other",
      "area": "District 2"
     },
     {
-     "time": "2026-12-22T23:46",
-     "type": "Disturbance/nuisance",
-     "category": "Disturbance",
-     "area": "District 6"
-    },
-    {
-     "time": "2026-12-22T23:40",
-     "type": "Dispos",
-     "category": "Other",
-     "area": "District 1"
-    },
-    {
-     "time": "2026-12-22T23:38",
-     "type": "Assist other agency",
+     "time": "2026-12-23T23:42",
+     "type": "Alarmrb - residential burglary/intrusion",
      "category": "Other",
      "area": "District 2"
     },
     {
-     "time": "2026-12-22T23:38",
-     "type": "Vandalism, damage, mischief - occurred earlier",
+     "time": "2026-12-23T23:38",
+     "type": "Alarmrb - alarm commercial burglary/intrusion",
      "category": "Other",
-     "area": "District 5"
+     "area": "District 1"
     }
    ],
    "name": "Montgomery County, MD",
    "source": "Montgomery County Police, Dispatched Incidents",
    "source_url": "https://data.montgomerycountymd.gov/d/98cc-bc7d",
-   "collected": "2026-12-24T07:28Z"
+   "collected": "2026-12-24T09:36Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:31Z",
+ "updated": "2026-12-24T09:38Z",
  "outcomes": [
   "Guilty at trial",
   "Not guilty at trial",
@@ -46,7 +46,7 @@
    "name": "San Francisco, CA",
    "source": "San Francisco District Attorney's Office, Case Resolutions",
    "source_url": "https://data.sf.gov/d/ynfy-z5kt",
-   "collected": "2026-12-24T07:31Z"
+   "collected": "2026-12-24T09:38Z"
   },
   "philadelphia-pa": {
    "data_through": "2026-10-30",
@@ -108,7 +108,7 @@
    "name": "Philadelphia, PA",
    "source": "Philadelphia District Attorney's Office, Public Data Dashboard (case outcomes)",
    "source_url": "https://data.philadao.com/",
-   "collected": "2026-12-24T07:31Z"
+   "collected": "2026-12-24T09:38Z"
   }
  }
 }

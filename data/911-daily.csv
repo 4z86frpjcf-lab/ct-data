@@ -734,6 +734,11 @@ montgomery-county-md,2026-12-22,Other,156
 montgomery-county-md,2026-12-22,Theft or break-in,92
 montgomery-county-md,2026-12-22,Traffic,73
 montgomery-county-md,2026-12-22,Violence or threats,53
+montgomery-county-md,2026-12-23,Disturbance,99
+montgomery-county-md,2026-12-23,Other,179
+montgomery-county-md,2026-12-23,Theft or break-in,60
+montgomery-county-md,2026-12-23,Traffic,120
+montgomery-county-md,2026-12-23,Violence or threats,70
 new-orleans-la,2026-11-19,Disturbance,105
 new-orleans-la,2026-11-19,Other,331
 new-orleans-la,2026-11-19,Theft or break-in,44
@@ -899,6 +904,11 @@ new-orleans-la,2026-12-22,Other,264
 new-orleans-la,2026-12-22,Theft or break-in,61
 new-orleans-la,2026-12-22,Traffic,94
 new-orleans-la,2026-12-22,Violence or threats,62
+new-orleans-la,2026-12-23,Disturbance,105
+new-orleans-la,2026-12-23,Other,309
+new-orleans-la,2026-12-23,Theft or break-in,38
+new-orleans-la,2026-12-23,Traffic,84
+new-orleans-la,2026-12-23,Violence or threats,69
 phoenix-az,2026-11-19,Disturbance,290
 phoenix-az,2026-11-19,Other,470
 phoenix-az,2026-11-19,Theft or break-in,169

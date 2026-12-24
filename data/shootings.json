@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:17Z",
+ "updated": "2026-12-24T09:31Z",
  "last_7_days": {
   "since": "2026-12-17",
   "incidents": 124,
@@ -267,7 +267,7 @@
   }
  ],
  "total_logged": 124,
- "pending_review": 865,
+ "pending_review": 912,
  "last_review": "2026-12-23T13:50Z",
  "log_started": "2026-12-21"
 }
