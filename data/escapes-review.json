@@ -478,5 +478,70 @@
     "decision": "duplicate",
     "incident_id": "2026-GA-001",
     "at": "2026-12-23T13:50Z"
+  },
+  "34c4e0050fa4": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-24T18:42Z"
+  },
+  "58d93d72b0bb": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-24T18:42Z"
+  },
+  "44b37e407bcf": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-24T18:42Z"
+  },
+  "464d62793d9d": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-24T18:42Z"
+  },
+  "7d002aa4a7db": {
+    "decision": "rejected",
+    "reason": "historical anniversary, not a new escape",
+    "at": "2026-12-24T18:42Z"
+  },
+  "328069450aa9": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-24T18:42Z"
+  },
+  "590379b05c0e": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-24T18:42Z"
+  },
+  "23dc977ffb73": {
+    "decision": "rejected",
+    "reason": "video game",
+    "at": "2026-12-24T18:42Z"
+  },
+  "bbb4e99cc6cc": {
+    "decision": "rejected",
+    "reason": "video game",
+    "at": "2026-12-24T18:42Z"
+  },
+  "2d2b8f53cdec": {
+    "decision": "rejected",
+    "reason": "not about an escape from custody",
+    "at": "2026-12-24T18:42Z"
+  },
+  "0bb6d3316793": {
+    "decision": "rejected",
+    "reason": "outside the US",
+    "at": "2026-12-24T18:42Z"
+  },
+  "029101f1cba7": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-24T18:42Z"
+  },
+  "de058868e277": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-24T18:42Z"
   }
 }

@@ -441,12 +441,12 @@
 },
 "9421077f9b53": {
 "decision": "confirmed",
-"incident_id": "2026-AL-S0026",
+"incident_id": "2026-MS-S0026",
 "at": "2026-12-22T23:01Z"
 },
 "a568f0aee626": {
 "decision": "duplicate",
-"incident_id": "2026-AL-S0026",
+"incident_id": "2026-MS-S0026",
 "at": "2026-12-22T23:01Z"
 },
 "b187cedd9007": {
@@ -7603,5 +7603,5385 @@
 "decision": "rejected",
 "reason": "sports or figurative use of \"shot\"",
 "at": "2026-12-23T13:50Z"
+},
+"a8b15bf8d26d": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0127",
+"at": "2026-12-24T18:42Z"
+},
+"a4957f5905ab": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0127",
+"at": "2026-12-24T18:42Z"
+},
+"62b0f364895b": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0127",
+"at": "2026-12-24T18:42Z"
+},
+"da675111f586": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"dec2ad243136": {
+"decision": "duplicate",
+"incident_id": "2026-CO-S0001",
+"at": "2026-12-24T18:42Z"
+},
+"30394fb532e2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"27a8079eb3d7": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"cc2d906164e3": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"7726af41d342": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"651cde707f70": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"6b49eeea9ecb": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"72990016f3e8": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"c6f83496abb9": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"8a395d4aff5b": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"0143e13ec953": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"c43f06d5f94d": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"659cc75e1070": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0055",
+"at": "2026-12-24T18:42Z"
+},
+"a667b97eb633": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0055",
+"at": "2026-12-24T18:42Z"
+},
+"05c9a6978e29": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"a2da4dc52e3f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"8a4c757a9d08": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"838eba298472": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"aa5592fc434a": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"5cd6d4177a62": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"1db9272164e5": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0097",
+"at": "2026-12-24T18:42Z"
+},
+"42fa9d28e8d4": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"e4f7b060991e": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0097",
+"at": "2026-12-24T18:42Z"
+},
+"801006222f75": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"2d2b3a4fd85e": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"b3ed4cf97fae": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"edecba60f1ac": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"b1c51dd49e56": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"b4bcfdbcebc9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ac55ef07ea6c": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0057",
+"at": "2026-12-24T18:42Z"
+},
+"58ab4dbba890": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0130",
+"at": "2026-12-24T18:42Z"
+},
+"e2920784af68": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"585993d46084": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0024",
+"at": "2026-12-24T18:42Z"
+},
+"2740cb9cbf9f": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0024",
+"at": "2026-12-24T18:42Z"
+},
+"66d333f44064": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"6e682f15b3b6": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"6f34a616064e": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-24T18:42Z"
+},
+"b0cde15b67ce": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"a421e7f24f5f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"80d34833f836": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"e0bb604710dd": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"b3a9cdfc2140": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"a73147384e09": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0130",
+"at": "2026-12-24T18:42Z"
+},
+"9d955403b070": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"dc3dcad9e630": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"ca49dabcd62b": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"0d8cb9522194": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"802ccdbb5a16": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d40c55c6151e": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"b3aa2ce29b99": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-24T18:42Z"
+},
+"f05d96810860": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"465143d28077": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"68a0bd816779": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"cd69f9465b52": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"1857ee8a4a51": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"0831e8e30aa4": {
+"decision": "rejected",
+"reason": "cause of death not reported as a killing",
+"at": "2026-12-24T18:42Z"
+},
+"6fa1124f13ea": {
+"decision": "rejected",
+"reason": "cause of death not reported as a killing",
+"at": "2026-12-24T18:42Z"
+},
+"16e262e46c27": {
+"decision": "rejected",
+"reason": "cause of death not reported as a killing",
+"at": "2026-12-24T18:42Z"
+},
+"427f1bc5fb1a": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0132",
+"at": "2026-12-24T18:42Z"
+},
+"aa68e2f5aaba": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0132",
+"at": "2026-12-24T18:42Z"
+},
+"f08e0b6b19a9": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0132",
+"at": "2026-12-24T18:42Z"
+},
+"610bcd95bdf4": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0132",
+"at": "2026-12-24T18:42Z"
+},
+"e21547c5ef86": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-24T18:42Z"
+},
+"bd58335c87be": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0130",
+"at": "2026-12-24T18:42Z"
+},
+"3a8621317ebd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3f07a6b05ded": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"28b8e78cb9f6": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0133",
+"at": "2026-12-24T18:42Z"
+},
+"6bd549ce0a76": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0133",
+"at": "2026-12-24T18:42Z"
+},
+"b2f6ca2e2c75": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0133",
+"at": "2026-12-24T18:42Z"
+},
+"3900da35eb79": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"05622c958363": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"1ac0f80e2eff": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"7742c18da6f0": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"96f45c0e70b2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6241c2d1928a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5c0936efcfa7": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"9799c0afdb4b": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"ad8869c2277a": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"1bcab84907ee": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"c1afbd040adf": {
+"decision": "confirmed",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"a0ad8c74f796": {
+"decision": "confirmed",
+"incident_id": "2026-PA-S0160",
+"at": "2026-12-24T18:42Z"
+},
+"5762093b6912": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"7dbd6b783179": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c82bc89d9611": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"57570e800b32": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"20d94ddc5ec0": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0095",
+"at": "2026-12-24T18:42Z"
+},
+"7839ddcfef88": {
+"decision": "rejected",
+"reason": "non-fatal injury not by gunfire",
+"at": "2026-12-24T18:42Z"
+},
+"88f3fc6e2fa0": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"f54c7f992ca1": {
+"decision": "confirmed",
+"incident_id": "2026-SC-S0134",
+"at": "2026-12-24T18:42Z"
+},
+"f422f4c219fa": {
+"decision": "duplicate",
+"incident_id": "2026-DE-S0105",
+"at": "2026-12-24T18:42Z"
+},
+"f4168487666f": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0118",
+"at": "2026-12-24T18:42Z"
+},
+"1e9a181db708": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"79b55aa1e950": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6f5bfb20294a": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"4825ca6bb2e8": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0115",
+"at": "2026-12-24T18:42Z"
+},
+"519534efbc30": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"51a63b8a0722": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"ec353b166b87": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"64dede56ac78": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0053",
+"at": "2026-12-24T18:42Z"
+},
+"341abd62dfad": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4332629a1ca0": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"7a2a0688ef12": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"df9afc527953": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"1f618682fc29": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0109",
+"at": "2026-12-24T18:42Z"
+},
+"077a1d58aee5": {
+"decision": "rejected",
+"reason": "non-fatal injury not by gunfire",
+"at": "2026-12-24T18:42Z"
+},
+"487fd2b3a829": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0076",
+"at": "2026-12-24T18:42Z"
+},
+"d716f6c84142": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0172",
+"at": "2026-12-24T18:42Z"
+},
+"0033c6e48d09": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0135",
+"at": "2026-12-24T18:42Z"
+},
+"c46301c49667": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0136",
+"at": "2026-12-24T18:42Z"
+},
+"f6a0cf11cc3b": {
+"decision": "confirmed",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"2bc02f996c61": {
+"decision": "confirmed",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"2a26527c7b1f": {
+"decision": "confirmed",
+"incident_id": "2026-MD-S0139",
+"at": "2026-12-24T18:42Z"
+},
+"261a4d0507a5": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0118",
+"at": "2026-12-24T18:42Z"
+},
+"6526aaf6b10c": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0040",
+"at": "2026-12-24T18:42Z"
+},
+"61f4b9cde21a": {
+"decision": "confirmed",
+"incident_id": "2026-WI-S0161",
+"at": "2026-12-24T18:42Z"
+},
+"27a387b58833": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0118",
+"at": "2026-12-24T18:42Z"
+},
+"d792351ac149": {
+"decision": "rejected",
+"reason": "follow-up on an incident first reported Dec. 19",
+"at": "2026-12-24T18:42Z"
+},
+"2e66c9e82211": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"d0be4ca931d5": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"38894ebab984": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"141df8ce2c56": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0125",
+"at": "2026-12-24T18:42Z"
+},
+"bc31e16b4327": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5d740a0e7517": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"9d59cdafc846": {
+"decision": "confirmed",
+"incident_id": "2026-SC-S0140",
+"at": "2026-12-24T18:42Z"
+},
+"f8c0b35b5eab": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0140",
+"at": "2026-12-24T18:42Z"
+},
+"7b247045e1fb": {
+"decision": "confirmed",
+"incident_id": "2026-WA-S0162",
+"at": "2026-12-24T18:42Z"
+},
+"ffdac35402cf": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"fa9ff8de889b": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"4cf992b11a05": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"fd1c41962ea3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"b67cc8e3ca9b": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0104",
+"at": "2026-12-24T18:42Z"
+},
+"6ac54740c9cb": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"347164446474": {
+"decision": "duplicate",
+"incident_id": "2026-OK-S0073",
+"at": "2026-12-24T18:42Z"
+},
+"cd704cde16d4": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"32ca3953b7d5": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"37ad3db32a37": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0097",
+"at": "2026-12-24T18:42Z"
+},
+"54e84e7c558c": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"80cb9a5d4a2f": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"00940b6dc0c3": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"c76e1429d7e7": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"19e8fe3d47bd": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"c7259e4699ec": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0399c39f1ab0": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"5c9b9630ab4d": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"b62721992639": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"a320456fc4a4": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"b08625390834": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"90acc95f8c51": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"cf1260272c4c": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"c6521af4ac47": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"2034d83b1f01": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"0165e8306821": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"5b6f4e9fe918": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"47c25c364bbe": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"685706177d2b": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"767f3d332b72": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0096",
+"at": "2026-12-24T18:42Z"
+},
+"75a8b4383c9c": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"9d568ec5a2ca": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2026-12-24T18:42Z"
+},
+"c0b36e45d14e": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0038",
+"at": "2026-12-24T18:42Z"
+},
+"9302a50bf25f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7c57ed9f5765": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"5a8c4a393616": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"20119b686b54": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"749793f6c908": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"8bab29f46bb4": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0141",
+"at": "2026-12-24T18:42Z"
+},
+"a27c8b9ef6da": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"0baf6e300626": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"c3aa46024c71": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4a848b863cd3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ff82b2000580": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"4527e51fab81": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0141",
+"at": "2026-12-24T18:42Z"
+},
+"a22bf4a430d0": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"d0b1a743d9ad": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"b15c0d12098c": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"a9f2128ba4f4": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"52db92a3a385": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"b6dac63cf6f8": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"4c2238cf6234": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"f02dc0a7b9cb": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"c0030d89e068": {
+"decision": "confirmed",
+"incident_id": "2026-IN-S0142",
+"at": "2026-12-24T18:42Z"
+},
+"33b01059947a": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"84b4dc88732f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"95d978db7b3b": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0142",
+"at": "2026-12-24T18:42Z"
+},
+"b7a16e131253": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"ef95352da780": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"551921cd615e": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-24T18:42Z"
+},
+"ddb88b207812": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"1975bbf91d5f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"d0666f44455f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"972f2f55bea9": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"af9eefa79974": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"5497b4163051": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"21f38e6f397d": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"8a18760e43a7": {
+"decision": "confirmed",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-24T18:42Z"
+},
+"6b47b33c7c00": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-24T18:42Z"
+},
+"35f3ef1d0e8c": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-24T18:42Z"
+},
+"b31e13e5cd24": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-24T18:42Z"
+},
+"b74016a286bd": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"87460a213601": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"99d1abba3916": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"64810feaf6c8": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"c1c3c196f0e1": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"94251ea8ee78": {
+"decision": "confirmed",
+"incident_id": "2026-PA-S0125",
+"at": "2026-12-24T18:42Z"
+},
+"df86acaad2c5": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"9a1fdf21539f": {
+"decision": "duplicate",
+"incident_id": "2026-WA-S0056",
+"at": "2026-12-24T18:42Z"
+},
+"47af6d93c88f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"719d1db26bec": {
+"decision": "confirmed",
+"incident_id": "2026-GA-S0126",
+"at": "2026-12-24T18:42Z"
+},
+"208203923f92": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"614da4c85f42": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"48852f52283a": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"f07885115302": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"bebed1d693fa": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5dc0cbd7494d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"797a3191015d": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0143",
+"at": "2026-12-24T18:42Z"
+},
+"7df86f7fb2a5": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"71f5a0abcefd": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-24T18:42Z"
+},
+"1991d680e85c": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"9baf7b84a066": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"377092426168": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"d3a49b6c2f8f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"ad59e996860b": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"911670264a1c": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"919734852dd0": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0126",
+"at": "2026-12-24T18:42Z"
+},
+"5032de9ef6be": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"27c38a7cf582": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c3d6a328ddab": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"12c44db0fc03": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"85372c29efde": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"595af779e722": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"480feaaf3b60": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"4cdfd09c4488": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"9fa2ad8b4cdb": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4ad4f6b3af5b": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"d8ec191d9561": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ae0c08b157cb": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"0001c967806c": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ce84f3b2257a": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0026",
+"at": "2026-12-24T18:42Z"
+},
+"1a2f1309e0e9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f18efbbc87dd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e8bb0c130df6": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0144",
+"at": "2026-12-24T18:42Z"
+},
+"37582fd4e6fd": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0144",
+"at": "2026-12-24T18:42Z"
+},
+"cbb23bf92e39": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5ed7b45d57e1": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"6c2e5c982f58": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"34c4395263e4": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"55ad45e28318": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"c17f928500a3": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0021",
+"at": "2026-12-24T18:42Z"
+},
+"7bc12f462936": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0109",
+"at": "2026-12-24T18:42Z"
+},
+"969c54a4448d": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0109",
+"at": "2026-12-24T18:42Z"
+},
+"b0f40793da63": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0135",
+"at": "2026-12-24T18:42Z"
+},
+"ce5d103c06aa": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0135",
+"at": "2026-12-24T18:42Z"
+},
+"b03a4350b476": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0165",
+"at": "2026-12-24T18:42Z"
+},
+"b1bdab61c9e8": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0021",
+"at": "2026-12-24T18:42Z"
+},
+"454ed389f8ba": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0021",
+"at": "2026-12-24T18:42Z"
+},
+"30346d224118": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, plea, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a06eb35c7028": {
+"decision": "rejected",
+"reason": "no confirmed injury or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"da891641dc52": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"48b1ba108cd9": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"a8c3531eb03a": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated use of \"shot\"",
+"at": "2026-12-24T18:42Z"
+},
+"f7163b67ac50": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0144",
+"at": "2026-12-24T18:42Z"
+},
+"51a47d86dafb": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0144",
+"at": "2026-12-24T18:42Z"
+},
+"2661dd4f3b97": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0144",
+"at": "2026-12-24T18:42Z"
+},
+"987e705196fb": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0109",
+"at": "2026-12-24T18:42Z"
+},
+"9e0519d6cebf": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0109",
+"at": "2026-12-24T18:42Z"
+},
+"249b2dfac6f4": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e88d6667921d": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"cc85284b8196": {
+"decision": "confirmed",
+"incident_id": "2026-FL-S0166",
+"at": "2026-12-24T18:42Z"
+},
+"0de880113bd3": {
+"decision": "confirmed",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-24T18:42Z"
+},
+"20e133ce1810": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"2442ff0a9fae": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-24T18:42Z"
+},
+"c5d2484e8c5e": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-24T18:42Z"
+},
+"12cd9a8c812f": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-24T18:42Z"
+},
+"51fdc2285619": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-24T18:42Z"
+},
+"a6f7cf1d8ac2": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0034",
+"at": "2026-12-24T18:42Z"
+},
+"328b42ce0893": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"66bdef8e2bc5": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0115",
+"at": "2026-12-24T18:42Z"
+},
+"9edc057eaa78": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"3f39b1d28fa8": {
+"decision": "confirmed",
+"incident_id": "2026-WI-S0145",
+"at": "2026-12-24T18:42Z"
+},
+"fd13e358de18": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"43126f538559": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0161",
+"at": "2026-12-24T18:42Z"
+},
+"ed63bb3d0091": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0d131725b8db": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"97cdb5427af6": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"8d6cd842e5af": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"2bd04e97b00e": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"711807f6fd76": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c70f1f389661": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0100",
+"at": "2026-12-24T18:42Z"
+},
+"be2a009a37b1": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0145",
+"at": "2026-12-24T18:42Z"
+},
+"afbd9ce4e143": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0145",
+"at": "2026-12-24T18:42Z"
+},
+"44994c434317": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0161",
+"at": "2026-12-24T18:42Z"
+},
+"6a1082607c90": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0145",
+"at": "2026-12-24T18:42Z"
+},
+"c8dcdc49c60b": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0145",
+"at": "2026-12-24T18:42Z"
+},
+"140651bf52ce": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0161",
+"at": "2026-12-24T18:42Z"
+},
+"df197ff2aa79": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"cdd71e1a565b": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5e891b40a907": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"f47bfc175e17": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0145",
+"at": "2026-12-24T18:42Z"
+},
+"ce93bcd802d9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a4ab58f8fb82": {
+"decision": "rejected",
+"reason": "follow-up on an incident first reported Dec. 19",
+"at": "2026-12-24T18:42Z"
+},
+"d2c2e86d0738": {
+"decision": "confirmed",
+"incident_id": "2026-AL-S0146",
+"at": "2026-12-24T18:42Z"
+},
+"b9db01f65ea0": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"81e13ceb7bd8": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"b605d8ac6ea2": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"80209e822579": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"20fea8e57bfb": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"b38598b6982d": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"e80ba7cdf97e": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"88e7e51d77f2": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"524a1213265b": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"4cfe8ead6fa1": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"2c1277f6df56": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"dd66ae31ff7b": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"5852a1920a5b": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0143",
+"at": "2026-12-24T18:42Z"
+},
+"add0ecfb93f3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d6c9ff0ec032": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"c554208ce806": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"e5c2de7d2cb7": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"98f01f42bfec": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"d62f710e4c72": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"ae33a9235695": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"dadff39a1179": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"1ad67b2dec18": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0143",
+"at": "2026-12-24T18:42Z"
+},
+"2cf77d48ddcc": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0143",
+"at": "2026-12-24T18:42Z"
+},
+"3286158eeb51": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5813287b5319": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e1dfec90c8fc": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"08920a2183b7": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"9a1b734986c9": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"2883a05c8072": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"bfa27acd468b": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"4a0416d17410": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"0356a8a7cd65": {
+"decision": "confirmed",
+"incident_id": "2026-LA-S0168",
+"at": "2026-12-24T18:42Z"
+},
+"cad16a478f01": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"186088fdcfa2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c4f6625f0a82": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"042082be464c": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"c413f6e5563d": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"63a66a5a36cd": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"4a03866cd14b": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"5417dfb58754": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0124",
+"at": "2026-12-24T18:42Z"
+},
+"e91e69320608": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"26efed70de94": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4aebb2a32b19": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"006bd6ad2f97": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-24T18:42Z"
+},
+"9d9e3b317f29": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"17e0ba8ecd80": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"3ac949689881": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"9141eb1afde3": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"40011a7c9ddb": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"5dc13f5d52cb": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"c29063bb9663": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-24T18:42Z"
+},
+"f3678e8fcf06": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-24T18:42Z"
+},
+"eca461b1ff3d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5ab895e3429c": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0040",
+"at": "2026-12-24T18:42Z"
+},
+"e724c214ff2f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3dbbd5747ba7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d7cca78fa9c9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"38c7db10524d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"091fa0b35da0": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"88b951431dac": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c7bdf2de0ad2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e33e36a09672": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"50217f8ef077": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7d4005bff15a": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"6ce4f60043c6": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"d35f84e56c41": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6afcebbd3bff": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"2ec1f602b9a3": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"f88525fde1a2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f5c8f8f4d6ea": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"bd40cb949a30": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"0089317187d4": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"83e18489de87": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"a297de8eb215": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"94344cd4bd26": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"5ef5f2165e47": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a0f3c62f96cd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"2cac835cdce5": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"fdf81207b777": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"7342305a458f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"c2a7961acac2": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"12e55c4e37b6": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ea601aa42208": {
+"decision": "confirmed",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-24T18:42Z"
+},
+"077e3d385053": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"b1fafc16637b": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"cb9cf062bcd7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4f4127a21e41": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-24T18:42Z"
+},
+"2a66651d7308": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-24T18:42Z"
+},
+"78814cd461b9": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-24T18:42Z"
+},
+"cf1d5efc41e0": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"cff326fccff2": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"40afec99f9f2": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"182a5d9f25b5": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"9a70d83a4718": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0f30b5e532a4": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"51b21d493aa2": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"248959c792f7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"b830c3952a8a": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"024f0135b583": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"760c8465125a": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"21bc0afb6b28": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"75fb255a8f88": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0103",
+"at": "2026-12-24T18:42Z"
+},
+"10cc33c964ec": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"98d66dfe71f3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"624ac01e6b3c": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"ba400ab61c4f": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"a7bd4abe7783": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"b3fa974b4bee": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"22063785d0c0": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-24T18:42Z"
+},
+"1d7e5cbda3fa": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7b7cac2b9574": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"205ea7e5d2d7": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"82c55c54c4b5": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"2900aca2ce6d": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"4a8f3ebc14b0": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"ed41c9da3410": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"4c3ba12d8eab": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"bd0d60bdc8c0": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"754bc1bd92f2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0179890509b7": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"56e48f51a67e": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"b8010ce3b0bd": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"96337d0b7373": {
+"decision": "confirmed",
+"incident_id": "2026-NC-S0147",
+"at": "2026-12-24T18:42Z"
+},
+"506c6c5b15d5": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0144",
+"at": "2026-12-24T18:42Z"
+},
+"0bfe429c167a": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"dbe127c41b80": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"e15267224fe7": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"df30dd5b0b30": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"74a2ad7def18": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"15406ad39d06": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"90bb813c047b": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"50e1281dde7a": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"0503fb0d552b": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"b80d5867f294": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"23fc0bf61f22": {
+"decision": "confirmed",
+"incident_id": "2026-NC-S0148",
+"at": "2026-12-24T18:42Z"
+},
+"2bb451caedb0": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0148",
+"at": "2026-12-24T18:42Z"
+},
+"ea2187aabab2": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0148",
+"at": "2026-12-24T18:42Z"
+},
+"b59c2254f492": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0148",
+"at": "2026-12-24T18:42Z"
+},
+"ce22a7fe836f": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0148",
+"at": "2026-12-24T18:42Z"
+},
+"7f110e4b7706": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0144",
+"at": "2026-12-24T18:42Z"
+},
+"4812016e5652": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0075",
+"at": "2026-12-24T18:42Z"
+},
+"d39de94305f7": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0075",
+"at": "2026-12-24T18:42Z"
+},
+"9bb3b2cc1a4b": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0171",
+"at": "2026-12-24T18:42Z"
+},
+"86e269964a0d": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"e8cc9a75bd28": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"2f8a707eb8b3": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"3bb442e26781": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0171",
+"at": "2026-12-24T18:42Z"
+},
+"1c0496e29e54": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0171",
+"at": "2026-12-24T18:42Z"
+},
+"63b030eb4e90": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"6be985cfe8c5": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"68765b934d0d": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"f4b301c98790": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"f56360e5813c": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"6de2f2c2cb0a": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"59ed0818c5af": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"80327fd7b51f": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"4eed31d58ba7": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"838ea8daaa49": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"b84a05afbf96": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"60c3aefa026f": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0172",
+"at": "2026-12-24T18:42Z"
+},
+"28252860b1b4": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0172",
+"at": "2026-12-24T18:42Z"
+},
+"e4791642f38d": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0118",
+"at": "2026-12-24T18:42Z"
+},
+"955d89b5c58a": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0118",
+"at": "2026-12-24T18:42Z"
+},
+"f850c6c0b796": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0118",
+"at": "2026-12-24T18:42Z"
+},
+"98e74fad301d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c0032a839d4d": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"b2f5b05ffcba": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"4211a5b71b6d": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"e1a890f256a0": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"5f40ccb30fb0": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"e1df8cc62168": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"3fa7dc84732c": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"48e59202338f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5f9d140607fd": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"fd2cb694ca27": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"2a2a8df96a4f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"a0ba8d9804d6": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"0e4ace698921": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"c38627b198a6": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"828578044c0e": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0013",
+"at": "2026-12-24T18:42Z"
+},
+"3e0b98e2a9ba": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0013",
+"at": "2026-12-24T18:42Z"
+},
+"f4f4dd13194e": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"5186e8506c4f": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"a5d7a9411d3b": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"eca7d68f5cb7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"cb7fc35440b7": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"52e7d136e67d": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"f951bd8c07f9": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"784df81ef468": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"53ea9ba648b9": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"11f309ff6cde": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"b3a5e9a796bc": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"cf7ef726422b": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"1b97835bd111": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0082",
+"at": "2026-12-24T18:42Z"
+},
+"cd045cfbfa27": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0082",
+"at": "2026-12-24T18:42Z"
+},
+"05afcc79c11f": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0143",
+"at": "2026-12-24T18:42Z"
+},
+"33c63d0a5b0c": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0082",
+"at": "2026-12-24T18:42Z"
+},
+"dfcf64e5eb59": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"0a29a370aad6": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"fddcfd827867": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a994b34c2198": {
+"decision": "confirmed",
+"incident_id": "2026-MO-S0149",
+"at": "2026-12-24T18:42Z"
+},
+"a3d6fd6d44cd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"2beaaaf001cf": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6c4a9062804b": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"da0157c39719": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"76322282bc0f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f3c231e6d919": {
+"decision": "confirmed",
+"incident_id": "2026-MO-S0173",
+"at": "2026-12-24T18:42Z"
+},
+"8ceda1faf808": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"593cd67781a7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"9d66ef605ffe": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f020ff655ff0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"fefa84f48151": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"236232708c56": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5434bfb6f821": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4fd4842adff2": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0071",
+"at": "2026-12-24T18:42Z"
+},
+"39e4f692f66d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"331c4156f6a0": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"b4534277facc": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3812746420ee": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"37c558c8bdae": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"63b7aa33255a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"44a9bc38899a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e0bfe753e9bd": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"2436064d3571": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"1eee75aafbbc": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5856c1d95807": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"c719c0ba15c6": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release)",
+"at": "2026-12-24T18:42Z"
+},
+"7f9f0cca8541": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0100",
+"at": "2026-12-24T18:42Z"
+},
+"44a08915bafc": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"4a40635242d9": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"280eb2bc2454": {
+"decision": "rejected",
+"reason": "no confirmed injury, cause unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"df31a9f21d4c": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"e8678a0ccc04": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"b3567ef47555": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, sentencing, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e1e8fc6d31ea": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"deb0fbb18e8d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"bd374a80d585": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0033",
+"at": "2026-12-24T18:42Z"
+},
+"247696ed4c87": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"440bf93256b1": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"789f2b4b9324": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"2ea4abeee865": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0033",
+"at": "2026-12-24T18:42Z"
+},
+"51d12b759bae": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4f73aa1dfbe1": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ea31e18b00ab": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"83fde29eab33": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"29bb212b78b4": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"103fbe701a00": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0143",
+"at": "2026-12-24T18:42Z"
+},
+"5103c138ba07": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"5303022257a7": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"03fe9ebc2eb3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3beb078fcb14": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"70aa2a6150c5": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"9246c378557d": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"963ff44531f5": {
+"decision": "duplicate",
+"incident_id": "2026-OK-S0073",
+"at": "2026-12-24T18:42Z"
+},
+"93d6d14eaa57": {
+"decision": "duplicate",
+"incident_id": "2026-OK-S0073",
+"at": "2026-12-24T18:42Z"
+},
+"1c36020599b3": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"bd7ea4e2dabb": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"494a8a332905": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"9cf31ad9b559": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"dcd73e87aad3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0c47e84d03bd": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"141ec53870ed": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"811473ef9cee": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"a5fd4fa19d92": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"3bf4d03439d7": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"86e03f92a7d6": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ad2f1a3e8e36": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"1d76fdac112a": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"5fb7f1cb3ee0": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"9cc9b21e430f": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"35174a59490a": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"a2d15df59740": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"c8550725fb74": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0038",
+"at": "2026-12-24T18:42Z"
+},
+"0f89fe190992": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"ff84ce67161a": {
+"decision": "confirmed",
+"incident_id": "2026-MD-S0150",
+"at": "2026-12-24T18:42Z"
+},
+"893a993ad6f0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f0992b1cf454": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6cb925a4a59e": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ca0b87285e82": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"fb62f2f36c28": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"bc78752f8c90": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"60c4bc253d85": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"1934027ab3ee": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"22830e21af4e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"8b32ffbe498e": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-24T18:42Z"
+},
+"fa592d6b320e": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"ac6e77155758": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"40f29b9f1255": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-24T18:42Z"
+},
+"65639af4ef6d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"733ab0fd2fc6": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0150",
+"at": "2026-12-24T18:42Z"
+},
+"02ed90f91e05": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0150",
+"at": "2026-12-24T18:42Z"
+},
+"c8df69c23cb0": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"489751aa566d": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"42b1ca66ca81": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"42b703687ccb": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f428eff59154": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"bc7ecec1d606": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3d90a73d0a85": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"997c300b9931": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"df550e8f1c8c": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"40bc45f6cdf2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"28b35504f1fa": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"8bffe7d1742d": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"a4425bfff529": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b9b480348fea": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"a0329688103a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7be976a1fb02": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"bcaa8d75b1c4": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ce3adbc10d7d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ee5debfa3a00": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"0569f92d7e82": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e552ad4b4c43": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"92e8f1d25a14": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f30b2fa311a8": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5a6ec04c3f35": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e724e13d7e52": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f0adab22f52a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f25c64ca4205": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0a687f7b2714": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"6f8c73879e57": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"21ab1c5f7c8a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"b1b0f42059aa": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"db1cefef23a1": {
+"decision": "confirmed",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"fa21629c2d69": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ab8ba0edb529": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7a48e0100df6": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0141",
+"at": "2026-12-24T18:42Z"
+},
+"7c473adeb021": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"69f7be63ffca": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"4c05834899fe": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"16170f9f7e4e": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"1174aec48a40": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"6fa334e594ad": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action)",
+"at": "2026-12-24T18:42Z"
+},
+"2b3bcd333a52": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b3e47e0b9444": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"6301159dd6d0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"16f345962ed5": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"fd5fe39be92a": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"5ddeae8e5212": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"361b01ec1f4f": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0077",
+"at": "2026-12-24T18:42Z"
+},
+"06ee9652d0bc": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"85eb2f8c2492": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0021",
+"at": "2026-12-24T18:42Z"
+},
+"ad84fcd2fca7": {
+"decision": "confirmed",
+"incident_id": "2026-MS-S0152",
+"at": "2026-12-24T18:42Z"
+},
+"a5653c9d5a4d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"588b81716435": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"dcd17bd32b7f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"79665b31dc28": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3fa931cacaeb": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"ffc827ad9554": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"bc8a30bedeba": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"fa6344ef9b40": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"1a739c8cf7cb": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d26355244813": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f00deeddb5af": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"324e2bccb3ff": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3f161aa6d69f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"606b9f51ab8c": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"ee2a9386ff81": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"47a1d5da9595": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"995275624fd4": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"67eec035e6e9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"eccf1963cc81": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"75fe5056a16c": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"e616e6c8b3bd": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7868f6f7f3dc": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"50b39e92371a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f406eae46dab": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ab1484b10fef": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b9d30933c2a0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a7ea19c4bc04": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5d3ea56547fa": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"75bf65a210e1": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"77abaf4e8805": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"d06faf1e5c57": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0008",
+"at": "2026-12-24T18:42Z"
+},
+"2dd6cd9f5e2c": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"f71c7f4d96c3": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"318dafbd24ce": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"a465375422dd": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"4ebcad018932": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"a32faaf39eb2": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"1558837b51a5": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"4a6bd75d5876": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0012",
+"at": "2026-12-24T18:42Z"
+},
+"80ebd6e05e7e": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0012",
+"at": "2026-12-24T18:42Z"
+},
+"4a5f725b7c5b": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-24T18:42Z"
+},
+"4bb983c5c1f4": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-24T18:42Z"
+},
+"9ff600d8a266": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0130",
+"at": "2026-12-24T18:42Z"
+},
+"6cfb5c5fbe7b": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"91bced8ad164": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"30e9f2e2f65e": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-24T18:42Z"
+},
+"3c9f0cc8630c": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"14e98391192e": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0174",
+"at": "2026-12-24T18:42Z"
+},
+"32aabd910d35": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-24T18:42Z"
+},
+"5dc493bb5fc4": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"8a7c40c72d85": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0148",
+"at": "2026-12-24T18:42Z"
+},
+"745e7a0d5ec7": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"04c20b4dbab0": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"b57fe2ef9665": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-24T18:42Z"
+},
+"7893f254d7dc": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"bb9f15295920": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"61254da192c2": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"3a916d74a943": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"dd134701db65": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"4d6142a8d215": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"c0a522eb43be": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"9bcf9bace45f": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"8271363a9ccd": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"1bdfb5ad0f65": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"98fe16febfe2": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"21426c03911f": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"dd5282474f87": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0148",
+"at": "2026-12-24T18:42Z"
+},
+"ee956f94290e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"6bd4b8578e76": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"9e622e347643": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"59e2e5f9cd7c": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"41379cffd995": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"e42dd1b0b68b": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"62d03ba7b3ff": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"d53e38a805b9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"4db45715d777": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b207e4c0ff17": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"957b6e79241e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"41fe05996210": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"def96548c644": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"3babb584892f": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0154",
+"at": "2026-12-24T18:42Z"
+},
+"f9f17b3a56a9": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0013",
+"at": "2026-12-24T18:42Z"
+},
+"c36cfaaeff66": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"e76f9f7f6594": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"fc89e9183ebb": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"f77e45c2e5bc": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"c35c2e0da7fe": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"df3c26f631b7": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"96d2c2195eb3": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7c110c3394d9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d8cf4d1c1046": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"c6a47cdb6331": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"341523b27665": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"9a26c88b9053": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e94ed0e1cb9e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"133c154c4d27": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"8dcfb79f8b03": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"c7ae6dfbe1cf": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"bf456ea40d44": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"ffc352de92da": {
+"decision": "confirmed",
+"incident_id": "2026-CA-S0175",
+"at": "2026-12-24T18:42Z"
+},
+"0a2522cabf4e": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0175",
+"at": "2026-12-24T18:42Z"
+},
+"310b4e4d43d1": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"6d388f64ba9a": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"27c816e8ef08": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"d1441a58e2d1": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"b86443243e0b": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"8a2b5c56b91a": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"be8b2f8afd88": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"2e86c6706749": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"4d44790c66f5": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c605b5c06c80": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7befee3f3aec": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"d0c7fdb49c79": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"1b3c7b36d710": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"fa557043d7d6": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"80d6dce39586": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e9ba475c7b5a": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"1b4868894fe0": {
+"decision": "rejected",
+"reason": "arrest or charge; incident date unclear",
+"at": "2026-12-24T18:42Z"
+},
+"65a6fd6164cf": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c0eeb8fb2018": {
+"decision": "confirmed",
+"incident_id": "2026-VA-S0153",
+"at": "2026-12-24T18:42Z"
+},
+"05bd4572c2c0": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"02c0ba352b8d": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"d44985ad0db6": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d22991967908": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0134",
+"at": "2026-12-24T18:42Z"
+},
+"c8fe21ebf6d9": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0134",
+"at": "2026-12-24T18:42Z"
+},
+"f09ea4a120f6": {
+"decision": "rejected",
+"reason": "sports, figurative or unrelated (not a shooting or killing)",
+"at": "2026-12-24T18:42Z"
+},
+"c3dbc976a498": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"8c01ce08eec4": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-24T18:42Z"
+},
+"ecff4137da60": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-24T18:42Z"
+},
+"0f2abfe2105f": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-24T18:42Z"
+},
+"6728b8f66ca2": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"6e7b3f9e822d": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"a2dbae8e2616": {
+"decision": "confirmed",
+"incident_id": "2026-GA-S0176",
+"at": "2026-12-24T18:42Z"
+},
+"5117a19b2613": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"a3f74fde8c76": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"2a6e16ba088e": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"61623d8c1691": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"b85b009c1d17": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"fadf9332623a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"34acad156cf0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"777d789cb2b4": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a1aa08530f84": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"d6427557c3c1": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"67e64ae31de7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"bda133601eaf": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7a9fcff7ae95": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7fe413b83525": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c46f20debb18": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"70685243187f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, video release or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c90216bfde47": {
+"decision": "rejected",
+"reason": "no confirmed injury, method unclear or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"0151b342e287": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"b41f7a8acf79": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"43ac77fb729e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"e544ee49d7f4": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"126a5e969ef7": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"ea840d1c30d1": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"40c4c21556e4": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"be75dbbd8012": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"e790000aadfa": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"5c0ad176d913": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"ebea7e3947c2": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"8ed25c0c0794": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"771c14ad9b32": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"f65be8672774": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"1d5e8ddd2f4e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"3ba215a75c2d": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"8a82f3bb4dc9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a5cacef30de0": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"ec2956481a9d": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"e43fcc44306d": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"643818793b81": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b19a66367e25": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"e1f3640ee62e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7702287416af": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7459e3bb20bf": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"52dbdef25e29": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"91a70d0d5c45": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"efb3206b5f3b": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"c5a523b05eef": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"164e20b836dc": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"5844927d5ae5": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"718c8c856629": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"eb8624ce0900": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"622060650085": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"966a18b45066": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b4e533c4220d": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b5ae7252c380": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"8fea94046d50": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"1422e46c3e95": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5c4aa2d89019": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0154",
+"at": "2026-12-24T18:42Z"
+},
+"bda63c1609d4": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"ffd98bc40021": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"c7f34d260e31": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7f9c04864888": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"1e17b512b5d9": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"1bfb0598ab05": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7ec94c900514": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"bf8ad86cd0a4": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"626dc769c335": {
+"decision": "rejected",
+"reason": "follow-up on a police shooting first reported Dec. 18",
+"at": "2026-12-24T18:42Z"
+},
+"e6c7d73077e2": {
+"decision": "rejected",
+"reason": "follow-up on a police shooting first reported Dec. 18",
+"at": "2026-12-24T18:42Z"
+},
+"4b75e5c6a330": {
+"decision": "rejected",
+"reason": "follow-up on a police shooting first reported Dec. 18",
+"at": "2026-12-24T18:42Z"
+},
+"ecb92f3f6633": {
+"decision": "duplicate",
+"incident_id": "2026-CO-S0001",
+"at": "2026-12-24T18:42Z"
+},
+"50c0ab633298": {
+"decision": "duplicate",
+"incident_id": "2026-CO-S0001",
+"at": "2026-12-24T18:42Z"
+},
+"cbc9683c5901": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"5d00f91244e7": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"b5fd75ef1792": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"dba12d1ca007": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"5bc1aa237183": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0003",
+"at": "2026-12-24T18:42Z"
+},
+"4f9e5e679b12": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0003",
+"at": "2026-12-24T18:42Z"
+},
+"b5e8727b52ff": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0003",
+"at": "2026-12-24T18:42Z"
+},
+"ee32f53fadad": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0003",
+"at": "2026-12-24T18:42Z"
+},
+"450c1dd311e3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c724458d18ef": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"20ad08dadffd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d10d33dd93eb": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0042",
+"at": "2026-12-24T18:42Z"
+},
+"0a21434f817d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"bdadeb470e1b": {
+"decision": "confirmed",
+"incident_id": "2026-MS-S0177",
+"at": "2026-12-24T18:42Z"
+},
+"e765af61bac1": {
+"decision": "rejected",
+"reason": "too vague to place or no confirmed injury",
+"at": "2026-12-24T18:42Z"
+},
+"52f3754d24b8": {
+"decision": "rejected",
+"reason": "follow-up on a police shooting first reported Dec. 18",
+"at": "2026-12-24T18:42Z"
+},
+"cf31d6ac43ef": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0042",
+"at": "2026-12-24T18:42Z"
+},
+"804982634bae": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"f54d068110ca": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"4346eb916358": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"d0babb0e4027": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"8a0e76f273b7": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0151",
+"at": "2026-12-24T18:42Z"
+},
+"8f16d2ce813f": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0177",
+"at": "2026-12-24T18:42Z"
+},
+"0c7c7e6e39cc": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"66d6c2d6cd4d": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"a6b46a0e50f3": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"8e0f55602153": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"8fd80770c357": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"f7b20645894f": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"8051d7e59e37": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"9114dc20661c": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0003",
+"at": "2026-12-24T18:42Z"
+},
+"b6b5b44f412b": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"5fb14d1c4d60": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c93d7298fe81": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0177",
+"at": "2026-12-24T18:42Z"
+},
+"3f13312b4a6c": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0177",
+"at": "2026-12-24T18:42Z"
+},
+"e76247974816": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0043",
+"at": "2026-12-24T18:42Z"
+},
+"e450e708caa6": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-24T18:42Z"
+},
+"f47f588c490a": {
+"decision": "rejected",
+"reason": "follow-up on a police shooting first reported Dec. 18",
+"at": "2026-12-24T18:42Z"
+},
+"b60de8f4fc69": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0002",
+"at": "2026-12-24T18:42Z"
+},
+"a168cff484bb": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"1c05a92fca3e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"9be1d4e20808": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-24T18:42Z"
+},
+"8fdec035038f": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"6743116c7690": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0097",
+"at": "2026-12-24T18:42Z"
+},
+"ae8c8c66a3d9": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0097",
+"at": "2026-12-24T18:42Z"
+},
+"d34f482d755a": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"1f60d33adffc": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"9589c7087604": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0130",
+"at": "2026-12-24T18:42Z"
+},
+"1d3f3d71f5c3": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0130",
+"at": "2026-12-24T18:42Z"
+},
+"b257fc44b9fa": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0097",
+"at": "2026-12-24T18:42Z"
+},
+"2cc8932e6eb5": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5e95410e6c27": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"67046a80341e": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"c7535b67c24f": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"9ccb97a3e9d2": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a37dc2d28c74": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"555244c7e61d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6682fdd2ae0f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a3d0b1901f93": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0ca2d7d1f516": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a2d222bd8a61": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"790808c2cf5c": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"18723ee85f8a": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0baeb4948c8c": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d0c7ebfd20f3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3b4e2ae664cd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0873f49f87b0": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"aa712ba29fb2": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7545cf91e546": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"f6407547dff0": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-24T18:42Z"
+},
+"8dc90fab53c0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"bc34a8dc5fd1": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"fef70f30163d": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"ec998650785e": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"28bdad070ba9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e2f8b3c045ea": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3ea7bb981cb5": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"5f74b0b45014": {
+"decision": "duplicate",
+"incident_id": "2026-WA-S0056",
+"at": "2026-12-24T18:42Z"
+},
+"261f660121df": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"af5a0118d411": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a99c4c567829": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"d50e298dc794": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"87213c6efdcb": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6191aa1211f9": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"35a8df1d2edd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"cfbcd67a047e": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d8528939c5e5": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"de4901101e58": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"a4e570e9b268": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0094",
+"at": "2026-12-24T18:42Z"
+},
+"9ed36088056a": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"cc1255bbeaa1": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"08a408e7f597": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"b4bee4b35a45": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"d40eea943b3e": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0156",
+"at": "2026-12-24T18:42Z"
+},
+"4d21337b3892": {
+"decision": "rejected",
+"reason": "follow-up on a police shooting first reported Dec. 18",
+"at": "2026-12-24T18:42Z"
+},
+"cff8402af459": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0141",
+"at": "2026-12-24T18:42Z"
+},
+"9e894a0ad10c": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"3eeec89774e8": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"08d160b81469": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-24T18:42Z"
+},
+"c02ce1ac3c99": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"cf015e1d0eff": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"9083f73fa2db": {
+"decision": "rejected",
+"reason": "no confirmed injury, or too vague to place",
+"at": "2026-12-24T18:42Z"
+},
+"15a9f437b5a3": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"70a3dfcc238b": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"39a39cc5fcde": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"29ee24fddf6d": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"5289c17c2a35": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"d33118f1c62e": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"5b6fc3d7c3bd": {
+"decision": "confirmed",
+"incident_id": "2026-MD-S0157",
+"at": "2026-12-24T18:42Z"
+},
+"9cad67111f8d": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-24T18:42Z"
+},
+"294f0b9d9434": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"097606f4aeea": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0157",
+"at": "2026-12-24T18:42Z"
+},
+"521d4fe9e2d0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7010dfeef2df": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"8bbf151cf84b": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"86b2f2fd1c67": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"ce75bf17bd43": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c8df8637a523": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"0f7a9e5180e0": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"1362c8796905": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"e0180ac7b186": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"d14cf4a98b55": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"033a5e95c948": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"a81b1c3d2a58": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"f45fa1db440f": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"d0e9b7024466": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"d7fcf0a014ed": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"7d374e7293ca": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"2f4811256218": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"c49b1fbb43cf": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"52cbf0ba7140": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"7a1782ea1dd4": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"576a26b5c010": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"e4b6be4af444": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"b9ddb0f8a8d0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"83487a2b2764": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"1b795e584693": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"41d95e1432fc": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"7a4c629d20f5": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"c9e8cc91db9d": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0178",
+"at": "2026-12-24T18:42Z"
+},
+"564d60cb4261": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"448bf0befea6": {
+"decision": "confirmed",
+"incident_id": "2026-MI-S0178",
+"at": "2026-12-24T18:42Z"
+},
+"eea111c67299": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0178",
+"at": "2026-12-24T18:42Z"
+},
+"aaa6e353b223": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0178",
+"at": "2026-12-24T18:42Z"
+},
+"f2d466afb092": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0175",
+"at": "2026-12-24T18:42Z"
+},
+"ebda64a46f8f": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"531017902b2b": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"808ca31760d0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"efdee6ad23ec": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"e52e08af8993": {
+"decision": "rejected",
+"reason": "follow-up on a police shooting first reported Dec. 18",
+"at": "2026-12-24T18:42Z"
+},
+"5513c1155a89": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-24T18:42Z"
+},
+"4d81e5650284": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-24T18:42Z"
+},
+"78d4894ce56e": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0142",
+"at": "2026-12-24T18:42Z"
+},
+"8967160f520c": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0142",
+"at": "2026-12-24T18:42Z"
+},
+"445809c14a8b": {
+"decision": "rejected",
+"reason": "follow-up on an incident first reported Dec. 19",
+"at": "2026-12-24T18:42Z"
+},
+"b8bb2a782a67": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"4debb3469c8f": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-24T18:42Z"
+},
+"1a11f1e2e764": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"fcd78422b799": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"4c3e0792b846": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"0a06394ad419": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"707eaf5b9209": {
+"decision": "rejected",
+"reason": "too vague to place or no confirmed injury",
+"at": "2026-12-24T18:42Z"
+},
+"dad9beb27ad0": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-24T18:42Z"
+},
+"e15426963c6d": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"6036eac20ddc": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b3d3a2a8482b": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"143f48591ae4": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"7b3bdcf8c2c8": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"3757177115ce": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"3746f8229d06": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"05ded9a56e99": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"a3362610dad0": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"bdf88f29834f": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"9a748b8f6667": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"fd08bef97a59": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"9ec0e6ab11f7": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"6b6f7bf596e1": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"9635ad266286": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"8f3659a0879c": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"84e3cfae4084": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-24T18:42Z"
+},
+"d171ecc908c2": {
+"decision": "rejected",
+"reason": "older incident (wire story from months earlier)",
+"at": "2026-12-24T18:42Z"
+},
+"20bd9717e049": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"41e98e3b3a43": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0142",
+"at": "2026-12-24T18:42Z"
+},
+"686a4d3a4e8f": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-24T18:42Z"
+},
+"37de5591acf2": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"255c1746dda7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"cc1418aa7d86": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"949b68e6c8d1": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"afb5d12a87bf": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"3f0a6198a0c4": {
+"decision": "rejected",
+"reason": "older incident follow-up (personnel action or release) or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"443827708e79": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"4c18350c92fd": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"90cb222f8e15": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"41583d677d7c": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"883d9ac9f193": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"94789a69a66f": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"8da6e0032686": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"7ebb8e9b6094": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"6409d2e76671": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"1c0133ac4a18": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"80dbed06ab26": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"6dc2fd9760d4": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"be908d4bdc0d": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"836fdb50c906": {
+"decision": "rejected",
+"reason": "too vague to place or no confirmed injury",
+"at": "2026-12-24T18:42Z"
+},
+"e9539d416877": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"e37adc8912f0": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"d1dfce7afdb7": {
+"decision": "rejected",
+"reason": "follow-up on older incident (arrest, charge, verdict, ruling or reaction)",
+"at": "2026-12-24T18:42Z"
+},
+"1a77052c6084": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"b601b7369c62": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"13220ce53f04": {
+"decision": "confirmed",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-24T18:42Z"
+},
+"28f2a2a17a6f": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-24T18:42Z"
+},
+"43649494188b": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-24T18:42Z"
+},
+"3670f999a765": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"ea79648426dc": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"72cd4b5158b7": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"63da41e10555": {
+"decision": "rejected",
+"reason": "outside the US",
+"at": "2026-12-24T18:42Z"
+},
+"c84ab795c017": {
+"decision": "confirmed",
+"incident_id": "2026-MN-S0158",
+"at": "2026-12-24T18:42Z"
+},
+"3d00516da3d1": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"5d5bbdace8d0": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"1f5e1753c20b": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"f8ff5ceeb29b": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"f4166d156d89": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0031",
+"at": "2026-12-24T18:42Z"
+},
+"b380f6218845": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"083cacb6866f": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"9acf4c64c2d2": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"43a63face23c": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
+},
+"5675ec764e94": {
+"decision": "rejected",
+"reason": "outside the US or unrelated",
+"at": "2026-12-24T18:42Z"
 }
 }
