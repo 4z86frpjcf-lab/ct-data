@@ -1,5 +1,1167 @@
 [
  {
+  "id": "news-2902d8d9db1c",
+  "kind": "News",
+  "title": "Indian-Origin CEO Charged In $5.9 Million H-1B Visa, Loan Fraud - NDTV",
+  "source": "NDTV",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRlBOYTgzX29qUU83VE9HR2FXQ2ZqNmliem5Gc0IzVDA0QTctZzBXdEJaQ2NqNkNra2h0d1VwNGpFZ0IwR3d4Y1ByalRNc1NFNjRGVGZRZnJQR3NrQjg0M0tHdnEweVpCYzNJclpKaXgxR2VRTEFRQnB3bEs5RlVWUUhXZmpRLXhQOW04Vl82amFUS1F0d1V3cFNSVXprOXJUUnVGLXVlVGRjTkxYZGNJTWlNQnVrWWRRb29TbWZOM2ZWejFSUE1TUnVHV1piaVhwbHc4bmxfMzHSAeABQVVfeXFMUG9VUlFtdWp5bmJNclN6ZjFoNko5N01PYnZJN1FDRmliWlZiMEJwNElra3hjREJoSmRiMGpJQ2pFRWQ0eXRfVHFSSVNaS2xlTmM3STJQU3k5SVlGeXFFZ250T1hDa05ScERmRUpiQ2RHanQ3UG11Si1LZU5qRm9IeDlNWnlyWnRNV3FLdjFKR1pBd05FSHpEeW10X1JlbF8wUlNpY1pZQ25pVUFlcFZFWjNqem9VbVRtQUoyQWNsMnd2cEtXVHpaV2t5T0FTMzZfRGp4em8tZl9JYXVqLTVOZXo?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-53de39565e66",
+  "kind": "News",
+  "title": "Man pleads guilty in Medicaid Housing Services $3.4M fraud scheme - 5 EYEWITNESS NEWS",
+  "source": "5 EYEWITNESS NEWS",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWMwemItMEpuSW1xZXM4X1k1eVNra1RJTUt1Zkd2S0w0OWVtOFZMTWVad3A4bFJpT1V6azhmTUh3UHBpSm5LRkNhWjR1N3B6enB1dXY5ZWhsdXh5eWZEMm42R0d2MExZMFFXUHBNaHdULXVxQmU5Ym9ScDVJYnY4dTA5MkFyQWJGNWxGZVVjQ2I1dDMyMUdSdjg3SXprRWhTcU1Gci13?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-c6b7a082bb5c",
+  "kind": "News",
+  "title": "DOJ Criminal Investigations: Philips Respironics to pay $335 million over recalled devices - Peoples Gazette Nigeria",
+  "source": "Peoples Gazette Nigeria",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ05RbkFWeGVoajFfY0JZR2RqczFucHIxQnc5Vy1FZkpkZk83dmE1RWYzVDAzc3BzTTZnUXNab3lGQkVXREJsRU5kSzJIRDU2TzR6dV9LelRJemRMTnVwTnRrRk1qQnNlLTkwWGpFaWZOZG9UYU9lOVJfWGpCLTl4X1cwX0hHZDBfcEpsRi1fSkM5dzBGejV3ZGR0bDE4b2dCdWFfeXlXX1BjS0xDT1RqR2ln?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"deferred prosecution agreement\""
+ },
+ {
+  "id": "news-5d7cb17641e7",
+  "kind": "News",
+  "title": "Singapore to Charge Nvidia Buyer Megaspeed Over Crime Proceeds, Not Chip Exports - Tech Times",
+  "source": "Tech Times",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORjRTTHZFM2hBZ2ZQRjltclIyRnFpYzNsNkppRS01WW1WblEzNjVxbHJaTXpWaVI2VFRKdmFsbWtuV0NiczhHc2xOekM3clpGVWxRdEpyT0szOGVELXptSV9WdG9sNXFOOWRTemZ0WDRxV2tjdlJlcFRHTWNfTGFQY2xld1VnUHpHaThRcTBVY3d6RFpVN0tLWVNQZ2lDWjVrN0d3WElzYzlaX25SXzFzcVZjdUZVWXAyR3lLQkc1Rm5vZDNEYnlKU1A3Zw?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-0b98126be9eb",
+  "kind": "News",
+  "title": "3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News - Breaking News, Latest News and Videos",
+  "source": "ABC News - Breaking News, Latest News and Videos",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-32c6a5fb4f51",
+  "kind": "News",
+  "title": "Singapore files charges against Megaspeed, darkening firm\u2019s cloud of controversy - South China Morning Post",
+  "source": "South China Morning Post",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHFhUTJ2WmZNV0NCbHRSMU1uUzk3Q3R2YkxHRi1Ta0prQW1Nd293eTd3Mk1ibU0wazBoZ2I4aFFTVHVhYjVUaVpaNEdMVFk5d2VIOUVhRXJOYmR2ZEEyZDFla1FaMjhlUjhhSkczd25QS01CanRlZFdfUW1TNVRPdVF2ZXdMRWxMLUE2YzdlQjNpM3ZTX0ZvVGx3MjdIMUVYOV9jcm5kVWpPSVJ2c1ZMdE13TXFBQTgyT19CcjZMVXY3cVFoY2dRZE5vaGszNjlSODMwMNIB1AFBVV95cUxPSFhpcG03a19tTUlFQ2RIMzFFWjQwbW9TZS1SNDUxUkM5ZFZHeHV0ejNoVWtlVklKbDVlQVh1T1h4eElELVl2d1FfVXNQdnpJTklfa3NsbTM3cGdRQkczWm96Tk8zNjJseGJKRXR3OFdaUWszUWF0TDEza0pBSjhYSFFQTE53czJ5dUdKMC1PTldQdFRIU1BMbDVRLWFaYWNqNUQ4NU8zTnRzWEoyd25fRFUydGZpelNlM0tSVzNGN2c4TUwzaVl1MHYta05DdmczVzlxbA?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-224cbbcba47c",
+  "kind": "News",
+  "title": "Singapore to Charge Megaspeed Over Alleged Handling of Criminal Proceeds in Nvidia Chip Smuggling Probe - Tekedia",
+  "source": "Tekedia",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFpDRW42eVhrUnlxc1Z1ekpEX3lhV2h3MmItYjFtcVlaVFVJZFM0N3B6MWlvSURyWXJydW85MGVmQ2dhTFA5WmhhT2JNcWtjalk5eFo1dVNaV1BxaWZJbnY4ZjBYMHRJX0JxSkVJOGRBZDlJT0lnM1RWTFU0NDFNZzNoNDVjbU9rUkJzS1JlRXdhX01TZFY0Y3RDOUg3dS1hbUFqUUlNWlZMdEZwYjlGMWgyQ09NLXREZHNUNTlxTVBweGhPdktZ?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-355beff52c7b",
+  "kind": "News",
+  "title": "China\u2019s Huawei convicted in sprawling US criminal trial over Iran business - DD News",
+  "source": "DD News",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDN4TGNQaXd2enNCbDU1V1FsVDd0OXJBZm5acmRTRVJVMUVnTF9IcEdqOWMta3dpVVMyMWdrVVNBWXpyMkhmQTBSY2lMVDd1UnhTTk1sQTBtU3ZCWXF3dDZ5SW1Sd216VXBQNWR3enlQTS10S1BXaWVsckdpOHVSTTM4UW1Kckp6eXQ1TE9zaEJhaWQ4MFBKbTA2ang4b3JP?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "sanctions violations company guilty"
+ },
+ {
+  "id": "news-4f93b19a1e18",
+  "kind": "News",
+  "title": "Kaplan Fox Launches Securities Investigation into Freedom Holding Corp. Following SEC Fraud Charges - citybuzz -",
+  "source": "citybuzz -",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeHc1UlNHcm1kYjNMQTdQMjhKY2RRN3R4cUZVTUNhdDVSTHZUcHVSbXpsazNIZUhqblc2SFN2UTdnNDh6eFYzWWQ4RlJFVGxta2dpZ3d1OHNDbU51WTVyTWFMeTdRLUZyUGJaYkJBam90TFpYUGdnaHNfaTI4NEhMWloyTUVGZGU2NVVrUXFHdm9tdXVPUG5vOWxPUUI5Tk94Q3E4VHFNRE9OcXBqZUpDTlV5VzlPTW1ldjlaX0hoTlRtUTZVLUJ3akNiRjlWMXM?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO charged securities fraud"
+ },
+ {
+  "id": "news-f8854f31311e",
+  "kind": "News",
+  "title": "Raymond Fieldhouse Pleads Guilty to Laundering \u00a31.4m from Over 100 Scam Victims - Solicitor News",
+  "source": "Solicitor News",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42N2pwRFhPdGhoRThpQXUtUXk1dFhvckNvRG42djNROU0yRUEzR1hFa0JKRnktTEN6Yzk0djNMZXBnRnh5bXRfM2ExWmZzV0RWSVNaNklsRjZ6XzdEaFZKZnRCeF81X3pWakVpRDc2bWJyazJMU1N6dQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-c50686a5c255",
+  "kind": "News",
+  "title": "Another fraudster pleads guilty in $3.4 million Medicaid fraud scheme - Alpha News MN",
+  "source": "Alpha News MN",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWhVUGFVSUhfbXZpZVZnLTRCWVBUYWdRMG0tUUhxMXJ0b0x6RzVfRzR3bUIxclFpTmlWY0laeGROZmp5eGZTMi1ZVDM4eXlMV0lMYnJ0NmpfMVJUT1RKVnp6YzZQSjI4dE5yVXJ4MTYyUEZIcEVYTUZGb1VjUW93YUVMdVAtbFA3U2s5bVdNX1U4WG5QR2c?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-c7cb9457998d",
+  "kind": "News",
+  "title": "Maryland Man Pleads Guilty in $670,000 COVID Relief Fraud Scheme - Townhall",
+  "source": "Townhall",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmRoeEw0eWpZUWpGQU1Od0tOUUxQVDZZVUZOQS16LURzbklrSUZUSjQ1aXRWSUp2VmEybENJbEpXQzNZSzBvUkc1c0czM2VwMmVhQldyNGtnb3VoU0JGVXRQR3lYd0VYRFdCX2NyZ2tLYVVibVJGenVXODd0bnRuSkZfRUJMSEhMR3BuNmRFOU0tdDZCN3Nwc1g1ZkpJWXhHdTMtUTR1MkpZM2xGUUNyNWRadndpZ0xEOU1VRFN0T1FiQQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-561e7f5aa25a",
+  "kind": "News",
+  "title": "PerfectVIPs CEO Pleads Guilty to Rs 48.98 Crore H-1B Visa Fraud Involving 85 Fake Applications and COVID Relief Loan Scam - The 420.in",
+  "source": "The 420.in",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdndKODRBYmNjdmxOZlBwbTc2VDRIOFJTNG5hTlFCWXgzU19GZVE1Zmk5SWRSWG1lQ3hxZXVvczF0WUdaX1hVeHZETXVYRWRxbGpHOFJJV3RpX1AzZnFvLWd1UTU5OUw5UUgwbG5RX0Rwc3BFTHNPaDBoSmJ0ZFd3WnpINFA3OGVSUmdOa0o0eUxDZzlTV2Z3LWl3OU9tdjdTd2dlMHpwNXVubm9NcVdjN2RKOVh4NDVTdmRlWEZFSzJ1ZXdCcEI3cEJTdnNYUGpyZGtKajlrYw?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-45cfead15107",
+  "kind": "News",
+  "title": "Raymond Fieldhouse pleads guilty to laundering scam money - NewsHub.co.uk",
+  "source": "NewsHub.co.uk",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHU1emJjX1JLbXpZaFB4UWc1eFM0c2FXSjlTcXJLS1JkbXhGUElfQzB4d0paVWY3cnAxM2NwQndWLWVxQ3VJUG16b2w5S3Rta05TNldONGhTTGZMbFlvdmR3dTRhWTFjQW1pQ3RwdjdaS3kxeDVsSVBQem91YlpLSFpEck1TRUdrOVk5NEtGSzZUdFhmQTAwckF4WVFUTy1WMnBJdlVn?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-b9a598c3135f",
+  "kind": "News",
+  "title": "Sobey pleads guilty to impaired driving - PressReader",
+  "source": "PressReader",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWZYa1EySlVxOUwxb2RxM2pRdENxMTYtQjhCX0VUbXBraUJJbk5JZ2l3Z0lyQmpvMFI1ZmdBWC1SY19QWGRzUXBwZ1FmUFJTT3dOck44ZzFGWDVsUmdsSW5FUWhUakhLQU9yUDF0WTlVVXNQd2s3WENRYnU5TU9UbUVBbkRtOWM?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-bb72fcd7536d",
+  "kind": "News",
+  "title": "Sandy CBD Business Managers Charged in Dumping Case - Hoodline",
+  "source": "Hoodline",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVktjRUU3a3pYczQ5RWZxcG5hQzhFeWVZRkhQRFpOUk9wd3hndGdaeEhKWFVYakx2akR0MXdEQXRLTnJ6WkRpdDJHU3VmY3diczZpWGNabjJRS3R5Q0g1OHl6QkRzZnFKdlhBSEtaZy1sZ3ZhOW9aRVlWekZJU0V3aWU3cktxYlJXanVOODc3R1BfMVh3cEJ2d01kY0VlVXdIMkNxTk9EOEtkeGJYaXg0MGRR?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"Clean Water Act\" guilty OR sentenced OR charged"
+ },
+ {
+  "id": "news-f261fe343383",
+  "kind": "News",
+  "title": "Singapore to Bring Criminal Charges Against Megaspeed - The New York Times",
+  "source": "The New York Times",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MdzJEdVFJU0t2Y0tGSDNTR3gzMEhQUUVJN296OGtsSUdwT0pmQXZVdlRwMkoxRmJqTWZyRURiYm04NEpGSnIxTF9RWXRxRVN3MURuMnZmLURReGFGeEp6WGxlckE4dWxOWVJhYTJONE45Z1djQzV6cTd0UzBPQQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-c0839107a62e",
+  "kind": "News",
+  "title": "Megaspeed International to be charged in Singapore court on Monday - Yahoo Finance",
+  "source": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmc3UW1RZ1BRUkxTRUt4RVM1cmt3MGVyTDE1bmEwVFI4NXdvaW1fQmpfTTEzbjk5cWt0V1dRSmZVV0U4WUlQX1dwMlRCU3NkeWNBSUpXZXhEdWxRbVNPSjllQjd6VEljWVRGWktGQ3BsVUhlaldXZ0ROYlhlMVdwaGpGUTIwN01sMjBnRl9fRFV5SjJ1TmQ1RA?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-2287d42d47e4",
+  "kind": "News",
+  "title": "Nvidia chip smuggling to China: Singapore to charge Megaspeed over criminal proceeds - Livemint",
+  "source": "Livemint",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGtxbU1EbFVabzN6SEtPMVUtVHIyazU2cFBjaDdvODdDTWxfakNwWVdmWW16djJuYlJlcmpENFgxeXRhY2xmcHFGUjhwSzJ1QUxwTkZSMWJFTk5xOGxrLTlUZ1ozdVpKa0dYQS10dEZlbFNYT2RsOVFKYlNNZmhwTTIxZnlGRm5GY3lfc3dSMG9nY2VmTGJvamhaUDh2eS0zQnFUMHRSaE1NbXFXOF9ldVFDX0RxSmtGdnhxM3pXT3FhSi1nZ1NxSnF6OWs4ZUpTYVdRR1lMWkFNdUHSAeABQVVfeXFMT01qTWxJTURlS0hjZGUwSVdZcTFkN09Db2tuTmxZX1M0bTdzX3dYU045ZVdwYm45ZHY0LWNHeG5mY2hMdlJqU0dKTzJ2RmlNWGE5enNLX3RMbGx1Q1dCYm5YT0t6NFdEQl9PVE9PMmFhQncyYWlNUXpMcmJtSHY5bDA4SDFaYlhSTTdzSkRlSTZKZDkwa3ZtSFFLU3phbUdEa29DV3JmbUhVTDFNTVM2OFBtbEtMdGdVODhqdFZzQ21nMGwtcy1pNkM1MWwwS3pPemNjRDJ4OVVNRFpUSTdyazg?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-c051cf2e382c",
+  "kind": "News",
+  "title": "Megaspeed faces two criminal proceeds charges - grafa.com",
+  "source": "grafa.com",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWd2d1FWYUFDNkdCZ0N5UEhObi1jYlNCcHNXNEN2VFkxVnlueXJEU3hmXzZrZFNNZHRWTHl4bWVzTDlRbWJZWl9JS184WGxOblA3TEhONm1YaGNSWlk0elRBOFBMenFvMGNCMzhiSlhPNl83aXpzZWZQYkVTWkM1R1FOUmNGSUVRb0JEU1pPUUk5MVk?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-c7a5c4c6f5a4",
+  "kind": "News",
+  "title": "Nvidia Chip Smuggling Case Escalates as Singapore Formally Charges Megaspeed on December 28 - BigGo Finance",
+  "source": "BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJeUpSRk1ndVV6bUwzRFNyQm14eGRrdlFWU042bmRvc21LX0FmTjVOcWJjamlPOHEtb3lGdTR4T0NLRGphM1NpNlliMjlPTzBEWVFRek9sU3M2alpGMFVuSzd1ZHJwRDJLVkJYQmhZOXNxNzdNd3c?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-9090d0d137de",
+  "kind": "News",
+  "title": "Nvidia chip scandal explodes: Singapore set to criminally charge Megaspeed in global probe - ANI News",
+  "source": "ANI News",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV1VuQ1BJSEFaWGZpYzVUTUY4VDNVVmhTVXBhbm52NEN2NHJpbG12QWhTUW9qSUxQSFZNTXVKMVUzb0xBeTlDSFFKc1VtQ0thVUFfRjFFcDVSaGRIV1dITm1KVEc3YVI3Z0ZkN3ZWUWdLNjNLdEY1SjdrYVpnQ3dqZXptN3FERHFwSWNxbnFjb0xrd1FuNUNUY3cwVDU1UnZIVWw0LVl2OGlnU202RHZ2V2h2QWZlWDRMOEpacGVzSElERXFNbGtqdkZDbFNoOVdvWDZ0Z25IYTZDS2M?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-ffbc79ff22b9",
+  "kind": "News",
+  "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - bdnews24.com",
+  "source": "bdnews24.com",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1acG01YlBqX2lNQmx1MlBOeEVyZ0Z6NVdXend5LVlyTVlSUE50S1gzb0M1ZEUtTnNOU2R4TU9VanUtaUp3S2VpMmlXczAxbUdnZWJ0bQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-5dbb66441bc6",
+  "kind": "News",
+  "title": "Singapore to charge Megaspeed in court on Monday - KLSE Screener",
+  "source": "KLSE Screener",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2VIOUNxclZCRmNULWJNemRyMVJONkFhZGRHWGE4Z2RWZXFBT2d2NkhUY2RVTUcyaXc3TlBZNDZhbjdWVVJxQVJfRFJZQTktQkxmc2U1VC1iNUEwdDFkQWRMX05KX04zQlBielROVFdhQjdCUEI2OGx5RW43VlI3aG1zZFV6MEUxbTR2WEJnQVdVWXVyazBRaEllcGdjanM?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-55af503f3321",
+  "kind": "News",
+  "title": "Megaspeed to Be Charged in Singapore on the 28th Over Suspected Handling of Criminal Proceeds - BigGo Finance",
+  "source": "BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VdFZ1RzFnamRaSmdtUjFFQzF4UE1qVnBiY0FGN0NHalVndi1BMmljWFNKUGVielVWckt6ZEVpUVItZjB2d1VET1FnaXRNVHoxQnNFYWJwbXF5eWU3aVBjOUwzeW5qUEVXT1hRcVE5OXIwajR3THc?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-907ca6da740e",
+  "kind": "News",
+  "title": "Singapore cloud firm Megaspeed to face two charges over alleged criminal proceeds - The Online Citizen",
+  "source": "The Online Citizen",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWm53NHNBZkNmUjhINnFLNGlXaVZfdUMwbnZSNWtNVTh3M1lJeDJSZXpEdXZ3V0R1eGNjdWVLQVNpell5ektSR3kzeUZiZFBLcWFtOF9rRUlHaTdERzdRWHcwUTY4R2RuWURQdDM2NDFLZEZpckxyOHFRMDZEem0xUHlqaXJiTWVoX1VtRlItRUhQSWh0ald6MFEybDVibkdqS28ybUs5bVB4VGxZa3hDVFljb01DYlRlRWUxSWE5VXZ4OXhf?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-99b6b0a26296",
+  "kind": "News",
+  "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
+  "source": "Reuters",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-ec39b616fa1a",
+  "kind": "News",
+  "title": "Singapore to charge Megaspeed, company linked to Nvidia scandal - Anadolu Ajans\u0131",
+  "source": "Anadolu Ajans\u0131",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk5wZkRSYmh5Y0hTcHpQcEZjZTZzM0gxck5kYng4NU94c2Jhc1ZfYzQwOUVIUGRUZW9MamdITzl4NlBaenpPbnZuN1ZkOW9UTWxVUGZHQ1NSM0VkQ3l5SzNobkZzam9yVFhkanBPajUzX0FVLU9VdUlHNHJFOUZxNnptSlNZSTAweGFOOXJYMjNScDFNWWVEUGdhdlNYRFNhSUVNbU80MjMxZw?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-aa41c216b1ea",
+  "kind": "News",
+  "title": "Singapore says Megaspeed to be charged after Nvidia chips diversion allegations - France 24",
+  "source": "France 24",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2g1SWc2N0FNSlRJZEdnNnpjSk5CNUo4NWFudWwwclZFTFlla2xvcGFUeDI5RmN1Ry11bXVQSlFPS040Rjh6ajhGYWw0cW9mZXNZdHVjOE1lOUdKajV1T2pLNDZESlBaRUY1UEJ3TlFUampON0FwQWY1cENTMHdRSWh4MlVmd29EZy1uaXdsck52azFLcVJSSXZEWVI3ZUFBai1pajdwai14VGxuWXgtTnl6WkRGN3hJMXlDeUxpY3ZXejhR?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-197f84fa1746",
+  "kind": "News",
+  "title": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens - TradingView",
+  "source": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZUFYMmJyRlpYQ0tNOFByTS0xMHY5Q1NrRlRway1GamZIWVotaVZERklTQ21wbTQ4WDh1cUI0Q3hFOVBFSktGS0VHa2FISXdIa0d3a1RMdktkaGVmVmlSdzBqenNXVnBMZHI3X3RMTWZobWcxTS1CejdmZHo5clozWkp1UlNPTTVLNnJfUU9xUGtPQmVHMzFKUmZvalJacXFWQTdfQ3kxU1JlTDZQSTdBN2tVcHg2TExZWjRhTDBpdEJOeVdRSUE1TE5tcDFsS3BYN2V6RHlmcWZQclhWc1A1R0NXNlpuX2FUampjQ2JOVTNMUjlOMGVJ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-43216cd41528",
+  "kind": "News",
+  "title": "Megaspeed facing criminal charges in Singapore, WSJ reports - TipRanks",
+  "source": "TipRanks",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTnZ2ZmNIUHVsTUxmSjVDZHhTanlzSUhubmo4b3RHUUxCdTROMEtsUGc4N1c0MTFPUTdYaG0xZmFEQmh5VkJ6NVRDVVh3S29OWXhNSVZ3dzBVeHFzSW80dVVNMHlNVzBTd01sY25PNHRzU0Jqc1dQY2dIQlpMdWxjY09xbnpBWXdPQzZmZnhhOHAwbU9JZEpjLWM1Y21TekVsUk9LdGY3T1lZTm9z?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-2056c70650bd",
+  "kind": "News",
+  "title": "Nvidia chip scandal explodes: Singapore set to criminally charge Megaspeed in global probe - Devdiscourse",
+  "source": "Devdiscourse",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVzdnM2pKYlFuZFJuMnRnSGxwWWoxLWJqbzJVMGN5NlZ3VS1leGsxOWN6Q3ZKaVhNaEFPcFY5eFVROEJCN0ZnakVPdDJ2S3FoVFF6R0N2ei1xNFdIOHFjMHpNcWlMZzJvUGoyLVlyWUJnWDhFV2VzQnowM0dqQ0hnMDREM1RFZTl6WGN6THI4cDE1dHJqb0wwbm9lNjNMQXN6LW5oQnRiMDZBZVMyRE1YcnR4RHpnR0VFN0Fob0Zhb0dZRXZHbzFRbkxZclNleVJFckZkRzg2LTI4ZDlMZGJCSWJR0gHnAUFVX3lxTE1EallxaVF5cEtxTVJVY3FLSTRRd19yNW5ob3NxRWNQeldaMVQzeHNPQ0QzbU5iY0pHM0dJcFRfSXgtZDV0WXhEbU5BamRHZmgzalN4SEJsbkp6Y1lQOC1Ya25UZWxUd0RJM3VMM1J6TjFGQ1FsYkg3NmkyMWpWaVcyOUV1LVZHdmhwRWV6MEhwRmVZeE9jeGQtaWU3UFlVV3BpMHZYemFobGQtT3JKUDFxRnhTdVNLNEJEWW1CM0MzcWdTTmFrSHVhcUI5NW1zZDU5b2NLN2dqV2EybDlSWkNxWW5kQkJpWQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-ddafd846cc5e",
+  "kind": "News",
+  "title": "Singapore to Criminally Charge Megaspeed on the 28th Over Suspected Nvidia Chip Smuggling... Accused of Handling Criminal Proceeds - BigGo Finance",
+  "source": "BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DTVdpeklZNTJjZkpfNkdkUzQ0MXhQX2VCU3BlcU5zS3NwZlZ3YnhyUnd0OHZSVGx4aDRHdmp5VnFFQjZsdktQc09DWjFmZGVPZW9HU05sSFpqLUdobjd1dzJWMFhydGNHNXR4STFKR1hOZUZsN0E?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-3562a0e93459",
+  "kind": "News",
+  "title": "International Business: Megaspeed to face two charges in Singapore - Gulf Daily News (Bahrain)",
+  "source": "Gulf Daily News (Bahrain)",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUZOYjFvY2tSWDlXc2kxX1RJTDhzVEw1NDA0R0djbjRZQjJMWGVibThnb0plWWhpMmh6XzZMZG1iQ1J0UGFfaFRsXzluNFk3cjBWWFhRaWNQckNoUTVWa0xXOHBSZjdkYkszRHgxcy1GZ1V6R1J5SmV3d1FtUUhMaEFxMXUzMVVUYkhpSXp3?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-8b67c9915cb3",
+  "kind": "News",
+  "title": "Singapore prosecutors to charge Megaspeed on Dec. 28 over criminal proceeds - MLQ.ai",
+  "source": "MLQ.ai",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmU0ek41NjE5T053VVdKMkVmTWFiZlBoWDR0M0k1WjB1eHBRcExPUWtHNEFlSEpfM3hlTWZQNG5PWjNxTUlQZG5obWJHaE9sWjk0VVNZU2puTjVTaVdKSVpQQXZKU19kVFhnX3NzOEQ4aGZZRzgwOHBnM1Q4RE5QMmNrZzBMUllOdDhVQXdSV0R5ZEtnTVRodHNUMEE1dXg3TjNFVkR0X1g0eFg0M0E?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-f72b408fea78",
+  "kind": "News",
+  "title": "Nvidia Chip Smuggling Case: Singapore to Charge Megaspeed with Two Money Laundering Offenses - VOCO News",
+  "source": "VOCO News",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMeUNscWktZzhrTEVwTUlVLTlEXzFndkZUMkZxeURPeTRXdGZ5bnZ5NmRSX3U3eTVCWGFDVWI4d0w1aVkyb3Qzb2tmWURYSXJxN3BlckY2ZHhYMkFVVDFrYnB2cHRSNHBOaGd0QjRHY1dWVXEwYkgwdmtQWQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-f45eb05b9d0d",
+  "kind": "News",
+  "title": "Singapore to Charge Megaspeed in Court on Monday - Newsmax",
+  "source": "Newsmax",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHo5UGJfV3NXNG1QS0lqNkttSG1YQ0diT2VNYmZRSEs0WldPblZRVmdtM2FjMTV4bVVzOWlPYXZ3blBDRHQ1LVNwa25ET25JZVRJQ1J4ZHQzeUtNZW9mRGJ2YWNqUFRUVkdxa21wSlplQ2JBMDNfUVJsdGEwdnBsNncxMk9OSExaVXltbjZPOTB2aEdf?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-e0fa7f84a6f3",
+  "kind": "News",
+  "title": "Megaspeed faces criminal charges in Singapore amid NVIDIA chip scandal - Soap Central",
+  "source": "Soap Central",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTN3dTlLWDM3XzRjcW5NVmx2R2R5X1JyWmlNNW1kUkh4anVROWRoWDhiUjZXNHNrYUZYSGFYREd1dkJ1cGNTTmhPcTF5VmJNSmJaWUlpcldLMWpwYy1DX3k5NElodFYzLXM0SDdNN001bFozbVNEeWV1b1VGZktnWVBnYjZHTUk1RkdhS20xLTNpbllGVXpzNC1ZblJnRTRpRm1QYTNHRk8zMlVFakE?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-84cb1fce3bf4",
+  "kind": "News",
+  "title": "Healthcare workers: Demand charges be dropped against Chloe Freeman, Michigan nurse who refused to turn over patient to Border Patrol! - World Socialist Web Site",
+  "source": "World Socialist Web Site",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ONkR2YzlhWEQxRzUyeEJpQ2pGdVBSRjVHUW1NU2k4LTltWVZ1MlREa09PX0dGVDIxUV85UmlXWVJUczZLMEkyN1lBNmpySnMtOFJzOE9NclZMZmpaWXJKUFZWeTlRcDdx?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "worker death criminal charges employer"
+ },
+ {
+  "id": "news-c3071184c383",
+  "kind": "News",
+  "title": "Swiss prosecutors charge ex-Cayman Islands CEO with $50m share fraud - Howl.link",
+  "source": "Howl.link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8ya21Eb21LbE04aTU2Sk5McFpRcExkcUVHMkZ5NGh0aW9nRTNtbm5FUEhRWjZuYUFjMGdj?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-5bae6f1a05f9",
+  "kind": "News",
+  "title": "\u200bSwiss prosecutors indict former Cayman Islands group CEO for document forgery - The 420.in",
+  "source": "The 420.in",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcWV4X1dNVUI4UC1jOFN1bWZVQ2JoRmZyT2x5V0FCdXBuXzdnMVhreVRFSko5dDM5S0FZQUZQRW5jNjFDcVpob2FxRVF6UVVMMWFxcjJxY003QmNXVlZfVDN6YS03RmhaeUNhd0RmbnFRV09IM21kZ0J1XzhYS0FSMG9XeHRFY1k0VTNrZ002ZnZjcmpiaVo1eWdWcTY?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-fbdf16f0b313",
+  "kind": "News",
+  "title": "SEC, FINRA file charges for exchange-traded funds fraud against two investment firms, execs - Financial Regulation News",
+  "source": "Financial Regulation News",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlRnOWJFb2FGTEdXUS1TVXlpdWtEOFp2ODdpb0U0eUY0YXEyaThaOWt4VGhnNG9fTlhTdEZldHlKenlhb2d4d1F3SGoxVFU4MkxpU0tnRzRsVWwyMlJpTWhocGcyc19CNy13S2ZfcU5udk5hRVdhMWtwQ1lMMnh4RWpnWml2cXRZNmNIZ2pDcXNRZjJnNVFfQ0ZtQzF4b29vQkltUXNVZlpnRFptelpRTU9Tb1RIQk9hTHh3?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO charged securities fraud"
+ },
+ {
+  "id": "news-f256a8a602c7",
+  "kind": "News",
+  "title": "Kaplan Fox Investigates Freedom Holding Corp. for Potential Securities Law Violations Following SEC Fraud Charges - citybuzz -",
+  "source": "citybuzz -",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYkFFUnNJR1lEbWRpX242djNaTFFVOEZ1T05DVVdhT2FFUUNCb3VrWTRTY3ZvMXBoODFOZF9NUEgwalVWN1J2RUxET1BXR1Q2cGt5cXNUUGNBSE5qMEJuRUlFR21zTEpaekZyeFB0SzgybS1RS2wzcWxBcEF5WW1BNDdGZnRuYzhyMnlFa0wwTG9KWW91eWxFbEF6NkJlZnBoUWhpY2JQY2U5bVlwS1prN1BQMFI3SnlCVk9aQVdUc2pzVmVsQ3lqM2tXUUZVbk9uWHlCU2txcXVWUERadjJPbWxn?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO charged securities fraud"
+ },
+ {
+  "id": "news-57254fb237d4",
+  "kind": "News",
+  "title": "Apax Leaders English language school boss sentenced to life in prison for fraud - VnExpress International",
+  "source": "VnExpress International",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHhqX3d0QkRSVGNfbmtiNGJmd204eFQ3cmlBd1V2bVVlYzRRNmxiZzhsbjZ2c2d6MDV5RURNSktsZWlOMmVSVHZ0RjM1d0liRTRrSUItUGM2czRjU3JuYWYyS3V2azlBa0t3cWFCbnpkQ0ZNUmZ6eHdIRk8xZGJfVnA1T2FlVWl0ZXR0UDVJZkJ3VkZNbEFXb2d2UW9BNHVMRWJ1NGZQT1hkaVd3ZnFfQ3ZHWVFMMHVveVdldk4zYUxSTE00M2xrMVBpLXI?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-6eec20be50f2",
+  "kind": "News",
+  "title": "Actor Bae Yong-joon Promoted Coin Scam Nets Six-Year Sentence - \uc870\uc120\uc77c\ubcf4",
+  "source": "\uc870\uc120\uc77c\ubcf4",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVlsamhrbU55N25vUUJkYUItVTliRU4wYzdPMW5QQlNCWmtqTENSRUt6VmNiTjVjaEctbm9YRU1TTzk0SDJwVVBYOWV6ZU94TFcwamFOOEVjWEs3V0FDa2VreUloLWxzZnJ6TF92M0VfcGNRak92UFIybm1WWUs3UU42cTB4T1Ey?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-27b1b5c21aab",
+  "kind": "News",
+  "title": "South Korean court sentences Queenbee Coin operator to six years over $22 million fraud - Crypto News",
+  "source": "Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvQTNwTG1GVXBIdFd0YkVtcFdiYjVWU0N0Y20yM0FtNFVkV0gzdzA5OFZ1UFRNbTRJd1JnQjkwNE9RanRHWV8yUGdXZkh3Z3E0b1RhQUdEcS1Qa0dfSUxPV2xIYTZLMENqb0FDSG4xZi1tZTNlUWtDLUNqYl9kQQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-76a7758eb805",
+  "kind": "News",
+  "title": "South Korean Court Sentences QBZ(Queenbee) Coin Operator to Six Years in Prison Over Price Manipulation - \ub514\uc9c0\ud138\uc560\uc14b",
+  "source": "\ub514\uc9c0\ud138\uc560\uc14b",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mV245Q0E4ME51UjRERkpJM2hIUWcwX3M1ODBfZXpkbUlWRExZUVlKTGdUYnkyMEV1TUpJa0lxMm9SS01QTmZOS0FHUjVuTnd0YzdNdktxTDg4WDFWemhnM1dSbXlmaUJuaC1xR3lyNzRDdw?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-9017df361c9b",
+  "kind": "News",
+  "title": "3 Sentenced to Prison in $22 Million \"Bae Yong-joon Coin\" Fraud - \uc2a4\ud0c0\ub274\uc2a4",
+  "source": "\uc2a4\ud0c0\ub274\uc2a4",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtMFo4WmdCcF9CcFRvSTktdm1BZWFURHF4LVBvMnhrejB6YkQ5WHpOc2pJTXdOSDdRRlNmYXltbjVDNkFXMTVDaUUwOWpuR3pOcEZyTHBha1M5MXRiU3NQWFpWV0dXcFJRQ1NaeXpMb3ktT1VCNzBZ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-ec37807c2c65",
+  "kind": "News",
+  "title": "'I'm not scared of you anymore': CEO guilty in $1.5m money laundering case - NZ Herald",
+  "source": "NZ Herald",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaVBRZUdtR25DR2htUGhJQUJIUzVIUmhyeXVVMnpydDNiRVJXUUtfbW1EZ1M2dkl1QmEtU3ZMckVGNmhNTkNWQl9qc0NnR0F6ZHNaTVJsbUJ0a05hTGtNXzRSdFFkMmtRdFdkRWk5X0F3RHFiRVp0Rlc4ZlBZUzVpWVpFd3VvT1UzWG0wX21JcGd1emtDcFI4eERGVTlmMklrdmhIdV9SSWp1WUFVVmt0UzNub1FMcFFvcXN0OV9TMi1vOU5GaGNVYkEwaEJGN0ZYRGV6NUpyczg?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-2a76fe2f0a48",
+  "kind": "News",
+  "title": "Jayson Herewini guilty of laundering $1.5m for 5% commission - B2B News",
+  "source": "B2B News",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQXh6SDJmT204SHFaLWtHbmRXVFFiVU5YZlJqSmphMUppbEkxSUFyNmhMRXpWUUp3eTBsYnRESno3dlFhMGJyejNIa3YySG1SbGFKUG1lOFJJZGtPanFmNVU3akszWUJROGs2LUxXS0V1M2dZU3FqTGpRam0yNGl1Z180dGc1ZS1tOEVJRjlleFpQdDhpODZUSHFvcXZ6d0tPZ0E?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-70d1f667b85d",
+  "kind": "News",
+  "title": "South Korean Crypto Fraud Case Leads to Six-Year Sentence - The Cryptonomist",
+  "source": "The Cryptonomist",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iVEFzZF9GS01kWFpma0tkckplWHpNRkNaYXB6aWJUQ2hGY3QxMDdoS0w2bmhKZHUzSS1ZR25HNlJNUExHMlZhcDRKMVhyRHhZblJtek0xSXluaExHaElKb1BNVFVSY0ppaDRaZHdULW9OZw?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-7699d3a7996a",
+  "kind": "News",
+  "title": "Tech CEO Pleads Guilty in $5.2 Million H-1B Visa Fraud Scheme, COVID Relief Fraud - NRI Pulse",
+  "source": "NRI Pulse",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjVLcHJXZ1duODNzcWdrVDN0OHMzYTlJbzRwY1pycFgycXBSZkVzR3ZYaE1VTzltQVZIdTMzV3JQWGxOWnpnRkdSTWRoSXdxYmtkVXZkZDVHVEhmT1VVcXo4aFhZV3JCWEdUQnl0LWFmTDVONTFvQm9GaTUyOW1zZG1naUpuQXlNV1hNTHB4RUdoY0JRVUxwRU4tUDNTNkYyNy0w?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-43243d5cc453",
+  "kind": "News",
+  "title": "Minnesota Man Pleads Guilty in $3.4M Medicaid Housing Fraud That Helped Shut Down Statewide Program - Newswav",
+  "source": "Newswav",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWkNlNGhWVGVTVy1acEt1Q0xpbmozTHRKVmVWcnZGYm9nc1NCSXhFQVUwaWJnQ3hXNGg3XzA1SlRyM0JCMWdMeHBQTHdBOXhwV01XS3N3aDRKTk5Lb0YwSHFQaEZYd2FUTG5hVWRrdkpLZ1ZXT081WGdpQzVOTlo1Rjk1RjdXcHlCYnBVeG5LSDNodFBBS2NCeEFVY09UM2M3cDR1OGo4aDJ0cmp0UndUeWRwX3FicGs?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-56220213d965",
+  "kind": "News",
+  "title": "San Jose Tech CEO Pleads Guilty To Huge H-1B Visa, PPP Fraud - IndiaWest",
+  "source": "IndiaWest",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDcxNkRjcG1IN3kwcEQwNWw1UDllZFZWZVg0WlVvMkVKVW92M08xLUUteXpPTk9MLWJWS0RNdUdNdTFtQmVtUGtoN0hwdWwydVRydlpfMVl3Yi1xbjlURFpXQUppMWFQQk1OR0JCVmNvQVU1SHlxSGZCREVxUzE4ZUJvdU15TXg4ZFE?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-f0ec8f72651f",
+  "kind": "News",
+  "title": "Jia Ju Tao Charged in Alleged $400 Million Fraud Tied to Central Park Tower - Bushwick Daily",
+  "source": "Bushwick Daily",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDZ1ZWh1TmRJb3JlMGp5WXA1RjJXenNDZ3psaGlDMmlVZGt4TUtCQ2tKRldkZ0VHelBQQ0JreWF3MWt1R1Bfc2VEejM4LU5mSTdfQU1ydkFQelROWU1OSjlRd0FvVkVKY1dObl9RM293OUVETVBtSVFsV2FsSnJsSWdkbmFGMEJZREhQTlhYSjFOVlhRdWpUZUlQSzc0ZlZXVDlFR1RsQzlKdWZfZm56LUxTdlY4LWJKY0VuMXpDMXBKc3ZZcTV4NkQtUUJHLWM1b29QQ00zWG4?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-39b540fe4fd2",
+  "kind": "News",
+  "title": "Silicon Valley-based chip company's CEO pleads guilty in $5.2 million H-1B visa scam; admits doing fraud - The Times of India",
+  "source": "The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOLV91alM5emZHNEFnSWFpazc0WnRyV0dGN3hMYVVRc2cwaVd1OXY5YWVDX051X0luNEdCaUFZT2dGTUJCbTA5T1NtdGhsZHhkbzBpQ2t5VDJxRG9CaFlBempMRG5hS0F5RTVyTVBQQ0VBTXN2ZmVNNUl3S0dWcmZZRm1EY241aGYwZmYtRU1KMk1KSmYzRnNHdC1JN1JYcm40c0FNSmNSNC0tSENnREUta29KUTVMdml6ME9GV3d5cmhjbGVwbExrel9vU3g0Vk5ndkdCREc1MDR1ZDMwdG52N2xpYVhtWE5NSjVzV1RndmFycllSTlVoR0Y1bHkyR29wUXJnek11UzlfQ2VNXzR6cHFPSDlhaHV1ZE1oRkQzOC1fcHZYOGRjaU9GajFSNjlrczBnQtIBugJBVV95cUxNNWdBN3NWQ2RRblBlZDJuMHVpUS02T1NNOVVtQ1dDV2FINnFNWlBNVXhsWXMxNWVDTFNQc0E4Nzkwa3VGemlKVmdqUDA0SzdSb29tR1VtcmMtLVlYdjdxcHl0U3NCZXRwLWFhLThUdTgyZFp6bTEtdkJnLWk2WnFmLUJwdVpxX0pCbmRoN21Fam1KTU5ySWZaRnR4OEV2S0ZhenNFQVo3OWRQcko1SDI5d0NGN252dzg3WHlLSHlaODJJNjBzRHctVkJIeGVEV1dmVGRmRHpPWWdxRy1QUDVHTG9NQ0QzTkI5NGFIS1Z6TEtmSEwwWldJLVRQWlNjZ0xzTGtiRVNKS2c2bGR0d05FTVdwRjBZYXVUMFZWRW1QOFJUN2VyQ1VHb3I5MEowR1I1NFJFOUktUkZRUQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-4c69b2dbc904",
+  "kind": "News",
+  "title": "Hacker Linked to Ticketmaster Snowflake Breach Pleads Guilty in 165-Company Attack - TicketNews",
+  "source": "TicketNews",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGJiLWpwS2RrN0oyNDhmWDZ4YTg5c2FyMmlkelFiVDhINDVhLUNqWFZ2ODhPaS1IbkxOdmNxaTlGazhnNVA3MFVkU0tRUzROR3IwQTBfNjVscHZDa1lXbWZna2FrVExLOFVzbWRwel9HOTRBaDExOGZ6dmI1YlJNMDdQNVcxS2l2UTkyVjAtenpOYl9kTHJMb2Z3TzRMTUxiV2ZnOGIzSmxOWXh4SENuWlBia1phb2U1dHc?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-08a459e9c6ec",
+  "kind": "News",
+  "title": "Contractor pleads guilty to wire fraud in embezzlement scheme involving CT housing cooperative - Hartford Courant",
+  "source": "Hartford Courant",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHZyM0ctR2VQbnFSbkJvWWFNVTJHdEt5N1JObWtxTEFLZ0xrT0ZJbUV5MVo2UjFKalRab0hrT05mRy1TVloxemxON0V4REtzZ2Y4OWZELUFlcDJGaVl4Q01ydVpaaVNSS25sNDRBalphSjZvNlRGTjVVc3BYSGt6UHdnY3NjWk5PcHdDaklpVFdRZ09ScVQ2SW44RzJIUU1mSkJTVmVUdkd6cmZQMEJ2RXZ4WnNPTC1jRE9VdkFCVElWelV2S2FIMERR?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-5c9b2f3644e8",
+  "kind": "News",
+  "title": "Minneapolis man pleads guilty in $3.4M Medicaid fraud case - Southernminn.com",
+  "source": "Southernminn.com",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSURaSFVqMVBKNF9VVTZ1U3BoSWRBNlZnMXE3aXVwbnc1dVBiS3hEbGQ0MnFrLVhIQ3RDbTlGYUdRQjFhRDRUcFJGR2pvVmZmR2RqcE9wTG1fSDJlOG1FZW1wMzY1MEpSekRQbWtYMmlXUkpmbUlOTTcxdUZwYi1pOVpDMFNKd0ZJbURDOEpaOW04RDBteEd6RE5yNDZDdjQ4bUU2Vlo5b09NZjdOV0FEUmVxVEpBZGxuRDVkWHFuSjkwcnd3UlVPUHpGVTNNcGhCT1BoT1dEbHhTY202OHl4RlFtQXVPRktsMVJnWDBnNjRQM2pfdmpBa1pKUQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-d193581344b8",
+  "kind": "News",
+  "title": "Jury Finds Former Oakland Mayor Sheng Thao Guilty of All Charges - KQED",
+  "source": "KQED",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMS1ET091SmduOE5xY0Zab0NEWHdfUEc2ZVBqaEUyYlRqWUtmYUZ3bVpvbTdVY3hBQTktUVRYQnVfWEd0S2d1LV9ZeWg3dk1mUmNnWmMtUHh1ZERzdU9MRTNickd5YktfWENwMWZRZktLbnpQNUk2a3hRVUZhNGZXWEIyQ3BFT295ckV2djZoSDdDdEdIQ0tybGJFaFFVcmF3Vm1pT3lMc0pyZw?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-14f49920ae8b",
+  "kind": "News",
+  "title": "Trumbull contractor pleads guilty in Success Village embezzlement conspiracy - CTPost",
+  "source": "CTPost",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1FfZVJ3cDRtVzN2LUpqamdTTnZENW5IM0ttb3hqUF9mZlliWExoYW50cC1QTThtWEZqWnk0U1dyTTlEUDhsMGFsS0ZXRlRQeWg0VEdpa3RFb3Eya3AzLUZXMFR2cVNhYlg5WmZxa05vVXp5X0FIZkR2MlZCNjBjanJIU0RtQm5yWnVGck95T01vOTJvaUp0QWpzREhGUQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-6f703918745f",
+  "kind": "News",
+  "title": "Maryland Man Pleads Guilty in $670,000 COVID-19 Relief and Unemployment Fraud Scheme - The MoCo Show -",
+  "source": "The MoCo Show -",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFpHRWRxaFNka3BDeEhuenFrNmMzejZmeDJncFFWNVNqZ00teXprbE9PZGVQVDZScmhNTmNiejlTaklPWm8xdjU0bi1vR0tJQThDczlpVk0xdXUweWM2czFXcnVXalpYREJoVnB2dGNRaGpBX21HdW53UDdfZEllakczZHBFSUhzWXdjV19VZ1dQcTRvaFVHLVpXMzhxbTVwSDU2dzI1MDBvTVMyR1B0STBjVURlQQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-f067e9453186",
+  "kind": "News",
+  "title": "Man Pleads Guilty in Meat Fraud Case After NFCU Probe - Mirage News",
+  "source": "Mirage News",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX21mZDZBcVZTRnlkWkFMemxuX3RrTDh5aE9qVzMtUVlMd0Z6RUxkVi1WYWtjNXRLQWpoWVVjQUFJdTc0NkNUa3VIb1NuSDlfaS1UMnFoZF9fMlMtOXRDY21sSWdEdnFKNkZXWWk1bnVhZVBHNkJfMXlLMGtlUXQ1NmxuYWJPQzRrdGVj?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-b1ba9cd704ba",
+  "kind": "News",
+  "title": "H-1B visa scam: Indian-origin CEO pleads guilty in case involving 85 fraudulent applications - CNBC TV18",
+  "source": "CNBC TV18",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUzVQZHhtQWdZNkxmbzFxMWI2WkZVRl9saE52eXFLMHV6YmlmU2Q0NkVRYjBKX1hSWlZpNUJpd1E4anZPeU9pYWV2RDlUMldSQURVdVB5YVN2Y0NTeFpnVExPdmplQVdlV19NUlVvbU5qZ1RiaEhNVldHbEtjS2pCd0tPZTI3TkZaV0hEX3BnMDRtUHFEOW1Bc28zLWR2RXBhZUx6X3hqb0YzOHpVSGJPR1k0NnFRMWll0gG-AUFVX3lxTE91NFhMUmMxbXZCejJMY3ZydWdFLWdOYUZyTnpsWGtpZGlla2dBcmJueU9CWFZCWndjSnh4YmtQX1gtNkVaV3V2SzFCNVZXZWlIYjZ4Q0NoQ1I1VHg0YkJZOXRYUkRVMFJON1FxQTZsd0RyTVRWRFUzTDh3OEhVZGNXd2QyREZ5cDY3Mm9NVWdhb3pVSXR4YnRxTG1LMUNMMnE0NTRPYU5jMkNLZHA5dlZpR3ZaSXc0Yzc1UThycVE?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-d9b36119dbd1",
+  "kind": "News",
+  "title": "'Services that were never provided': Minnesota Somali man pleads guilty in $3.4M Medicaid fraud case - The Economic Times",
+  "source": "The Economic Times",
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUUxMQXRKcXdpc2lVX1dOY0Y3aFpoVS1qcU9oU09jeXlrVEgtTlh0OXlTTHIzR0ptZWpGUUtKc09fSm14THZFd2hOenFkLWZnTHM4OE9qNEpTdFByM3ZlYl9xNmdCZTM4RmJkVjNBMnBOdjFHaDBpdGszcTl1bHJHSkVzUngyWjk1RlloQ0pzTTk2WFdBaE4yM29HeXVLeHNXQjdlaVpBdzhkS3NoTFhwc2hJNXRhbnlwTjJNa2dFcHdMOUp1VWZVWV9UNXNQZXRuTlFFNDVzdTBfb3lEcW9yNTJ4U25SVXpLUHg0NzZyVEUzRHpfVlB6ZFRRTV9McHozNUVlODB3TnhKcjJNMlRB0gGPAkFVX3lxTE5RTExBdEpxd2lzaVVfV05jRjdoWmhVLWpxT2hTT2N5eWtUSC1OWHQ5eVNMcjNHSm1lakZRS0pzT19KbXhMdkV3aE56cWQtZmdMczg4T2o0SlN0UHIzdmViX3E2Z0JlMzhGYmRWM0EycE52MUdoMGl0azNxOXVsckdKRXNSeDJaOTVGWWhDSnNNOTZYV0FoTjIzb0d5dUt4c1dCN2VpWkF3OGRLc2hMWHBzaEk1dGFueXBOMk1rZ0Vwd0w5SnVVZlVZX1Q1c1BldG5OUUU0NXN1MF9veURxb3I1MnhTblJVektQeDQ3NnJURTNEel9WUHpkVFFNX0xwejM1RWU4MHdOeEpyMk0yVEE?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-d6f20e78001f",
+  "kind": "News",
+  "title": "Director sentenced over Covid fraud - Solicitors Journal",
+  "source": "Solicitors Journal",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkRlSGhxTGNTQlY1eklvLTVOVnVrcEhpa0RaVXNzNnFUWlBxQ1hvNHhEUFFrX1lEQzRnbmRkdzdUbmxrMUJBbzNfa2xkYnEtVDc5bDl2LThpOGk4ZGdBcFdyanYwS1Jqa3JMMkJOTG9wUWxVWEN2MkZidkM0cDhHb1E0MEVBZw?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-8016842bd8b7",
+  "kind": "News",
+  "title": "Indian-Origin Silicon Valley CEO Pleads Guilty In $5.2 Million H-1B Visa Fraud; HR Manager Also Involved - News18",
+  "source": "News18",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRzNkMFZpWG5VWXd3OERsSjFMdEVPWno4TWdkTU9lWmlQSjZmbnh2cEhiRzNXcXVHc2NkeDBVMEpVb1pJRWJMcVoxai1kV2FRdGdBTmUtOU1vQTdaS0E0MUVqaUx2bUcySEtoNWw4V09JZF9Velc3QkM4SWhpdTdGVllXcGJkTFZPdFdIbmNYNWNGeU9sWDhWeThCcUVxT3pHWWtuT3JULV9GV2pHQWFLWGZTaWNtZXRVX0ZwQ1lnZ3ItU21KbklYS0l0Y3o4MWk4bkZmampmd25aQTV20gHiAUFVX3lxTFBjSVJQcmVMYXRsYjlDT3FIUVhXRHd4dXVQSEFHak11VFZqWFNxOVhZSUZxa0tnNHB3eXI3dkJVdkxUUC1xbWFBYU5vSDhCcU1KTDhibjdDTnZTWWpPM3pRQmUwQlZzU0tTRWF3RFhobXo1RmZSNWtmelBuMzFvVUM0MURlRFlpSy12R0VwMG1DOXM1ZnBjOHVpNlgzZGtKMVA1TEp0eGxESjFVeWVMMFpJMGVtZXBxUFNMTWIzNkhZUE50b1VyZDZ5dHJJVnVtMlpDb0lHN19KNWxqUTB0bWFGZkE?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-925f364678ce",
+  "kind": "News",
+  "title": "Indian-Origin CEO Pleads Guilty in US H-1B Visa and COVID Loan Fraud Case - The 420.in",
+  "source": "The 420.in",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Ql9ybEkwUjFOMjZNYjhILXdnUFdTMHk4ZjNWUHV6X0ttWnVoR216bVQ2NHhraVhYQ1pXblR1M3FiUTZWRFM5WVEtUWVDZUJYdFdJUUIwRWxuU0FaUU13Zg?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-926fa5fb2cf4",
+  "kind": "News",
+  "title": "Conn. Contractor Pleads Guilty To Embezzling From Co-Op - Law360",
+  "source": "Law360",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGtRd3FvaUxyekRBX1ozMHRYdUtuQ2J6aWIxVjhiYjFxVEdmNzk3RG1wRUlvTklvc0VCU05KUk44eXNWRVF0TTFIRThILUQ5TW5wVGtTWTBaTXVHbzU0Q2h4bmZPT3pVZnRVRmZDbWpQSE00ek9CcTAyQzN2OHZ4cVRLdVRuNlNCcFJyQVoxa2o0dDhIVXcyb0h30gFWQVVfeXFMTW9xSU1FYmU5Zms0MnBFckstRXZjSndWMXhEYzljb2x6TWc3QUg2Ty1xRW5TR2ZSb3dQQVd2al81ZmFHU0VtTVVnUFFwdWtWVVVUWWFJbWc?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-3f8dade42cba",
+  "kind": "News",
+  "title": "Minneapolis man pleads guilty in $3.4M Medicaid fraud case - The Center Square",
+  "source": "The Center Square",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjlrNWtfLWpIeU5jaUVCWF9hZHJPRExyU3diakpwWlhqTXczLXdqbGlYTUlpRkpTRjNINEl0UlZHYy11NXo0RnRGSVpQTVd2Rmc3YVUyZG84SHRwbzcwbmV3NGkzVC01RERYSmZ4OV9ZbXlicGJQX0p4NXpPN3lzODdBRzlrdGE3R3U0VUo2MUZpaDZxRlHSAZsBQVVfeXFMTkVWM0FrSEh3RG9NZ0o2WDBndEFMUlRLUG9IdlNOUUxxRmNlOGxXeWFRdzg2ZVF1b2pnVVNyNWpYTnRyRjgtTVd0WlJZejlvd3JJMVdHNkU4X3pBdGhVdzJFSDIyNFltbi02RGZxVGZKS0E4dGJ5NGUtc3RybkRmNHktSTZGejZCYzczR0pSQTFHbkdTWmJuMzBKX1U?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-73389cd79a34",
+  "kind": "News",
+  "title": "Queens contractor pleads guilty to stealing $1.4 million from over 100 workers on city schools and parks - Bushwick Daily",
+  "source": "Bushwick Daily",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZzVPNkpiendEZmRHRlFlODNEbHhndHpyNUg5X2NCQ0ZVUVR4MXdMcnVnTWZzQnpoS04tRVc4SW9tZ3pGMFJkZENSdmhvUTRpNlpnSm0xcEpPNkVBaEVvLWFIdHdfRUgwSkNkY1dwOEtKSXdPMVZiWEVmS0NuY19XT3JPYmhOUjJyV3NqVGFBVWVOWXBQT2xqZWsyVTZ5M0NtUDViNmtZaTcxTXJRWTNOcVBvdVk2SUZZUllFVGlqckxjVFhhMXoxNkl5eHJ1RU5ndjQ2dg?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-6ce30aabc7a7",
+  "kind": "News",
+  "title": "Wessex Water faces prosecution over permit breaches - BBC",
+  "source": "BBC",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NWTBibHloSEp5a3U2dHdkN1BRNDBYcVJsU25taHF3NExheXlxWmc2LTg0Yk0yREp6c0kyc0NsMmdxWGlXaEhOT2prd1pmcF9ZUW1NV0RDWlJiZUU?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-61cd35cb4728",
+  "kind": "News",
+  "title": "Ex-Epoch Times CFO in $67M laundering case tries to take back guilty plea as co-defendant gets 54 months - Bushwick Daily",
+  "source": "Bushwick Daily",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOU9tSDYtdnk0eHdlX0RmeDVrMUxZMnc5S0otNFRhd0pwT19nd29lb2JKSXNRUi1mZ0xUbzFlelQ4di15b1dhWWpoYWZlUTdxWGxUX2JRRGdXQkpLS3BpYnhtc3pYa0EtVld4UUNRckY0cldjZDBpZUtUblplUlhwQ2lGcmlWUVBvN2toVlVSQlFEa0FjMTl1dFIzX243RjVLandpcjlOMmZ4OVA5a3VfOENEZXpOMlZ0emROUThBU3lmakRWb0p4NmluX1F3OEN5?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-21c4f90864ab",
+  "kind": "News",
+  "title": "Minnesota Medicaid provider co-owner pleads guilty in $3.4 million billing case - Traders Union",
+  "source": "Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHJlR2hNYVlPVnZiREpLbm5pTE9WNy1uRF9lVlB4anJRVWNxUVJhbm9TRXFVcUZRcksxeXNybEF5dHYydy1sWFA4aTA4d2tHeGpSX2pzYWlLaEJubGwyOU1TUE01U3R1dDI0MmM2WG5LdlBPTkJSV3hlN2VYeWgxWS1HV3l5QU53TnJ2MVlYcVE4WjF5b2FF?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-0864c1b82719",
+  "kind": "News",
+  "title": "Alexander Gurevich pleads guilty to laundering $2.89M in Nomad Bridge hack - MLQ.ai",
+  "source": "MLQ.ai",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWQyd2xiMTA2aEZTTF9jSWYzaWVwTXpRdzVLWlV4cnl0eVBHRGtrYkNCckFEalR4VGpGN0R3M2FrdW1OeXo4RU5lZ1llWDhLcExQS2tqMXEtN1YwdlgxalhDM2ZlaXN3Y1c5bHhqakxUZDNrSXJFempGS0VURzhfMU9aMlhqcm54Mms2a25pWFo1aG9oNjJXSw?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-123fbd678eb1",
+  "kind": "News",
+  "title": "Minnesota Man Pleads Guilty in $3.4M Medicaid Housing Fraud That Helped Shut Down Statewide Program - inkl",
+  "source": "inkl",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHZJTzFoclIyV1FWVm8xNlBOQkdaX01jVnlBX2RkWVlQdFc5c3Y1SUdMVXhDUEJKZUE0SGNHaE1ka2NSV0VDTF8zeG50YUNseDZZaDBFQXNHTmNjRF9UMlU0NUhSMjVBZlhiU3REdnlUOVEtSWwwWWtHVVRHY3BtaUdad0NWaW1pZ3VTMm1BbUNJNUhPZ1FSZE91OTFCRE5xNmEwNG9iUXAwR0NBc0Y0RXd2NEFhU2daVjFJQllSZzgyUQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-3573956d61df",
+  "kind": "News",
+  "title": "Philips Agrees To Pay $335M To End Civil, Criminal Investigations Into CPAP Recall - Mealey's",
+  "source": "Mealey's",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNUFxVVE2UThKQl80aTlhNWVhZFZObDIyeGJZeExEa2dxSEdfWTNCbmlJZnZIOGJGS01LMW4yY1ktYThvRTVhT0hrajVITGlsQ1hESHZ0VklvOVpjaGx5V1FiUVNzd2x5M2ZxUzloLXVlalVhdkdrX2U3UmwtZVdJS0ZxVUFzMm81Z3pqY296OE5XZUNNSlRHcWxOZWZLQ2RYdl9OX2ZyUEJzbVB5ZmNmRkY1UzZVMHF3aTR5UGZtWWRTV0p6akJxOdIBYkFVX3lxTE1uQ19zbjh1RUkycGhmX3J2SVQtVGN6WkI2S3NldGVCdHZvVkx5NXVrREhLdmxXdXVpYVJLeWNrcWIwTVZuZ0ZnWUhqZVhsRmxUWUx1eEZ0U1ptXy05bDN0blRn?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"deferred prosecution agreement\""
+ },
+ {
+  "id": "news-772316653a0f",
+  "kind": "News",
+  "title": "MyCC fines six enterprises RM1.36m for rigging Kluang Prison supply bids - Malay Mail",
+  "source": "Malay Mail",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3dhcEozY0x4cnRWbmwwVkhKRDlnRU1ZRkc1bVFLMlpnRkxPVFlwek43V0pCOVhYUUxsZXk0S3E1SUZxNzhXbEdSZnJSS2VNVmlsYlA5UmRPSnFRdjNUaDN5OHNONGxDeHg0eDUtZFhCQzRpWHVaaDc1N1I2LUplaU5rR2l4dkNMWG5ENHMyQkFiWVQ4MGtmSGRvR2JfTThZVk96bVgtLTVuUnVrMWJZMjBPY0NWTVZ2RUhJd3JHVGpZc281OWJhbdIBzgFBVV95cUxPNDdDVWQ0SHpSTjJfbVgwWFVoeHBkWjBRLXd1QlRpUFNJQUxMbUNaUWV5cE1rQzM4dTVxTXJrQVZ1ZWpscExNSG1heVNjOVh4cGZtUXVRTW9WT1lsakg1dTlmSTdqV1ZwODVfcXdhaHFoSGF3eHpNX2gzWUVNcjZ3SG4tLWM3bkpzaUpvMDE3Z3E4c1hBN1lyT09JdlFBRDhkR1FwZHVUUmYwc2UtTVVFdXZOMG9qU3BMZ2hnR2ZaX1NmOXc4YV9USFBKWnlTZw?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "bid-rigging guilty OR indicted"
+ },
+ {
+  "id": "news-9debcb2eedba",
+  "kind": "News",
+  "title": "MyCC fines six firms nearly RM1.4 million for bid rigging at Kluang Prison - Traders Union",
+  "source": "Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeW5aUEctcUxyTWlmQWZnaWtueWtnU3JMdkRFMVkxQTRwRWtXMThWX09adjlzaWRHLVNxc0Nwak84YTR1QW9jNWJucTE1RzJLOFRyRXNHbDg1X2JlcnhQdVg1SnlqOHV6SWRxU3hzQmdlaUVwcXJNanlGRktfdVRYUms3Zmd6N0NRdlU3dC1yVklmcS12?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "bid-rigging guilty OR indicted"
+ },
+ {
+  "id": "news-27ab229df54e",
+  "kind": "News",
+  "title": "Natick Man Sentenced for Diverting Military Tech to Iran - Franklin Observer",
+  "source": "Franklin Observer",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOHdRUTN2TGQteldmTm5Ma0lSakE4OEZxdTVXbDZoS0hrSnR0dTRtRFBxNVJwWkw1T04xQXRMOVBGUm1lS2c1bTJ0aHliZTVxNzk4NWlLNVB0bXFHOEFGdWhHa3RPOXMtRDZPMThFV1ViYXktMWZKM1BnRENSZl9ndU9TNGZ6Si1WLVJGMU1OQ19vYkhwTDY5ZXhvUWk2aXF4anpHbDUxWkI3RnpnQ2VjdE9B?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "sanctions violations company guilty"
+ },
+ {
+  "id": "news-02ce00c594d9",
+  "kind": "News",
+  "title": "Guilty: Sheng Thao convicted of bribery in Oakland - The Oaklandside",
+  "source": "The Oaklandside",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkFHQVRfck1iT2oxR0pwUkppTXlWUUdqX19FeHZVanpJSmxDbGFRVnR2a1d2RHY2ZWdaazYtTDdKXzljSGVQdGEwTmlSWE5zdy1fYmhfVXQ3U3dfUWpXZF9hSUhHSHJZOHdRQ2JmSU9IeHNabVJPM1NqOGtmVFV3R0swX3RHek10akhadW1RMA?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-c604a9dde7ff",
+  "kind": "News",
+  "title": "Former Oakland mayor Sheng Thao found guilty of bribery - The Guardian",
+  "source": "The Guardian",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFJwWHlTdDR4SVd1Tmxoc0NCVFR2VklYS05LWlBxemxrRjFrQTVPcVhObno5cGdDdDZBa2ZWajd2Z1ZUM0d5OFBOVTZKRGNtUDJaYUtYTFhwd0wxWjE5azJ3MVZqWEk4TVhaMFU1eTZ1U3F4YnF5OHpPMDl4SHlLSmdBSVJLeVY3ZUJoSkNmMnY3MjJZYm1VQkJJYw?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-07b3cadb33d5",
+  "kind": "News",
+  "title": "Fake Immigration Attorney Indicted in Tampa on Identity Theft, Fraud - immigration-analytics.com",
+  "source": "immigration-analytics.com",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQzBhRFFoaU1rd0RyOGJyUFctSTJFa1llX1dZV2s5MU53djR0RjhTbDRyaGRybWtmY3d0Y0hlOXBna1RBeEMtMER6UWpJNnN4a2NCTXNfSlM0WlU0R2ZPVWhneVRrZV9aaDJjNE1OSU5ZbUxPVy01c3BCaHhFWG83T0JjYzY1NXQzcG1YZ2YtMA?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-94e18980f09e",
+  "kind": "News",
+  "title": "Former Oakland mayor Sheng Thao found guilty on all six charges - www.dukagjini.com",
+  "source": "www.dukagjini.com",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPamx2VUstcFNteEt5dmh6ZlRDX2ZYVDdxcmhwUWNSbUFBSmU5TEFMbnFwQXY2QUs5a0RLblk2cmtxT2FoUFZTWk0xSnRfNEx1R3hqNHN1bkVldV9LN0IxSFZOQy1RaGhFNWFfT255dG1JYTJmNkpOODNIMHFUOGlpcXB4bw?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-86bb40b769e7",
+  "kind": "News",
+  "title": "Jury Finds Former Oakland Mayor Sheng Thao Guilty Of All Six Charges: who 7 outlets blamed - NewsCord",
+  "source": "NewsCord",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYUZUenVrdWdEeXQ3SElxdnFNRnRrVUIyYWQwaDFnTmNxdWRyRVF5eEEzTC1VcEJFV3d2ME1SbzhIT3MwUnByVWtxUVpaYURob2t0b3FwNm1GdFhKb3FYM01mbnVWUUVKNzN6UzhucHJ4b05yZUxkQXB3dnNNV3V0anphZlYyN09GMUFhQ2lmOVE4YVNBR1RTekxsUUl0R3BkYVBlblhUNGloa3dGLXNyVE1xZ2s1OWt1LWxJQkI2bmtxQ0tSSVFsR1dLN0FNenFQZGYwaHVIUldkUQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-29499c5ae883",
+  "kind": "News",
+  "title": "$1.6bn Fraud: Fleeing convicted oil mogul, Jide Omokore, smoked out of Lekki hideout - City People Magazine",
+  "source": "City People Magazine",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2djbTQ4bWFMek4tZGRZdlJ4UUxpWmdMTjR5RDZzS1N1SldNV3IzM2h4RGdxWC1VbXF6OTFXaHBxZDRSV3M4U2VsMF9nT2pkRi05eWx2WjlXODVMQms3NzZyNGdPNGZhRTlhTVRvRl9MM3dSYlhlR2ptVU5USkJhcDNnVk1oVUFHaTh6S3lyUDhhWWhfNkdrMTM2cVR2eWlyTXFXVTVST3RHQTN6MGZj?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-e214339394c9",
+  "kind": "News",
+  "title": "Former Oakland Mayor Sheng Thao found guilty on all counts in federal bribery trial - Social News XYZ",
+  "source": "Social News XYZ",
+  "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZ3NvTkpuYVNxcm51ckFOanotM09HSDdDVnNJMHA5S2ZzOWkyd0FEbU9JX0N5NExuNGlnVEt4REtmQmNUVkZscE9SRDhlSFhQdzRQaXgwcFFuMjlIMHBEMFVJN0VXTmpMZWkyQnM1TjhIS25yLUFJZTZiVTJYanR0XzlER01aVXRmNzBCdzctbkJETXNQLS1WZGpZM2RVNGMzbjZuckI5UjRNelJ2blFVdEExNVFtTXFlejcyS3lydE5CZFFUN291emdNODAtNWQ5OHgyRW5yTWV6WXlySUxMc09zNFlJMVJEMnYweGJ6VFhIdHpDTnctMVU0R29IQkxGRmFtZjd1Snctd2laZjVkb3hCLWpCNW9ZUWdLVWE4TGFHRWZjdUMzcVFCeXV3UXQ0NC1nMEltWk5RN180bldzRGljRk1RdG9ma0dGZWVIMGw4N3hQeGVxTFpSUFFPSHZJRm1BRGJwMG7SAegCQVVfeXFMTWdzb05KbmFTcXJudXJBTmp6LTNPR0g3Q1ZzSTBwOUtmczlpMndBRG1PSV9DeTRMbjRpZ1RLeERLZkJjVFZGbHBPUkQ4ZUhYUHc0UGl4MHBRbjI5SDBwRDBVSTdFV05qTGVpMkJzNU44SEtuci1BSWU2YlUyWGp0dF85REdNWlV0ZjcwQnc3LW5CRE1zUC0tVmRqWTNkVTRjM242bnJCOVI0TXpSdm5RVXRBMTVRbU1xZXo3Mkt5cnROQmRRVDdvdXpnTTgwLTVkOTh4MkVuck1lell5cklMTHNPczRZSTFSRDJ2MHhielRYSHR6Q053LTFVNEdvSEJMRkZhbWY3dUp3LXdpWmY1ZG94Qi1qQjVvWVFnS1VhOExhR0VmY3VDM3FRQnl1d1F0NDQtZzBJbVpOUTdfNG5Xc0RpY0ZNUXRvZmtHRmVlSDBsODd4UHhlcUxaUlBRT0h2SUZtQURicDBu?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-ee16a2f79ef4",
+  "kind": "News",
+  "title": "Korean billionaire Michael Kim could be charged with fraud over supermarket chain Homeplus - Billionaires.Africa",
+  "source": "Billionaires.Africa",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTU5RTVFxTDV5MmZBeVI3ZjBWdGhVcTNhd19DcE5rWlN3MWRPRXZpTmFHUnJ1UnpuQ2l0UHNDaEtwYUk5bGdleThES1lKMVJpM2VKeEJaR0x6Y0NvbWlsNldESG1lZlpvQzI3cV84NGQ1Znk1QzRTTl9ZV08xRVFTTFRJdktxUE4waUhnVjA5SjlSaDg0TWc5QzBZQllkUGUxMDUxdUlsSzJPalZ2czF2QjFqdFlhbjB4SWtvMDduVDBsTEJnaG5Kc0UyVVRMOVE?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-3e504bfc5dd8",
+  "kind": "News",
+  "title": "Former Oakland Mayor Sheng Thao Found Guilty in Corruption Trial - The Eastern Herald",
+  "source": "The Eastern Herald",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWpKbnhKTkpWQmw4UWhUSTN0VVpibnRxbDNPeE5VUUtIbEF6aHN4MS1KZGxTdXpfOU9RRk9uSklOUlZ6SkJnMWJ0ZFFZUnQybjJzbW9JREtvajF5U1p4empad2tiTjlWMGcwSmtoal9sNTBSd2tVS1FBTTRDMlJyTUtqNjFHR19WTDIwQW1KMA?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-6abd76576db1",
+  "kind": "News",
+  "title": "Firms, execs charged in alleged US$68M ETF fraud - Investment Executive",
+  "source": "Investment Executive",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMy03Z1FzaEtxVmpFTXk3V2g3LVlwUGdRTHRJRXB1V2VzNzQwNm5CQ1ZkdEhFZXlkekNDb1BTVDJ3LXdqbFJ5Zk9JTlVmc0gwbFVTNVIxdUU0blBpbWNKVldYQ09QamRlbmhZNDJnM3N2TDVTQXNuQXoyVkNidGZ4TzNhYVBNa1RJdm1aNXFhT0NlejFwUnhMb05vNHcxWTZ6?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO charged securities fraud"
+ },
+ {
+  "id": "news-eb8566319795",
+  "kind": "News",
+  "title": "SEC, FINRA file charges for exchange-traded funds fraud against two investment firms, execs - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcWRZTVM2aWNyNWRwcVhOZjc5Z19jYlRPaUlDaGR3YkdQV29OczM5dnBqanpabGFIUU1PcWlBTWJZYzMwNmYtVlF3ZDBzcFFxX0c2XzVrakJXbFlHWGR6VmdXTDgwbThSTEhmUW5HRjAzcDRwX0JMMEx0VWptV0pUdV9MS2VjNGM3aEUyRHpZQllLdHZrbk5tNTZRZWFKRDYwcFVXMWFCVFA4S082eGp6aTZHeWk5T19vQUUwNlhqOEg1VnlUN0h0RE9WSzQtS0xpbndwSW5McEFXSThBRGFVclBkV0ZzekRkdXhqbHp1Uklkd1hPWnc?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO charged securities fraud"
+ },
+ {
+  "id": "news-20c0cfd7cce1",
+  "kind": "News",
+  "title": "Guilty on all counts: Former Oakland Mayor Sheng Thao convicted in corruption trial - Piedmont Exedra",
+  "source": "Piedmont Exedra",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXpmaDlNMWppZVpNVDV4alA4UVFRZ0czdF9Ya01iNVJ2TXNkZEk1OHI1WU5FRlFUMHBDanF6N2o2SHpDZC1JS21pOHNIWmM2OFVKYlVET2NZc1FfTHJ5YlFlbHpzdVdfcFNmQTNwZzBDaS1yMWtwTUlVdlc1SFQ1bGEtMlhJVm1VTWUtRVFwOTloSGhBUkZBNWs3YWhpXzJWR05pUGlGYlNrSzNIcWJxTWdXWmJzcHRD?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-80203248c686",
+  "kind": "News",
+  "title": "Former Oakland Mayor Sheng Thao Convicted of Bribery and Fraud Offenses - Contra Costa News",
+  "source": "Contra Costa News",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQnhFU0Z5dE9ZQ3AyVnBZSU94NWZKeXV2ZnZuQVg2azBhcXo0UUFKNE1tel93R1BGS2hPSGJjdHh4cTFoeGR1VGllRW4wSUliTmdYLWRqRy1KYlFTblhTb0NDamxsVXJMd1Q2M1RacGFsa3Yya21YNnZyM2pDTDQyRmlfY29TQmpSRTE0Q3BsQS0za1cyY1I1dS00V3hpVFdsSk5BUDJmZlBRUDNG?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-83d5182909af",
+  "kind": "News",
+  "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin - CryptoRank",
+  "source": "CryptoRank",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWxudS1fdHZvZHJTdndtbHUtSlBNTHBvNjNuc3d5dDBIdS1KeGxBcFpIdnV5ejZpbFVRTHl6R2RHNjl0Tl9yUG1INVl1aUVLX1p0VWxNR25PVS1fbVhTNllYcUtQTGZjVVVrYTJjVlZKZkNnSlNtZmkySExJaFZpNDhhRDA?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"Bank Secrecy Act\" guilty"
+ },
+ {
+  "id": "news-4b6322b32c65",
+  "kind": "News",
+  "title": "Charlottesville man charged with manslaughter for fatal crash in Albemarle - Cville Right Now",
+  "source": "Cville Right Now",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTzJxQU9mVEcyUnFlS0plWlY1LVFJVUtLbGtLMWVfYVRlaGt4cWQ5eklLbDMzSy1naUI2aUxyS3BXcS01UlFwQXBoanljTVh6cktyX0xGa0VxemRDTHFQb2M5VE8wZENrOFdTWGVKemtqYk50d3ROMkNqMXZlMmgzSVpzM1o1bEFZNXROZFh6SlAzcEc2Y0FUNWtJcEIzZHJaSDFXWWQ4akotcFJwNGJYT0xGTjM?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company indicted manslaughter"
+ },
+ {
+  "id": "news-9e27a7daf019",
+  "kind": "News",
+  "title": "Tour bus driver pleads guilty to manslaughter in deadly I-490 crash in Chili - 13WHAM-TV",
+  "source": "13WHAM-TV",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRV9vR2JRMGJxZ1NpalVuMmp5R3VjT0N1UHM3aEhPZlgtcXhJLUR4ODhrT0N2VUVkcUNUcGlVUTRxajgtSzJPOVhfSzl4SV93YXpUbmczellzWWJyRno4QTBNUzQ5QzVZTFpkNjlqdWsyMmx0Z2tENEZLWTN5bE9BbXJSdy1hY3RJNXZCQ0xzbE85aUYwTjNNdUFaMnNvTDZMdTQ5VVhIWUlJRzlianhZZjRydFc4cFVwdWVCeGJRYURQcDBFV1gxMw?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company indicted manslaughter"
+ },
+ {
+  "id": "news-c4d7c3a295db",
+  "kind": "News",
+  "title": "As Gabriel House operators face manslaughter charges, fire safety changes take hold nationwide - MassLive",
+  "source": "MassLive",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVXFwUzlvX1RQMlRaSnZPeXZWdlE2d3dYUzR1WnR2TENqN2VpLUtXUEhYYWk1RjZOLWZOQXQ2RXZqd0FiLVJNRExpQ0tmUFRLdFJ3N3F3dEtGNlh1am5TY3BhcWJRcWNtU05QeHRYdVJwaHpWbHJ5Q1lZaFhUX2g4bFlLZS1tUEdiU1duZDVBMUNaRXdpS0hvWUhLR183aTMyaW56ekRGeWVlUTZ3dWxaN0hsQ2ZEQW9nbk93ZEd3ZkNRNFZGakFZY2w1eEtUUEpJN1HSAeYBQVVfeXFMTVlvTDBmN1NWa25vYVJpWV90ZFNmaERZbVU4emlYZXUwOEdWaTkzaW81cmNwdjBQQ2tNN3NyaGFtbGlMNEFweDdEOU9Sem1RZm9PT3plQ2Z5dHFVNzdBTWZ2UUVHZV9TTkhZQ0xQUWwzeURTZHZvNThvZXdBSGRMTEhjUkFjWnlLMldseThhb0FBMHRGblM1NkpJYmk3bkhsRjhmWURBR3J4TXJGNlVUbXBQRmUxWWJVRW56TDN3NnVGUUFwcGR5TXE4N1EtVlNTbFltMGdadHBReFlYOXpKYk9WWmVic0E?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company indicted manslaughter"
+ },
+ {
+  "id": "news-81e455881ab1",
+  "kind": "News",
+  "title": "Beirut port blast indictment accuses ex-PM Diab; ex-army chief arrested - MLQ.ai",
+  "source": "MLQ.ai",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNamY3MDVHQnVDd01MN09rWmE5U0l3bnR6VUtOakw4SzRhdXloYzZKZDVucXB6Nm9yVlFXOEZwSkltTlF0UXBHNDFQTHB1VS11dDhiaURYTzRXUHlTVXc5VVlfcUR3azdDZWNPNzgtZkVobDNoeVdfWjNUZ1JwdDlMcWNYMkU4c0NxeElub2RPWUI3UjNBeHc?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-25T15:07Z",
+  "query": "company indicted manslaughter"
+ },
+ {
+  "id": "doj-d71e4cde-63a",
+  "kind": "DOJ press release",
+  "title": "Homeland Security Task Force Partnership Results in Sioux Falls Man Being Sentenced to 16 Years in Federal Prison for Conspiracy to Distribute a Controlled Substance",
+  "source": "USAO - South Dakota",
+  "link": "https://www.justice.gov/usao-sd/pr/homeland-security-task-force-partnership-results-sioux-falls-man-being-sentenced-16",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "match": "Partnership Results in Sioux Falls Man Being Sentenced",
+  "teaser": "United States Attorney Ron Parsons announced today that U.S. District Judge Karen E. Schreier has sentenced a Sioux Falls, South Dakota man convicted of conspiracy to distribute a controlled substance. The sentencing took place on November 23, 2026.",
+  "body": "SIOUX FALLS - United States Attorney Ron Parsons announced today that U.S. District Judge Karen E. Schreier has sentenced a Sioux Falls, South Dakota man convicted of conspiracy to distribute a controlled substance. The sentencing took place on November 23, 2026. Allen Shropshire, 65, was sentenced to 16 years in federal prison, followed by five years of supervised release, and ordered to pay a $100 special assessment to the Federal Crime Victims Fund. Shropshire was indicted for Conspiracy to Distribute a Controlled Substance by a federal grand jury in February 2025. He pleaded guilty on August 31, 2026. For several months in 2024, Shropshire served as a sub-distributor for the Quantiae Harris drug trafficking organization, a California and Nevada-based conspiracy which transported large quantities of methamphetamine and fentanyl from California to South Dakota and distributed it in the Sioux Falls area. Shropshire purchased methamphetamine from the organization, which he then re-sold here. Approximately 500 grams of methamphetamine was attributed to Shropshire at sentencing. \u201cThis substantial federal prison sentence closes the lid on this expansive drug trafficking organization,\u201d said U.S. Attorney Parsons. This prosecution is part of the Homeland Security Task Force (HSTF) initiative established by Executive Order 14159, Protecting the American People Against Invasion. The HSTF is a whole-of-government partnership dedicated to eliminating criminal cartels, foreign gangs, transnational criminal organizations, and human smuggling and trafficking rings operating in the United States and abroad. Through historic interagency collaboration, the HSTF directs the full might of United States law enforcement towards identifying, investigating, and prosecuting the full spectrum of crimes committed by these organizations, which have long fueled violence and instability within our borders. In performing this work, the HSTF places special emphasis on investigating and prosecuting those engaged in child trafficking or other crimes involving children. The HSTF further utilizes all available tools to prosecute and remove the most violent criminal aliens from the United States. HSTF Minneapolis comprises agents and officers from FBI, HSI, DEA, ATF, USMS, USPIS, SD DCI, SFPD, MCSO, and SDHP with the prosecution being led by the United States Attorney\u2019s Office for the District of South Dakota. This case was investigated by the DEA, the United States Postal Inspection Service, IRS Criminal Investigations, the Sioux Falls Area Drug Task Force, and the South Dakota Highway Patrol. Assistant U.S. Attorney Mark Joyce prosecuted the case. Shropshire was immediately remanded to the custody of the U.S. Marshals Service."
+ },
+ {
+  "id": "news-4923fdbdaf60",
+  "kind": "News",
+  "title": "Silicon Valley CEO pleads guilty to $5.6M visa fraud, pandemic loan fraud, conspiracy - CBS News",
+  "source": "CBS News",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTkxZWS1XUjd0LURrYWVScnozcDY3SEJKR1dHc2QxTC1mLU94UHJRVVZuNDZQOXVVbEF2QzVZaDBScktTV0tSQmw5TlprWW13MHZLLU1FY1pjVjVvbGJwUDY4emVLWDUzUy1kM0JEYUI1NzQxZUNESWNpSWx1dWpxQVBMenRaZjFESzZXYWdzeFdBNEVCd3BYRDlROUdhY2tHOU1qYlpDUVBuNjA?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-4de7a0533c8c",
+  "kind": "News",
+  "title": "H-1B Visa Fraud: Chip Firm CEO Pleads Guilty in 85-Petition Case - immigration-analytics.com",
+  "source": "immigration-analytics.com",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRC1oTzdmZ25ab1p6d2RvRUlQeDRYMlpyQUs1cHpoR2tmSzVUc3R2bzNXbnZPVW5JRXpsanVmc1lyWmU4dGV6NmlGbTk5SjJmMWZpclFsZXQyTlBuelRrRDBxbWgxUkEwS2FyYTBmd0VIM1AwYTR6VzdxeVZGOWxiSGxpUEFNTG8wMmFrakNuTDFJQ0E?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-77402e0e946e",
+  "kind": "News",
+  "title": "CEO of Silicon Valley computer chip company pleads guilty to H-1B visa, PPP fraud - East Bay Times",
+  "source": "East Bay Times",
+  "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPWmxRbWh6TzFOLUtUdmFsV0NiS1FMMm1fX09TQkRXcGNUVHFSRVljal9oTHZqMkNSeE43TVhqMWI0VWVVMDVjSFRrQUlIcVlfdlR0ckV0NGdwZ0ZFeEN2azFKQ0t3aXp3WUtBNDJ4N2QzTTRIRFJBOG5iQ0tQQ1J3R1BsQjlaTVc4MzNLdmdKVGFOMkNfNVJHS1RlcWwwYVdPTS04d2J5NmNFOGpyTnZrSEFPNTBUbk5YbG56cHRobW40NGctVHNTTkt2UWdVZDNabjN2QTB3N1hWT2ZYcFpkSFdZdVdUSGFoZDNPa2tVX285SVlTVEZjWmlMNEtSazRoeThIblQ0eVNraWJmakJlN1otMnJDbjEyaFJOY0NHa1FkYXA4NFpSZXBTeGpLZXVSamRqSGg2MUJxZnFTdzgtMHd6SkZDX2M?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-caf61300ea12",
+  "kind": "News",
+  "title": "CEO of Silicon Valley computer chip company pleads guilty to H-1B visa, PPP fraud - The Mercury News",
+  "source": "The Mercury News",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzhINV9XWEsyNzVmWlI4d1N3YnNyYmZHV2xITUY1M25adVFoODNvX1NpclRYdE9lcHhVWHFGRnkxYVVBd0REcU9xRUljdlVhQ0pTNk51alFxZFhVcXFLV2tlZmlzX095bnVFR0tvekYxVVBoOUNmNFhWMjdGeE5xVk9EYkVoQi1qcVptTUZfbk5HdnFyMTd0SUlOM09oOXo4cUdSdXY2TTZqaGJB?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-ff52aa7aa904",
+  "kind": "News",
+  "title": "SantaCon Founder Pleads Guilty to Tax Fraud in New York - Demokratis.co.id",
+  "source": "Demokratis.co.id",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oNzNvclBFNlB0SlQ0bGFaMTQyc2JiYjRRMUdUSWd2NENMYm9pN0RlN1F2bHF2VWNpNjREcC03dGVyMi02clVRWVB0SWlwYnJnNktEZDJPTGhDbFl3YUZlbExaTFVVZjFKRk5R?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-a6b1f0190e01",
+  "kind": "News",
+  "title": "Minnesota Man pleads guilty to defrauding Medicaid Housing Services of $3.4 million - KTTC | Rochester, MN",
+  "source": "KTTC | Rochester, MN",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEgtYnQtY1BzQUpUQkhUOGJuRm5OXzFsR1JyTl80YWJNSFV5TzlSOVlpQ1BIRm1qS0JfTGxKVGFVZExhUkNodGhzaTFNM2VCcFQ2Y2dMOGNTZVd6UFpTeWp2Q3VVWG8waG55TF8tZG4wRjNRb09SRHpteGZqUFpuMUtTSVphWi11dlZZR0tVYzJFYlBOa3NuaVl5MmxOaTZESTZKVVVlUkdqUkpo0gHAAUFVX3lxTE51WVc3UF8zLWpKSGNiVXAtd3RuLVh2ZDQ2R09XUEEyY1J3ajFDNHgtazNSMjVuRTNSR2NDdHl0TXd6R0lFQ0pVNENWZXNXbnlhREFHcWs4dTJOaVotYUNjdUMxQmZSMWlFejNHdl9neUhIT09NS3RwVi1EOWg3THA1UWpVZjNwYUJFTlhpMC1FRWNrSDZSRDkxaXRudjZnbXA0ZnY4elhCVHF1ZmlKeEZrdFBCN3hkWVlPSEt4YjdQWQ?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-c16eee0098b5",
+  "kind": "News",
+  "title": "Philips signs deferred prosecution deal with DOJ over CPAP recall - MassDevice",
+  "source": "MassDevice",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmRLVjJJbW9mZmI1NUxYNENPcnJBcjNnNUZsbE13ZXpfdWJlWUFOalVjZ3BFRGVXbEFCWWhFbk1QVmpIMlZjS2Nmc2hxTE5jSGxRell6cHBocmg1YmJ1M2hPWXQ3X29aSzlVcHFIdjFHVXBiLTFIWGpDVElMYXVVLVNpaW5lT2F2Yzc1SEw2eWUwa0V0VlQ4eg?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"deferred prosecution agreement\""
+ },
+ {
+  "id": "news-a3940346b73b",
+  "kind": "News",
+  "title": "DOJ Continues to Drill Down on FCPA Enforcement in Latin America in Latest Non-Prosecution Agreement - Freshfields",
+  "source": "Freshfields",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcGIxc0JMUmxPZlFpeDRFLXZsMVdxWGJvcHM1d1V1eTBHY3lHamRldS1FV3Q0RVNzQS04ZE5GcXlBc0NnSUp1ZnV1bTVIWkxRSVVfOVZuUmt0Wk1ROG1jZ3o2cHo1a29nLTItQV94NENjdEVEWUZHMWR1ZUlHalY5d2hKVy1XanhxWndBdmp2VVhDMkktcS1vWW82SFZocmdQTTdXNnotXzVTcXBuMllnV2ZUdlBoMHhJS05FSHE1Z2V6eEhzMzBkYlhFbm90eWZDbzNLMjFIRGpFUXhuOUdlWFJLTktSMkU?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"deferred prosecution agreement\""
+ },
+ {
+  "id": "news-f51ab550588b",
+  "kind": "News",
+  "title": "MTN gave US prosecutors its Iran records, and Nigeria has most at stake - Innovation Village",
+  "source": "Innovation Village",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzhPV2VqcVNCekprelAtT0pvcVpCdFRUTmFxRVlWSGd3MFBKWHpYZk9yNE5wOU1JM0Zjd1NUMzBUODNmZFVZNWpXSmsxNVp6Z1pRbWpub3BNakVsZkJsSWpCZEM1RXN3UGZEMkpRSlFwdFVnWUJ1NTZYQnRfcjdUT1BPMXBUMExvaWNpVzd5bGJNbFRjaXU1UmpZNlR5OTByNXNDSg?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "\"non-prosecution agreement\" company"
+ },
+ {
+  "id": "news-fa99cd21ddf3",
+  "kind": "News",
+  "title": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert - ProPublica",
+  "source": "ProPublica",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjFiRkQ0bXN6QktPVTVvM01pa3dSZjRRVXlXWlNpR2ZIODI4cEsyQ3J0T0RYQkxCTHNFV0dkS1R0VUlqX3EyWjZkSXVxeXprdnFiZjg4QlFvbnpxdFZnWHJQWlNEd2RYRW43YkxDQnA3RkFUT0EwbkhxajB3OXotQm1vQmVobkR3Y2tWaDRxWXc5Q3c?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "hazardous waste criminal charges company"
+ },
+ {
+  "id": "news-2d1ef0ff749e",
+  "kind": "News",
+  "title": "Florida daycare owners charged in death of baby mauled by pet raccoon are granted bail - NBC News",
+  "source": "NBC News",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUc2dlVjMEZPSDZRRWNtQlB4NWMwNmNmVktHMGhEaEtEXzlwV200UFJPSm1jVjJ2dFFlTFFORmlZb0xiTGhld0VSUnBrX0M1SUN3ZXBLODhLSEozWERJbU9oTlA2c0FKMjJPbEpOQ0Z3R0RESkV0RG1HTW9aSTJsbndnQWcxYXNqVkpCenVWdkMtMkNqUUQ3OWpTb2ZzcHV3NndTeWMwZXNUNXFhSWJhRGRzWVJDREtNWUE?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "worker death criminal charges employer"
+ },
+ {
+  "id": "news-d2356045d36e",
+  "kind": "News",
+  "title": "WH Smith enforcement action: the accounting behind the indictment - Deep Quarry",
+  "source": "Deep Quarry",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmplOW1DMy1KN3NOQXBBZEt0cFpCbk1HR2RtYzBvZ3haR2Y1UE9mRHhIdUNraGxrX3BEWVRPa1A1dGVUZWM0eEh0dFFRR2NILXpxNjdlanRXbjFXb3NYWjNTcW5XVTZLQ1d4YzdybkNSZVNKUE5YdjVhU2JpdnpCdlFn?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-e291396a2ff0",
+  "kind": "News",
+  "title": "US unseals indictment against two alleged ShinyHunters hackers tied to 60-plus company breaches - CEO Economy",
+  "source": "CEO Economy",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX2dLb1ZyX3FPUGp3RTBwYXUwZmFHdmVyX1VFSl91NWZnZE1VUVIxbmdPODhXUmdQODNudkJxQlBRMlNfUXlOOWd1ZVZZTG1WZTdEaHR2S2VsdXk0MldkeHRQM2pKaG53STVhbmJuOWZkZU1CYjBPU2hBbXBpR1MxX1BSZjRFbVhrWW45bld6VzljM2ZrNFFtRzcyYXB1c0VhcWhZ?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-bed693bd1fbd",
+  "kind": "News",
+  "title": "SantaCon Founder Faces Prison After a Guilty Plea. Prosecutors Allege $1.4 Million Went to His Other Company - Inc.com",
+  "source": "Inc.com",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObWh3RnJ6anBhT3BmckpCOWVsU041UXpVSWktWTdSc0NSVjRSRGNrMHBkeUVRQ01KRF9Yd1ZCeV9Ra2hjSTZQN0FLdVlSSzVjTllHbklaSFVXQmliV1FtSlZRbXpka1BaZWFjbHJRWUkzd3c1LTdEelE5NGxtWVJYb19OLTJKa19zMWU0ZlBQMFBZUWgwSUE?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-808a7a2e587a",
+  "kind": "News",
+  "title": "18-year-old indicted months after Douglas Co. crash left teen dead hours after prom - 11Alive.com",
+  "source": "11Alive.com",
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc3ozck5idi1pV29TUU1YOVMzWHhXSjNSX0RIdDNPbjg5bERJRmNrVWZKV2pnQXhmOTV1UEV5VEZXbnBxaVZiY2stWHBvY2hIOFZlNXZxWnZkcHZvcHFsTC1oa01xcUtiU2pvaTZyUExzSHBtQnR4UWN4QWxJX29sWW4yNG44c1ZBV3k4VDNrNWdFbkNpUnh0T2lpdDNXT0hwS2J6T3NnZ3F3MWlxaHVqdncxUlloT2FxUW01UGt0bmJOV0tJYjhIQXY2YlZna2tkWXBxaVpYMUhJcXdfVHROX01VR0U5VnpMTlJEUTRaMEhaZ1c1TnlySA?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company indicted manslaughter"
+ },
+ {
+  "id": "news-dff3fef980cd",
+  "kind": "News",
+  "title": "Pittsburgh man who pleaded guilty to trying to kill federal agent sentenced to 20 years in prison - WPXI",
+  "source": "WPXI",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNDFNUkxBSk81YzNVSzIzWXQwZnR0NkhYaVpUT3pkMThZRERURWtaVjdjUXJIazZORGJ1ZXppejVabm5TRkVxLXhzTkxyNHJtMGxBdzVqQVFxeWpqNVhvVmRmN0xWeHlpYXl6SHhaUFNLbTg4Z2UwZ2ZVcEJEZ01kNk9EQVhuMlhJME12SUgzeTkzT3ZUYklIT2xjZzNfbk9hS2lmUVNxb1BkRjg1T0w3Z1BKQWN5OGduQnFDU1ZnUk41bkM3YmRnbzhNMGVoeDI0MXZNY2RtYkFwRTlhaWfSAfIBQVVfeXFMUHgzcWlqMU1oanRMUlR3MG8tVUxNNTdNSmdYdHhLZWhsMk1mNXNBUTVaRUhpRUk1SDFPc1NiRGRVNWxuWmJ4bkhrLTZ3V2ZrMnhKZmg3M3hPVDM1ZS1QZGpIZGFGZ0s4ZmJlNUdtRFhoNlBfcFI3X0RuUi1xa285Q25JbGRGbzhkSHVtMzZrMTYyNUltS0ZoU1pWY1JaTDZNNDZqT1FUOVVwTDdXNWdudDQtbTJwLUU4TzhENHd1ZW9yMkNQbUx0eE9hWmFlbGdycDVmRlU2OWNnNm5oUGk1Z1phQjFidmhJaEhmTU51YkMzcEE?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company indicted manslaughter"
+ },
+ {
+  "id": "news-078d8fa6c90f",
+  "kind": "News",
+  "title": "U.S. Unseals Indictment Charging Two French Men in ShinyHunters Case: who 6 outlets blamed - NewsCord",
+  "source": "NewsCord",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTjZfWGIyX1hpN2paclhVLWV4RTlWazdEbVNpLWVmVmhTc3NSUHdjYU5OZDJGY0U4Zk9aWnJJbFNNQ1RoWk5tTlkwYXg3QzJ6Y1dqNjZzU1JXNVhkVGh4YjFVeXAyOURvZm9ET0VFREVoUlNQbVA5VHZWLTlucm5NY2tnUWNDT2RKTnRudUs2bU1kaFptUjltNkxDWExScExmRklJbHI5Uk16akJua1lYelVKOUMyd1Npa1BPOG5BUmNFejIxR2EwSFZra1JHVkcxZkdub0tvQQ?oc=5",
+  "published": "2026-12-22",
+  "found": "2026-12-25T15:07Z",
+  "query": "company indicted manslaughter"
+ },
+ {
   "id": "doj-0d0f7f7e-993",
   "kind": "DOJ press release",
   "title": "Lockport man sentenced for lying about hazardous waste dumped in Niagara Falls",

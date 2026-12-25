@@ -1,38 +1,50 @@
 {
- "updated": "2026-12-24T14:59Z",
+ "updated": "2026-12-25T14:55Z",
  "last_7_days": {
-  "since": "2026-12-17",
-  "incidents": 124,
-  "killed": 70,
-  "injured": 87
+  "since": "2026-12-18",
+  "incidents": 179,
+  "killed": 98,
+  "injured": 128
  },
  "last_30_days": {
-  "since": "2026-11-24",
-  "incidents": 124,
-  "killed": 70,
-  "injured": 87
+  "since": "2026-11-25",
+  "incidents": 179,
+  "killed": 98,
+  "injured": 128
  },
  "by_type": {
-  "Fatal shooting": 48,
-  "Non-fatal shooting": 48,
-  "Killing by other means": 8,
-  "Police shooting": 20
+  "Fatal shooting": 70,
+  "Non-fatal shooting": 74,
+  "Killing by other means": 12,
+  "Police shooting": 23
  },
  "by_state": {
-  "TX": 12,
-  "FL": 10,
-  "CA": 8,
-  "OH": 7,
-  "NY": 7,
-  "IL": 6,
-  "GA": 6,
-  "OK": 5,
-  "AZ": 5,
-  "VA": 5
+  "TX": 14,
+  "OH": 14,
+  "FL": 13,
+  "NY": 11,
+  "TN": 10,
+  "IL": 9,
+  "CA": 9,
+  "GA": 9,
+  "VA": 7,
+  "NC": 7
  },
  "top_cities": [
   {
    "city": "New York, NY",
+   "incidents": 7
+  },
+  {
+   "city": "Memphis, TN",
+   "incidents": 6
+  },
+  {
+   "city": "Chicago, IL",
+   "incidents": 5
+  },
+  {
+   "city": "Milwaukee, WI",
    "incidents": 5
   },
   {
@@ -44,230 +56,218 @@
    "incidents": 3
   },
   {
-   "city": "Chicago, IL",
+   "city": "Miami, FL",
    "incidents": 3
   },
   {
-   "city": "Memphis, TN",
+   "city": "Columbus, OH",
    "incidents": 3
-  },
-  {
-   "city": "Milwaukee, WI",
-   "incidents": 3
-  },
-  {
-   "city": "Phoenix, AZ",
-   "incidents": 2
-  },
-  {
-   "city": "Henrico, VA",
-   "incidents": 2
   }
  ],
  "latest": [
   {
-   "incident_date": "2026-12-23",
-   "state": "OH",
-   "city": "Montgomery County",
+   "incident_date": "2026-12-24",
+   "state": "PA",
+   "city": "Philadelphia",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Boy, 15, shot and killed in Point Breeze on Christmas Eve.",
+   "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWhBbmpzdXJYOXR6NG9feGVSUWppSVNTd2xHSUw5bTA2ZUFCamwyRVE1TXZrTEZTanJ3RkJDVkRiVEhJMGVhNG5DYUpmbzl2Ylp6SHprMmtWcGtHcURrQW42REZySDd6TGdJRGdiejh4aTRNUzhQQ1ZVVWM3RF9XdEF4aHNlZUc1S2tkcmZ6M2N2QVFRS1d0UGhiVlJEbHBXMmJj?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "PA",
+   "city": "Easton",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "2",
+   "summary": "Two people hospitalized after a stabbing and a shooting Tuesday night.",
+   "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ0UzOFlDX1BBYlNhcnZiUHFiQW5RNUV5OUJkaTBxMjA5WkxXUnFxN3VpeWtuTVF2dlBDNkoxODZFYm1mR2tDVkplUXNsSDVla01VR2J3REc0ZHdrZG1XaUtIVlFZcHdrMW9pYVpXMmVNSm54UlZYeWpHQnZVM0pveUpDYWhDcUpfNkEwbWREZkljX083c3BTTDBrYXkzc3pXalpINkFaVkp4M1lreG51TUFEUzNuV0U4WVB5OXl3cEFJSVdmOG5fWENFU2RvZk1GdDZmSkFLMDdGYnZvelY1V2hJc0JtV1lvT3c?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "WI",
+   "city": "Milwaukee",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "One person injured in a shooting at an apartment complex.",
-   "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQTA2aXdocE9vOEEtQkhUMHFEeGpRbXotVlRfLVRrMGY1TkpLVVktYXVFaTJDdS1OOFRsVFZ1TDc5NGJmWVdFa241V3g5M1VoajhPWUxaU3dWcExBNHVTbVBDc3NPbEhhZlFhaHkydGNvVlhfUzVDZmJ6NjRwMFExOXI3d19LTUlCZlpDbkhGVXZ6M2hfOFVYWnZWVWtVS3JxbTB1OE0ybjlZaVIyRTlFcnUyVU1zMFhqNEdiRVRxWjlWS21YaHJmVtIB3AFBVV95cUxPYmYtUkVYUm8zVTZwbFNtV3pDNzdWUTZRMEhmOFpEdUNVYzF5aDd5MlVFcXBEYzNRQWVZaWw0NHpUS1NXaDNleVRrNHVkX2pMY1E1WDRmSVB5S1VHc0FQTmp2eFNhSDd1b0VSVlpnUnVJYUxaODhOdjhvZjBxeDhHcWM5U1BSN09PYU1ZY01DVU1XZl91d0pNeUZvYlJFZ0xnaU1aSnl1OHNRYUNpSTFicWRKMEVwVUc3bVZNVVhaWkNRR1RUdHhlZU5vdUx1Nl90TjZaU1RfUE5MWm5u?oc=5"
+   "summary": "One person wounded in a shooting during a domestic incident.",
+   "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNazBST3dEbDZfR0ZuS3JPcThycjRHcnZaX3FBT1pid3VyVWpEdExidV8tRmtaVG9wNXV1YlkydVk4ZXZuZFR2Uko5Vm9ELVlCczRaM2tnMWJyeHV4MERlRkVjYl9mZm1pSjIzRnhPZmo5QnAyWFJuR0hEWnVsS1FfTHA0VnVtQ01rc1V3YkVjeTdGc3JJRGw4clpueHdBX2hfd0NlMk5XcC1DWlBZMnFqN0VWSE9GTFpFLTJIZW0ycTJQbzRUWUFYLQ?oc=5"
   },
   {
-   "incident_date": "2026-12-23",
-   "state": "CA",
-   "city": "Fresno",
+   "incident_date": "2026-12-24",
+   "state": "WA",
+   "city": "Renton",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "Person wounded in a targeted shooting inside a discount store in northwest Fresno.",
-   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUEZPU3BGYlJQUGludnFXeFpLNlJlWng5ZEI1Vl9yblFzT2Y4cHZmc3BrQ2htUVRUcmlZLTl2OHZrRDNWOUxWUVRXZ29nUW1KazBlRWQ5TVUtNF8teDcxVFpkXzJpbVc4ellxUC16dXhXM3VhVVVSTVlCX0hCTmg4MjZsVFNMYkE3c2R5eVB2S25vdVpjOTV5UzlYTFF6QWM?oc=5"
+   "summary": "Woman shot in the head; a suspect was arrested in Seattle.",
+   "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVElGWFZnNXN3VnJtc3I3NUVNRE5pWVJ6c0Y1YVdLWGpDVHp4U1NSUHZhZUd6Z0VCWHBwOFd4NFhQMjlfMm1zWVVWUzFkMHdqTnZYWkVGT05URVpmaG4yM2ZzRmJTSnZNdEM2V0NpS3Q1cWVrdE1MTHkzMzM2c0pKcDFzWk10bVBTNlBLSEVLM0I5QVNlOUVBcTBkeUlvck4zVW5QbWRDLVVoT2J5UkJrY1B0VzMxMk1EaHNXVWZGOU0xQVVTblp4ZVZnOA?oc=5"
   },
   {
-   "incident_date": "2026-12-23",
+   "incident_date": "2026-12-24",
    "state": "TN",
-   "city": "Nashville",
-   "type": "Fatal shooting",
-   "killed": "1",
-   "injured": "0",
-   "summary": "Teenage boy shot and killed at an East Nashville home while teens were handling a gun.",
-   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWFqU2gtdVRqVDVWSXJ1dzJWS1BGaUxaQXN0WERRN1M1UlFGTTByVUJKcmtPcnFZWjB4X1h5OF9GQXVNa1hsZW9tUkkwZms0NjFxMU5KWl9uY1Z2ZWZ3b1ItQUNneXRYYjJUOU5fbFJKRTF3dlVaTEY0YnJNZ0U2d05rM2QyZGgwUU9CLV9kLWdNZjNuMDZfV2t3?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "CA",
-   "city": "Fresno",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "2",
-   "summary": "Two men hospitalized after a shooting in central Fresno.",
-   "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXQtTlctRXh3NGxlNF9SYXZzZHIteTZOUWZpeEtZWkZzX0dUaHhzSE1acDlLcFRQdlJib1BFTHdhaXN5enpYY3FoWFFhSlI1UjFseWtZOTJXc3Zxek5oa1gxT0x0cE11d3VpcVFsY0trUzdtRkhrMWZLVG5wVUJTRllUOEhQMEhpV0hESHBmUTVVdVYxNWhV?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "WI",
-   "city": "Shawano",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "2",
-   "summary": "Two people shot; police investigating.",
-   "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9waXZzb1hYX3JGamZDYUd0N3RHMVFWWHZoNi1jelViLWJKN3dQX3lNQTRaY1FqNW96X09mb3h5MF9va0JMSWVTUnJpeFh4R0pQeFBoZm5UWklrRGxNRG9wSmQ1U3FVejdNWksyREVOXzB4NXNwSG0xcmZSQmU?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "NY",
-   "city": "New York",
+   "city": "Goodlettsville",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "Woman, 63, shot in the back on College Avenue in the Bronx.",
-   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGYyMDBDU2plWW5LOHlVS0dvWXdRY2Y3TDhIQmdnMjVKN2ppZFlhNUtmTUV1UUEwRnZKM3JreGhPR3dGMTRtWE9TMEVRb0FRaUU5bzRSektRMUJJc2RNbFFjYnh5NjgtaE13X1BDTWJ1cWd5QUkzNktHd1FMOW1UNEZWTUNzZUdxWWQxQV9R?oc=5"
+   "summary": "One person injured in a shooting at a gas station.",
+   "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXdhVldiMWhNeWNVRVVBS1p5QWNuWktRMHpudnRIV19WcGxLTFY3cXJVNVNwaEFtYUU1NHkwNGZUckdwWnBzYmRPRHhDRzNPWnh1TEVNM1llSDhtbzRtc3psREl1WHNBN0xmX0Nxb2FwZmpjZ1BsZVpXUHNNVzR0V1lHVmhBR0pIdzN3U2FfTEh2LVhaWUh0M3p1eFRRbW4xY0hkZUszbHZQckRFQXd5Y0tVT2M?oc=5"
   },
   {
-   "incident_date": "2026-12-23",
-   "state": "WI",
-   "city": "Milwaukee",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Person wounded in a shooting on Buffum Street, one of two separate Tuesday shootings.",
-   "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4T0liMm9FYjlsbFF1U1JVajdfVlFvZVFxczFoaEtlMEtqQ3dSY1EwdXRxUWpkdWZGYlVrckF3QUkzTHVsVVdaR1p2alp1cEJQRkc2RkNubFhYMl9UbG00MVU1blAyUlkzLVhZcWhoS0s3dFA2VlE?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "WI",
-   "city": "Milwaukee",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Person wounded in a second, unrelated Tuesday night shooting.",
-   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZklCNzZIX19mUm1JSTdhbi1IcUxKcERYY1JNME50amUzQ0xEQUJRRWQwZTMxTjdlVFRjcmpsQ282V1FDcTFXcmdiV2F1cTU0RzRVcTJOMHdBbWVrU0RnNnJWbjZZWnhvdmF4b0ZicUx4S1FRQlAwUXExSHhhd1FYRUdXNFUwQ25BNXlPSW40eFYxZnd5bmoySmpTMk5kX1NERkxiOGVqVnd0czQ?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "NC",
-   "city": "Elk Park",
-   "type": "Fatal shooting",
-   "killed": "1",
-   "injured": "0",
-   "summary": "Fatal shooting investigated as a possible home invasion.",
-   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOENTbTllOXNXaDZNbG5adWg2bDBZRThKcmItVWtLSGVKQXlQczZCdGx6VDRWQnYzS1dhdEh5RnJBUDBxNkZ5TjVXbWI4OFUzbllQUkc4WDVXempWeFE4eTNFT096TXZsX2plZHZIOUNHTWR2X3J4OFZwSkY2VXhUczVZRWF0Z05uTUh5SDh1OGNNYjd0cFRGbVJtX2V4REwyZE9ibmprWmRBREVfVnRqWGNtVjBnZEtWZDFjMUtR0gHSAUFVX3lxTFBmR2Y3MmEzNnBTX2JISHhCZ3NhWk1OVmJCSXRRUUdGUjd1aWh3MXVuQUlyMEdLNHlkd3pXWHhHWlZHdHI5SVhmUTdUQkJJdE00WFE4V3JlWjBGR08xdy0wRE4wcmt4cVlCNGdYRlVnUkhIeThhUDcxMVFYZFVXQ1R3bVZGNjE5VFJGZ2Jad1F6eEowY3EtY01CZnJ5NzJ3RVVFWklHZk5PbzFQQzJJQ3llS19wVHpwNFAyeFp4YnUwWkNsSHRSTXF5Y1l1ZzBmVUlLQQ?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "TX",
-   "city": "Spring",
-   "type": "Fatal shooting",
-   "killed": "1",
-   "injured": "0",
-   "summary": "Deadly shooting at a gas station on Aldine Westfield Road; deputies seek a suspect.",
-   "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXhPd19QeEVnTHRPdG11VWtCai03S0xUNXJzZmdtQV80TW00TzZfeVVrSjJzeUVCYVlDT2pHM0RmcThyUldseGxxczg4WmRDOXpyRGpyNzBxN21TYVVpc1AwUW9WVjNGaEFaQV9JclotdXM5ZU93LU5OU2Y5SGE4V3dQanM5WlhSc1owaENhcDdBNkpERk9HdkFySW9LSGFBZ2E0X1ZmN2hxWG1KRUR3WkRwZk5fS3JDT0ZONGltZjJGUdIBxwFBVV95cUxNbFRkNE1LNGVDdnRGUzNXbTdjdF9yQXhjd3NFNXpabFlpdFM2YTFiTDllX1VoNWVmbGdkZWcxZDcwcmdFOFkxRE5JTm55Vk5kRDRxcmdJSFRTdDFmWkc3c3lLQld4OGw4RHg3NGVWRFkySUl1WkFIWjZ4VndOOVU1TXNOQS1JZnpud1M4akpQd2dkY3dCT0o4T1dhNkRFVTJQQ2Y2TlM3emZtUUdpMDQ1YU5Ibl9NUy10TXZFdXR6TUtMRElwcnNJ?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "NY",
-   "city": "New York",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Innocent bystander shot in Astoria, Queens; a person is in custody.",
-   "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOG05aGFMSkdsckpvRzczWWtNamZDdWR1OHN3LUtqdU5fLVM5TXpGbmNnRTJ2QTlibGhqXzRmX2tQb3hIVndGaDJJSGxCRGNMNFY0NGJHNUNOdXZRR2d4SENJOXBVWTk5ZWw4bUdWaGw3dmN4bWNHNzdsOEdKbVZyZVVnSEtBX005?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "MI",
-   "city": "Lapeer",
-   "type": "Killing by other means",
-   "killed": "1",
-   "injured": "0",
-   "summary": "Woman, 59, found dead of blunt force trauma; a man is charged with murder.",
-   "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWM2TThsTDBfbXlhcTYtaEt5dTRieFlHalJwNjZOTE9XWXNDX2FnY25DTEFzbzhVdktrdU1zUU4tOTdKRzJ5cmU1aFpySVdVREw3dzA5ZG5FV2hDdEVvZG1zMnZua1FMSlhOeFlhWG4tS29Ec3llRUpVLVI0NjBOTk1DWUpsYlhxM2ZJcDhLUXJ5T05NU2NLZVZleS1PallfNzZhSDZDVnZkNjlmcGdhSmh0U1gyQU54dWc?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
+   "incident_date": "2026-12-24",
    "state": "FL",
-   "city": "Fort Lauderdale",
+   "city": "Jacksonville",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Man in his 20s shot multiple times and killed on Wilson Street; a car was riddled with bullet holes.",
+   "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSENSbFUzTTJBbVRrRC1ETjRYaXJFNWV1dmF3N3lRdDBZZzd4ckh1d1B6RkUwUUlxR2FjZmd1YVd6aEt5TzUtYTlGQU93ZUdNdDFwQVlUdVhtTlluVFdKcVNqMzQzc2F5V3NjcHhXc3ZweHNDd2R6MjJYQjloX0xzR0cwN1JuOVV1R2tKanllVEdSTm1jNEZQaVpQbnJ6UGRZOXVpRjFwVmN0cjBabmZFZ0FUcmpkQzVOMEFmcHN3ZzBxaHhGSXQ1QnNlRlhwRUROQ1FtMGdKTjg?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "TN",
+   "city": "Memphis",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "Man found shot near an intersection.",
-   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWms3ODBBV1pIZUd1Z0lkbG9XTUN2YU1EVGVIeFlSb3dMM1JFdEtuR3ZYYTBsVlZhckZwcXlLTVBGWndjVnJzc2k1ekxJLXItbkx0Q3c5N1dyUGE0S0NHN2N3eERWM3lsRlZHQ2pZWndkeDdXSjllc1JVVENfQVZJRzJKOGxseFY2T296R25nTDdGaFNCallPZWk0RWnSAaQBQVVfeXFMT1BtUXNHRlF3cHRtUFNETFQtLUpzV0ZlMWQ0ZHh2ZHBlblhRaU5uZ0dPY0w4WGhUaU1aNnBNRXdhR1J1bXFUeXlLbE4zZ0Z0Z2w3VlpKenBMRFB6d2dtS1J0ZzUxUktlTnZrUDIwdTVFX1RkeF9oekRiMm1ocHlpVWhBVTlhZG5waFFKc1lMVnh3bzItU0U3Z0xiRW4tZmRTanRzQUg?oc=5"
+   "summary": "Man arrived at a hospital with a gunshot wound.",
+   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHNDdmEyVW5WWmFadjdBRldEdFU5bWdjemtKZXNfT2dfWG1Qa3FkdHo2SUZDUXBTQWM1LUVsb2JoWHhsXzNDQmtfbXdQWE82b0NBR1VIcExnOHFxMFNHSVppM1VRRFBjcEp2b0JqdHM3TE0yMmNRZkl1Rjg3WFh1UkhKU0FxdVhNc2xEbUpfRHZJZENjZW1ONWdPOHJjdnp4RGdfRkpMX2ctR1VXcWc?oc=5"
   },
   {
-   "incident_date": "2026-12-23",
+   "incident_date": "2026-12-24",
+   "state": "FL",
+   "city": "Hollywood",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "1",
+   "summary": "Woman shot multiple times inside a home; an arrest was made.",
+   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTNOZktfN19xNnBYQ0RBUGlwWUdSMDlUbzY3VG9KS2dTQWx0bGxCNGttQWhmaEE5VGtDQXkyN0lNWXo0NG9lWDJIUG1BNEZIdU90TGwtVzlJM2l1Y1FhM0lVRHVkVWZwdGlOM1pOTkdJa0NiX282b3V4NmRneXRmaWRXM1o2WFNnZW9zUE4yQ0p5MncyUXphMWl5bW1DS3RHdUhOU2F1ZkQ5OVljdmlyVE9TSVRaSnpuYjJ1ZnFB?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
    "state": "FL",
    "city": "Miami",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "Man hospitalized after shots were fired into a Little Havana apartment building.",
-   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjlXZ0JTUmRmNERmWXFEWVhTaGJzMmdxbWFOUG1ZZVNWaERuTWZBOWJybGlodGFFVF9SNnNwbl9CRFRXN0pVTDVhQXpnWExlS203cFgtWG81TlFDdnktSzBKMjJiLU5SLUREaE1mTnNDRDB4cVlhMERPa3NBM2xXdzZpbHQxSDlsRTVmeDBJTHFZMW5Bb1R1WnBJMFYyeXNt?oc=5"
+   "summary": "Driver critically wounded in a shooting that ended in a rollover crash; a girl in the car was also hurt.",
+   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2wwU0R0cmlodUtGMTFfRjk5VFZfX2RNZlBnYzljb3pnaUtYOHdnVFJXY25aVDYtRjNPWG9SRkpka0JtNm5xX1dUX3Rka0tHaDJ2ZzdsV2R3TEo5VUJFNWpURU4xYTFLc2FnVC1uemNjWEJsMkI4WnI0b2o0NG12VVlHTE5pV1RxbDlOWjFvYnRLekRzcjZVR2ZvLTVLbzROY21iSDN6YXZ4SWV3Um9rX0ZqbjkyY0k?oc=5"
   },
   {
-   "incident_date": "2026-12-23",
-   "state": "TX",
-   "city": "Bexar County",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "One person wounded in an early morning shooting on Ivory Parkway in east Bexar County.",
-   "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxORFhUS0JBeTNfU29KRW1iZkRCU080dDJlc0N5WkNMdDlSN2FWdnNJY3RVZ0tjemdZY3dMVEs0Q0U2ZWFrUF82SkVCa0I1RDJnM1pLV3ViUnFpb01ZVGpldEpLUXNsaUxNVW5HcFhuSEplN0kzanpueTgxaEJhb3c3NTNYT0hGcnJ4ZFUwaHZlVGdZcWZpQlY1UW12cmFOenN5ckxNRW5XOVF6NFEyNGZEdVRzeGJfWTN2VC1XdEtxNmxYckRqYy1Lam5kNXJ0NGdFWkI3X0RpQ0lfV0VZU2NzbnVjT1M5RUlPZXAyUktucm5KdHN2N2dsTnJ3b2pJblRHa21NZ3NxNnNDcWo1amF3RVFCVEtFMjhFQWgxT3V6QmJZQWlMeklOMERVN3hhZmRRRHc?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
-   "state": "GA",
-   "city": "Bibb County",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Teen in critical condition after a shooting.",
-   "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSVJDeTZOMU1adTA3WDllVkZhbm1rTkZudklqSm1DbEEteEs0RjVrUi11R0JzOUY0MlBNSFgyMi1qUVhqSWNjWWNhb0pvRy03X0JxTlhsZzJCdkJuYUh3WFNMc1NiRXhUMHJKU1oydFZwUUhaLUVWU2d4SnZ2SWw3RktvWlhndXkwcUZtajRnYlhLNlNQOVJhMzdid0Q4aDJ4X0N3QWZHdzk0SldyUC1nM2RLZFFnekJYQmJkNEJqRERIeV9PVFJGNWNpVzE1N2hI?oc=5"
-  },
-  {
-   "incident_date": "2026-12-23",
+   "incident_date": "2026-12-24",
    "state": "LA",
    "city": "New Orleans",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "Woman shot near Chef Menteur Highway in New Orleans East.",
-   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmxuWktxS0U4bHJlbHVlVFVqejNkdWs5SDFCOVJfSTZGN2lyV0h1TERPODZFQ2ZhdDNvSnJsUS1ucHFWTm5qcjZnaVE4RmxuYUxjb0V3SHlUUktpQmtMc1oyQ3Rab0FKWVJhX0NuMEhtalRiQXpfVFM4SzJqdXF4Y3hlQzZwZUF4a2llbWpjeEI3c3hLcEJwNTlaQ3M?oc=5"
+   "summary": "Man injured in a shooting on Chef Menteur Highway.",
+   "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX1RBZWd1NDQxU1ZaUkE3WEZPYkY3cWhsOXhrbFFWMkdLenR6djZ5VTVPZElGR1diWGU4VXVKT3MwbE5wZUNMQm1lcTVoWi1UVUtSMVZrTkNOSW1aUld6SWlEbzhyU1Z1WlhkZ1dmV1djeFd2Mm9kMWlES0lhQWFvTE81YVkyU2RwTEt1bmVUWW5OZW42MFNrZHRB0gGuAUFVX3lxTE9SM2FKZk5od1p0aEE2WlMzckJRZlF6a0hlN3JQR3hhWHZKMmFWTTFBSU1FejBwY181NkprVUF3NklxQWR6aUdqcG9oSnpLT1NVd0hNWDFuOXd6TjU1cUJ0T1Q4bkZFYTZWa3RRdnQtaHFWZU13ZTNHNmN6V0g2ZG0wRGZJclVvMlFGeFJXSVFEX0VYRHdmWFNjejhXX0h4NGw1R2VVRU1aS29MaEJ1UQ?oc=5"
   },
   {
-   "incident_date": "2026-12-22",
-   "state": "LA",
-   "city": "Baton Rouge",
+   "incident_date": "2026-12-24",
+   "state": "NY",
+   "city": "New York",
+   "type": "Killing by other means",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Man died a day after being punched on a Brooklyn subway platform; ruled a homicide.",
+   "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDZsNUFqV3Z2d3VLd29MVnowNHZsZVlXb21acTBDeVpVenFQWm9uTkc5dldsc3N4dUlmQUlKYkJoWjdvYl9BdUZhdTJjbFVDbWV4bDY3Y3ozblB6M2Y2TXNiS2x2TTg2SEtxR193UF9vTURoZ2FfdjUxV2RBYXluWkVhVjZzVXdYYTRyR9IBkgFBVV95cUxPTXkxVmRpTWVwYlZ2QkYwa0dJZmE3OXRuZG84Z3dUYkp3VVJsTktPaXVhU2NtQkJvY0NxUEFTSWF6R1htS3dVa0tGT1drVmp0M3lrVVNUalhxZHZmU0dDMXlBRml4SnhGSmdnQVhaLVY5MlFLWWpSMVpIX01NOHZLX2gyNGo5eXRiemJTcVByQU1sZw?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "NE",
+   "city": "Omaha",
    "type": "Fatal shooting",
    "killed": "1",
    "injured": "0",
-   "summary": "Teen, 17, killed in a shooting; detectives seeking a suspect.",
-   "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRXZ4WWV4bFlpZkxaVnMyaGQ4Rk9Ia3BYNmYtSTUyamVaWUJ3eU9obzdtYzRPanZYUmlRXzFpdDY4WFhoRjVncGppYmJoNW8yMTBPdlZaal9vVjVYRmtLMk1WOXVNWlNCTTBOS3pZYWJES21RQ1hDeTJScU1tQjVWWlViR09YeW1VaXk4VzRBSWVMOUtoZENwY2piMDM3SUFYdG5rVV9Nd0NJc1hWUDRDQ3VDU0lacUh4LVFjNGxTUWFWZHRPcWxuVWh5TVo2bnlvUXFueEVWX2loWkY3UGFuZkNjb29feU9hdG5YWFhEZ2lKUXRXVkJsY2JB?oc=5"
+   "summary": "One person died after a shooting near Midtown.",
+   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEhQNG94Vm5CYlRkQXpCcjN3bHRXbHB1aVYwa1E1UkN4cGxzOFJtQW05eDhWWXpucWY1TEJVYUlhbWNUZHRubGU1Qm9PM0JGN012Rl96RHduTV9ha1pwWTVlSzdFblJINUxfQzVFclRESG55NmlPbEZnOWhSS1VmYjlFbDdCY3lSSGlPZUxITHdfZmNldnVDZjVWTkwtLWlG?oc=5"
   },
   {
-   "incident_date": "2026-12-22",
-   "state": "AL",
-   "city": "Montgomery",
-   "type": "Fatal shooting",
-   "killed": "1",
-   "injured": "0",
-   "summary": "Man found shot dead inside a wrecked vehicle.",
-   "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmJscjN4NU02ZGN0MFNWRldWblBON0NJZUNLdHVBcm9oV2dISVBTbER1VHNSSjAwMmdZemdRdnJBLUk0dTlXV1Z2cmpSdTE0SzdUQTdrejZhdTZXMDl0VkVuUWVud1AxYWl5NThWalh0NGRNbjlmYTFXYnFRZUZLWDRIZElfY3BoU0tCQkFNNVVvaUNldGlWLXlBYW9PX3djSUlvYtIBuAFBVV95cUxPSFFfYzh3UU80ZlctbWlDbDdtNmQ4endkbXh2MnZUNGFMdnNRdDRiRVU0OUpoeTdwS3BaQjlpWHRYeDNMRXdwY2ktRWdKZE5STklRWkdYV3RZM2doMnl3MUY5RnUwN3hzN0tST1ViRDctMjFNOWg0ZFBQV01yT2V6VTk3NjFJZG1lamlYdk15X3hRX1RPbkt4UVF3UjRhVV9VeVZfZEgtMVZtQ2FYYlZEeEFBaUVkNkJD?oc=5"
-  },
-  {
-   "incident_date": "2026-12-22",
-   "state": "WI",
-   "city": "Milwaukee",
+   "incident_date": "2026-12-24",
+   "state": "NY",
+   "city": "Rochester",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "Man, 50, injured in a shooting on South 6th Street.",
-   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEVUdjdSc0RMZVFlUWxUSmwxSjhsRi12YmZjMHo3UUN1YzR1R0Q5NjViY2UzX2F0MThncnE4anRYNWlOYkpGX04tX3FRaGJHNGtBaG5fRjlHUUV4eDJOQVd5U2NEZHZhSExsYkpscWpBQnUzMlpVSl9weFgxNGVYT3lNdTd6QXJmMTNxR21SaFZmZEp3dWVlendBbmRKY3ZrUHI4SDhUQ1hXN0Y2eldmcjRhcw?oc=5"
+   "summary": "Teen, 19, shot at a house party on Woodward Street; several homes struck by gunfire.",
+   "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdVVibzYxZmNsUWdfSGlxcTkyUnRtRGJjbEpyUDJRQlRQQjYwdW9uWjYtZ1VXUG9vZjg4bXFtWWc0Y3Fvcy16a25GNHZfUUhlbEE5aXpVellJTnAzRTFoeldrLXIyakNiR0lWR25mR0dSUlludEJKNFNPYzdVQkZfMVhVeUxGSXZoQWZPTW5LNWh1d9IBlwFBVV95cUxPTklXeElTN2JEalN4bXNzd0JVV1BkTnEwc0NsX3ZTMWdKbkpxSnJ6ZHZ6T3hrRDZrSG1MZWZ0bTRVRFRKT2M5anQzMFRpelJFeURDQlJadW1Ib3llX05EUGE3TXZiOTJ0RHlQNTRfZVBIRkRFMEtjWFJQUV9kM0htTWpZa3Nyd19LUDBvbk9WN0VVTjNHSUc4?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "TX",
+   "city": "San Antonio",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "1",
+   "summary": "Man critically hurt in a shooting in a Northwest Side hotel parking lot.",
+   "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPT1prLVFQLWV1akRwc0ZPQVFaOXNWVF9hQ25MREs5Vnh5LTNFSHZkWm1uV3BfbTJlY0ZxUVFjWmxqU1VUeE50NVZob19oMGFqMmVNcElJQzdPZTYxWmg4RUhLNmRmUUVlb2owMk96T0dsQWViRUhIblFCVjJ1a3M4ZmdvUWRMNkk4bmE4LXpJa0JmSno2Z1FWZjFHNmlPMjVvcFdYSWw4cm1mMHUwY2F1Zy1FelJoYVdoU1U4eklBVS1QaG84NXR1TGVJbjM5ZUlfbVNycHZoQUVraXRLWDltTTZYWmVHRGl1TE9EZmcxT0t0Yk85NzNz?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "MO",
+   "city": "St. Louis",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "1",
+   "summary": "Man shot while waiting for a rideshare in south St. Louis.",
+   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVQ1T0tCcXpTMlIya21hS29td0ZtSGxGZnZHV3hQUUxTWGZ1dmEtWEVFY09vQ2NlRU9vMFFGVVdYN3pBaXR1Y0drZ1hmbnFoakVDRW85TU5DZ1JFM1VFZmR0SGRKSlowTF9vUjI5VFhMZ2o0LWpLTkM0V05SeU42WWlEODlrRTQ2TzZONWF5RjlwWkhDR3Nxa1ExT05fc0HSAbMBQVVfeXFMTVRvX2ZTRndJQ1Z6UDg2TkU3RmRCU0ZqeGNXRF9LRnBJdlJKTjIxSXhvRElDeUxPWVN5YUZRYTVyRTBHUEpiMWtzSndhU1FzYXRzYWs4eFFsYlNCSGVnWjh0N3Q3ZW8wa1N2T1RLa1ZUQ0RiZjJkckVfdW5taHY3cUJMd25SZF9fTDBTNGd3TzF5WXJ1MFZyOWhGNjVWVzRPM1dMb3dyNDFTUzI1cndlVVE3b2M?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "IL",
+   "city": "Chicago",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Man, 25, found shot in the chest in Chicago Lawn died.",
+   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOXpiakpRTzI0bHE4S05KNllvSGMwV3lqci1xWmdvdEkzNDdZLWRqTXNPUTVMRHgxcjdSOURsX2YzeEh3Ukx2dDJIOElNMnlRZEJITkFhNWRLbXlkekVFRU51R1VWOUtHdmp6eUVnX0o2NGpjelJxNXg5a3JHUDJOQ2RfYzFrR2xKLVlPY1VSSE5LdGVJQXNTWDRoVXpWanlYM0E?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "CA",
+   "city": "Rancho Cordova",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Homicide investigation underway after a deadly shooting.",
+   "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYWdqdVg0NUNCYVZIT2IwdVFwTjMzME1OdGpNcUdnakYwdHpiZGpDeWZEYzc0WkV5VFRmUERVcEdKcHAtMTRldzRXSFVQSk5qR2tXMFZES01PQ3pTb2RNX2w2aTN5OXo0Z0dYN2MzMllVUjlGRzBfX2cxS3JVZHpDc1Vzdk9la1VlUlBhLTZrRHo5UVB1MkxBUUZMMkVXN001VnZiSUQ2NWlSMlhpSlRuM0JiZnA3NU5ZVklxZU9QVF9TcDZGWGhWRjRudHpBeC1OZ2EwUnlhNzhlMVJPMGtfLXZIdnVEcUFp?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "GA",
+   "city": "Augusta",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Young man shot dead near Olive Road and Wharton Street.",
+   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTZLd0RQQy1zcGMzRXNIdlZGaUdKaElMWTdoeGJadWk3S3RXTWlLdGJNSDgwQkViekZXRjE2WFZlYkRwQWFVQ3l1cEs3SFdfbzg4TThyX3BHd0g3a0o2eG9SR3kyTFFENm92UkZyVUxPclY1YU4ycUdzMXVmWHhlVUhRNExkRWNYN1hvcE91X3Q1Rk1LcVE?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "MS",
+   "city": "Scott County",
+   "type": "Police shooting",
+   "killed": "0",
+   "injured": "1",
+   "summary": "Suspect injured in an officer-involved shooting after a chase; state investigators reviewing.",
+   "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDRnZWxZMXdlcExjVUlmY0d4T2ZPejI1N1FBek9iLThIYWhNTFBtWDZGYnBXRld4eWhzR0EtSzRvOS04TjF0VHRfUDdvXzNJRE9PM3owQ2hSX3NyOHNwbmVJSnVFRVVKQzJiSExXSGRNRGRJWlNGV1FiQWJLdHJfYlpJMHEyZTRtZElwRg?oc=5"
+  },
+  {
+   "incident_date": "2026-12-24",
+   "state": "MI",
+   "city": "Detroit",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Man shot and killed at a gas station at 8 Mile and Livernois.",
+   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRnNXQVZlM3NhR2Z4cDAxbjhGUDJIaGtTbzNadTRJcjVTN1hHMURqUjlvWGZQM1l2RVNoLUtpSUtwTFgtNGtkNFBjaHhjcVFUZlFZTURPOVVhWnZ2T3pPUTNITTVaSEl0WlExU2RPemd5eHVOOU9tVENvN254dThQWFhYSVRlNC1Vc1FudTRjYWFWNGh6bzR1WGRWZGbSAaIBQVVfeXFMUEQ2Zm1MS3dtWWRQdVA1Nk1MdTZKaF84cFU2MHVWOHFPQmRVb3ZPY2h4aUk2RzJZYmFmUzRGd0ZmMXdvSW91ZW4zdHZtT2JwTFRyOGQzbl9ubXlyeGdneTY3VVdtR1k5aE43MVR4Z2MwNXM1S3VSSFNmWHFRSHZxQTJ1dVIwcENWVTgwTTJWQUlFelF5RlQxUUpjQm81a2JtcmpB?oc=5"
   }
  ],
- "total_logged": 124,
- "pending_review": 1076,
- "last_review": "2026-12-23T13:50Z",
+ "total_logged": 179,
+ "pending_review": 683,
+ "last_review": "2026-12-24T18:42Z",
  "log_started": "2026-12-21"
 }

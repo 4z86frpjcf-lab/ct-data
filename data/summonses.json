@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:10Z",
+ "updated": "2026-12-25T15:04Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-06",
@@ -80,7 +80,7 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-24T15:10Z"
+   "collected": "2026-12-25T15:04Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-15",
@@ -151,7 +151,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-24T15:10Z"
+   "collected": "2026-12-25T15:04Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-22",
@@ -171,13 +171,13 @@
    },
    "change_pct": -24.8,
    "offenses": {
+    "Trespass": 21,
     "Shoplifting": 20,
-    "Trespass": 20,
-    "Assault": 6,
     "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 5,
     "Camping Prohibited - Public Property": 5,
     "Park hours": 5,
-    "Everything else": 36
+    "Possession of Drug Paraphernalia": 4,
+    "Everything else": 37
    },
    "typical_fine": null,
    "top_areas": [
@@ -206,12 +206,12 @@
     },
     {
      "time": "2026-12-22T20:12",
-     "offense": "Shoplifting",
+     "offense": "Trespass",
      "area": "Gold Hill division"
     },
     {
      "time": "2026-12-22T14:38",
-     "offense": "Trespass",
+     "offense": "Shoplifting",
      "area": "Gold Hill division"
     },
     {
@@ -228,7 +228,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-24T15:10Z"
+   "collected": "2026-12-25T15:04Z"
   }
  }
 }

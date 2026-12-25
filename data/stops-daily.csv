@@ -179,6 +179,12 @@ baltimore-md,2026-12-23,No further action,0
 baltimore-md,2026-12-23,Not recorded,535
 baltimore-md,2026-12-23,Report written,0
 baltimore-md,2026-12-23,Warning,0
+baltimore-md,2026-12-24,Arrest,0
+baltimore-md,2026-12-24,Citation,0
+baltimore-md,2026-12-24,No further action,0
+baltimore-md,2026-12-24,Not recorded,381
+baltimore-md,2026-12-24,Report written,0
+baltimore-md,2026-12-24,Warning,0
 cincinnati-oh,2026-11-26,Arrest,0
 cincinnati-oh,2026-11-26,Citation,0
 cincinnati-oh,2026-11-26,No further action,0
@@ -959,6 +965,12 @@ phoenix-az,2026-12-15,No further action,105
 phoenix-az,2026-12-15,Not recorded,0
 phoenix-az,2026-12-15,Report written,3
 phoenix-az,2026-12-15,Warning,0
+phoenix-az,2026-12-16,Arrest,0
+phoenix-az,2026-12-16,Citation,109
+phoenix-az,2026-12-16,No further action,111
+phoenix-az,2026-12-16,Not recorded,0
+phoenix-az,2026-12-16,Report written,4
+phoenix-az,2026-12-16,Warning,0
 san-francisco-ca,2026-11-24,Arrest,3
 san-francisco-ca,2026-11-24,Citation,59
 san-francisco-ca,2026-11-24,No further action,8
@@ -1134,11 +1146,17 @@ san-francisco-ca,2026-12-22,Not recorded,0
 san-francisco-ca,2026-12-22,Report written,0
 san-francisco-ca,2026-12-22,Warning,44
 san-francisco-ca,2026-12-23,Arrest,0
-san-francisco-ca,2026-12-23,Citation,38
+san-francisco-ca,2026-12-23,Citation,39
 san-francisco-ca,2026-12-23,No further action,7
 san-francisco-ca,2026-12-23,Not recorded,0
 san-francisco-ca,2026-12-23,Report written,1
-san-francisco-ca,2026-12-23,Warning,67
+san-francisco-ca,2026-12-23,Warning,68
+san-francisco-ca,2026-12-24,Arrest,1
+san-francisco-ca,2026-12-24,Citation,26
+san-francisco-ca,2026-12-24,No further action,10
+san-francisco-ca,2026-12-24,Not recorded,0
+san-francisco-ca,2026-12-24,Report written,0
+san-francisco-ca,2026-12-24,Warning,48
 seattle-wa,2026-11-24,Arrest,1
 seattle-wa,2026-11-24,Citation,6
 seattle-wa,2026-11-24,No further action,3

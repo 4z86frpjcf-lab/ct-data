@@ -566,6 +566,15 @@ chicago-il,2026-12-20,Traffic,6
 chicago-il,2026-12-20,Violence,31
 chicago-il,2026-12-20,Warrant,25
 chicago-il,2026-12-20,Weapons,6
+chicago-il,2026-12-21,Drugs,14
+chicago-il,2026-12-21,Drunk or drugged driving,0
+chicago-il,2026-12-21,Other,8
+chicago-il,2026-12-21,Property,16
+chicago-il,2026-12-21,Public order,13
+chicago-il,2026-12-21,Traffic,4
+chicago-il,2026-12-21,Violence,30
+chicago-il,2026-12-21,Warrant,25
+chicago-il,2026-12-21,Weapons,4
 dallas-tx,2026-11-09,Drugs,7
 dallas-tx,2026-11-09,Drunk or drugged driving,0
 dallas-tx,2026-11-09,Other,5
@@ -593,19 +602,19 @@ dallas-tx,2026-11-11,Traffic,1
 dallas-tx,2026-11-11,Violence,2
 dallas-tx,2026-11-11,Warrant,0
 dallas-tx,2026-11-11,Weapons,1
-dallas-tx,2026-11-12,Drugs,7
+dallas-tx,2026-11-12,Drugs,8
 dallas-tx,2026-11-12,Drunk or drugged driving,3
 dallas-tx,2026-11-12,Other,1
-dallas-tx,2026-11-12,Property,10
+dallas-tx,2026-11-12,Property,11
 dallas-tx,2026-11-12,Public order,5
-dallas-tx,2026-11-12,Traffic,2
+dallas-tx,2026-11-12,Traffic,3
 dallas-tx,2026-11-12,Violence,2
 dallas-tx,2026-11-12,Warrant,0
 dallas-tx,2026-11-12,Weapons,0
-dallas-tx,2026-11-13,Drugs,15
+dallas-tx,2026-11-13,Drugs,16
 dallas-tx,2026-11-13,Drunk or drugged driving,3
 dallas-tx,2026-11-13,Other,2
-dallas-tx,2026-11-13,Property,15
+dallas-tx,2026-11-13,Property,16
 dallas-tx,2026-11-13,Public order,4
 dallas-tx,2026-11-13,Traffic,5
 dallas-tx,2026-11-13,Violence,1
@@ -624,7 +633,7 @@ dallas-tx,2026-11-15,Drugs,6
 dallas-tx,2026-11-15,Drunk or drugged driving,8
 dallas-tx,2026-11-15,Other,1
 dallas-tx,2026-11-15,Property,6
-dallas-tx,2026-11-15,Public order,17
+dallas-tx,2026-11-15,Public order,20
 dallas-tx,2026-11-15,Traffic,0
 dallas-tx,2026-11-15,Violence,1
 dallas-tx,2026-11-15,Warrant,0
@@ -633,14 +642,14 @@ dallas-tx,2026-11-16,Drugs,5
 dallas-tx,2026-11-16,Drunk or drugged driving,3
 dallas-tx,2026-11-16,Other,2
 dallas-tx,2026-11-16,Property,9
-dallas-tx,2026-11-16,Public order,4
+dallas-tx,2026-11-16,Public order,5
 dallas-tx,2026-11-16,Traffic,1
 dallas-tx,2026-11-16,Violence,1
 dallas-tx,2026-11-16,Warrant,0
-dallas-tx,2026-11-16,Weapons,2
+dallas-tx,2026-11-16,Weapons,3
 dallas-tx,2026-11-17,Drugs,5
 dallas-tx,2026-11-17,Drunk or drugged driving,0
-dallas-tx,2026-11-17,Other,5
+dallas-tx,2026-11-17,Other,6
 dallas-tx,2026-11-17,Property,4
 dallas-tx,2026-11-17,Public order,2
 dallas-tx,2026-11-17,Traffic,1
@@ -651,7 +660,7 @@ dallas-tx,2026-11-18,Drugs,5
 dallas-tx,2026-11-18,Drunk or drugged driving,3
 dallas-tx,2026-11-18,Other,0
 dallas-tx,2026-11-18,Property,5
-dallas-tx,2026-11-18,Public order,5
+dallas-tx,2026-11-18,Public order,7
 dallas-tx,2026-11-18,Traffic,0
 dallas-tx,2026-11-18,Violence,1
 dallas-tx,2026-11-18,Warrant,0
@@ -665,22 +674,22 @@ dallas-tx,2026-11-19,Traffic,3
 dallas-tx,2026-11-19,Violence,1
 dallas-tx,2026-11-19,Warrant,0
 dallas-tx,2026-11-19,Weapons,0
-dallas-tx,2026-11-20,Drugs,8
+dallas-tx,2026-11-20,Drugs,9
 dallas-tx,2026-11-20,Drunk or drugged driving,9
 dallas-tx,2026-11-20,Other,2
 dallas-tx,2026-11-20,Property,7
-dallas-tx,2026-11-20,Public order,2
-dallas-tx,2026-11-20,Traffic,4
+dallas-tx,2026-11-20,Public order,4
+dallas-tx,2026-11-20,Traffic,5
 dallas-tx,2026-11-20,Violence,1
 dallas-tx,2026-11-20,Warrant,0
 dallas-tx,2026-11-20,Weapons,0
-dallas-tx,2026-11-21,Drugs,10
+dallas-tx,2026-11-21,Drugs,11
 dallas-tx,2026-11-21,Drunk or drugged driving,7
 dallas-tx,2026-11-21,Other,2
 dallas-tx,2026-11-21,Property,6
-dallas-tx,2026-11-21,Public order,12
-dallas-tx,2026-11-21,Traffic,2
-dallas-tx,2026-11-21,Violence,3
+dallas-tx,2026-11-21,Public order,13
+dallas-tx,2026-11-21,Traffic,3
+dallas-tx,2026-11-21,Violence,4
 dallas-tx,2026-11-21,Warrant,0
 dallas-tx,2026-11-21,Weapons,2
 dallas-tx,2026-11-22,Drugs,7
@@ -705,7 +714,7 @@ dallas-tx,2026-11-24,Drugs,4
 dallas-tx,2026-11-24,Drunk or drugged driving,3
 dallas-tx,2026-11-24,Other,2
 dallas-tx,2026-11-24,Property,4
-dallas-tx,2026-11-24,Public order,3
+dallas-tx,2026-11-24,Public order,4
 dallas-tx,2026-11-24,Traffic,2
 dallas-tx,2026-11-24,Violence,0
 dallas-tx,2026-11-24,Warrant,0
@@ -740,17 +749,17 @@ dallas-tx,2026-11-27,Weapons,1
 dallas-tx,2026-11-28,Drugs,5
 dallas-tx,2026-11-28,Drunk or drugged driving,7
 dallas-tx,2026-11-28,Other,1
-dallas-tx,2026-11-28,Property,10
+dallas-tx,2026-11-28,Property,11
 dallas-tx,2026-11-28,Public order,9
-dallas-tx,2026-11-28,Traffic,2
+dallas-tx,2026-11-28,Traffic,3
 dallas-tx,2026-11-28,Violence,2
 dallas-tx,2026-11-28,Warrant,0
 dallas-tx,2026-11-28,Weapons,1
 dallas-tx,2026-11-29,Drugs,7
 dallas-tx,2026-11-29,Drunk or drugged driving,7
-dallas-tx,2026-11-29,Other,3
+dallas-tx,2026-11-29,Other,4
 dallas-tx,2026-11-29,Property,4
-dallas-tx,2026-11-29,Public order,6
+dallas-tx,2026-11-29,Public order,7
 dallas-tx,2026-11-29,Traffic,3
 dallas-tx,2026-11-29,Violence,0
 dallas-tx,2026-11-29,Warrant,1
@@ -779,14 +788,14 @@ dallas-tx,2026-12-02,Other,7
 dallas-tx,2026-12-02,Property,6
 dallas-tx,2026-12-02,Public order,4
 dallas-tx,2026-12-02,Traffic,2
-dallas-tx,2026-12-02,Violence,1
+dallas-tx,2026-12-02,Violence,2
 dallas-tx,2026-12-02,Warrant,2
 dallas-tx,2026-12-02,Weapons,0
 dallas-tx,2026-12-03,Drugs,10
 dallas-tx,2026-12-03,Drunk or drugged driving,3
 dallas-tx,2026-12-03,Other,1
 dallas-tx,2026-12-03,Property,9
-dallas-tx,2026-12-03,Public order,2
+dallas-tx,2026-12-03,Public order,3
 dallas-tx,2026-12-03,Traffic,1
 dallas-tx,2026-12-03,Violence,2
 dallas-tx,2026-12-03,Warrant,1
@@ -804,13 +813,13 @@ dallas-tx,2026-12-05,Drugs,17
 dallas-tx,2026-12-05,Drunk or drugged driving,7
 dallas-tx,2026-12-05,Other,5
 dallas-tx,2026-12-05,Property,9
-dallas-tx,2026-12-05,Public order,10
-dallas-tx,2026-12-05,Traffic,2
+dallas-tx,2026-12-05,Public order,11
+dallas-tx,2026-12-05,Traffic,3
 dallas-tx,2026-12-05,Violence,5
 dallas-tx,2026-12-05,Warrant,0
 dallas-tx,2026-12-05,Weapons,0
 dallas-tx,2026-12-06,Drugs,7
-dallas-tx,2026-12-06,Drunk or drugged driving,5
+dallas-tx,2026-12-06,Drunk or drugged driving,6
 dallas-tx,2026-12-06,Other,3
 dallas-tx,2026-12-06,Property,4
 dallas-tx,2026-12-06,Public order,5
@@ -829,9 +838,9 @@ dallas-tx,2026-12-07,Warrant,0
 dallas-tx,2026-12-07,Weapons,1
 dallas-tx,2026-12-08,Drugs,5
 dallas-tx,2026-12-08,Drunk or drugged driving,5
-dallas-tx,2026-12-08,Other,0
+dallas-tx,2026-12-08,Other,1
 dallas-tx,2026-12-08,Property,6
-dallas-tx,2026-12-08,Public order,2
+dallas-tx,2026-12-08,Public order,3
 dallas-tx,2026-12-08,Traffic,0
 dallas-tx,2026-12-08,Violence,0
 dallas-tx,2026-12-08,Warrant,2
@@ -839,8 +848,8 @@ dallas-tx,2026-12-08,Weapons,0
 dallas-tx,2026-12-09,Drugs,12
 dallas-tx,2026-12-09,Drunk or drugged driving,2
 dallas-tx,2026-12-09,Other,2
-dallas-tx,2026-12-09,Property,11
-dallas-tx,2026-12-09,Public order,4
+dallas-tx,2026-12-09,Property,12
+dallas-tx,2026-12-09,Public order,5
 dallas-tx,2026-12-09,Traffic,4
 dallas-tx,2026-12-09,Violence,2
 dallas-tx,2026-12-09,Warrant,0
@@ -849,7 +858,7 @@ dallas-tx,2026-12-10,Drugs,8
 dallas-tx,2026-12-10,Drunk or drugged driving,1
 dallas-tx,2026-12-10,Other,3
 dallas-tx,2026-12-10,Property,5
-dallas-tx,2026-12-10,Public order,10
+dallas-tx,2026-12-10,Public order,11
 dallas-tx,2026-12-10,Traffic,4
 dallas-tx,2026-12-10,Violence,1
 dallas-tx,2026-12-10,Warrant,1
@@ -863,12 +872,12 @@ dallas-tx,2026-12-11,Traffic,4
 dallas-tx,2026-12-11,Violence,1
 dallas-tx,2026-12-11,Warrant,0
 dallas-tx,2026-12-11,Weapons,1
-dallas-tx,2026-12-12,Drugs,9
+dallas-tx,2026-12-12,Drugs,10
 dallas-tx,2026-12-12,Drunk or drugged driving,11
 dallas-tx,2026-12-12,Other,2
 dallas-tx,2026-12-12,Property,4
 dallas-tx,2026-12-12,Public order,11
-dallas-tx,2026-12-12,Traffic,0
+dallas-tx,2026-12-12,Traffic,3
 dallas-tx,2026-12-12,Violence,3
 dallas-tx,2026-12-12,Warrant,0
 dallas-tx,2026-12-12,Weapons,0
@@ -890,7 +899,7 @@ dallas-tx,2026-12-14,Traffic,3
 dallas-tx,2026-12-14,Violence,1
 dallas-tx,2026-12-14,Warrant,0
 dallas-tx,2026-12-14,Weapons,0
-dallas-tx,2026-12-15,Drugs,2
+dallas-tx,2026-12-15,Drugs,4
 dallas-tx,2026-12-15,Drunk or drugged driving,1
 dallas-tx,2026-12-15,Other,1
 dallas-tx,2026-12-15,Property,4
@@ -912,7 +921,7 @@ dallas-tx,2026-12-17,Drugs,10
 dallas-tx,2026-12-17,Drunk or drugged driving,5
 dallas-tx,2026-12-17,Other,1
 dallas-tx,2026-12-17,Property,7
-dallas-tx,2026-12-17,Public order,5
+dallas-tx,2026-12-17,Public order,6
 dallas-tx,2026-12-17,Traffic,1
 dallas-tx,2026-12-17,Violence,2
 dallas-tx,2026-12-17,Warrant,0
@@ -922,11 +931,11 @@ dallas-tx,2026-12-18,Drunk or drugged driving,10
 dallas-tx,2026-12-18,Other,2
 dallas-tx,2026-12-18,Property,7
 dallas-tx,2026-12-18,Public order,13
-dallas-tx,2026-12-18,Traffic,7
+dallas-tx,2026-12-18,Traffic,8
 dallas-tx,2026-12-18,Violence,3
 dallas-tx,2026-12-18,Warrant,0
 dallas-tx,2026-12-18,Weapons,2
-dallas-tx,2026-12-19,Drugs,9
+dallas-tx,2026-12-19,Drugs,10
 dallas-tx,2026-12-19,Drunk or drugged driving,6
 dallas-tx,2026-12-19,Other,6
 dallas-tx,2026-12-19,Property,5
@@ -934,12 +943,12 @@ dallas-tx,2026-12-19,Public order,12
 dallas-tx,2026-12-19,Traffic,6
 dallas-tx,2026-12-19,Violence,2
 dallas-tx,2026-12-19,Warrant,0
-dallas-tx,2026-12-19,Weapons,1
+dallas-tx,2026-12-19,Weapons,2
 dallas-tx,2026-12-20,Drugs,5
 dallas-tx,2026-12-20,Drunk or drugged driving,10
 dallas-tx,2026-12-20,Other,5
 dallas-tx,2026-12-20,Property,9
-dallas-tx,2026-12-20,Public order,16
+dallas-tx,2026-12-20,Public order,17
 dallas-tx,2026-12-20,Traffic,2
 dallas-tx,2026-12-20,Violence,3
 dallas-tx,2026-12-20,Warrant,0
@@ -963,12 +972,12 @@ dallas-tx,2026-12-22,Violence,2
 dallas-tx,2026-12-22,Warrant,1
 dallas-tx,2026-12-22,Weapons,0
 dallas-tx,2026-12-23,Drugs,3
-dallas-tx,2026-12-23,Drunk or drugged driving,0
-dallas-tx,2026-12-23,Other,0
-dallas-tx,2026-12-23,Property,0
+dallas-tx,2026-12-23,Drunk or drugged driving,1
+dallas-tx,2026-12-23,Other,1
+dallas-tx,2026-12-23,Property,1
 dallas-tx,2026-12-23,Public order,4
 dallas-tx,2026-12-23,Traffic,0
-dallas-tx,2026-12-23,Violence,1
+dallas-tx,2026-12-23,Violence,2
 dallas-tx,2026-12-23,Warrant,0
 dallas-tx,2026-12-23,Weapons,3
 gainesville-fl,2026-11-09,Drugs,0
@@ -1343,11 +1352,11 @@ montgomery-county-md,2026-11-24,Weapons,2
 montgomery-county-md,2026-11-25,Drugs,3
 montgomery-county-md,2026-11-25,Drunk or drugged driving,0
 montgomery-county-md,2026-11-25,Other,0
-montgomery-county-md,2026-11-25,Property,10
+montgomery-county-md,2026-11-25,Property,9
 montgomery-county-md,2026-11-25,Public order,1
 montgomery-county-md,2026-11-25,Traffic,2
-montgomery-county-md,2026-11-25,Violence,4
-montgomery-county-md,2026-11-25,Warrant,1
+montgomery-county-md,2026-11-25,Violence,3
+montgomery-county-md,2026-11-25,Warrant,0
 montgomery-county-md,2026-11-25,Weapons,0
 montgomery-county-md,2026-11-26,Drugs,0
 montgomery-county-md,2026-11-26,Drunk or drugged driving,0
@@ -1577,7 +1586,7 @@ montgomery-county-md,2026-12-20,Weapons,1
 montgomery-county-md,2026-12-21,Drugs,1
 montgomery-county-md,2026-12-21,Drunk or drugged driving,0
 montgomery-county-md,2026-12-21,Other,0
-montgomery-county-md,2026-12-21,Property,5
+montgomery-county-md,2026-12-21,Property,6
 montgomery-county-md,2026-12-21,Public order,0
 montgomery-county-md,2026-12-21,Traffic,1
 montgomery-county-md,2026-12-21,Violence,4
@@ -1601,6 +1610,15 @@ montgomery-county-md,2026-12-23,Traffic,1
 montgomery-county-md,2026-12-23,Violence,2
 montgomery-county-md,2026-12-23,Warrant,1
 montgomery-county-md,2026-12-23,Weapons,0
+montgomery-county-md,2026-12-24,Drugs,0
+montgomery-county-md,2026-12-24,Drunk or drugged driving,0
+montgomery-county-md,2026-12-24,Other,1
+montgomery-county-md,2026-12-24,Property,5
+montgomery-county-md,2026-12-24,Public order,2
+montgomery-county-md,2026-12-24,Traffic,0
+montgomery-county-md,2026-12-24,Violence,6
+montgomery-county-md,2026-12-24,Warrant,0
+montgomery-county-md,2026-12-24,Weapons,0
 providence-ri,2026-11-09,Drugs,0
 providence-ri,2026-11-09,Drunk or drugged driving,0
 providence-ri,2026-11-09,Other,0
@@ -2015,13 +2033,13 @@ richmond-ca,2026-11-09,Traffic,0
 richmond-ca,2026-11-09,Violence,0
 richmond-ca,2026-11-09,Warrant,0
 richmond-ca,2026-11-09,Weapons,0
-richmond-ca,2026-11-10,Drugs,1
-richmond-ca,2026-11-10,Drunk or drugged driving,1
-richmond-ca,2026-11-10,Other,2
-richmond-ca,2026-11-10,Property,2
+richmond-ca,2026-11-10,Drugs,0
+richmond-ca,2026-11-10,Drunk or drugged driving,0
+richmond-ca,2026-11-10,Other,0
+richmond-ca,2026-11-10,Property,1
 richmond-ca,2026-11-10,Public order,0
 richmond-ca,2026-11-10,Traffic,0
-richmond-ca,2026-11-10,Violence,3
+richmond-ca,2026-11-10,Violence,1
 richmond-ca,2026-11-10,Warrant,0
 richmond-ca,2026-11-10,Weapons,0
 richmond-ca,2026-11-11,Drugs,0
@@ -2376,8 +2394,8 @@ richmond-ca,2026-12-19,Violence,0
 richmond-ca,2026-12-19,Warrant,0
 richmond-ca,2026-12-19,Weapons,0
 richmond-ca,2026-12-20,Drugs,1
-richmond-ca,2026-12-20,Drunk or drugged driving,2
-richmond-ca,2026-12-20,Other,3
+richmond-ca,2026-12-20,Drunk or drugged driving,3
+richmond-ca,2026-12-20,Other,2
 richmond-ca,2026-12-20,Property,0
 richmond-ca,2026-12-20,Public order,0
 richmond-ca,2026-12-20,Traffic,0
@@ -2402,6 +2420,15 @@ richmond-ca,2026-12-22,Traffic,0
 richmond-ca,2026-12-22,Violence,2
 richmond-ca,2026-12-22,Warrant,0
 richmond-ca,2026-12-22,Weapons,0
+richmond-ca,2026-12-23,Drugs,2
+richmond-ca,2026-12-23,Drunk or drugged driving,2
+richmond-ca,2026-12-23,Other,1
+richmond-ca,2026-12-23,Property,0
+richmond-ca,2026-12-23,Public order,0
+richmond-ca,2026-12-23,Traffic,0
+richmond-ca,2026-12-23,Violence,0
+richmond-ca,2026-12-23,Warrant,0
+richmond-ca,2026-12-23,Weapons,0
 seattle-wa,2026-11-09,Drugs,4
 seattle-wa,2026-11-09,Drunk or drugged driving,1
 seattle-wa,2026-11-09,Other,1
@@ -2466,11 +2493,11 @@ seattle-wa,2026-11-15,Violence,17
 seattle-wa,2026-11-15,Warrant,1
 seattle-wa,2026-11-15,Weapons,1
 seattle-wa,2026-11-16,Drugs,1
-seattle-wa,2026-11-16,Drunk or drugged driving,1
+seattle-wa,2026-11-16,Drunk or drugged driving,2
 seattle-wa,2026-11-16,Other,2
 seattle-wa,2026-11-16,Property,8
 seattle-wa,2026-11-16,Public order,2
-seattle-wa,2026-11-16,Traffic,1
+seattle-wa,2026-11-16,Traffic,0
 seattle-wa,2026-11-16,Violence,6
 seattle-wa,2026-11-16,Warrant,2
 seattle-wa,2026-11-16,Weapons,2
@@ -2665,10 +2692,10 @@ seattle-wa,2026-12-07,Warrant,2
 seattle-wa,2026-12-07,Weapons,0
 seattle-wa,2026-12-08,Drugs,4
 seattle-wa,2026-12-08,Drunk or drugged driving,1
-seattle-wa,2026-12-08,Other,2
+seattle-wa,2026-12-08,Other,3
 seattle-wa,2026-12-08,Property,8
 seattle-wa,2026-12-08,Public order,8
-seattle-wa,2026-12-08,Traffic,1
+seattle-wa,2026-12-08,Traffic,0
 seattle-wa,2026-12-08,Violence,8
 seattle-wa,2026-12-08,Warrant,5
 seattle-wa,2026-12-08,Weapons,4
@@ -2753,9 +2780,9 @@ seattle-wa,2026-12-17,Traffic,0
 seattle-wa,2026-12-17,Violence,9
 seattle-wa,2026-12-17,Warrant,3
 seattle-wa,2026-12-17,Weapons,0
-seattle-wa,2026-12-18,Drugs,4
+seattle-wa,2026-12-18,Drugs,5
 seattle-wa,2026-12-18,Drunk or drugged driving,3
-seattle-wa,2026-12-18,Other,5
+seattle-wa,2026-12-18,Other,4
 seattle-wa,2026-12-18,Property,10
 seattle-wa,2026-12-18,Public order,2
 seattle-wa,2026-12-18,Traffic,0
@@ -2780,12 +2807,30 @@ seattle-wa,2026-12-20,Traffic,0
 seattle-wa,2026-12-20,Violence,19
 seattle-wa,2026-12-20,Warrant,3
 seattle-wa,2026-12-20,Weapons,0
-seattle-wa,2026-12-21,Drugs,0
+seattle-wa,2026-12-21,Drugs,1
 seattle-wa,2026-12-21,Drunk or drugged driving,5
 seattle-wa,2026-12-21,Other,0
 seattle-wa,2026-12-21,Property,6
-seattle-wa,2026-12-21,Public order,1
+seattle-wa,2026-12-21,Public order,0
 seattle-wa,2026-12-21,Traffic,0
 seattle-wa,2026-12-21,Violence,12
 seattle-wa,2026-12-21,Warrant,1
 seattle-wa,2026-12-21,Weapons,0
+seattle-wa,2026-12-22,Drugs,4
+seattle-wa,2026-12-22,Drunk or drugged driving,4
+seattle-wa,2026-12-22,Other,2
+seattle-wa,2026-12-22,Property,5
+seattle-wa,2026-12-22,Public order,1
+seattle-wa,2026-12-22,Traffic,0
+seattle-wa,2026-12-22,Violence,7
+seattle-wa,2026-12-22,Warrant,2
+seattle-wa,2026-12-22,Weapons,1
+seattle-wa,2026-12-23,Drugs,2
+seattle-wa,2026-12-23,Drunk or drugged driving,1
+seattle-wa,2026-12-23,Other,3
+seattle-wa,2026-12-23,Property,3
+seattle-wa,2026-12-23,Public order,3
+seattle-wa,2026-12-23,Traffic,0
+seattle-wa,2026-12-23,Violence,4
+seattle-wa,2026-12-23,Warrant,3
+seattle-wa,2026-12-23,Weapons,0

@@ -1,1 +1,648 @@
-{"updated":"2026-12-24T15:09Z","outcomes":["Citation","Warning","Arrest","Report written","No further action","Not recorded"],"cities":{"seattle-wa":{"data_through":"2026-12-20","latest_day":{"date":"2026-12-20","stops":14},"week":{"start":"2026-12-14","end":"2026-12-20","stops":288},"previous_week":{"start":"2026-12-07","end":"2026-12-13","stops":310},"change_pct":-7.1,"outcomes":{"Citation":144,"Warning":82,"Arrest":8,"Report written":36,"No further action":18,"Not recorded":0},"top_areas":[{"area":"Sodo","stops":33},{"area":"Downtown Commercial","stops":26},{"area":"Slu/Cascade","stops":23},{"area":"Northgate","stops":21},{"area":"Capitol Hill","stops":19}],"latest_stops":[{"time":"2026-12-20T23:35","reason":"Traffic - moving violation","area":"Roxhill/Westwood/Arbor Heights","outcome":"Warning"},{"time":"2026-12-20T19:56","reason":"Traffic - moving violation","area":"Highland Park","outcome":"Citation"},{"time":"2026-12-20T16:20","reason":"Traffic - moving violation","area":"Northgate","outcome":"No further action"},{"time":"2026-12-20T15:37","reason":"Traffic - moving violation","area":"Slu/Cascade","outcome":"Warning"},{"time":"2026-12-20T13:48","reason":"Traffic - moving violation","area":"Mid Beacon Hill","outcome":"No further action"}],"name":"Seattle, WA","source":"Seattle Police Department, Call Data (officer-initiated traffic stops)","source_url":"https://data.seattle.gov/d/33kz-ixgy","collected":"2026-12-24T15:09Z"},"phoenix-az":{"data_through":"2026-12-15","latest_day":{"date":"2026-12-15","stops":224},"week":{"start":"2026-12-09","end":"2026-12-15","stops":1150},"previous_week":{"start":"2026-12-02","end":"2026-12-08","stops":937},"change_pct":22.7,"outcomes":{"Citation":531,"Warning":0,"Arrest":0,"Report written":36,"No further action":583,"Not recorded":0},"top_areas":[{"area":"36XX W Pinnacle Peak Rd","stops":9},{"area":"N 36th Av & W Pinnacle Peak Rd","stops":9},{"area":"54XX N Ball Park Bl","stops":9},{"area":"71XX W Encanto Bl","stops":7},{"area":"N 56th St & E Ranger Dr","stops":7}],"latest_stops":[{"time":"2026-12-15T23:53","reason":"Vehicle stop","area":"N 28th Dr & W Marshall Av","outcome":"Citation"},{"time":"2026-12-15T23:49","reason":"Vehicle stop","area":"S 16th St & E Southern Av","outcome":"No further action"},{"time":"2026-12-15T23:37","reason":"Vehicle stop","area":"Xxth Av & N Northern","outcome":"No further action"},{"time":"2026-12-15T23:24","reason":"Vehicle stop","area":"N 36th Av & W Hayward Av","outcome":"No further action"},{"time":"2026-12-15T23:08","reason":"Vehicle stop","area":"W Sherman St & S 18th Av","outcome":"No further action"}],"name":"Phoenix, AZ","source":"Phoenix Police Department, Calls for Service (vehicle stops)","source_url":"https://www.phoenixopendata.com/dataset/calls-for-service","collected":"2026-12-24T15:09Z"},"san-francisco-ca":{"data_through":"2026-12-23","latest_day":{"date":"2026-12-23","stops":113},"week":{"start":"2026-12-17","end":"2026-12-23","stops":528},"previous_week":{"start":"2026-12-10","end":"2026-12-16","stops":492},"change_pct":7.3,"outcomes":{"Citation":215,"Warning":269,"Arrest":8,"Report written":5,"No further action":30,"Not recorded":1},"top_areas":[{"area":"South of Market","stops":89},{"area":"Mission","stops":87},{"area":"Tenderloin","stops":57},{"area":"West of Twin Peaks","stops":46},{"area":"Bayview Hunters Point","stops":32}],"latest_stops":[{"time":"2026-12-23T23:52","reason":"Traffic stop","area":"Mission Bay","outcome":"Warning"},{"time":"2026-12-23T23:47","reason":"Traffic stop","area":"South of Market","outcome":"Warning"},{"time":"2026-12-23T23:34","reason":"Traffic stop","area":"Portola","outcome":"Warning"},{"time":"2026-12-23T23:30","reason":"Traffic stop","area":"Inner Richmond","outcome":"Warning"},{"time":"2026-12-23T23:27","reason":"Traffic stop","area":"West of Twin Peaks","outcome":"Warning"}],"name":"San Francisco, CA","source":"SF Dept. of Emergency Management, Dispatched Calls (traffic stops)","source_url":"https://data.sf.gov/d/2zdj-bwza","collected":"2026-12-24T15:09Z"},"baltimore-md":{"data_through":"2026-12-23","latest_day":{"date":"2026-12-23","stops":535},"week":{"start":"2026-12-17","end":"2026-12-23","stops":4044},"previous_week":{"start":"2026-12-10","end":"2026-12-16","stops":4083},"change_pct":-1.0,"outcomes":null,"top_areas":[{"area":"Frankford","stops":260},{"area":"Inner Harbor","stops":153},{"area":"Downtown","stops":131},{"area":"Mcelderry Park","stops":126},{"area":"Walbrook","stops":103}],"latest_stops":[{"time":"2026-12-23T23:55","reason":"Traffic stop","area":"Patterson Park Neighborhood","outcome":"Not recorded"},{"time":"2026-12-23T23:30","reason":"Traffic stop","area":"Franklintown Road","outcome":"Not recorded"},{"time":"2026-12-23T23:28","reason":"Traffic stop","area":"","outcome":"Not recorded"},{"time":"2026-12-23T23:22","reason":"Traffic stop","area":"Woodmere","outcome":"Not recorded"},{"time":"2026-12-23T23:18","reason":"Traffic stop","area":"Federal Hill","outcome":"Not recorded"}],"name":"Baltimore, MD","source":"Baltimore Police, 911 Calls for Service (traffic stops)","source_url":"https://data.baltimorecity.gov/","collected":"2026-12-24T15:09Z"},"minneapolis-mn":{"data_through":"2026-12-23","latest_day":{"date":"2026-12-23","stops":12},"week":{"start":"2026-12-17","end":"2026-12-23","stops":213},"previous_week":{"start":"2026-12-10","end":"2026-12-16","stops":197},"change_pct":8.1,"outcomes":{"Citation":35,"Warning":149,"Arrest":4,"Report written":6,"No further action":15,"Not recorded":4},"top_areas":[{"area":"Downtown West","stops":16},{"area":"Cedar Riverside","stops":12},{"area":"Whittier","stops":11},{"area":"Lyndale","stops":10},{"area":"Webber - Camden","stops":9}],"latest_stops":[{"time":"2026-12-23T22:57","reason":"Moving Violation","area":"Whittier","outcome":"Warning"},{"time":"2026-12-23T21:54","reason":"Moving Violation","area":"Whittier","outcome":"Warning"},{"time":"2026-12-23T21:07","reason":"Investigative","area":"Linden Hills","outcome":"No further action"},{"time":"2026-12-23T20:08","reason":"Equipment Violation","area":"Carag","outcome":"Warning"},{"time":"2026-12-23T18:36","reason":"Traffic stop","area":"Folwell","outcome":"Arrest"}],"searched":{"searched":14,"recorded":171},"name":"Minneapolis, MN","source":"Minneapolis Police Department, Police Stop Data","source_url":"https://opendata.minneapolismn.gov/datasets/police-stop-data","collected":"2026-12-24T15:09Z"},"los-angeles-ca":{"data_through":"2026-12-18","latest_day":{"date":"2026-12-18","stops":384},"week":{"start":"2026-12-12","end":"2026-12-18","stops":2266},"previous_week":{"start":"2026-12-05","end":"2026-12-11","stops":1871},"change_pct":21.1,"outcomes":null,"top_areas":[],"latest_stops":[{"time":"2026-12-18T23:52","reason":"Traffic stop","area":"","outcome":"Not recorded"},{"time":"2026-12-18T23:43","reason":"Traffic stop","area":"","outcome":"Not recorded"},{"time":"2026-12-18T23:36","reason":"Traffic stop","area":"","outcome":"Not recorded"},{"time":"2026-12-18T23:36","reason":"Traffic stop","area":"","outcome":"Not recorded"},{"time":"2026-12-18T23:22","reason":"Traffic stop","area":"","outcome":"Not recorded"}],"name":"Los Angeles, CA","source":"Los Angeles Police Department, Calls for Service (traffic stops)","source_url":"https://data.lacity.org/d/xjgu-z4ju","collected":"2026-12-24T15:09Z"},"cincinnati-oh":{"data_through":"2026-12-23","latest_day":{"date":"2026-12-23","stops":45},"week":{"start":"2026-12-17","end":"2026-12-23","stops":580},"previous_week":{"start":"2026-12-10","end":"2026-12-16","stops":541},"change_pct":7.2,"outcomes":null,"top_areas":[{"area":"Avondale","stops":53},{"area":"Downtown","stops":42},{"area":"West End","stops":38},{"area":"Over-the-Rhine","stops":38},{"area":"Walnut Hills","stops":35}],"latest_stops":[{"time":"2026-12-23T23:43","reason":"Traffic stop","area":"Spring Grove Village","outcome":"Not recorded"},{"time":"2026-12-23T23:30","reason":"Traffic stop","area":"East Price Hill","outcome":"Not recorded"},{"time":"2026-12-23T23:14","reason":"Traffic stop","area":"Westwood","outcome":"Not recorded"},{"time":"2026-12-23T23:11","reason":"Traffic stop","area":"North Fairmount","outcome":"Not recorded"},{"time":"2026-12-23T22:46","reason":"Traffic stop","area":"Westwood","outcome":"Not recorded"}],"name":"Cincinnati, OH","source":"Cincinnati Police Department, Calls for Service (traffic stops)","source_url":"https://data.cincinnati-oh.gov/d/y8vb-stgi","collected":"2026-12-24T15:09Z"},"montgomery-county-md":{"data_through":"2026-12-22","latest_day":{"date":"2026-12-22","stops":271},"week":{"start":"2026-12-16","end":"2026-12-22","stops":1385},"previous_week":{"start":"2026-12-09","end":"2026-12-15","stops":1249},"change_pct":10.9,"outcomes":{"Citation":227,"Warning":1158,"Arrest":0,"Report written":0,"No further action":0,"Not recorded":0},"top_areas":[{"area":"6th District","stops":282},{"area":"1st District","stops":253},{"area":"3rd District","stops":241},{"area":"2nd District","stops":211},{"area":"5th District","stops":156}],"latest_stops":[{"time":"2026-12-22T23:37","reason":"Exceeding the posted speed limit of 40 mph","area":"5th District","outcome":"Warning"},{"time":"2026-12-22T23:37","reason":"Driver failure to stop at stop sign line","area":"5th District","outcome":"Warning"},{"time":"2026-12-22T23:22","reason":"Failure to attach vehicle registration plates at front and rear","area":"2nd District","outcome":"Warning"},{"time":"2026-12-22T23:21","reason":"Driver fail to give turn signal continuously during last 100 ft. of travel before turning","area":"4th District","outcome":"Warning"},{"time":"2026-12-22T23:16","reason":"Driving motor vehicle on highway without required license and authorization","area":"3rd District","outcome":"Citation"}],"name":"Montgomery County, MD","source":"Montgomery County Police, Traffic Violations (grouped into stops)","source_url":"https://data.montgomerycountymd.gov/d/4mse-ku6q","collected":"2026-12-24T15:09Z"}}}
+{
+ "updated": "2026-12-25T15:04Z",
+ "outcomes": [
+  "Citation",
+  "Warning",
+  "Arrest",
+  "Report written",
+  "No further action",
+  "Not recorded"
+ ],
+ "cities": {
+  "seattle-wa": {
+   "data_through": "2026-12-20",
+   "latest_day": {
+    "date": "2026-12-20",
+    "stops": 14
+   },
+   "week": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "stops": 288
+   },
+   "previous_week": {
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "stops": 310
+   },
+   "change_pct": -7.1,
+   "outcomes": {
+    "Citation": 144,
+    "Warning": 82,
+    "Arrest": 8,
+    "Report written": 36,
+    "No further action": 18,
+    "Not recorded": 0
+   },
+   "top_areas": [
+    {
+     "area": "Sodo",
+     "stops": 33
+    },
+    {
+     "area": "Downtown Commercial",
+     "stops": 26
+    },
+    {
+     "area": "Slu/Cascade",
+     "stops": 23
+    },
+    {
+     "area": "Northgate",
+     "stops": 21
+    },
+    {
+     "area": "Capitol Hill",
+     "stops": 19
+    }
+   ],
+   "latest_stops": [
+    {
+     "time": "2026-12-20T23:35",
+     "reason": "Traffic - moving violation",
+     "area": "Roxhill/Westwood/Arbor Heights",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-20T19:56",
+     "reason": "Traffic - moving violation",
+     "area": "Highland Park",
+     "outcome": "Citation"
+    },
+    {
+     "time": "2026-12-20T16:20",
+     "reason": "Traffic - moving violation",
+     "area": "Northgate",
+     "outcome": "No further action"
+    },
+    {
+     "time": "2026-12-20T15:37",
+     "reason": "Traffic - moving violation",
+     "area": "Slu/Cascade",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-20T13:48",
+     "reason": "Traffic - moving violation",
+     "area": "Mid Beacon Hill",
+     "outcome": "No further action"
+    }
+   ],
+   "name": "Seattle, WA",
+   "source": "Seattle Police Department, Call Data (officer-initiated traffic stops)",
+   "source_url": "https://data.seattle.gov/d/33kz-ixgy",
+   "collected": "2026-12-25T15:04Z"
+  },
+  "phoenix-az": {
+   "data_through": "2026-12-16",
+   "latest_day": {
+    "date": "2026-12-16",
+    "stops": 224
+   },
+   "week": {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "stops": 1179
+   },
+   "previous_week": {
+    "start": "2026-12-03",
+    "end": "2026-12-09",
+    "stops": 1060
+   },
+   "change_pct": 11.2,
+   "outcomes": {
+    "Citation": 524,
+    "Warning": 0,
+    "Arrest": 0,
+    "Report written": 36,
+    "No further action": 619,
+    "Not recorded": 0
+   },
+   "top_areas": [
+    {
+     "area": "54XX N Ball Park Bl",
+     "stops": 9
+    },
+    {
+     "area": "N 36th Av & W Pinnacle Peak Rd",
+     "stops": 7
+    },
+    {
+     "area": "41XX N 67th Av",
+     "stops": 7
+    },
+    {
+     "area": "N 56th St & E Ranger Dr",
+     "stops": 7
+    },
+    {
+     "area": "36XX W Pinnacle Peak Rd",
+     "stops": 6
+    }
+   ],
+   "latest_stops": [
+    {
+     "time": "2026-12-16T23:47",
+     "reason": "Vehicle stop",
+     "area": "35XX W Northern Av",
+     "outcome": "No further action"
+    },
+    {
+     "time": "2026-12-16T23:31",
+     "reason": "Vehicle stop",
+     "area": "N 27th Av & W Butler Dr",
+     "outcome": "No further action"
+    },
+    {
+     "time": "2026-12-16T23:27",
+     "reason": "Vehicle stop",
+     "area": "N 24th St & E Portland St",
+     "outcome": "No further action"
+    },
+    {
+     "time": "2026-12-16T23:22",
+     "reason": "Vehicle stop",
+     "area": "N 12th St & E Mountain View Rd",
+     "outcome": "No further action"
+    },
+    {
+     "time": "2026-12-16T23:15",
+     "reason": "Vehicle stop",
+     "area": "Xxth St To Eb I 10",
+     "outcome": "No further action"
+    }
+   ],
+   "name": "Phoenix, AZ",
+   "source": "Phoenix Police Department, Calls for Service (vehicle stops)",
+   "source_url": "https://www.phoenixopendata.com/dataset/calls-for-service",
+   "collected": "2026-12-25T15:04Z"
+  },
+  "san-francisco-ca": {
+   "data_through": "2026-12-24",
+   "latest_day": {
+    "date": "2026-12-24",
+    "stops": 85
+   },
+   "week": {
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "stops": 516
+   },
+   "previous_week": {
+    "start": "2026-12-11",
+    "end": "2026-12-17",
+    "stops": 474
+   },
+   "change_pct": 8.9,
+   "outcomes": {
+    "Citation": 198,
+    "Warning": 269,
+    "Arrest": 9,
+    "Report written": 4,
+    "No further action": 36,
+    "Not recorded": 0
+   },
+   "top_areas": [
+    {
+     "area": "South of Market",
+     "stops": 91
+    },
+    {
+     "area": "Mission",
+     "stops": 81
+    },
+    {
+     "area": "Tenderloin",
+     "stops": 43
+    },
+    {
+     "area": "West of Twin Peaks",
+     "stops": 42
+    },
+    {
+     "area": "Bayview Hunters Point",
+     "stops": 42
+    }
+   ],
+   "latest_stops": [
+    {
+     "time": "2026-12-24T23:23",
+     "reason": "Traffic stop",
+     "area": "Bayview Hunters Point",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-24T23:16",
+     "reason": "Traffic stop",
+     "area": "Portola",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-24T22:06",
+     "reason": "Traffic stop",
+     "area": "Bayview Hunters Point",
+     "outcome": "Citation"
+    },
+    {
+     "time": "2026-12-24T22:02",
+     "reason": "Traffic stop",
+     "area": "Bayview Hunters Point",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-24T21:54",
+     "reason": "Traffic stop",
+     "area": "Bayview Hunters Point",
+     "outcome": "Warning"
+    }
+   ],
+   "name": "San Francisco, CA",
+   "source": "SF Dept. of Emergency Management, Dispatched Calls (traffic stops)",
+   "source_url": "https://data.sf.gov/d/2zdj-bwza",
+   "collected": "2026-12-25T15:04Z"
+  },
+  "baltimore-md": {
+   "data_through": "2026-12-24",
+   "latest_day": {
+    "date": "2026-12-24",
+    "stops": 381
+   },
+   "week": {
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "stops": 3652
+   },
+   "previous_week": {
+    "start": "2026-12-11",
+    "end": "2026-12-17",
+    "stops": 4165
+   },
+   "change_pct": -12.3,
+   "outcomes": null,
+   "top_areas": [
+    {
+     "area": "Frankford",
+     "stops": 248
+    },
+    {
+     "area": "Downtown",
+     "stops": 127
+    },
+    {
+     "area": "Inner Harbor",
+     "stops": 121
+    },
+    {
+     "area": "Mcelderry Park",
+     "stops": 104
+    },
+    {
+     "area": "Belair-Edison",
+     "stops": 97
+    }
+   ],
+   "latest_stops": [
+    {
+     "time": "2026-12-24T23:58",
+     "reason": "Traffic stop",
+     "area": "Reservoir Hill",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-24T23:56",
+     "reason": "Traffic stop",
+     "area": "Belair-Edison",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-24T23:52",
+     "reason": "Traffic stop",
+     "area": "Reservoir Hill",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-24T23:48",
+     "reason": "Traffic stop",
+     "area": "Reservoir Hill",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-24T23:44",
+     "reason": "Traffic stop",
+     "area": "Bolton Hill",
+     "outcome": "Not recorded"
+    }
+   ],
+   "name": "Baltimore, MD",
+   "source": "Baltimore Police, 911 Calls for Service (traffic stops)",
+   "source_url": "https://data.baltimorecity.gov/",
+   "collected": "2026-12-25T15:04Z"
+  },
+  "minneapolis-mn": {
+   "data_through": "2026-12-23",
+   "latest_day": {
+    "date": "2026-12-23",
+    "stops": 12
+   },
+   "week": {
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "stops": 213
+   },
+   "previous_week": {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "stops": 197
+   },
+   "change_pct": 8.1,
+   "outcomes": {
+    "Citation": 35,
+    "Warning": 149,
+    "Arrest": 4,
+    "Report written": 6,
+    "No further action": 15,
+    "Not recorded": 4
+   },
+   "top_areas": [
+    {
+     "area": "Downtown West",
+     "stops": 16
+    },
+    {
+     "area": "Cedar Riverside",
+     "stops": 12
+    },
+    {
+     "area": "Whittier",
+     "stops": 11
+    },
+    {
+     "area": "Lyndale",
+     "stops": 10
+    },
+    {
+     "area": "Webber - Camden",
+     "stops": 9
+    }
+   ],
+   "latest_stops": [
+    {
+     "time": "2026-12-23T22:57",
+     "reason": "Moving Violation",
+     "area": "Whittier",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-23T21:54",
+     "reason": "Moving Violation",
+     "area": "Whittier",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-23T21:07",
+     "reason": "Investigative",
+     "area": "Linden Hills",
+     "outcome": "No further action"
+    },
+    {
+     "time": "2026-12-23T20:08",
+     "reason": "Equipment Violation",
+     "area": "Carag",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-23T18:36",
+     "reason": "Traffic stop",
+     "area": "Folwell",
+     "outcome": "Arrest"
+    }
+   ],
+   "searched": {
+    "searched": 14,
+    "recorded": 171
+   },
+   "name": "Minneapolis, MN",
+   "source": "Minneapolis Police Department, Police Stop Data",
+   "source_url": "https://opendata.minneapolismn.gov/datasets/police-stop-data",
+   "collected": "2026-12-24T15:09Z",
+   "stale": true
+  },
+  "los-angeles-ca": {
+   "data_through": "2026-12-18",
+   "latest_day": {
+    "date": "2026-12-18",
+    "stops": 384
+   },
+   "week": {
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "stops": 2266
+   },
+   "previous_week": {
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "stops": 1871
+   },
+   "change_pct": 21.1,
+   "outcomes": null,
+   "top_areas": [],
+   "latest_stops": [
+    {
+     "time": "2026-12-18T23:52",
+     "reason": "Traffic stop",
+     "area": "",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-18T23:43",
+     "reason": "Traffic stop",
+     "area": "",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-18T23:36",
+     "reason": "Traffic stop",
+     "area": "",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-18T23:36",
+     "reason": "Traffic stop",
+     "area": "",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-18T23:22",
+     "reason": "Traffic stop",
+     "area": "",
+     "outcome": "Not recorded"
+    }
+   ],
+   "name": "Los Angeles, CA",
+   "source": "Los Angeles Police Department, Calls for Service (traffic stops)",
+   "source_url": "https://data.lacity.org/d/xjgu-z4ju",
+   "collected": "2026-12-25T15:04Z"
+  },
+  "cincinnati-oh": {
+   "data_through": "2026-12-23",
+   "latest_day": {
+    "date": "2026-12-23",
+    "stops": 45
+   },
+   "week": {
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "stops": 580
+   },
+   "previous_week": {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "stops": 541
+   },
+   "change_pct": 7.2,
+   "outcomes": null,
+   "top_areas": [
+    {
+     "area": "Avondale",
+     "stops": 51
+    },
+    {
+     "area": "Downtown",
+     "stops": 42
+    },
+    {
+     "area": "West End",
+     "stops": 38
+    },
+    {
+     "area": "Over-the-Rhine",
+     "stops": 38
+    },
+    {
+     "area": "Walnut Hills",
+     "stops": 35
+    }
+   ],
+   "latest_stops": [
+    {
+     "time": "2026-12-23T23:43",
+     "reason": "Traffic stop",
+     "area": "Spring Grove Village",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-23T23:30",
+     "reason": "Traffic stop",
+     "area": "East Price Hill",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-23T23:14",
+     "reason": "Traffic stop",
+     "area": "Westwood",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-23T23:11",
+     "reason": "Traffic stop",
+     "area": "South Fairmount",
+     "outcome": "Not recorded"
+    },
+    {
+     "time": "2026-12-23T22:46",
+     "reason": "Traffic stop",
+     "area": "Westwood",
+     "outcome": "Not recorded"
+    }
+   ],
+   "name": "Cincinnati, OH",
+   "source": "Cincinnati Police Department, Calls for Service (traffic stops)",
+   "source_url": "https://data.cincinnati-oh.gov/d/y8vb-stgi",
+   "collected": "2026-12-25T15:04Z"
+  },
+  "montgomery-county-md": {
+   "data_through": "2026-12-22",
+   "latest_day": {
+    "date": "2026-12-22",
+    "stops": 271
+   },
+   "week": {
+    "start": "2026-12-16",
+    "end": "2026-12-22",
+    "stops": 1385
+   },
+   "previous_week": {
+    "start": "2026-12-09",
+    "end": "2026-12-15",
+    "stops": 1249
+   },
+   "change_pct": 10.9,
+   "outcomes": {
+    "Citation": 227,
+    "Warning": 1158,
+    "Arrest": 0,
+    "Report written": 0,
+    "No further action": 0,
+    "Not recorded": 0
+   },
+   "top_areas": [
+    {
+     "area": "6th District",
+     "stops": 282
+    },
+    {
+     "area": "1st District",
+     "stops": 253
+    },
+    {
+     "area": "3rd District",
+     "stops": 241
+    },
+    {
+     "area": "2nd District",
+     "stops": 211
+    },
+    {
+     "area": "5th District",
+     "stops": 156
+    }
+   ],
+   "latest_stops": [
+    {
+     "time": "2026-12-22T23:37",
+     "reason": "Driver failure to stop at stop sign line",
+     "area": "5th District",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-22T23:37",
+     "reason": "Driving vehicle on highway without current registration plates and validation tabs",
+     "area": "5th District",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-22T23:22",
+     "reason": "Failure to attach vehicle registration plates at front and rear",
+     "area": "2nd District",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-22T23:21",
+     "reason": "Driver fail to give turn signal continuously during last 100 ft. of travel before turning",
+     "area": "4th District",
+     "outcome": "Warning"
+    },
+    {
+     "time": "2026-12-22T23:16",
+     "reason": "Driving motor vehicle on highway without required license and authorization",
+     "area": "3rd District",
+     "outcome": "Citation"
+    }
+   ],
+   "name": "Montgomery County, MD",
+   "source": "Montgomery County Police, Traffic Violations (grouped into stops)",
+   "source_url": "https://data.montgomerycountymd.gov/d/4mse-ku6q",
+   "collected": "2026-12-25T15:04Z"
+  }
+ }
+}
