@@ -12983,5 +12983,3420 @@
 "decision": "rejected",
 "reason": "outside the US or unrelated",
 "at": "2026-12-24T18:42Z"
+},
+"3876bcb43fc6": {
+"decision": "confirmed",
+"incident_id": "2026-WA-S0180",
+"at": "2026-12-25T18:41Z"
+},
+"008b6c462656": {
+"decision": "duplicate",
+"incident_id": "2026-WA-S0180",
+"at": "2026-12-25T18:41Z"
+},
+"4661297c7d0a": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0181",
+"at": "2026-12-25T18:41Z"
+},
+"c6878ee2c7b2": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0181",
+"at": "2026-12-25T18:41Z"
+},
+"e0c414edf45a": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0181",
+"at": "2026-12-25T18:41Z"
+},
+"e2c2652b2994": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0181",
+"at": "2026-12-25T18:41Z"
+},
+"41531b916928": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0181",
+"at": "2026-12-25T18:41Z"
+},
+"c2ecc04376c3": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0181",
+"at": "2026-12-25T18:41Z"
+},
+"b4940877e4c3": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0182",
+"at": "2026-12-25T18:41Z"
+},
+"067866ec69d6": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0182",
+"at": "2026-12-25T18:41Z"
+},
+"13c659e60c07": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0182",
+"at": "2026-12-25T18:41Z"
+},
+"84d83e87cbb3": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0182",
+"at": "2026-12-25T18:41Z"
+},
+"a1e54292480b": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0182",
+"at": "2026-12-25T18:41Z"
+},
+"8cb4fbd9524e": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0182",
+"at": "2026-12-25T18:41Z"
+},
+"db6b1fe844a4": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0182",
+"at": "2026-12-25T18:41Z"
+},
+"450cd59ab09a": {
+"decision": "confirmed",
+"incident_id": "2026-FL-S0183",
+"at": "2026-12-25T18:41Z"
+},
+"2ddf98e82129": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0183",
+"at": "2026-12-25T18:41Z"
+},
+"568f82c504fd": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0183",
+"at": "2026-12-25T18:41Z"
+},
+"81db6e191e3e": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0184",
+"at": "2026-12-25T18:41Z"
+},
+"51555fe8f329": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0184",
+"at": "2026-12-25T18:41Z"
+},
+"f2f00eeb9aff": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0184",
+"at": "2026-12-25T18:41Z"
+},
+"9b5dcf5c1c2f": {
+"decision": "confirmed",
+"incident_id": "2026-OK-S0185",
+"at": "2026-12-25T18:41Z"
+},
+"0fe604a24683": {
+"decision": "duplicate",
+"incident_id": "2026-OK-S0185",
+"at": "2026-12-25T18:41Z"
+},
+"134c83f286a6": {
+"decision": "confirmed",
+"incident_id": "2026-MA-S0186",
+"at": "2026-12-25T18:41Z"
+},
+"ce1dd3846152": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0186",
+"at": "2026-12-25T18:41Z"
+},
+"149258001d65": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0186",
+"at": "2026-12-25T18:41Z"
+},
+"85f599064281": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0186",
+"at": "2026-12-25T18:41Z"
+},
+"135de7fb24d6": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0186",
+"at": "2026-12-25T18:41Z"
+},
+"e1dc17411feb": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0186",
+"at": "2026-12-25T18:41Z"
+},
+"4a092d69d5ce": {
+"decision": "confirmed",
+"incident_id": "2026-CA-S0187",
+"at": "2026-12-25T18:41Z"
+},
+"df592fa9a1ac": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0187",
+"at": "2026-12-25T18:41Z"
+},
+"5c4a06303a5b": {
+"decision": "confirmed",
+"incident_id": "2026-AZ-S0188",
+"at": "2026-12-25T18:41Z"
+},
+"240b99f19df1": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0188",
+"at": "2026-12-25T18:41Z"
+},
+"9ae30db3afca": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0188",
+"at": "2026-12-25T18:41Z"
+},
+"d8d407566992": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0188",
+"at": "2026-12-25T18:41Z"
+},
+"237cd6fa4098": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0188",
+"at": "2026-12-25T18:41Z"
+},
+"c02fe1d93ba7": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0188",
+"at": "2026-12-25T18:41Z"
+},
+"7f89afccc07a": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0188",
+"at": "2026-12-25T18:41Z"
+},
+"39372efcb578": {
+"decision": "confirmed",
+"incident_id": "2026-MI-S0189",
+"at": "2026-12-25T18:41Z"
+},
+"adbe5c10fdf9": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0189",
+"at": "2026-12-25T18:41Z"
+},
+"529d4c5bf393": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0189",
+"at": "2026-12-25T18:41Z"
+},
+"6d828bf0690d": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0189",
+"at": "2026-12-25T18:41Z"
+},
+"b40a892e37ca": {
+"decision": "confirmed",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"8352440470f8": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"1791da3132d6": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"d3d7b594a144": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"888310e271ff": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"6fd49215b78e": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"70261e8b7ec3": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"c28b22db11c0": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"dfb302480ad5": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"b2d32e6f95ba": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"4ffd1dbfb5e6": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"3a8ce4995662": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"0ed6fc557fc9": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"878ea69c037d": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"0f5a8880eba2": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"5a606993002d": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"0420200e20f8": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"bb0d6b3cff29": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"5f4af8693bd3": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"f00690e1c820": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"8cdd1e66c6b0": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"cb3966cc6eb5": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"7501d214b284": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"316034faf8e0": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"07be68f97e77": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"76bfcc969707": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"b1372ba26117": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"12708210d8f7": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"962e8d6bdafe": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"d21fb44c6568": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"24bd5a722fad": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"a2ef6dd7597b": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"8f07df5a4a4c": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"ca5ac18b9382": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0190",
+"at": "2026-12-25T18:41Z"
+},
+"367bff18593c": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0191",
+"at": "2026-12-25T18:41Z"
+},
+"441fbfbce21e": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0191",
+"at": "2026-12-25T18:41Z"
+},
+"900b0605dd64": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0191",
+"at": "2026-12-25T18:41Z"
+},
+"d44bee90505c": {
+"decision": "confirmed",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"63989037834f": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"10e3d5c3cb80": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"20fd54da43bf": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"4e9f86641646": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"cd6298fb28a0": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"1d216f9f684c": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"2e6fa08969c3": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"c76ee92b96ca": {
+"decision": "duplicate",
+"incident_id": "2026-NV-S0192",
+"at": "2026-12-25T18:41Z"
+},
+"d3c87646bb4a": {
+"decision": "confirmed",
+"incident_id": "2026-LA-S0193",
+"at": "2026-12-25T18:41Z"
+},
+"e02716454417": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0193",
+"at": "2026-12-25T18:41Z"
+},
+"d70e05b30e57": {
+"decision": "confirmed",
+"incident_id": "2026-MS-S0194",
+"at": "2026-12-25T18:41Z"
+},
+"cfe77c45deab": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0194",
+"at": "2026-12-25T18:41Z"
+},
+"3497cc1f78ca": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0194",
+"at": "2026-12-25T18:41Z"
+},
+"c36e87dc1506": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0194",
+"at": "2026-12-25T18:41Z"
+},
+"d89252f8c458": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0195",
+"at": "2026-12-25T18:41Z"
+},
+"d0a3fd5a33a9": {
+"decision": "confirmed",
+"incident_id": "2026-FL-S0196",
+"at": "2026-12-25T18:41Z"
+},
+"9f625d361f0a": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0196",
+"at": "2026-12-25T18:41Z"
+},
+"5f4bb5f7bb7f": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0196",
+"at": "2026-12-25T18:41Z"
+},
+"f0404ed7ac4f": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0196",
+"at": "2026-12-25T18:41Z"
+},
+"68dfd71ff3f2": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0196",
+"at": "2026-12-25T18:41Z"
+},
+"d2d46b0ca53f": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0196",
+"at": "2026-12-25T18:41Z"
+},
+"28cda0eb02b6": {
+"decision": "confirmed",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"24961c6653f3": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"60ca1da02719": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"ac9ae8b2c22d": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"e0c87630ad4a": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"cb4731fc8a67": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"12789d1804d4": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"92c8b1d44132": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"18c31c531f63": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0197",
+"at": "2026-12-25T18:41Z"
+},
+"1091f4787f19": {
+"decision": "confirmed",
+"incident_id": "2026-AL-S0198",
+"at": "2026-12-25T18:41Z"
+},
+"aa9f842f9176": {
+"decision": "confirmed",
+"incident_id": "2026-NC-S0199",
+"at": "2026-12-25T18:41Z"
+},
+"2053395487d2": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0199",
+"at": "2026-12-25T18:41Z"
+},
+"3a1c73acb512": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0199",
+"at": "2026-12-25T18:41Z"
+},
+"33039987d890": {
+"decision": "confirmed",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"a13342e44137": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"14bfd9295859": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"b85b0880029f": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"42d821a4ce40": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"b5fe2dc8aadc": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"e8414a8719a6": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"2c0503a4efa5": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"1dd2dc7c52e4": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"461f664a8901": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"0340bf2fba96": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"0003929f4f3e": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"7e7c756119e1": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"6af9b27c01c5": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"b58e00c36c1d": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0200",
+"at": "2026-12-25T18:41Z"
+},
+"2e59a4d43cb5": {
+"decision": "confirmed",
+"incident_id": "2026-MO-S0201",
+"at": "2026-12-25T18:41Z"
+},
+"b6de3d089f38": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0201",
+"at": "2026-12-25T18:41Z"
+},
+"f0a67dc82dc8": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0201",
+"at": "2026-12-25T18:41Z"
+},
+"b12e28b630bf": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0202",
+"at": "2026-12-25T18:41Z"
+},
+"ffb51761202d": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0202",
+"at": "2026-12-25T18:41Z"
+},
+"ac6aba4c2af6": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0202",
+"at": "2026-12-25T18:41Z"
+},
+"8d0c3a058ed2": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0202",
+"at": "2026-12-25T18:41Z"
+},
+"17da7a6cd46e": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0202",
+"at": "2026-12-25T18:41Z"
+},
+"581335d052b9": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0203",
+"at": "2026-12-25T18:41Z"
+},
+"2f526a8e7d08": {
+"decision": "confirmed",
+"incident_id": "2026-AL-S0204",
+"at": "2026-12-25T18:41Z"
+},
+"521421857481": {
+"decision": "duplicate",
+"incident_id": "2026-AL-S0204",
+"at": "2026-12-25T18:41Z"
+},
+"e01777fb3aac": {
+"decision": "confirmed",
+"incident_id": "2026-DC-S0205",
+"at": "2026-12-25T18:41Z"
+},
+"c7a2cf96de98": {
+"decision": "duplicate",
+"incident_id": "2026-DC-S0205",
+"at": "2026-12-25T18:41Z"
+},
+"a208b9b70a37": {
+"decision": "duplicate",
+"incident_id": "2026-DC-S0205",
+"at": "2026-12-25T18:41Z"
+},
+"957bf1a211e0": {
+"decision": "duplicate",
+"incident_id": "2026-DC-S0205",
+"at": "2026-12-25T18:41Z"
+},
+"7de804b3fdb1": {
+"decision": "duplicate",
+"incident_id": "2026-DC-S0205",
+"at": "2026-12-25T18:41Z"
+},
+"e499154d97db": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0206",
+"at": "2026-12-25T18:41Z"
+},
+"98e51ff7bb35": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0206",
+"at": "2026-12-25T18:41Z"
+},
+"962062920fda": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0206",
+"at": "2026-12-25T18:41Z"
+},
+"f0cb8d8edc19": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0206",
+"at": "2026-12-25T18:41Z"
+},
+"49b87aaa9129": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0206",
+"at": "2026-12-25T18:41Z"
+},
+"adb00fc1669d": {
+"decision": "confirmed",
+"incident_id": "2026-VA-S0207",
+"at": "2026-12-25T18:41Z"
+},
+"b67807aa6919": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0208",
+"at": "2026-12-25T18:41Z"
+},
+"34313c883a29": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0208",
+"at": "2026-12-25T18:41Z"
+},
+"db44e92bbc43": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0208",
+"at": "2026-12-25T18:41Z"
+},
+"3f230893a856": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0208",
+"at": "2026-12-25T18:41Z"
+},
+"0f5524e2ae9c": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0208",
+"at": "2026-12-25T18:41Z"
+},
+"9034b8d633bf": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0208",
+"at": "2026-12-25T18:41Z"
+},
+"12714ca66ba5": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0208",
+"at": "2026-12-25T18:41Z"
+},
+"7943f35859fc": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0209",
+"at": "2026-12-25T18:41Z"
+},
+"779634c0b037": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0209",
+"at": "2026-12-25T18:41Z"
+},
+"a30a4029ff5d": {
+"decision": "confirmed",
+"incident_id": "2026-MD-S0210",
+"at": "2026-12-25T18:41Z"
+},
+"4c396f954863": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0210",
+"at": "2026-12-25T18:41Z"
+},
+"d2055ae1f015": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0210",
+"at": "2026-12-25T18:41Z"
+},
+"6cfe78a7b21c": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0210",
+"at": "2026-12-25T18:41Z"
+},
+"c2ace6bf6de8": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0210",
+"at": "2026-12-25T18:41Z"
+},
+"be42eef08268": {
+"decision": "confirmed",
+"incident_id": "2026-IN-S0211",
+"at": "2026-12-25T18:41Z"
+},
+"1d44cd9fa852": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0211",
+"at": "2026-12-25T18:41Z"
+},
+"f56e833e0743": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0212",
+"at": "2026-12-25T18:41Z"
+},
+"e004040e17de": {
+"decision": "confirmed",
+"incident_id": "2026-CA-S0213",
+"at": "2026-12-25T18:41Z"
+},
+"d0394dc896c0": {
+"decision": "confirmed",
+"incident_id": "2026-WI-S0214",
+"at": "2026-12-25T18:41Z"
+},
+"43acc6f8d4c9": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0214",
+"at": "2026-12-25T18:41Z"
+},
+"38c25b695fe0": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0214",
+"at": "2026-12-25T18:41Z"
+},
+"af21e0b2d279": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0214",
+"at": "2026-12-25T18:41Z"
+},
+"37f6af1feff5": {
+"decision": "confirmed",
+"incident_id": "2026-FL-S0215",
+"at": "2026-12-25T18:41Z"
+},
+"ff349613151f": {
+"decision": "confirmed",
+"incident_id": "2026-WV-S0216",
+"at": "2026-12-25T18:41Z"
+},
+"acc76acedce0": {
+"decision": "duplicate",
+"incident_id": "2026-WV-S0216",
+"at": "2026-12-25T18:41Z"
+},
+"dbf3dc0e16e8": {
+"decision": "duplicate",
+"incident_id": "2026-WV-S0216",
+"at": "2026-12-25T18:41Z"
+},
+"2a42156f1733": {
+"decision": "confirmed",
+"incident_id": "2026-FL-S0217",
+"at": "2026-12-25T18:41Z"
+},
+"63208da946cc": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0217",
+"at": "2026-12-25T18:41Z"
+},
+"b8ad98dc757e": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0217",
+"at": "2026-12-25T18:41Z"
+},
+"9165dc351d2b": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0217",
+"at": "2026-12-25T18:41Z"
+},
+"fb69b972023e": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0217",
+"at": "2026-12-25T18:41Z"
+},
+"a25fb7a83fce": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0218",
+"at": "2026-12-25T18:41Z"
+},
+"0fef85ce7f5f": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0219",
+"at": "2026-12-25T18:41Z"
+},
+"bf3ef8c88d3d": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0219",
+"at": "2026-12-25T18:41Z"
+},
+"e6533a898b9b": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0219",
+"at": "2026-12-25T18:41Z"
+},
+"703106e4e1a1": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0219",
+"at": "2026-12-25T18:41Z"
+},
+"9e637d38b9c5": {
+"decision": "confirmed",
+"incident_id": "2026-MS-S0220",
+"at": "2026-12-25T18:41Z"
+},
+"b9f83442d05d": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0220",
+"at": "2026-12-25T18:41Z"
+},
+"dd4b93e7e3da": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0221",
+"at": "2026-12-25T18:41Z"
+},
+"cc099e3368f8": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0221",
+"at": "2026-12-25T18:41Z"
+},
+"2dd5a4e71e91": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0221",
+"at": "2026-12-25T18:41Z"
+},
+"49cb071f9a8b": {
+"decision": "confirmed",
+"incident_id": "2026-CO-S0222",
+"at": "2026-12-25T18:41Z"
+},
+"0f7eb5553d2c": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0223",
+"at": "2026-12-25T18:41Z"
+},
+"345291465e23": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0224",
+"at": "2026-12-25T18:41Z"
+},
+"c321dc798bed": {
+"decision": "confirmed",
+"incident_id": "2026-AR-S0225",
+"at": "2026-12-25T18:41Z"
+},
+"38a25ef35cbc": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0226",
+"at": "2026-12-25T18:41Z"
+},
+"7b9f11fbc5c4": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0226",
+"at": "2026-12-25T18:41Z"
+},
+"48b385bc59cd": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0226",
+"at": "2026-12-25T18:41Z"
+},
+"7f946d525d0b": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0226",
+"at": "2026-12-25T18:41Z"
+},
+"be572953768e": {
+"decision": "confirmed",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"742138621a34": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"f0cd2e4bf8b3": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"67a7f7ed5363": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"c779845a62a4": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"b4e8937e27c6": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"417e51e3ac12": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"28b68f9bfaf4": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0227",
+"at": "2026-12-25T18:41Z"
+},
+"66368c944ede": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0228",
+"at": "2026-12-25T18:41Z"
+},
+"a62cb977732b": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0228",
+"at": "2026-12-25T18:41Z"
+},
+"b43abaeeec79": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0228",
+"at": "2026-12-25T18:41Z"
+},
+"657b8cd10b7a": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0228",
+"at": "2026-12-25T18:41Z"
+},
+"d9869f94c7b3": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0168",
+"at": "2026-12-25T18:41Z"
+},
+"37d64fedca95": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0168",
+"at": "2026-12-25T18:41Z"
+},
+"adebdc158dfe": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0168",
+"at": "2026-12-25T18:41Z"
+},
+"20c9eb6a085c": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0168",
+"at": "2026-12-25T18:41Z"
+},
+"afaf0ca01819": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-25T18:41Z"
+},
+"145fcbabf78a": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-25T18:41Z"
+},
+"2c9ab3e2a742": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-25T18:41Z"
+},
+"ed43ef086cb3": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-25T18:41Z"
+},
+"863ae80a0b75": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0107",
+"at": "2026-12-25T18:41Z"
+},
+"832d7b4802e1": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"1240951951f1": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"70a655411e9a": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"1620a8eb0669": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"20dafcc33bbc": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"ad0452272e91": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"3bd2ce94ec48": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"acfca0e64b33": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"df6b9cd4c028": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"c93929c5216c": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"2b9a31cbb337": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"17f44787a344": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0169",
+"at": "2026-12-25T18:41Z"
+},
+"23375dd5dac6": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-25T18:41Z"
+},
+"c2cd9d937a22": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-25T18:41Z"
+},
+"b1957898f4b8": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-25T18:41Z"
+},
+"5ae9a55eb890": {
+"decision": "duplicate",
+"incident_id": "2026-MN-S0138",
+"at": "2026-12-25T18:41Z"
+},
+"cd985ff4783b": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0175",
+"at": "2026-12-25T18:41Z"
+},
+"494728a3fb85": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0175",
+"at": "2026-12-25T18:41Z"
+},
+"bbb740c94bd7": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0175",
+"at": "2026-12-25T18:41Z"
+},
+"48522f2b77ec": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0166",
+"at": "2026-12-25T18:41Z"
+},
+"5c73644a9dfe": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-25T18:41Z"
+},
+"e4d2859827d6": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-25T18:41Z"
+},
+"516e41de5150": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-25T18:41Z"
+},
+"e1ff16544dbb": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-25T18:41Z"
+},
+"543898fad98d": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0179",
+"at": "2026-12-25T18:41Z"
+},
+"b5d672a4c23c": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"d6b076a52829": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"3fa0b1cd120a": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"b42e8687107a": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"c6baabdce915": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"2193483036db": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"9052488c5dff": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"20beca91be95": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"a22d00c8074b": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"3160e215a2f5": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"acfe466d5e1b": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"bd070f3eafa1": {
+"decision": "duplicate",
+"incident_id": "2026-NE-S0170",
+"at": "2026-12-25T18:41Z"
+},
+"6b553216e224": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"b01d010918fc": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"8c50e299e91a": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"d66ca242a5dd": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"af57d7771174": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"1fbad6525dfc": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"8258130104d9": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"6ce9210e4b6c": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"98344052d7c0": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"068c935add77": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"5a1c494943a5": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"70ed5f94ee17": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"35deba928cf7": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"94ef055daf86": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"e58864ee27ed": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"7b8ff13d5d04": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"a46afe7df0a7": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"5629605d6e75": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"7104be4e1502": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"3ccbb9cded77": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"83bdcec93c42": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"40b4e2e5c05e": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"92dc45ea8709": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"4cb78c2bb493": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"85d240a85090": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"70f14a0837e2": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"04e595b58910": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"4cdaf6612a17": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"d99aab77f8cf": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0088",
+"at": "2026-12-25T18:41Z"
+},
+"92a71b2410a7": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0172",
+"at": "2026-12-25T18:41Z"
+},
+"831cf0a22b82": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-25T18:41Z"
+},
+"d7956ab2fcbf": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0129",
+"at": "2026-12-25T18:41Z"
+},
+"626ccf4a35bc": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"5bf59adae51c": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"2e38b18c39e5": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"4210e856f921": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"d4992b021f8a": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"f4471e3bedba": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"4748a515c95b": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"ce1d4c7695d9": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"781821d19464": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"f0956d52f3b9": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"aa008e90fd91": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"e28412427cf1": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"11bfc9552eea": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"eba384eda32b": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"da2088e07160": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"ea45189a0718": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"f27aef0ed72f": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0131",
+"at": "2026-12-25T18:41Z"
+},
+"ef92774f7b51": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-25T18:41Z"
+},
+"41b4ce4b0815": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-25T18:41Z"
+},
+"f434b9be5cb1": {
+"decision": "duplicate",
+"incident_id": "2026-KS-S0020",
+"at": "2026-12-25T18:41Z"
+},
+"377d0537a9fc": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"b5cc907a2186": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"575ea23eb6fa": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"ac240314c724": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"3e6560988ffd": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"27000c454374": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"b0f5657ad687": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"8b6010ded25f": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"c06dbb59e48e": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"dc82db0d054f": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"301c462e8aac": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0163",
+"at": "2026-12-25T18:41Z"
+},
+"9fddfef55c98": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0177",
+"at": "2026-12-25T18:41Z"
+},
+"4768eb355e2a": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-25T18:41Z"
+},
+"751e1183112d": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-25T18:41Z"
+},
+"9778043c55e9": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0167",
+"at": "2026-12-25T18:41Z"
+},
+"1e9375b126f8": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"36b246030cc3": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"c4d2bb669813": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"90a281cb276f": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"356a989c60a6": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"80c1c6fbcd9d": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"8999bdbc942f": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"6ad481c8b7ff": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"23aca026b858": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"e9268f37ab49": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"02c46225cac3": {
+"decision": "duplicate",
+"incident_id": "2026-VA-S0137",
+"at": "2026-12-25T18:41Z"
+},
+"92c835269b11": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-25T18:41Z"
+},
+"05d2d4daa105": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0159",
+"at": "2026-12-25T18:41Z"
+},
+"ff8944c52148": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-25T18:41Z"
+},
+"67ed9ccf46da": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-25T18:41Z"
+},
+"94a6a632b50a": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-25T18:41Z"
+},
+"4d5a79239d79": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-25T18:41Z"
+},
+"cf459322a159": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0164",
+"at": "2026-12-25T18:41Z"
+},
+"1f215467fc88": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-25T18:41Z"
+},
+"bb12055c9b31": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-25T18:41Z"
+},
+"d7611a4e7cd5": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-25T18:41Z"
+},
+"593b1c5857ae": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-25T18:41Z"
+},
+"98a50cbe1bfa": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0128",
+"at": "2026-12-25T18:41Z"
+},
+"9320423bfc1e": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0121",
+"at": "2026-12-25T18:41Z"
+},
+"005c42b0645f": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0002",
+"at": "2026-12-25T18:41Z"
+},
+"299f473e5554": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0002",
+"at": "2026-12-25T18:41Z"
+},
+"d4fe45bd0b31": {
+"decision": "duplicate",
+"incident_id": "2026-NJ-S0117",
+"at": "2026-12-25T18:41Z"
+},
+"20a229618424": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-25T18:41Z"
+},
+"d9338096bb88": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-25T18:41Z"
+},
+"e5ced075788f": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-25T18:41Z"
+},
+"c2e94fd2afaf": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-25T18:41Z"
+},
+"8e9c9888638d": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0155",
+"at": "2026-12-25T18:41Z"
+},
+"9389edcacc72": {
+"decision": "duplicate",
+"incident_id": "2026-MA-S0031",
+"at": "2026-12-25T18:41Z"
+},
+"b77b050469f2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c9223f3a5962": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"78e0ed8ae3f0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"59c3138d2bd0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e13116766d06": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"bf2969d43190": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"34863f173030": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"168a4ef8378d": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b02479656044": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9762e739e239": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"6634982605ed": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"548cc775343d": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1693486bfeab": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"809f03088212": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"de81400670a9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9bebb6d67459": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a059b7a7be04": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9a6551677160": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"6b12c69ee1a3": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"5a77fbc2ebce": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"210a38308013": {
+"decision": "rejected",
+"reason": "news roundup, too vague",
+"at": "2026-12-25T18:41Z"
+},
+"060c8ca2fcf4": {
+"decision": "rejected",
+"reason": "news roundup, too vague",
+"at": "2026-12-25T18:41Z"
+},
+"af29b07b870d": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d475ae417252": {
+"decision": "rejected",
+"reason": "false report, no one hurt",
+"at": "2026-12-25T18:41Z"
+},
+"cd1b487dffa6": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"99b809ca2b01": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"881d718b54a3": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2b4b5ccdc063": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"6201da3adb96": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d58beff41a24": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"fb1ede67e23b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e37c79466918": {
+"decision": "rejected",
+"reason": "unconfirmed possible shooting",
+"at": "2026-12-25T18:41Z"
+},
+"78e3301ae773": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a4406b11fdaa": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4b86ac059997": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1d67a48a4181": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"78781573201c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a7762508070e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c03345f7bada": {
+"decision": "rejected",
+"reason": "method of killing unclear",
+"at": "2026-12-25T18:41Z"
+},
+"051b7dfc2d5a": {
+"decision": "rejected",
+"reason": "Leavenworth RV park shooting happened Dec 3; follow-up",
+"at": "2026-12-25T18:41Z"
+},
+"90a529c129b9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"788b31a57b1a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1bff649fae11": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"779b1d704654": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d23aded182f8": {
+"decision": "rejected",
+"reason": "Fort Walton Beach double homicide first reported Dec 19; follow-up",
+"at": "2026-12-25T18:41Z"
+},
+"214443083f6b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7c00653e174a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"6a7e2a089894": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2a97b702e4c3": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1852de2366e7": {
+"decision": "rejected",
+"reason": "false report, no one hurt",
+"at": "2026-12-25T18:41Z"
+},
+"6648b44bda22": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"56a65e0e5a75": {
+"decision": "rejected",
+"reason": "too vague to place in a state",
+"at": "2026-12-25T18:41Z"
+},
+"81a1316fd689": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1361acc539d7": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f232e111c060": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"47d55e8a181f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"16f35bbaf77f": {
+"decision": "rejected",
+"reason": "no injuries stated",
+"at": "2026-12-25T18:41Z"
+},
+"6a437715b938": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"fbc6a9fccaf0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e9e4acc60d46": {
+"decision": "rejected",
+"reason": "false report, no one hurt",
+"at": "2026-12-25T18:41Z"
+},
+"a4e7f451a3c9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a9d5c350be19": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"45e81afc6822": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"433d23e27faa": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3530338678b2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"269edb0faa72": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"efe31442fcec": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"69e4ca2dff4e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"bb859f1254a8": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"dfa0c2198429": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4cc816db6fcc": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"bdbc116c1986": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"fdb20a9cf680": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b036a93eb5ce": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3c1927072968": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3cb5dec10281": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"168991163fc0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ce52da26c2c2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d38e559bf369": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e502d57accc4": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a7b946d145c0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"892d8ae53204": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9088bd461597": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"fb150114b7fd": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"eacd91d52400": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2273cc50ee1f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2120ece99de1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7558331ac33b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b680272803b1": {
+"decision": "rejected",
+"reason": "follow-up to Dec 3 Leavenworth shooting",
+"at": "2026-12-25T18:41Z"
+},
+"887042665118": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"85f443b6a677": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"fa49e174cc92": {
+"decision": "rejected",
+"reason": "follow-up to Dec 3 Leavenworth shooting",
+"at": "2026-12-25T18:41Z"
+},
+"b24e8a0693b6": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"192bbfc1dd5e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"96f9998e4285": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"8800f6596aa5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ee953ff77c73": {
+"decision": "rejected",
+"reason": "shots fired, no one hurt",
+"at": "2026-12-25T18:41Z"
+},
+"53f49b656efe": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"061a1c506978": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"875e31e59fd0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a3a56fe468c5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b063c63c0f5b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9998ba3ca1df": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4c9c18f032c3": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"25ab8053b9ef": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"044fab29513c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"795370e66ae0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f302b3005d5b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c4e352945e4f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e70d3bd5b49e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"484ec4641c40": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9b8318028dfe": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1fb44556e7cb": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"baddbd99cd01": {
+"decision": "rejected",
+"reason": "non-fatal stabbing",
+"at": "2026-12-25T18:41Z"
+},
+"e2f9fb6b51eb": {
+"decision": "rejected",
+"reason": "shots fired, no one hurt",
+"at": "2026-12-25T18:41Z"
+},
+"bd78cbbaf0cd": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2e7ac7c3dbe5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1e1855c2fcc8": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1ee6a1821613": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b397d7c1983c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7d90cbf7b4bb": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a7073cf26dca": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"23ce0ce108cf": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2f07074c5f87": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"29eaccaa49e1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"57fb1823fa14": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d43a9245c5d3": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a2e9b7154f69": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"01383d4c30cd": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"fbbaaae275b9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2f56fd891ad9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7dce7b6292dd": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a45b2bf5f03c": {
+"decision": "rejected",
+"reason": "too vague to place in a state",
+"at": "2026-12-25T18:41Z"
+},
+"5bf5f39dbf50": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"cd201534b4c5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"417beb8087c3": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"087489f24614": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7f83e9b840c0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"816efc817883": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"41faa354d395": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c578cdf35b17": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"8e82f9e4dddc": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ed82ecd153d7": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9571374dc085": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"08d4709ab4dd": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"52dd10144c2a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2bdad43c613e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"471db8a554b7": {
+"decision": "rejected",
+"reason": "cause of death unclear",
+"at": "2026-12-25T18:41Z"
+},
+"1750464804d9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"28be7d50b6fa": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3074ce34dd6a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b5334bbb02e9": {
+"decision": "rejected",
+"reason": "cause of death unclear",
+"at": "2026-12-25T18:41Z"
+},
+"f9610bedb4dc": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"14f42282fd04": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"66a7ca2eb092": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ab4c922cd4b0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3b4f840e0141": {
+"decision": "rejected",
+"reason": "unconfirmed scanner report",
+"at": "2026-12-25T18:41Z"
+},
+"86a9da4e57ff": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"04dee2c778a5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"57eeaf397d3b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"da0f9e7f9cf4": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"45dc8a848677": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9784be61f2f1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7443f0e83a9e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ce21a04c9e33": {
+"decision": "rejected",
+"reason": "non-fatal stabbing",
+"at": "2026-12-25T18:41Z"
+},
+"880ae994922f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"cc9c883df637": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"130554a406c6": {
+"decision": "rejected",
+"reason": "no one hurt",
+"at": "2026-12-25T18:41Z"
+},
+"60af9812bab7": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1c2f66c2e09c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9fe599a8f782": {
+"decision": "rejected",
+"reason": "gunfire with no reported injuries",
+"at": "2026-12-25T18:41Z"
+},
+"76508e5781c2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4e30f24260b0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"8c89ba005058": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1755330ea85e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"61952bba26af": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3dcb1047bbeb": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d3957c5141dd": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c17344d26b41": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f5179c14183c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"5d4430dde72c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b2242907803f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a475ea90183c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"1efaf884acc5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"90f2597d7c8b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f7d131652691": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"89e7d6128418": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"57abed420e58": {
+"decision": "rejected",
+"reason": "too vague to place in a state",
+"at": "2026-12-25T18:41Z"
+},
+"48ae7632ff69": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4567b127a4f8": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"574f428e0746": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ee5e69d3701b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2c6f52344f50": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f5358f78c1d1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f706489095fc": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"0a59d460919a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c174af14348f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"0a9276aae321": {
+"decision": "rejected",
+"reason": "news roundup, too vague",
+"at": "2026-12-25T18:41Z"
+},
+"38be4fa16a63": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b72cd7ca435a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2d15e7021e82": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e483983d8587": {
+"decision": "rejected",
+"reason": "news roundup, too vague",
+"at": "2026-12-25T18:41Z"
+},
+"0f372f64484f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e74f09ef9299": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"552e9fc72526": {
+"decision": "rejected",
+"reason": "cause of death unclear",
+"at": "2026-12-25T18:41Z"
+},
+"6f689f528855": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"0c0f3818aa8d": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"58c0ddad6ada": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3b037b8c7832": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"01303cdc0052": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"0790a69eba21": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"90d49345d645": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d8cbce84ef14": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"37869fef5594": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"8fe5ccd777a1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"41fb12318222": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e55bf872dda5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"18cd015a070f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"129442991e7f": {
+"decision": "rejected",
+"reason": "false report, no one hurt",
+"at": "2026-12-25T18:41Z"
+},
+"d32be9e4e790": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4d578963f0b6": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2fd919821260": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"474f33d51815": {
+"decision": "rejected",
+"reason": "too vague to place",
+"at": "2026-12-25T18:41Z"
+},
+"f0f9f5b7a8ee": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9cec95897f7b": {
+"decision": "rejected",
+"reason": "no injuries reported",
+"at": "2026-12-25T18:41Z"
+},
+"4561a0530aee": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"8f152545fbf6": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3a1d23afac89": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2b0e1cfc7585": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7d84e169b386": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"77c96dc9e09f": {
+"decision": "rejected",
+"reason": "unconfirmed scanner report",
+"at": "2026-12-25T18:41Z"
+},
+"e88da4647755": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ee86c782a924": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e66b45528148": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"93e02cfdd93e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7fe214a702b4": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a239218dfa32": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"eac4597aad6a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c119487c3f8f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"65765fcf22dc": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7f8e33d5652c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"da2427cbff46": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"db7ff6c0f4b5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"28b5744d87f4": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"5d86e328db53": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"62ef09e7fd3c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"11b93ec5ba5f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7bcb254f0cbd": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"94a8663c6563": {
+"decision": "rejected",
+"reason": "unconfirmed scanner report",
+"at": "2026-12-25T18:41Z"
+},
+"978c2dee6b2d": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"95f526299e33": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d293edd6c7eb": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a7d16282ac5a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"9f71c1d71318": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"97f05b35e0e9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c3e185521ade": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ca5dc0983fdc": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f810eff28064": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"092e5c93b81b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"b781bcc024f0": {
+"decision": "rejected",
+"reason": "non-fatal stabbing",
+"at": "2026-12-25T18:41Z"
+},
+"3bbe1efd1118": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d74956a64aef": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e8a86cd5fde9": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2620dd77b2e4": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"922294854408": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4008d72f58b4": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"673b19b75097": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f85092d2a46f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ec4b2da370ee": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7c5e9c704bd6": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"54e169bc7191": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"dc9535c81705": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"451e44010ed1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"dc75ab93e796": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ba9b974a0fc6": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2fce23cc46c2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"025f741055ae": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a2603d55a6d2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"0e643dc07187": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"03c6d671f57e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"50a8dbd34451": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"5f601311ec0a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d6ab26a10d5c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"10bd4c715d33": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"314fc5ef8e12": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"cdea72151385": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3eec02071dd2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"66e3946be070": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"33c4337b2d71": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ae902855ed8b": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f17dfea9e99f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f4495991b057": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4a2898dec965": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"fdc19d1ca506": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"45ba4beeda42": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e0bb7c9eb0a1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a22c08b29eb1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"d605892e4fd5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"6afc5e93f73e": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ce72a0a6f843": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"8ce4587452e0": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c4b80c53f41a": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"f114e8512cae": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"a5f284db3042": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"4b7b62d1715c": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"60a04f67a1b5": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"7d9c152da095": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"2382ef93e3c8": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"0799827624b1": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"af64d79d7739": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3bcacd102675": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"61cb2c0cc9ef": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ce69c50e60e3": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"3278b0fc82ee": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"5707df1d1ba8": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"c50c04e134c8": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"0cd0d2c76a0d": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"ce727ae7d13d": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"916900b4cfb7": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"5b6d8647ec96": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"343ef73c4992": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"35d0742c6ce2": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"5a43faba5e9f": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
+},
+"e54b5f22b482": {
+"decision": "rejected",
+"reason": "no injuries reported",
+"at": "2026-12-25T18:41Z"
+},
+"0889b9091edb": {
+"decision": "rejected",
+"reason": "not a new U.S. shooting or killing (foreign, figurative/sports, older-incident follow-up, or too vague)",
+"at": "2026-12-25T18:41Z"
 }
 }

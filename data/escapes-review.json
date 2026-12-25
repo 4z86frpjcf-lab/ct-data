@@ -543,5 +543,90 @@
     "decision": "duplicate",
     "incident_id": "2026-GA-001",
     "at": "2026-12-24T18:42Z"
+  },
+  "f61a56d5a69b": {
+    "decision": "rejected",
+    "reason": "escape in Belgium; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "dbf3a9861159": {
+    "decision": "rejected",
+    "reason": "escape from 1990; not a current incident",
+    "at": "2026-12-25T18:41Z"
+  },
+  "ee73dd4abbed": {
+    "decision": "rejected",
+    "reason": "Philippines; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "4f3c5c577d14": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-25T18:41Z"
+  },
+  "c29a8dd22ac1": {
+    "decision": "rejected",
+    "reason": "India; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "81dfda19e57b": {
+    "decision": "rejected",
+    "reason": "sentencing story, foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "58a03dff36ba": {
+    "decision": "rejected",
+    "reason": "Philippines; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "a72043e4b029": {
+    "decision": "rejected",
+    "reason": "India; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "02e034d6794f": {
+    "decision": "rejected",
+    "reason": "India; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "09842d99e54f": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-001",
+    "at": "2026-12-25T18:41Z"
+  },
+  "c3c14fe9c1cd": {
+    "decision": "rejected",
+    "reason": "escape in Belgium; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "af6445349518": {
+    "decision": "rejected",
+    "reason": "Korean outlet; not a U.S. escape",
+    "at": "2026-12-25T18:41Z"
+  },
+  "ab2c5bc7644d": {
+    "decision": "rejected",
+    "reason": "South Africa; foreign",
+    "at": "2026-12-25T18:41Z"
+  },
+  "6d8a514d1680": {
+    "decision": "rejected",
+    "reason": "video game",
+    "at": "2026-12-25T18:41Z"
+  },
+  "ec11b4cc9500": {
+    "decision": "rejected",
+    "reason": "video game",
+    "at": "2026-12-25T18:41Z"
+  },
+  "cf4472ccaa03": {
+    "decision": "rejected",
+    "reason": "article unreachable; escape type and date could not be verified",
+    "at": "2026-12-25T18:41Z"
+  },
+  "89ed51a6522b": {
+    "decision": "rejected",
+    "reason": "escape from 1990; not a current incident",
+    "at": "2026-12-25T18:41Z"
   }
 }
