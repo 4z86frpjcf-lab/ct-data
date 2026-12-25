@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-25T15:07Z",
+ "updated": "2026-12-25T19:40Z",
  "log": {
   "since": "2025-12-25",
-  "events_12m": 124,
-  "cases_12m": 109,
-  "companies_12m": 34,
-  "people_charged_12m": 55,
-  "penalties_12m": 6830035269,
+  "events_12m": 131,
+  "cases_12m": 116,
+  "companies_12m": 37,
+  "people_charged_12m": 62,
+  "penalties_12m": 6837000269,
   "penalties_by_category": {
-   "Fraud": 5394014025,
+   "Fraud": 5395479025,
    "Safety crimes": 87409293,
    "Environmental crime": 15517500,
    "Price-fixing and bid-rigging": 0,
    "Money laundering": 1307700000,
    "Sanctions, export and customs": 975722,
-   "Bribery and corruption": 24418729
+   "Bribery and corruption": 29918729
   },
   "by_category": {
-   "Fraud": 58,
+   "Fraud": 60,
    "Money laundering": 6,
-   "Environmental crime": 17,
-   "Safety crimes": 14,
-   "Bribery and corruption": 13,
+   "Environmental crime": 19,
+   "Safety crimes": 15,
+   "Bribery and corruption": 15,
    "Price-fixing and bid-rigging": 7,
    "Sanctions, export and customs": 9
   },
   "by_stage": {
-   "Charged": 25,
-   "Deferred or non-prosecution agreement": 8,
-   "Pleaded guilty": 35,
-   "Convicted at trial": 10,
+   "Charged": 29,
+   "Deferred or non-prosecution agreement": 9,
+   "Pleaded guilty": 36,
+   "Convicted at trial": 11,
    "Sentenced": 46
   },
   "by_offender": {
-   "Company": 25,
-   "Executives": 88,
-   "Company and executives": 11
+   "Company": 26,
+   "Executives": 92,
+   "Company and executives": 13
   },
   "by_industry": {
-   "Health care": 22,
+   "Health care": 23,
    "Technology": 13,
-   "Construction": 10,
+   "Construction": 11,
    "Investment": 10,
+   "Waste and recycling": 7,
    "Medical devices": 7,
    "Manufacturing": 7,
    "Pharmaceuticals": 6,
    "Food and beverage": 6,
-   "Finance": 6,
-   "Waste and recycling": 5
+   "Finance": 6
   },
   "by_state": {
-   "New York": 26,
-   "California": 18,
+   "New York": 28,
+   "California": 20,
    "Florida": 16,
-   "Massachusetts": 10,
-   "Texas": 8,
+   "Massachusetts": 11,
+   "Texas": 9,
    "Other": 6,
    "New Jersey": 6,
    "Pennsylvania": 3,
@@ -157,16 +157,16 @@
     "Money laundering": 1,
     "Environmental crime": 1,
     "Safety crimes": 1,
-    "Bribery and corruption": 1,
+    "Bribery and corruption": 2,
     "Price-fixing and bid-rigging": 0,
     "Sanctions, export and customs": 1
    },
    "2026-12": {
-    "Fraud": 4,
+    "Fraud": 6,
     "Money laundering": 1,
-    "Environmental crime": 2,
-    "Safety crimes": 1,
-    "Bribery and corruption": 1,
+    "Environmental crime": 4,
+    "Safety crimes": 2,
+    "Bribery and corruption": 2,
     "Price-fixing and bid-rigging": 1,
     "Sanctions, export and customs": 2
    }
@@ -182,10 +182,38 @@
    "2026-08": 12027500,
    "2026-09": 96730425,
    "2026-10": 31149587,
-   "2026-11": 1350000,
-   "2026-12": 1112912011
+   "2026-11": 6850000,
+   "2026-12": 1114377011
   },
   "latest_all": [
+   {
+    "date": "2026-12-22",
+    "stage": "Convicted at trial",
+    "category": "Bribery and corruption",
+    "offender": "Executives",
+    "company": "",
+    "industry": "Waste and recycling",
+    "state": "California",
+    "place": "Oakland",
+    "people": "4",
+    "penalty_usd": "0",
+    "summary": "A jury convicted the chief executive of the city's recycling contractor and his son, along with a former mayor and her partner, in a scheme to bribe the mayor with campaign spending and a no-show job in exchange for city contracts.",
+    "source_url": "https://www.justice.gov/usao-ndca/pr/former-oakland-mayor-sheng-thao-thaos-longtime-partner-and-two-local-businessmen-0"
+   },
+   {
+    "date": "2026-12-22",
+    "stage": "Charged",
+    "category": "Environmental crime",
+    "offender": "Executives",
+    "company": "",
+    "industry": "Consumer goods",
+    "state": "Utah",
+    "place": "Sandy",
+    "people": "2",
+    "penalty_usd": "0",
+    "summary": "The owner and business manager of a CBD products maker were charged with a felony under the state water quality law for pouring oily waste into storm drains.",
+    "source_url": "https://www.ksl.com/article/51654138/former-cbd-business-in-sandy-accused-of-dumping-harmful-materials-into-the-storm-drain"
+   },
    {
     "date": "2026-12-21",
     "stage": "Deferred or non-prosecution agreement",
@@ -216,6 +244,34 @@
    },
    {
     "date": "2026-12-17",
+    "stage": "Charged",
+    "category": "Safety crimes",
+    "offender": "Company and executives",
+    "company": "Gabriel Care, Inc. (Gabriel House)",
+    "industry": "Health care",
+    "state": "Massachusetts",
+    "place": "Fall River",
+    "people": "2",
+    "penalty_usd": "0",
+    "summary": "An assisted living company and two of its owners and managers were indicted for involuntary manslaughter and caretaker neglect after a 2025 fire killed 10 residents.",
+    "source_url": "https://oig.hhs.gov/fraud/enforcement/ag-campbell-announces-involuntary-manslaughter-caretaker-neglect-charges-against-gabriel-house-and-its-owners-following-deadly-fall-river-fire/"
+   },
+   {
+    "date": "2026-12-17",
+    "stage": "Charged",
+    "category": "Environmental crime",
+    "offender": "Executives",
+    "company": "",
+    "industry": "Waste and recycling",
+    "state": "California",
+    "place": "",
+    "people": "2",
+    "penalty_usd": "0",
+    "summary": "A former co-owner of a waste recycling company and a truck driver he hired were charged with felony vandalism over a huge illegal trash dump in the Mojave Desert.",
+    "source_url": "https://laist.com/news/climate-environment/illegal-trash-dumping-adobe-mountain-vandalism-charges"
+   },
+   {
+    "date": "2026-12-17",
     "stage": "Deferred or non-prosecution agreement",
     "category": "Money laundering",
     "offender": "Company",
@@ -241,6 +297,34 @@
     "penalty_usd": "61033282",
     "summary": "The chief executive behind a $69.5 million investment fraud was sentenced to 20 years in prison.",
     "source_url": "https://www.justice.gov/usao-wdtx/pr/san-antonio-ceo-sentenced-20-years-federal-prison-over-69-million-investment-fraud"
+   },
+   {
+    "date": "2026-12-14",
+    "stage": "Charged",
+    "category": "Fraud",
+    "offender": "Executives",
+    "company": "",
+    "industry": "Real estate",
+    "state": "New York",
+    "place": "New York",
+    "people": "1",
+    "penalty_usd": "0",
+    "summary": "The chief executive of a real estate investment firm was charged with defrauding investors of more than $400 million tied to Manhattan development projects using forged documents and false ownership claims.",
+    "source_url": "https://www.justice.gov/usao-sdny/pr/new-york-city-real-estate-financier-charged-defrauding-investors-over-400-million"
+   },
+   {
+    "date": "2026-12-14",
+    "stage": "Pleaded guilty",
+    "category": "Fraud",
+    "offender": "Company and executives",
+    "company": "Singh Landscaping and Lawn Sprinkler Corp.",
+    "industry": "Construction",
+    "state": "New York",
+    "place": "Queens",
+    "people": "1",
+    "penalty_usd": "1465000",
+    "summary": "A landscaping contractor and its director pleaded guilty to cheating more than 100 workers out of prevailing wages on New York City school and park projects and must pay about $1.465 million in restitution.",
+    "source_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-convictions-14-million-wage-theft-scheme"
    },
    {
     "date": "2026-12-14",
@@ -367,6 +451,20 @@
     "penalty_usd": "0",
     "summary": "A jury convicted the Chinese telecommunications company and three subsidiaries of sanctions violations, bank and wire fraud, trade secret theft conspiracy and money laundering.",
     "source_url": "https://www.justice.gov/usao-edny/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted-sanctions"
+   },
+   {
+    "date": "2026-11-19",
+    "stage": "Deferred or non-prosecution agreement",
+    "category": "Bribery and corruption",
+    "offender": "Company",
+    "company": "Drillmec Inc.",
+    "industry": "Mining and energy",
+    "state": "Texas",
+    "place": "",
+    "people": "0",
+    "penalty_usd": "5500000",
+    "summary": "A drilling rig manufacturer entered a non-prosecution agreement and agreed to a $5.5 million criminal penalty over bribes paid to an official at a subsidiary of Mexico's state oil company to win a rig contract.",
+    "source_url": "https://www.davispolk.com/insights/client-update/doj-enters-corporate-resolution-drillmec-fcpa-violations-mexico"
    },
    {
     "date": "2026-11-19",
@@ -1923,9 +2021,9 @@
     "source_url": "https://www.justice.gov/opa/pr/south-carolina-laboratory-pleads-guilty-and-agrees-pay-least-68m-settle-allegations"
    }
   ],
-  "total_logged": 124,
-  "pending_review": 116,
-  "last_review": "2026-12-25T11:30Z",
+  "total_logged": 131,
+  "pending_review": 0,
+  "last_review": "2026-12-25T19:40Z",
   "categories": [
    "Fraud",
    "Money laundering",

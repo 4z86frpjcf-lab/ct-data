@@ -1408,5 +1408,585 @@
   "at": "2026-12-25T11:30Z",
   "decision": "rejected",
   "reason": "not a criminal case against a company or its executives within the tracker's rules"
+ },
+ "news-2902d8d9db1c": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-53de39565e66": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-c6b7a082bb5c": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "philips-respironics"
+ },
+ "news-5d7cb17641e7": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-0b98126be9eb": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "ai-servers-china"
+ },
+ "news-32c6a5fb4f51": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-224cbbcba47c": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-355beff52c7b": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "huawei"
+ },
+ "news-4f93b19a1e18": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "civil/regulatory action or investigation, not criminal"
+ },
+ "news-f8854f31311e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-c50686a5c255": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-c7cb9457998d": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million, not a qualifying business crime"
+ },
+ "news-561e7f5aa25a": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-45cfead15107": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-b9a598c3135f": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-bb72fcd7536d": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "logged",
+  "case": "silver-shadow-cbd"
+ },
+ "news-f261fe343383": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-c0839107a62e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-2287d42d47e4": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-c051cf2e382c": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-c7a5c4c6f5a4": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-9090d0d137de": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-ffbc79ff22b9": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-5dbb66441bc6": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-55af503f3321": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-907ca6da740e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-99b6b0a26296": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-ec39b616fa1a": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-aa41c216b1ea": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-197f84fa1746": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-43216cd41528": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-2056c70650bd": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-ddafd846cc5e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-3562a0e93459": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-8b67c9915cb3": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-f72b408fea78": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-f45eb05b9d0d": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-e0fa7f84a6f3": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Singapore case)"
+ },
+ "news-84cb1fce3bf4": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "not a corporate crime"
+ },
+ "news-c3071184c383": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-5bae6f1a05f9": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-fbdf16f0b313": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "civil/regulatory action or investigation, not criminal"
+ },
+ "news-f256a8a602c7": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "civil/regulatory action or investigation, not criminal"
+ },
+ "news-57254fb237d4": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-6eec20be50f2": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-27b1b5c21aab": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-76a7758eb805": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-9017df361c9b": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-ec37807c2c65": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-2a76fe2f0a48": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-70d1f667b85d": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-7699d3a7996a": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-43243d5cc453": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-56220213d965": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-f0ec8f72651f": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "logged",
+  "case": "tao-manhattan-400m"
+ },
+ "news-39b540fe4fd2": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-4c69b2dbc904": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "hacking/laundering not committed through a business they run"
+ },
+ "news-08a459e9c6ec": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "crime against a client co-op by contractor; under $10 million"
+ },
+ "news-5c9b2f3644e8": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-d193581344b8": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "logged",
+  "case": "oakland-waste-bribery"
+ },
+ "news-14f49920ae8b": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "crime against a client co-op by contractor; under $10 million"
+ },
+ "news-6f703918745f": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million, not a qualifying business crime"
+ },
+ "news-f067e9453186": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-b1ba9cd704ba": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-d9b36119dbd1": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-d6f20e78001f": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-8016842bd8b7": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-925f364678ce": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-926fa5fb2cf4": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "crime against a client co-op by contractor; under $10 million"
+ },
+ "news-3f8dade42cba": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-73389cd79a34": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "logged",
+  "case": "singh-landscaping"
+ },
+ "news-6ce30aabc7a7": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-61cd35cb4728": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "co-defendant is not an owner or executive; CFO plea already logged"
+ },
+ "news-21c4f90864ab": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-0864c1b82719": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "hacking/laundering not committed through a business they run"
+ },
+ "news-123fbd678eb1": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-3573956d61df": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "philips-respironics"
+ },
+ "news-772316653a0f": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-9debcb2eedba": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-27ab229df54e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual sanctions case not run through a company, under $10 million"
+ },
+ "news-02ce00c594d9": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-c604a9dde7ff": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-07b3cadb33d5": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million, not a qualifying business crime"
+ },
+ "news-94e18980f09e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-86bb40b769e7": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-29499c5ae883": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-e214339394c9": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-ee16a2f79ef4": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-3e504bfc5dd8": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-6abd76576db1": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "civil/regulatory action or investigation, not criminal"
+ },
+ "news-eb8566319795": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "civil/regulatory action or investigation, not criminal"
+ },
+ "news-20c0cfd7cce1": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-80203248c686": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "oakland-waste-bribery"
+ },
+ "news-83d5182909af": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "hacking/laundering not committed through a business they run"
+ },
+ "news-4b6322b32c65": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual crime, not corporate"
+ },
+ "news-9e27a7daf019": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual crime, not corporate"
+ },
+ "news-c4d7c3a295db": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "logged",
+  "case": "gabriel-house"
+ },
+ "news-81e455881ab1": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "doj-d71e4cde-63a": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual crime, not corporate"
+ },
+ "news-4923fdbdaf60": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-4de7a0533c8c": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-77402e0e946e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-caf61300ea12": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "executive fraud under $10 million (H-1B/PPP)"
+ },
+ "news-ff52aa7aa904": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million, not a qualifying business crime"
+ },
+ "news-a6b1f0190e01": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million"
+ },
+ "news-c16eee0098b5": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "duplicate",
+  "case": "philips-respironics"
+ },
+ "news-a3940346b73b": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "logged",
+  "case": "drillmec"
+ },
+ "news-f51ab550588b": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-fa99cd21ddf3": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "logged",
+  "case": "adobe-mountain-dump"
+ },
+ "news-2d1ef0ff749e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "home daycare neglect case by individuals, not a qualifying corporate safety crime"
+ },
+ "news-d2356045d36e": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-e291396a2ff0": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "hacking/laundering not committed through a business they run"
+ },
+ "news-bed693bd1fbd": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual fraud under $10 million, not a qualifying business crime"
+ },
+ "news-808a7a2e587a": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual crime, not corporate"
+ },
+ "news-dff3fef980cd": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "individual crime, not corporate"
+ },
+ "news-078d8fa6c90f": {
+  "at": "2026-12-25T19:40Z",
+  "decision": "rejected",
+  "reason": "hacking/laundering not committed through a business they run"
  }
 }
