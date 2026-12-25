@@ -41,6 +41,7 @@ def get_voice(name):
 def speak(text, voice, out_mp3):
     model = get_voice(voice)
     wav = out_mp3[:-4] + ".wav"
+    os.makedirs(os.path.dirname(out_mp3), exist_ok=True)
     # one sentence per line gives Piper natural pauses between sentences
     lines = text.replace(". ", ".\n").replace("? ", "?\n")
     subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", wav, "--sentence-silence", "0.35",
