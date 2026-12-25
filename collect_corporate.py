@@ -39,7 +39,7 @@ UA = "Mozilla/5.0 (compatible; crimetracker.live data collector)"
 NOW = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
 TODAY = NOW.date()
 
-CATEGORIES = ["Fraud", "Environmental crime", "Worker safety", "Bribery and corruption",
+CATEGORIES = ["Fraud", "Money laundering", "Environmental crime", "Safety crimes", "Bribery and corruption",
               "Price-fixing and bid-rigging", "Sanctions, export and customs"]
 STAGES = ["Charged", "Deferred or non-prosecution agreement", "Pleaded guilty", "Convicted at trial", "Sentenced"]
 OFFENDERS = ["Company", "Executives", "Company and executives"]
