@@ -1,0 +1,24 @@
+name: Voice samples for the weekly report
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Record samples
+        run: |
+          pip install --quiet piper-tts
+          python make_audio.py --samples
+      - name: Save
+        run: |
+          git config user.name "crimetracker-bot"
+          git config user.email "bot@crimetracker.live"
+          git add data/voice-samples
+          git commit -m "Voice samples" || exit 0
+          git pull --rebase origin main && git push origin main
