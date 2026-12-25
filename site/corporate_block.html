@@ -1,0 +1,129 @@
+<div class="ctl" id="ctl-cor">
+<style>
+#ctl-cor .page{display:flex;flex-direction:column;gap:20px;padding:24px 0 48px}
+#ctl-cor .crumb{font-size:14px;color:#475569}
+#ctl-cor .pills{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+#ctl-cor .pill{flex:none;min-height:42px;padding:0 14px;border-radius:999px;border:1px solid #CBD5E1;background:#fff;color:#475569;display:inline-flex;align-items:center;font-size:15px;white-space:nowrap;text-decoration:none}
+#ctl-cor .pill.on{background:#0F172A;color:#fff;border-color:#0F172A;font-weight:700}
+#ctl-cor h1{font-size:40px;line-height:1.15}
+#ctl-cor .row{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+#ctl-cor .listcard{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:8px}
+#ctl-cor .side{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:16px}
+#ctl-cor .side .card{display:flex;flex-direction:column;gap:14px}
+#ctl-cor .kicker{font-size:12px;font-weight:700;letter-spacing:.06em;color:#475569}
+#ctl-cor .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#ctl-cor .stat{background:#F1F5F9;border-radius:10px;padding:10px}
+#ctl-cor .stat div:first-child{font-size:12px;color:#475569}
+#ctl-cor .stat div:last-child{font-weight:700;font-size:20px}
+#ctl-cor .bars div.b{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(40px,1fr) 44px;gap:10px;align-items:center;padding:6px 0;border-top:1px solid #E2E8F0;font-size:15px}
+#ctl-cor .bar{height:10px;border-radius:5px;background:#E2E8F0;overflow:hidden}
+#ctl-cor .bar i{display:block;height:100%;background:#0F172A}
+#ctl-cor .bars .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+#ctl-cor .sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+#ctl-cor .note{font-size:13px;color:#475569;margin:0}
+#ctl-cor .filters{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+#ctl-cor label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:#334155}
+#ctl-cor select{height:44px;border-radius:10px;border:1px solid #CBD5E1;padding:0 10px;background:#fff;font-size:15px;color:#0F172A;min-width:200px}
+#ctl-cor .inc{padding:12px 0;border-top:1px solid #E2E8F0;font-size:15px;line-height:1.5}
+#ctl-cor .inc .meta{font-size:13px;color:#475569}
+#ctl-cor .tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;margin-right:6px;color:#fff}
+#ctl-cor .stage{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;background:#F1F5F9;color:#334155}
+#ctl-cor .chart{width:100%;height:auto;display:block}
+#ctl-cor .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#334155}
+#ctl-cor .about{font-size:15px;line-height:1.6;color:#334155}
+#ctl-cor .about h2{font-size:22px;margin-bottom:8px;color:#0F172A}
+#ctl-cor .about p+p,#ctl-cor .about dl{margin-top:10px}
+#ctl-cor .about dt{font-weight:700;color:#0F172A;margin-top:8px}
+#ctl-cor .about dd{margin:0}
+#ctl-cor a:focus-visible,#ctl-cor select:focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
+@media (max-width:640px){#ctl-cor h1{font-size:30px}#ctl-cor select{min-width:0;width:100%}#ctl-cor .filters label{flex:1 1 100%}}
+</style>
+<div class="bleed" style="background:#F4F6F9"><div class="wrap"><div class="page">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › Trackers › <strong style="color:#0F172A">Corporate Crime</strong></nav>
+<div class="pills">
+<a class="pill on" href="/corporate-crime" aria-current="page">Corporate Crime</a>
+</div>
+<div><h1>Corporate Crime</h1><p class="muted">Criminal cases against companies and their executives across the United States<span id="ctl-c-upd"></span></p></div>
+<div class="row">
+<section class="card listcard" aria-live="polite">
+<h2 style="font-size:22px">Latest cases</h2>
+<p class="note">Every case is checked against its source before it appears here. Companies are named; individual people never are.</p>
+<div class="filters">
+<label>Kind of crime<select id="ctl-c-cat"><option value="">All kinds</option></select></label>
+<label>Who was charged<select id="ctl-c-lvl"><option value="">Companies and executives</option></select></label>
+</div>
+<div id="ctl-c-list"><div class="inc muted">Loading…</div></div>
+</section>
+<aside class="side">
+<section class="card">
+<div class="kicker">LAST 12 MONTHS</div>
+<div class="stats">
+<div class="stat"><div>Cases</div><div id="ctl-c-cases">–</div></div>
+<div class="stat"><div>Companies</div><div id="ctl-c-ev">–</div></div>
+<div class="stat"><div>Executives charged</div><div id="ctl-c-ppl">–</div></div>
+</div>
+<div class="stat" style="background:#0F172A;color:#fff"><div style="color:#CBD5E1">Criminal fines, forfeiture and restitution announced</div><div id="ctl-c-pen" style="font-size:26px">–</div>
+</div>
+<div><strong style="font-size:15px">Kind of crime</strong><div class="bars" id="ctl-c-bycat"></div></div>
+<div><strong style="font-size:15px">Penalties by kind of crime</strong><div class="bars" id="ctl-c-bylvl"></div></div>
+<div><strong style="font-size:15px">Industry</strong><div class="bars" id="ctl-c-bysport"></div></div>
+<p class="note" id="ctl-c-rev"></p>
+</section>
+</aside>
+</div>
+<section class="card" style="display:flex;flex-direction:column;gap:10px">
+<h2 style="font-size:22px">Month by month</h2>
+<p class="note">Court steps logged each month (charges, agreements, guilty pleas, convictions and sentences), by kind of crime</p>
+<div id="ctl-c-chart"></div>
+<div class="legend" id="ctl-c-legend"></div>
+</section>
+<section class="card about">
+<h2>What we count</h2>
+<p>Crimes committed by companies, or by executives in running them, rarely appear in crime statistics. Police count street crime; corporate crime is handled by federal prosecutors and regulators, and the cases are announced one at a time. So we follow the cases. Every day we read the press releases of the U.S. Department of Justice, its divisions and its 94 U.S. Attorney offices, and scan news reports. Each case is checked against its source before it is added.</p>
+<dl>
+<dt>Fraud</dt><dd>Cheating investors, customers, lenders, insurers or the government through a business: securities and accounting fraud, health care fraud by companies, bank fraud, and schemes run by executives.</dd>
+<dt>Environmental crime</dt><dd>Illegal pollution of air, water and land: illegal discharges and dumping, hazardous waste, and lying to regulators about emissions.</dd>
+<dt>Worker safety</dt><dd>Employers prosecuted after workers were killed or put in danger by willful safety violations.</dd>
+<dt>Bribery and corruption</dt><dd>Bribing officials at home or abroad, including under the Foreign Corrupt Practices Act, and kickback schemes.</dd>
+<dt>Price-fixing and bid-rigging</dt><dd>Competitors secretly agreeing on prices or rigging bids for contracts, prosecuted under the antitrust laws.</dd>
+<dt>Sanctions, export and customs</dt><dd>Selling to sanctioned countries or buyers, exporting controlled technology without a license, and evading customs duties and tariffs.</dd>
+</dl>
+<p>We count only criminal cases: charges, deferred and non-prosecution agreements, guilty pleas, convictions and sentences. Civil settlements and regulatory fines on their own are not counted, even when they are large. Each step is logged when it happens, so one case can appear several times. Penalties are the criminal fines, forfeiture and restitution announced at that step.</p>
+<p>A charge is an accusation, not a finding of guilt. Companies are named because the cases are brought against them as legal entities; we never name individual people. The figures show cases that have been made public, which is a small part of corporate wrongdoing.</p>
+</section>
+</div></div></div>
+<script>
+(function(){
+var B='https://raw.githubusercontent.com/4z86frpjcf-lab/ct-data/main/data/';
+var COL={'Fraud':'#1D4ED8','Environmental crime':'#15803D','Worker safety':'#B91C1C','Bribery and corruption':'#A16207','Price-fixing and bid-rigging':'#7C3AED','Sanctions, export and customs':'#0F766E'};
+function usd(n){n=Number(n||0);if(n>=1e9)return '$'+(n/1e9).toFixed(n>=1e10?0:1)+' billion';if(n>=1e6)return '$'+(n/1e6).toFixed(n>=1e7?0:1)+' million';if(n>=1e3)return '$'+Math.round(n/1e3)+',000';return n?'$'+Math.round(n):'$0'}
+function g(i){return document.getElementById(i)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(n){return Number(n||0).toLocaleString('en-US')}
+function day(s){var d=new Date(s+'T12:00:00');return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}
+function bars(el,obj,colors){var ks=Object.keys(obj||{});if(!ks.length){g(el).innerHTML='<div class="note">None yet</div>';return}var mx=Math.max.apply(null,ks.map(function(k){return obj[k]}));
+g(el).innerHTML=ks.map(function(k){var c=colors&&COL[k]?COL[k]:'#0F172A';return '<div class="b"><div>'+(colors&&COL[k]?'<span class="sw" style="background:'+c+'"></span>':'')+esc(k)+'</div><div class="bar"><i style="width:'+(obj[k]*100/mx)+'%;background:'+c+'"></i></div><div class="n">'+fmt(obj[k])+'</div></div>'}).join('')}
+function pbars(el,obj){var ks=Object.keys(obj||{}).filter(function(k){return obj[k]>0}).sort(function(a,b){return obj[b]-obj[a]});if(!ks.length){g(el).innerHTML='<div class="note">None yet</div>';return}var mx=obj[ks[0]];g(el).innerHTML=ks.map(function(k){var c=COL[k]||'#0F172A';return '<div class="b" style="grid-template-columns:minmax(0,1.3fr) minmax(30px,1fr) 92px"><div><span class="sw" style="background:'+c+'"></span>'+esc(k)+'</div><div class="bar"><i style="width:'+(obj[k]*100/mx)+'%;background:'+c+'"></i></div><div class="n">'+usd(obj[k])+'</div></div>'}).join('')}
+var D=null;
+function list(){var c=g('ctl-c-cat').value,l=g('ctl-c-lvl').value;var rs=(D.latest_all||[]).filter(function(r){return(!c||r.category===c)&&(!l||r.offender===l)});
+if(!rs.length){g('ctl-c-list').innerHTML='<div class="inc muted">No cases of this kind logged in the last 12 months.</div>';return}
+g('ctl-c-list').innerHTML=rs.slice(0,15).map(function(r){var col=COL[r.category]||'#334155';var where=[r.place,r.state].filter(Boolean).join(', ');
+return '<div class="inc"><div class="meta"><span class="tag" style="background:'+col+'">'+esc(r.category)+'</span><span class="stage">'+esc(r.stage)+'</span></div><div style="margin-top:4px">'+(r.company?'<strong>'+esc(r.company)+'.</strong> ':'')+esc(r.summary)+(Number(r.penalty_usd)>0?' <strong>'+usd(r.penalty_usd)+'</strong>':'')+'</div><div class="meta">'+day(r.date)+(r.industry?' · '+esc(r.industry):'')+(r.offender?' · '+esc(r.offender):'')+(where?' · '+esc(where):'')+(r.source_url?' · <a href="'+esc(r.source_url)+'" target="_blank" rel="noopener">Source</a>':'')+'</div></div>'}).join('')}
+function chart(m){var ks=Object.keys(m||{});if(!ks.length)return;var cats=D.categories;var tot=ks.map(function(k){return cats.reduce(function(a,c){return a+(m[k][c]||0)},0)});var mx=Math.max(1,Math.max.apply(null,tot));
+var W=720,H=240,L=30,R=8,T=10,Bt=28,bw=(W-L-R)/ks.length;var s='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Corporate court steps logged each month for the last 12 months">';
+var step=Math.max(1,Math.ceil(mx/4));for(var v=0;v<=mx;v+=step){var y=T+(H-T-Bt)*(1-v/mx);s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" stroke="#E2E8F0"/><text x="'+(L-6)+'" y="'+(y+4)+'" text-anchor="end" font-size="11" fill="#64748B">'+v+'</text>'}
+ks.forEach(function(k,i){var x=L+i*bw+bw*0.18,w=bw*0.64,y=H-Bt;cats.forEach(function(c){var n=m[k][c]||0;if(!n)return;var h=(H-T-Bt)*n/mx;y-=h;s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+COL[c]+'"><title>'+esc(c)+': '+n+'</title></rect>'});
+var lab=new Date(k+'-15').toLocaleDateString('en-US',{month:'short'});s+='<text x="'+(x+w/2)+'" y="'+(H-10)+'" text-anchor="middle" font-size="11" fill="#475569">'+lab+'</text>';if(tot[i])s+='<text x="'+(x+w/2)+'" y="'+(y-4)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">'+tot[i]+'</text>'});
+g('ctl-c-chart').innerHTML=s+'</svg>';g('ctl-c-legend').innerHTML=cats.map(function(c){return '<span><span class="sw" style="background:'+COL[c]+'"></span>'+esc(c)+'</span>'}).join('')}
+fetch(B+'corporate.json?'+Date.now()).then(function(r){return r.json()}).then(function(j){D=j.log;
+g('ctl-c-upd').textContent=' · Updated '+new Date(j.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+g('ctl-c-cases').textContent=fmt(D.cases_12m);g('ctl-c-ev').textContent=fmt(D.companies_12m);g('ctl-c-ppl').textContent=fmt(D.people_charged_12m);g('ctl-c-pen').textContent=usd(D.penalties_12m);
+bars('ctl-c-bycat',D.by_category,true);pbars('ctl-c-bylvl',D.penalties_by_category);bars('ctl-c-bysport',D.by_industry);
+g('ctl-c-cat').innerHTML='<option value="">All kinds</option>'+D.categories.map(function(c){return '<option>'+esc(c)+'</option>'}).join('');
+g('ctl-c-lvl').innerHTML='<option value="">Companies and executives</option>'+Object.keys(D.by_offender||{}).map(function(c){return '<option>'+esc(c)+'</option>'}).join('');
+g('ctl-c-cat').onchange=list;g('ctl-c-lvl').onchange=list;list();chart(D.by_month);
+g('ctl-c-rev').textContent=D.last_review?'Last checked '+new Date(D.last_review).toLocaleDateString('en-US',{month:'long',day:'numeric'})+'.':'';
+}).catch(function(){g('ctl-c-list').innerHTML='<div class="inc muted">These figures could not be loaded just now. Please try again later.</div>'});
+})();
+</script>
+</div>
