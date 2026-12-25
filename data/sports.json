@@ -1,0 +1,118 @@
+{
+ "updated": "2026-12-25T06:58Z",
+ "log": {
+  "since": "2025-12-25",
+  "events_12m": 0,
+  "cases_12m": 0,
+  "people_charged_12m": 0,
+  "events_30d": 0,
+  "by_category": {},
+  "by_stage": {},
+  "by_level": {},
+  "by_sport": {},
+  "by_state": {},
+  "by_month": {
+   "2026-01": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-02": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-03": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-04": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-05": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-06": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-07": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-08": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-09": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-10": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-11": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   },
+   "2026-12": {
+    "Betting and game-fixing": 0,
+    "Doping and drug trafficking": 0,
+    "Fraud and corruption": 0,
+    "Violence at games": 0,
+    "Abuse in sport": 0
+   }
+  },
+  "latest": [],
+  "total_logged": 0,
+  "pending_review": 211,
+  "last_review": null,
+  "categories": [
+   "Betting and game-fixing",
+   "Doping and drug trafficking",
+   "Fraud and corruption",
+   "Violence at games",
+   "Abuse in sport"
+  ],
+  "stages": [
+   "Arrested or charged",
+   "Pleaded guilty",
+   "Convicted at trial",
+   "Sentenced"
+  ]
+ }
+}
