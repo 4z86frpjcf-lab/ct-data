@@ -86,6 +86,13 @@ jobs:
         run: python make_weekly.py
         continue-on-error: true
 
+      - name: Spoken Weekly Crime Report
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install --quiet piper-tts
+          python make_audio.py
+        continue-on-error: true
+
       - name: Professional data package
         run: |
           pip install --quiet cryptography

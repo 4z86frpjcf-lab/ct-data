@@ -1,0 +1,25 @@
+name: Record the spoken weekly report now
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Record
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install --quiet piper-tts
+          python make_audio.py --force
+      - name: Save
+        run: |
+          git config user.name "crimetracker-bot"
+          git config user.email "bot@crimetracker.live"
+          git add data/weekly.json data/weekly.mp3 data/weekly/
+          git commit -m "Spoken weekly report" || exit 0
+          git pull --rebase origin main && git push origin main

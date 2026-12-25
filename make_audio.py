@@ -19,7 +19,7 @@ import urllib.request
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 VOICE_DIR = os.path.expanduser("~/.piper-voices")
 HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US"
-VOICE = os.environ.get("CT_VOICE", "en_US-lessac-high")
+VOICE = os.environ.get("CT_VOICE", "en_US-ryan-high")
 SAMPLE_VOICES = ["en_US-lessac-high", "en_US-ryan-high", "en_US-ljspeech-high", "en_US-libritts_r-medium",
                  "en_US-amy-medium", "en_US-joe-medium"]
 
@@ -68,6 +68,10 @@ def main():
                 print(v, "FAILED", e)
         return
     end = rep["week_end"]
+    mp3 = os.path.join(DATA, "weekly", f"{end}.mp3")
+    if rep.get("audio") and rep.get("voice") == VOICE and os.path.exists(mp3) and "--force" not in sys.argv:
+        print(f"Already recorded: {rep['title']}")
+        return
     secs = speak(rep["script"], VOICE, os.path.join(DATA, "weekly", f"{end}.mp3"))
     with open(os.path.join(DATA, "weekly", f"{end}.mp3"), "rb") as src, open(os.path.join(DATA, "weekly.mp3"), "wb") as dst:
         dst.write(src.read())
