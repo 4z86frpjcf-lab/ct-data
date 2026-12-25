@@ -1005,5 +1005,105 @@
  "doj-e457f0c8-b7f": {
   "at": "2026-12-25T07:09Z",
   "decision": "logged"
+ },
+ "news-9167eed3e3fd": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "logged",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-d75b47a945b7": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-246b80b413b9": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-28516be9e5df": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-0ccefcbca2fe": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-51e86a007277": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-f80cbf702292": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-e7579aef7ec6": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-fef4bb39f048": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "duplicate",
+  "case": "jiu-jitsu-coach-live-oak"
+ },
+ "news-9e0a66c4ae08": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Outside the US (India CBI betting case)"
+ },
+ "news-7a31dee6e41f": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Not a criminal case (Irish betting tax)"
+ },
+ "news-9045c9bcd833": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Outside the US (Poland match-fixing)"
+ },
+ "news-8dee0755e756": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Outside the US and not sport-related (Azerbaijan drug arrest)"
+ },
+ "news-0fde811351e8": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Outside the US (Hong Kong scams, concert tickets)"
+ },
+ "news-18d833abf0c9": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Routine police log; no sport-related arrest found"
+ },
+ "news-dc4266d2d0e7": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Not sport-related (builder embezzling from clients)"
+ },
+ "news-a49e5c315f10": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Not-guilty plea on charge already logged (hockey-ref-attleboro)"
+ },
+ "news-8b0ea3c13731": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Band booster theft, not an athletic program"
+ },
+ "news-1ea14135c4e8": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Band booster theft, not an athletic program"
+ },
+ "news-660a2e4f8927": {
+  "at": "2026-12-25T19:08Z",
+  "decision": "rejected",
+  "reason": "Outside the US (Singapore police operations)"
  }
 }

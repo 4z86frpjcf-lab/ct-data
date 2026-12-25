@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T15:05Z",
+ "updated": "2026-12-25T19:08Z",
  "log": {
   "since": "2025-12-25",
-  "events_12m": 54,
-  "cases_12m": 35,
-  "people_charged_12m": 66,
-  "events_30d": 10,
+  "events_12m": 55,
+  "cases_12m": 36,
+  "people_charged_12m": 67,
+  "events_30d": 11,
   "by_category": {
    "Betting and game-fixing": 15,
    "Doping and drug trafficking": 6,
    "Fraud and corruption": 17,
    "Violence at games": 3,
-   "Abuse in sport": 13
+   "Abuse in sport": 14
   },
   "by_stage": {
-   "Arrested or charged": 18,
+   "Arrested or charged": 19,
    "Pleaded guilty": 19,
    "Convicted at trial": 4,
    "Sentenced": 13
@@ -23,7 +23,7 @@
    "Professional": 15,
    "College": 9,
    "High school": 6,
-   "Youth": 16,
+   "Youth": 17,
    "Amateur or other": 1,
    "Not specific": 7
   },
@@ -46,10 +46,10 @@
    "New York": 5,
    "Missouri": 4,
    "California": 3,
+   "Texas": 3,
    "Louisiana": 3,
    "Massachusetts": 3,
-   "Illinois": 2,
-   "Georgia": 2
+   "Illinois": 2
   },
   "by_month": {
    "2026-01": {
@@ -134,7 +134,7 @@
     "Doping and drug trafficking": 0,
     "Fraud and corruption": 2,
     "Violence at games": 2,
-    "Abuse in sport": 2
+    "Abuse in sport": 3
    }
   },
   "latest": [
@@ -149,6 +149,18 @@
     "people": "1",
     "summary": "The youth soccer coach charged with exposing himself to girls during a youth tournament pleaded guilty.",
     "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3kzaXBFV2l1dW4yckozWVJmUVFjWmFfeVBfQUJlU2Fyc3EtTXA4R3JMWlZvelVLczNFZG9PMTRRMTZCaVRlejVyTUdiWVNGcUxRVVFob3FpWkc3eGY3ckUzWnN3TW5BakdJVi01NWpjSXhrR2F0WjNDVWNKZVp6dTZadWlueTVjOUtBa3B6N0JqQUFfcEt6X0VQS0t2elh0SWMwaUQxLVFpanVsQXdldmYtZlbSAd8BQVVfeXFMT2tpQmd5Yzdwc1Z5NWVENUFnS0txNzZTSTFNVHFWU1g3V1I4Z3JsVl9CQWFRTC0xa1F2ZENOelEwUHBJRHg3MlFpYmZFYWtmQzl2bDVQOU9oWVFYM0hZcVhieXo2eE9XTjQxdHZmQVRxSEJSc3lQMnJNVUJEd2pfTnY4cTl4LUxTR3BKbi0ya3hvNmZ4Umg0cWJzOXlYdGVscExrOEZXNkdBcFBBUG40MTgxanBCRHp3U3FSRVFJc192Z3V3aFEtVzhkWmJYcVpRWFI0bUNlLXlZUUpMWHRscw?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Jiu-jitsu",
+    "level": "Youth",
+    "state": "Texas",
+    "place": "Live Oak",
+    "people": "1",
+    "summary": "A former jiu-jitsu coach was arrested on a charge of continuous sexual abuse of a child involving a teenage girl he met through training at his academy.",
+    "source_url": "https://www.ksat.com/news/local/2026/12/25/former-jiu-jitsu-coach-accused-of-sexually-abusing-teenage-student-live-oak-pd-says/"
    },
    {
     "date": "2026-12-22",
@@ -305,18 +317,6 @@
     "people": "1",
     "summary": "The former youth athletic club treasurer pleaded guilty to a theft scheme of more than $238,000 and filing a false tax return.",
     "source_url": "https://www.wmar2news.com/news/region/anne-arundel-county/kelley-ann-haley-former-pasadena-youth-club-treasurer-guilty-plea-stealing-nov-5-2026"
-   },
-   {
-    "date": "2026-10-30",
-    "stage": "Sentenced",
-    "category": "Violence at games",
-    "sport": "Basketball",
-    "level": "High school",
-    "state": "Louisiana",
-    "place": "New Orleans",
-    "people": "3",
-    "summary": "Three gang members were sentenced to life in prison for a 2017 double killing outside a high school basketball game.",
-    "source_url": "https://www.justice.gov/usao-edla/pr/byrd-gang-members-sentenced-life-imprisonment-2017-double-homicide-committed-outside"
    }
   ],
   "latest_all": [
@@ -331,6 +331,18 @@
     "people": "1",
     "summary": "The youth soccer coach charged with exposing himself to girls during a youth tournament pleaded guilty.",
     "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3kzaXBFV2l1dW4yckozWVJmUVFjWmFfeVBfQUJlU2Fyc3EtTXA4R3JMWlZvelVLczNFZG9PMTRRMTZCaVRlejVyTUdiWVNGcUxRVVFob3FpWkc3eGY3ckUzWnN3TW5BakdJVi01NWpjSXhrR2F0WjNDVWNKZVp6dTZadWlueTVjOUtBa3B6N0JqQUFfcEt6X0VQS0t2elh0SWMwaUQxLVFpanVsQXdldmYtZlbSAd8BQVVfeXFMT2tpQmd5Yzdwc1Z5NWVENUFnS0txNzZTSTFNVHFWU1g3V1I4Z3JsVl9CQWFRTC0xa1F2ZENOelEwUHBJRHg3MlFpYmZFYWtmQzl2bDVQOU9oWVFYM0hZcVhieXo2eE9XTjQxdHZmQVRxSEJSc3lQMnJNVUJEd2pfTnY4cTl4LUxTR3BKbi0ya3hvNmZ4Umg0cWJzOXlYdGVscExrOEZXNkdBcFBBUG40MTgxanBCRHp3U3FSRVFJc192Z3V3aFEtVzhkWmJYcVpRWFI0bUNlLXlZUUpMWHRscw?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Jiu-jitsu",
+    "level": "Youth",
+    "state": "Texas",
+    "place": "Live Oak",
+    "people": "1",
+    "summary": "A former jiu-jitsu coach was arrested on a charge of continuous sexual abuse of a child involving a teenage girl he met through training at his academy.",
+    "source_url": "https://www.ksat.com/news/local/2026/12/25/former-jiu-jitsu-coach-accused-of-sexually-abusing-teenage-student-live-oak-pd-says/"
    },
    {
     "date": "2026-12-22",
@@ -969,9 +981,9 @@
     "source_url": "https://www.justice.gov/usao-mdfl/pr/sports-agent-indicted-embezzling-hundreds-thousands-dollars-clients"
    }
   ],
-  "total_logged": 54,
-  "pending_review": 20,
-  "last_review": "2026-12-25T08:40Z",
+  "total_logged": 55,
+  "pending_review": 0,
+  "last_review": "2026-12-25T19:08Z",
   "categories": [
    "Betting and game-fixing",
    "Doping and drug trafficking",
