@@ -88,7 +88,7 @@ def doj(cands, days=4, max_pages=12):
     added, seen = 0, 0
     for page in range(max_pages):
         url = ("https://www.justice.gov/api/v1/press_releases.json?"
-               + urllib.parse.urlencode({"sort": "date", "direction": "DESC", "pagesize": 50, "page": page}))
+               + urllib.parse.urlencode({"sort": "created", "direction": "DESC", "pagesize": 50, "page": page}))
         try:
             d = json.loads(fetch(url))
         except Exception as e:  # noqa: BLE001
@@ -282,6 +282,9 @@ def summarize(rows, review, pending):
         "by_month": months,
         "latest": [{k: r.get(k) for k in ("date", "stage", "category", "sport", "level", "state", "place",
                                           "people", "summary", "source_url")} for r in latest],
+        "latest_all": [{k: r.get(k) for k in ("date", "stage", "category", "sport", "level", "state", "place",
+                                              "people", "summary", "source_url")}
+                       for r in sorted(year, key=lambda r: (r["date"], r.get("added", "")), reverse=True)],
         "total_logged": len(rows), "pending_review": pending, "last_review": last_review,
         "categories": CATEGORIES, "stages": STAGES,
     }
