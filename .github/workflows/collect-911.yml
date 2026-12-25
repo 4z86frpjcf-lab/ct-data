@@ -78,6 +78,10 @@ jobs:
         run: python collect_sports.py
         continue-on-error: true
 
+      - name: Corporate Crime
+        run: python collect_corporate.py
+        continue-on-error: true
+
       - name: Weekly Crime Report
         run: python make_weekly.py
         continue-on-error: true
