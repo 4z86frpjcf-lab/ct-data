@@ -40,7 +40,7 @@ TODAY = NOW.date()
 CATEGORIES = ["Betting and game-fixing", "Doping and drug trafficking", "Fraud and corruption",
               "Violence at games", "Abuse in sport"]
 STAGES = ["Arrested or charged", "Pleaded guilty", "Convicted at trial", "Sentenced"]
-LEVELS = ["Professional", "College", "High school", "Youth", "Amateur or other"]
+LEVELS = ["Professional", "College", "High school", "Youth", "Amateur or other", "Not specific"]
 LOG_FIELDS = ["event_id", "case", "date", "stage", "category", "sport", "level", "state", "place",
               "people", "summary", "source_url", "added"]
 
@@ -57,7 +57,7 @@ SPORT = re.compile(
 CRIME = re.compile(r"charg|indict|arrest|plead|pled|guilty|convict|sentenc|prison|jail|federal|prosecut|"
                    r"complaint|accused|alleg|police|felony|misdemeanor|scheme|fraud|brib|launder|assault|abuse",
                    re.I)
-DROP = re.compile(r"fantasy football|\bdraft pick|trade rumor|injury report|box score|highlights|"
+DROP = re.compile(r"\bDUI\b|\bOWI\b|\bDWI\b|domestic (violence|incident)|police chase|\d+ ?mph|fantasy football|\bdraft pick|trade rumor|injury report|box score|highlights|"
                   r"\bpreview\b|predictions?|odds,? picks|betting odds|best bets|player props|"
                   r"video game|\bmovie|\bfilm\b|\bpodcast\b", re.I)
 
@@ -195,7 +195,7 @@ QUERIES = ['"sports betting" charged', '"sports betting" indicted', '"point shav
            'coach charged embezzlement', 'coach arrested "sexual abuse"', '"youth sports" coach charged',
            '"anabolic steroids" charged', 'steroid trafficking arrested', '"Rodchenkov"',
            'referee assaulted charged', 'umpire assaulted charged', 'fan arrested stadium assault',
-           'fans arrested brawl game', 'athlete arrested charged', '"horse racing" doping charged',
+           'fans arrested brawl game', '"horse racing" doping charged', 'coach charged booster OR boosters',
            '"counterfeit tickets" arrested', 'ticket fraud Super Bowl OR "World Cup" arrested']
 
 

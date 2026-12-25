@@ -74,6 +74,10 @@ jobs:
           python collect_escapes.py
         continue-on-error: true
 
+      - name: Crime in Sports
+        run: python collect_sports.py
+        continue-on-error: true
+
       - name: Weekly Crime Report
         run: python make_weekly.py
         continue-on-error: true
