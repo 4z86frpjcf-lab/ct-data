@@ -97,16 +97,16 @@ def doj(cands, days=4, max_pages=12):
         res = d.get("results") or []
         if not res:
             break
-        oldest = None
+        newer = 0
         for r in res:
             seen += 1
             try:
                 when = dt.datetime.utcfromtimestamp(int(r.get("date") or 0))
             except Exception:  # noqa: BLE001
                 continue
-            oldest = when if oldest is None or when < oldest else oldest
             if when < since:
                 continue
+            newer += 1
             title = strip_html(r.get("title"))
             text = " ".join([title, strip_html(r.get("teaser")), strip_html(r.get("body"))[:6000]])
             if not SPORT.search(text) or DROP.search(title):
@@ -123,7 +123,7 @@ def doj(cands, days=4, max_pages=12):
                           "match": text[max(0, m.start() - 120): m.end() + 160],
                           "body": strip_html(r.get("body"))[:3000]}
             added += 1
-        if oldest is not None and oldest < since:
+        if newer == 0:  # a whole page older than `since` (single old items can appear anywhere)
             break
         time.sleep(1)
     print(f"  DOJ: {seen} releases read, {added} new sport candidates")
