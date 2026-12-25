@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:09Z",
+ "updated": "2026-12-25T10:22Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -76,6 +76,11 @@
    "file": "../sports-log.csv",
    "rows": 54,
    "description": "Crime in sports: arrests, charges, pleas and sentences"
+  },
+  {
+   "file": "../corporate-log.csv",
+   "rows": 124,
+   "description": "Corporate crime: criminal cases against companies and executives"
   }
  ]
 }

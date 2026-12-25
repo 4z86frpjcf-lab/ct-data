@@ -82,8 +82,9 @@
 <p>Crimes committed by companies, or by executives in running them, rarely appear in crime statistics. Police count street crime; corporate crime is handled by federal prosecutors and regulators, and the cases are announced one at a time. So we follow the cases. Every day we read the press releases of the U.S. Department of Justice, its divisions and its 94 U.S. Attorney offices, and scan news reports. Each case is checked against its source before it is added.</p>
 <dl>
 <dt>Fraud</dt><dd>Cheating investors, customers, lenders, insurers or the government through a business: securities and accounting fraud, health care fraud by companies, bank fraud, and schemes run by executives.</dd>
+<dt>Money laundering</dt><dd>Laundering criminal money through businesses and banks, and banks and payment companies that break the anti-money-laundering laws.</dd>
 <dt>Environmental crime</dt><dd>Illegal pollution of air, water and land: illegal discharges and dumping, hazardous waste, and lying to regulators about emissions.</dd>
-<dt>Worker safety</dt><dd>Employers prosecuted after workers were killed or put in danger by willful safety violations.</dd>
+<dt>Safety crimes</dt><dd>Endangering workers, consumers or patients: willful safety violations that kill workers, and hiding dangerous defects or injuries from regulators.</dd>
 <dt>Bribery and corruption</dt><dd>Bribing officials at home or abroad, including under the Foreign Corrupt Practices Act, and kickback schemes.</dd>
 <dt>Price-fixing and bid-rigging</dt><dd>Competitors secretly agreeing on prices or rigging bids for contracts, prosecuted under the antitrust laws.</dd>
 <dt>Sanctions, export and customs</dt><dd>Selling to sanctioned countries or buyers, exporting controlled technology without a license, and evading customs duties and tariffs.</dd>
@@ -95,7 +96,7 @@
 <script>
 (function(){
 var B='https://raw.githubusercontent.com/4z86frpjcf-lab/ct-data/main/data/';
-var COL={'Fraud':'#1D4ED8','Environmental crime':'#15803D','Worker safety':'#B91C1C','Bribery and corruption':'#A16207','Price-fixing and bid-rigging':'#7C3AED','Sanctions, export and customs':'#0F766E'};
+var COL={'Fraud':'#1D4ED8','Money laundering':'#0369A1','Environmental crime':'#15803D','Safety crimes':'#B91C1C','Bribery and corruption':'#A16207','Price-fixing and bid-rigging':'#7C3AED','Sanctions, export and customs':'#0F766E'};
 function usd(n){n=Number(n||0);if(n>=1e9)return '$'+(n/1e9).toFixed(n>=1e10?0:1)+' billion';if(n>=1e6)return '$'+(n/1e6).toFixed(n>=1e7?0:1)+' million';if(n>=1e3)return '$'+Math.round(n/1e3)+',000';return n?'$'+Math.round(n):'$0'}
 function g(i){return document.getElementById(i)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
