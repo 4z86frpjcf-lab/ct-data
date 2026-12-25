@@ -120,7 +120,8 @@ def doj(cands, days=4, max_pages=12):
             cands[cid] = {"id": cid, "kind": "DOJ press release", "title": title[:300], "source": office or "U.S. DOJ",
                           "link": link, "published": when.strftime("%Y-%m-%d"),
                           "found": NOW.strftime("%Y-%m-%dT%H:%MZ"),
-                          "match": text[max(0, m.start() - 120): m.end() + 160]}
+                          "match": text[max(0, m.start() - 120): m.end() + 160],
+                          "body": strip_html(r.get("body"))[:3000]}
             added += 1
         if oldest is not None and oldest < since:
             break
@@ -168,13 +169,16 @@ def doj_backfill(cands, since_date):
                 link = r.get("url") or ""
                 cid = "doj-" + (r.get("uuid") or hashlib.sha1(link.encode()).hexdigest())[:12]
                 if cid in cands:
+                    if not cands[cid].get("body"):
+                        cands[cid]["body"] = strip_html(r.get("body"))[:3000]
                     continue
                 office = ", ".join(c.get("name", "") for c in (r.get("component") or []) if isinstance(c, dict))
                 m = SPORT.search(text)
                 cands[cid] = {"id": cid, "kind": "DOJ press release", "title": title[:300],
                               "source": office or "U.S. DOJ", "link": link, "published": when.strftime("%Y-%m-%d"),
                               "found": NOW.strftime("%Y-%m-%dT%H:%MZ"), "backfill": True,
-                              "match": text[max(0, m.start() - 120): m.end() + 160]}
+                              "match": text[max(0, m.start() - 120): m.end() + 160],
+                              "body": strip_html(r.get("body"))[:3000]}
                 added += 1
             if older:
                 break
