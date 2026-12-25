@@ -170,6 +170,7 @@ DAILY = [
     ("shootings-log.csv", "Murders and shootings log"),
     ("escapes-log.csv", "Escapes from prisons, jails and police custody"),
     ("sports-log.csv", "Crime in sports: arrests, charges, pleas and sentences"),
+    ("corporate-log.csv", "Corporate crime: criminal cases against companies and executives"),
 ]
 for fn, desc in DAILY:
     p = os.path.join(D, fn)

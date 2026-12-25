@@ -46,27 +46,40 @@ OFFENDERS = ["Company", "Executives", "Company and executives"]
 LOG_FIELDS = ["event_id", "case", "date", "stage", "category", "offender", "company", "industry", "state", "place",
               "people", "penalty_usd", "summary", "source_url", "added"]
 
-TITLE_CORP = re.compile(
-    r"\b(Inc|LLC|L\.L\.C|Corp|Corporation|Company|Companies|Co|Ltd|LLP|PLC|Holdings|Bank|Pharmaceuticals?|"
-    r"firm|corporate|executives?|CEO|CFO|COO|chief executive|chief financial|chief operating|founder)\b", re.I)
+ENT = (r"(Inc\.?|LLC|L\.L\.C\.|Corp\.?|Corporation|Company|Co\.|Ltd\.?|LLP|PLC|Holdings|Pharmaceuticals?|"
+       r"Companies|Group|Partners|Industries|Enterprises|Technologies|Labs?|Laboratories|firm|manufacturer|"
+       r"conglomerate|corporations?)")
+COMPANY = re.compile(ENT + r"[\s,]{0,3}.{0,80}?\b(plead|pleads|pled|agree|agrees|admit|admits|charged|indicted|"
+                     r"sentenced|convicted|fined|enters|ordered|to pay|resolve)", re.I)
 TOPIC = re.compile(
     r"deferred prosecution|non-prosecution agreement|Foreign Corrupt Practices|\bFCPA\b|Clean Water Act|"
     r"Clean Air Act|hazardous waste|\bRCRA\b|antitrust|price[- ]fixing|bid[- ]rigging|Sherman Act|"
-    r"export control|sanctions? (evasion|violations?)|\bIEEPA\b|tariffs?|customs duties|\bOSHA\b|"
-    r"worker.{0,30}(death|died|killed)|workplace (death|fatality)|criminal (fine|penalty|penalties)|"
-    r"criminal resolution|illegal(ly)? dump|pollut|accounting fraud|securities fraud|Ponzi|"
-    r"market manipulation|Bank Secrecy Act", re.I)
+    r"export control|sanctions|\bIEEPA\b|customs duties|tariff|\bOSHA\b|worker.{0,30}(death|died|killed)|"
+    r"workplace (death|fatality)|pollut|illegal(ly)? dump|Bank Secrecy Act|anti-money laundering|"
+    r"Safe Drinking Water|Toxic Substances|pesticide", re.I)
+EXEC = re.compile(r"\b(CEO|CFO|COO|chief \w+ officer|executive|founder|co-founder|president)\b", re.I)
+AMOUNT = re.compile(r"\$\s?(\d+(?:\.\d+)?)\s?(million|billion)", re.I)
 CRIME = re.compile(r"charg|indict|plead|pled|guilty|convict|sentenc|prison|criminal|prosecut|deferred|"
-                   r"non-prosecution|admit", re.I)
+                   r"non-prosecution|admit|penalty", re.I)
 CIVIL = re.compile(r"False Claims Act|civil (settlement|penalt|complaint|action|lawsuit|suit)|"
                    r"to resolve (civil )?allegations|consent decree|injunction|forfeiture complaint|"
                    r"\bsettles?\b|settlement", re.I)
 DROP = re.compile(r"\bopinion\b|\bpodcast\b|\bwebinar\b|job fair|outreach|\bremarks\b|statement on|"
-                  r"announces new|guidance|fantasy|preview", re.I)
+                  r"announces new|guidance|robber|robbery|\bATM\b|carjack|firearm|drug trafficking|fentanyl|"
+                  r"child (sexual|pornography|exploitation)|murder", re.I)
+
+
+def _big(text):
+    for m in AMOUNT.finditer(text):
+        v = float(m.group(1)) * (1000 if m.group(2).lower() == "billion" else 1)
+        if v >= 10:
+            return True
+    return False
 
 
 def keep(title, teaser):
-    """Narrow DOJ releases to likely corporate criminal cases. The review makes the decision."""
+    """Narrow DOJ releases to likely corporate criminal cases: a company as defendant, a corporate crime topic,
+    or an executive in a scheme of $10 million or more. The review makes the decision."""
     head = title + " " + teaser
     if DROP.search(title):
         return None
@@ -74,7 +87,13 @@ def keep(title, teaser):
         return None
     if not CRIME.search(head):
         return None
-    return TOPIC.search(head) or TITLE_CORP.search(title)
+    m = TOPIC.search(head) or COMPANY.search(title)
+    if m:
+        return m
+    e = EXEC.search(title)
+    if e and _big(head):
+        return e
+    return None
 
 
 def fetch(url, timeout=90):
@@ -114,10 +133,10 @@ def _cand(r, when, backfill=False):
     return c
 
 
-def doj(cands, since, max_pages=14, backfill=False):
+def doj(cands, since, max_pages=14, backfill=False, start_page=0):
     """DOJ press releases newest first, back to `since` (a datetime)."""
     added, seen = 0, 0
-    for page in range(max_pages):
+    for page in range(start_page, start_page + max_pages):
         url = ("https://www.justice.gov/api/v1/press_releases.json?"
                + urllib.parse.urlencode({"sort": "created", "direction": "DESC", "pagesize": 50, "page": page}))
         d = None
@@ -295,10 +314,14 @@ def main():
     cpath = os.path.join(DATA, "corporate-candidates.json")
     cands = {c["id"]: c for c in load_json("corporate-candidates.json", [])}
     back = os.environ.get("CORP_BACKFILL_SINCE")
+    if os.environ.get("CORP_REFILTER"):
+        before = len(cands)
+        cands = {k: v for k, v in cands.items() if v["kind"] != "DOJ press release" or keep(v["title"], v.get("teaser", ""))}
+        print(f"refilter: {before} -> {len(cands)}")
     if back:
         print(f"DOJ catch-up back to {back}")
         doj(cands, dt.datetime.fromisoformat(back), max_pages=int(os.environ.get("CORP_BACKFILL_PAGES", "400")),
-            backfill=True)
+            backfill=True, start_page=int(os.environ.get("CORP_BACKFILL_START", "0")))
     else:
         print("DOJ press releases: searching")
         try:

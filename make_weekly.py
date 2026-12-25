@@ -185,6 +185,26 @@ def build(start, end):
              f"{'case' if cases == 1 else 'cases'}, involving {kinds}.")
         sections.append(("Crime in sports", s))
 
+    # Corporate crime (reviewed log): court steps dated this week
+    cor = [r for r in read_log("corporate-log.csv")
+           if start.isoformat() <= (r.get("date") or "") <= end.isoformat()]
+    if cor:
+        cases = len({r["case"] for r in cor})
+        kinds = list_words(sorted({r["category"].lower() for r in cor}))
+        pen = 0.0
+        for r in cor:
+            try:
+                pen += float(r.get("penalty_usd") or 0)
+            except ValueError:
+                pass
+        s = (f"In corporate crime, we logged {word(len(cor))} court {'step' if len(cor) == 1 else 'steps'} "
+             f"this week in {word(cases)} {'case' if cases == 1 else 'cases'} against companies or their "
+             f"executives, involving {kinds}.")
+        if pen >= 1e6:
+            amt = f"{pen / 1e9:.1f} billion" if pen >= 1e9 else f"{round(pen / 1e6):,} million"
+            s += f" Criminal penalties announced came to about {amt} dollars."
+        sections.append(("Corporate crime", s))
+
     intro = f"This is the Crimetracker Live weekly report for the week of {span(start, end)}."
     outro = ("These figures come from city open data and news reports we have checked. Each city publishes on its "
              "own timetable, so some figures run a few days behind. You can look up your own city at "

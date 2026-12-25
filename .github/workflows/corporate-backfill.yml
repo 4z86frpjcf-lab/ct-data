@@ -6,6 +6,10 @@ on:
         description: "Catch up DOJ releases back to this date (YYYY-MM-DD)"
         required: true
         default: "2026-01-01"
+      start:
+        description: "Start at this page of DOJ releases (50 per page, newest first)"
+        required: false
+        default: "0"
 permissions:
   contents: write
 jobs:
@@ -20,6 +24,8 @@ jobs:
       - name: Catch up
         env:
           CORP_BACKFILL_SINCE: ${{ inputs.since }}
+          CORP_BACKFILL_START: ${{ inputs.start }}
+          CORP_REFILTER: "1"
         run: python collect_corporate.py
       - name: Save
         run: |
