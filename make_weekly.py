@@ -174,6 +174,17 @@ def build(start, end):
     else:
         sections.append(("Escapes", "We found no new escapes from custody in the news this week."))
 
+    # Crime in sports (reviewed log): court steps dated this week
+    spt = [r for r in read_log("sports-log.csv")
+           if start.isoformat() <= (r.get("date") or "") <= end.isoformat()]
+    if spt:
+        cases = len({r["case"] for r in spt})
+        kinds = list_words(sorted({r["category"].lower() for r in spt}))
+        s = (f"In crime connected with sport, we logged {word(len(spt))} court "
+             f"{'step' if len(spt) == 1 else 'steps'} this week in {word(cases)} "
+             f"{'case' if cases == 1 else 'cases'}, involving {kinds}.")
+        sections.append(("Crime in sports", s))
+
     intro = f"This is the Crimetracker Live weekly report for the week of {span(start, end)}."
     outro = ("These figures come from city open data and news reports we have checked. Each city publishes on its "
              "own timetable, so some figures run a few days behind. You can look up your own city at "

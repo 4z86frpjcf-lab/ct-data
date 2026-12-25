@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:11Z",
+ "updated": "2026-12-25T08:09Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -64,13 +64,18 @@
   },
   {
    "file": "../shootings-log.csv",
-   "rows": 124,
+   "rows": 179,
    "description": "Murders and shootings log"
   },
   {
    "file": "../escapes-log.csv",
    "rows": 3,
    "description": "Escapes from prisons, jails and police custody"
+  },
+  {
+   "file": "../sports-log.csv",
+   "rows": 54,
+   "description": "Crime in sports: arrests, charges, pleas and sentences"
   }
  ]
 }
