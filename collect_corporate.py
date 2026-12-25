@@ -152,22 +152,22 @@ def doj(cands, since, max_pages=14, backfill=False, start_page=0):
         res = d.get("results") or []
         if not res:
             break
-        oldest = None
+        newer = 0
         for r in res:
             seen += 1
             try:
                 when = dt.datetime.utcfromtimestamp(int(r.get("date") or 0))
             except Exception:  # noqa: BLE001
                 continue
-            oldest = when if oldest is None or when < oldest else oldest
             if when < since:
                 continue
+            newer += 1
             c = _cand(r, when, backfill)
             if not c or c["id"] in cands:
                 continue
             cands[c["id"]] = c
             added += 1
-        if oldest is not None and oldest < since:
+        if newer == 0:  # a whole page older than `since` (single old items can appear anywhere)
             break
         time.sleep(1)
     print(f"  DOJ: {seen} releases read, {added} new corporate candidates")
