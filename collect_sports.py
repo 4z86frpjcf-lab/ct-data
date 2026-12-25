@@ -294,7 +294,20 @@ def summarize(rows, review, pending):
     }
 
 
+def write_summary():
+    """Rebuild data/sports.json from the log and review file without searching (used after a review)."""
+    cands = load_json("sports-candidates.json", [])
+    review = load_json("sports-review.json", {})
+    pending = sum(1 for c in cands if c["id"] not in review)
+    result = {"updated": NOW.strftime("%Y-%m-%dT%H:%MZ"), "log": summarize(read_log(), review, pending)}
+    with open(os.path.join(DATA, "sports.json"), "w") as f:
+        json.dump(result, f, indent=1)
+    print(f"Wrote sports.json ({pending} awaiting review)")
+
+
 def main():
+    if "--summary-only" in sys.argv:
+        return write_summary()
     os.makedirs(DATA, exist_ok=True)
     cpath = os.path.join(DATA, "sports-candidates.json")
     cands = {c["id"]: c for c in load_json("sports-candidates.json", [])}

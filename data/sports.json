@@ -1,30 +1,31 @@
 {
- "updated": "2026-12-25T07:10Z",
+ "updated": "2026-12-25T07:28Z",
  "log": {
   "since": "2025-12-25",
-  "events_12m": 46,
-  "cases_12m": 30,
-  "people_charged_12m": 60,
-  "events_30d": 7,
+  "events_12m": 54,
+  "cases_12m": 35,
+  "people_charged_12m": 66,
+  "events_30d": 10,
   "by_category": {
    "Betting and game-fixing": 15,
    "Doping and drug trafficking": 6,
-   "Fraud and corruption": 13,
-   "Violence at games": 2,
-   "Abuse in sport": 10
+   "Fraud and corruption": 17,
+   "Violence at games": 3,
+   "Abuse in sport": 13
   },
   "by_stage": {
-   "Arrested or charged": 13,
-   "Pleaded guilty": 17,
+   "Arrested or charged": 18,
+   "Pleaded guilty": 19,
    "Convicted at trial": 4,
-   "Sentenced": 12
+   "Sentenced": 13
   },
   "by_level": {
    "Professional": 15,
    "College": 9,
    "High school": 6,
-   "Youth": 10,
-   "Not specific": 6
+   "Youth": 16,
+   "Amateur or other": 1,
+   "Not specific": 7
   },
   "by_sport": {
    "Basketball": 18,
@@ -32,23 +33,23 @@
    "Gymnastics": 4,
    "Bodybuilding and fitness": 4,
    "Softball": 3,
+   "Football": 3,
+   "Youth sports club": 3,
    "Motocross": 2,
    "Sports betting": 2,
-   "Baseball": 2,
-   "Tumbling and acrobatics": 2,
-   "Football": 2
+   "Baseball": 2
   },
   "by_state": {
    "Pennsylvania": 10,
    "Florida": 5,
+   "Maryland": 5,
    "New York": 5,
    "Missouri": 4,
    "California": 3,
    "Louisiana": 3,
-   "Maryland": 2,
+   "Massachusetts": 3,
    "Illinois": 2,
-   "Georgia": 2,
-   "Texas": 2
+   "Georgia": 2
   },
   "by_month": {
    "2026-01": {
@@ -75,7 +76,7 @@
    "2026-04": {
     "Betting and game-fixing": 2,
     "Doping and drug trafficking": 0,
-    "Fraud and corruption": 2,
+    "Fraud and corruption": 3,
     "Violence at games": 0,
     "Abuse in sport": 0
    },
@@ -98,12 +99,12 @@
     "Doping and drug trafficking": 0,
     "Fraud and corruption": 1,
     "Violence at games": 0,
-    "Abuse in sport": 0
+    "Abuse in sport": 1
    },
    "2026-08": {
     "Betting and game-fixing": 0,
     "Doping and drug trafficking": 1,
-    "Fraud and corruption": 0,
+    "Fraud and corruption": 1,
     "Violence at games": 0,
     "Abuse in sport": 0
    },
@@ -117,7 +118,7 @@
    "2026-10": {
     "Betting and game-fixing": 3,
     "Doping and drug trafficking": 0,
-    "Fraud and corruption": 1,
+    "Fraud and corruption": 2,
     "Violence at games": 1,
     "Abuse in sport": 2
    },
@@ -126,17 +127,41 @@
     "Doping and drug trafficking": 1,
     "Fraud and corruption": 0,
     "Violence at games": 0,
-    "Abuse in sport": 0
+    "Abuse in sport": 1
    },
    "2026-12": {
     "Betting and game-fixing": 4,
     "Doping and drug trafficking": 0,
-    "Fraud and corruption": 1,
-    "Violence at games": 1,
-    "Abuse in sport": 1
+    "Fraud and corruption": 2,
+    "Violence at games": 2,
+    "Abuse in sport": 2
    }
   },
   "latest": [
+   {
+    "date": "2026-12-24",
+    "stage": "Pleaded guilty",
+    "category": "Abuse in sport",
+    "sport": "Soccer",
+    "level": "Youth",
+    "state": "New Jersey",
+    "place": "Medford",
+    "people": "1",
+    "summary": "The youth soccer coach charged with exposing himself to girls during a youth tournament pleaded guilty.",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3kzaXBFV2l1dW4yckozWVJmUVFjWmFfeVBfQUJlU2Fyc3EtTXA4R3JMWlZvelVLczNFZG9PMTRRMTZCaVRlejVyTUdiWVNGcUxRVVFob3FpWkc3eGY3ckUzWnN3TW5BakdJVi01NWpjSXhrR2F0WjNDVWNKZVp6dTZadWlueTVjOUtBa3B6N0JqQUFfcEt6X0VQS0t2elh0SWMwaUQxLVFpanVsQXdldmYtZlbSAd8BQVVfeXFMT2tpQmd5Yzdwc1Z5NWVENUFnS0txNzZTSTFNVHFWU1g3V1I4Z3JsVl9CQWFRTC0xa1F2ZENOelEwUHBJRHg3MlFpYmZFYWtmQzl2bDVQOU9oWVFYM0hZcVhieXo2eE9XTjQxdHZmQVRxSEJSc3lQMnJNVUJEd2pfTnY4cTl4LUxTR3BKbi0ya3hvNmZ4Umg0cWJzOXlYdGVscExrOEZXNkdBcFBBUG40MTgxanBCRHp3U3FSRVFJc192Z3V3aFEtVzhkWmJYcVpRWFI0bUNlLXlZUUpMWHRscw?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "stage": "Sentenced",
+    "category": "Fraud and corruption",
+    "sport": "Youth sports club",
+    "level": "Youth",
+    "state": "Maryland",
+    "place": "Pasadena",
+    "people": "1",
+    "summary": "The former youth athletic club treasurer was sentenced to 18 months of home detention and five years of probation and ordered to repay the club.",
+    "source_url": "https://foxbaltimore.com/news/local/pasadena-woman-sentenced-stealing-238k-athletic-club-tax-fraud"
+   },
    {
     "date": "2026-12-22",
     "stage": "Arrested or charged",
@@ -160,6 +185,18 @@
     "people": "1",
     "summary": "A jury convicted the former agent of professional supercross and motocross racers of wire fraud for stealing from his clients.",
     "source_url": "https://www.justice.gov/usao-mdfl/pr/jury-convicts-former-sports-agent-top-professional-supercross-and-motocross-racers"
+   },
+   {
+    "date": "2026-12-12",
+    "stage": "Arrested or charged",
+    "category": "Violence at games",
+    "sport": "Hockey",
+    "level": "Amateur or other",
+    "state": "Massachusetts",
+    "place": "Attleboro",
+    "people": "1",
+    "summary": "A semi-professional hockey coach was charged with felony assault after allegedly leaping onto the ice and knocking a referee unconscious during a game; he pleaded not guilty on Dec. 23.",
+    "source_url": "https://www.bostonglobe.com/2026/12/13/metro/hockey-coach-assaults-referee/"
    },
    {
     "date": "2026-12-11",
@@ -244,6 +281,30 @@
     "people": "4",
     "summary": "Four members of a multistate steroid-trafficking organization were indicted on federal drug conspiracy charges.",
     "source_url": "https://www.justice.gov/usao-edla/pr/members-multistate-steroid-trafficking-organization-indicted-drug-conspiracy"
+   },
+   {
+    "date": "2026-11-05",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Rowing",
+    "level": "Youth",
+    "state": "Massachusetts",
+    "place": "Barnstable",
+    "people": "1",
+    "summary": "A former youth rowing coach was arrested on child rape charges involving a rower he coached on Cape Cod in 2007-2009; 26 more counts followed in December after a second accuser came forward.",
+    "source_url": "https://www.nbcboston.com/news/local/cape-cod-rowing-coach-new-counts/4067086/"
+   },
+   {
+    "date": "2026-10-30",
+    "stage": "Pleaded guilty",
+    "category": "Fraud and corruption",
+    "sport": "Youth sports club",
+    "level": "Youth",
+    "state": "Maryland",
+    "place": "Pasadena",
+    "people": "1",
+    "summary": "The former youth athletic club treasurer pleaded guilty to a theft scheme of more than $238,000 and filing a false tax return.",
+    "source_url": "https://www.wmar2news.com/news/region/anne-arundel-county/kelley-ann-haley-former-pasadena-youth-club-treasurer-guilty-plea-stealing-nov-5-2026"
    },
    {
     "date": "2026-10-30",
@@ -256,69 +317,33 @@
     "people": "3",
     "summary": "Three gang members were sentenced to life in prison for a 2017 double killing outside a high school basketball game.",
     "source_url": "https://www.justice.gov/usao-edla/pr/byrd-gang-members-sentenced-life-imprisonment-2017-double-homicide-committed-outside"
-   },
-   {
-    "date": "2026-10-26",
-    "stage": "Pleaded guilty",
-    "category": "Betting and game-fixing",
-    "sport": "Basketball",
-    "level": "College",
-    "state": "Pennsylvania",
-    "place": "Philadelphia",
-    "people": "1",
-    "summary": "A \"fixer\" who recruited college players pleaded guilty to bribery in sporting contests and wire fraud.",
-    "source_url": "https://www.justice.gov/usao-edpa/pr/fixer-pleads-guilty-role-bribery-and-point-shaving-scheme-rig-ncaa-mens-basketball"
-   },
-   {
-    "date": "2026-10-23",
-    "stage": "Sentenced",
-    "category": "Fraud and corruption",
-    "sport": "Basketball",
-    "level": "Professional",
-    "state": "Texas",
-    "place": "El Paso",
-    "people": "1",
-    "summary": "The promoter behind an 11-year Ponzi scheme built on NBA preseason games was sentenced to 51 months in prison.",
-    "source_url": "https://www.justice.gov/usao-wdtx/pr/el-paso-man-sentenced-defrauding-investors-third-party-nba-preseason-game-promoter"
-   },
-   {
-    "date": "2026-10-15",
-    "stage": "Pleaded guilty",
-    "category": "Betting and game-fixing",
-    "sport": "Basketball",
-    "level": "College",
-    "state": "Pennsylvania",
-    "place": "Philadelphia",
-    "people": "1",
-    "summary": "A high-stakes sports gambler pleaded guilty to bribing players to fix Chinese Basketball Association and NCAA games, and to an NBA betting and money-laundering conspiracy.",
-    "source_url": "https://www.justice.gov/usao-edpa/pr/high-stakes-sports-gambler-pleads-guilty-connection-cbancaa-bribery-and-game-fixing"
-   },
-   {
-    "date": "2026-10-15",
-    "stage": "Sentenced",
-    "category": "Abuse in sport",
-    "sport": "Gymnastics",
-    "level": "Youth",
-    "state": "Mississippi",
-    "place": "Hattiesburg",
-    "people": "1",
-    "summary": "A former gymnastics coach was sentenced to 90 years in prison for secretly filming young gymnasts at his gym.",
-    "source_url": "https://www.justice.gov/usao-sdms/pr/former-gymnastics-coach-sentenced-90-years-federal-prison-production-child-sexual"
-   },
-   {
-    "date": "2026-10-13",
-    "stage": "Sentenced",
-    "category": "Betting and game-fixing",
-    "sport": "Basketball",
-    "level": "College",
-    "state": "Pennsylvania",
-    "place": "Philadelphia",
-    "people": "1",
-    "summary": "A leader of the NCAA point-shaving scheme was sentenced to six years in prison and ordered to repay about $1.1 million.",
-    "source_url": "https://www.justice.gov/usao-edpa/pr/jalen-smith-leader-bribery-and-point-shaving-scheme-fix-ncaa-mens-basketball-games"
    }
   ],
   "latest_all": [
+   {
+    "date": "2026-12-24",
+    "stage": "Pleaded guilty",
+    "category": "Abuse in sport",
+    "sport": "Soccer",
+    "level": "Youth",
+    "state": "New Jersey",
+    "place": "Medford",
+    "people": "1",
+    "summary": "The youth soccer coach charged with exposing himself to girls during a youth tournament pleaded guilty.",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3kzaXBFV2l1dW4yckozWVJmUVFjWmFfeVBfQUJlU2Fyc3EtTXA4R3JMWlZvelVLczNFZG9PMTRRMTZCaVRlejVyTUdiWVNGcUxRVVFob3FpWkc3eGY3ckUzWnN3TW5BakdJVi01NWpjSXhrR2F0WjNDVWNKZVp6dTZadWlueTVjOUtBa3B6N0JqQUFfcEt6X0VQS0t2elh0SWMwaUQxLVFpanVsQXdldmYtZlbSAd8BQVVfeXFMT2tpQmd5Yzdwc1Z5NWVENUFnS0txNzZTSTFNVHFWU1g3V1I4Z3JsVl9CQWFRTC0xa1F2ZENOelEwUHBJRHg3MlFpYmZFYWtmQzl2bDVQOU9oWVFYM0hZcVhieXo2eE9XTjQxdHZmQVRxSEJSc3lQMnJNVUJEd2pfTnY4cTl4LUxTR3BKbi0ya3hvNmZ4Umg0cWJzOXlYdGVscExrOEZXNkdBcFBBUG40MTgxanBCRHp3U3FSRVFJc192Z3V3aFEtVzhkWmJYcVpRWFI0bUNlLXlZUUpMWHRscw?oc=5"
+   },
+   {
+    "date": "2026-12-22",
+    "stage": "Sentenced",
+    "category": "Fraud and corruption",
+    "sport": "Youth sports club",
+    "level": "Youth",
+    "state": "Maryland",
+    "place": "Pasadena",
+    "people": "1",
+    "summary": "The former youth athletic club treasurer was sentenced to 18 months of home detention and five years of probation and ordered to repay the club.",
+    "source_url": "https://foxbaltimore.com/news/local/pasadena-woman-sentenced-stealing-238k-athletic-club-tax-fraud"
+   },
    {
     "date": "2026-12-22",
     "stage": "Arrested or charged",
@@ -342,6 +367,18 @@
     "people": "1",
     "summary": "A jury convicted the former agent of professional supercross and motocross racers of wire fraud for stealing from his clients.",
     "source_url": "https://www.justice.gov/usao-mdfl/pr/jury-convicts-former-sports-agent-top-professional-supercross-and-motocross-racers"
+   },
+   {
+    "date": "2026-12-12",
+    "stage": "Arrested or charged",
+    "category": "Violence at games",
+    "sport": "Hockey",
+    "level": "Amateur or other",
+    "state": "Massachusetts",
+    "place": "Attleboro",
+    "people": "1",
+    "summary": "A semi-professional hockey coach was charged with felony assault after allegedly leaping onto the ice and knocking a referee unconscious during a game; he pleaded not guilty on Dec. 23.",
+    "source_url": "https://www.bostonglobe.com/2026/12/13/metro/hockey-coach-assaults-referee/"
    },
    {
     "date": "2026-12-11",
@@ -426,6 +463,30 @@
     "people": "4",
     "summary": "Four members of a multistate steroid-trafficking organization were indicted on federal drug conspiracy charges.",
     "source_url": "https://www.justice.gov/usao-edla/pr/members-multistate-steroid-trafficking-organization-indicted-drug-conspiracy"
+   },
+   {
+    "date": "2026-11-05",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Rowing",
+    "level": "Youth",
+    "state": "Massachusetts",
+    "place": "Barnstable",
+    "people": "1",
+    "summary": "A former youth rowing coach was arrested on child rape charges involving a rower he coached on Cape Cod in 2007-2009; 26 more counts followed in December after a second accuser came forward.",
+    "source_url": "https://www.nbcboston.com/news/local/cape-cod-rowing-coach-new-counts/4067086/"
+   },
+   {
+    "date": "2026-10-30",
+    "stage": "Pleaded guilty",
+    "category": "Fraud and corruption",
+    "sport": "Youth sports club",
+    "level": "Youth",
+    "state": "Maryland",
+    "place": "Pasadena",
+    "people": "1",
+    "summary": "The former youth athletic club treasurer pleaded guilty to a theft scheme of more than $238,000 and filing a false tax return.",
+    "source_url": "https://www.wmar2news.com/news/region/anne-arundel-county/kelley-ann-haley-former-pasadena-youth-club-treasurer-guilty-plea-stealing-nov-5-2026"
    },
    {
     "date": "2026-10-30",
@@ -560,6 +621,18 @@
     "source_url": "https://www.justice.gov/usao-edmo/pr/former-gymnastics-coach-admits-engaging-sexual-activity-two-13-year-olds"
    },
    {
+    "date": "2026-08-24",
+    "stage": "Arrested or charged",
+    "category": "Fraud and corruption",
+    "sport": "Football",
+    "level": "Not specific",
+    "state": "Idaho",
+    "place": "Boise",
+    "people": "2",
+    "summary": "Two men were charged with wire fraud after one allegedly posed as a San Francisco 49ers player to draw about 26 women into fake investments worth about $1.3 million.",
+    "source_url": "https://www.espn.com/story/_/id/49753655"
+   },
+   {
     "date": "2026-08-07",
     "stage": "Arrested or charged",
     "category": "Doping and drug trafficking",
@@ -582,6 +655,18 @@
     "people": "1",
     "summary": "A former booster club treasurer was sentenced to six months in federal prison and ordered to repay the youth club in full.",
     "source_url": "https://www.justice.gov/usao-ndil/pr/winnebago-county-woman-who-embezzled-funds-booster-club-sentenced-six-months-federal"
+   },
+   {
+    "date": "2026-07-01",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Soccer",
+    "level": "Youth",
+    "state": "New Jersey",
+    "place": "Medford",
+    "people": "1",
+    "summary": "A youth soccer coach was charged with lewdness for exposing himself to girls at a youth soccer tournament at a township sports complex.",
+    "source_url": "https://www.njpen.com/youth-soccer-coach-accused-of-exposing-himself-to-young-women-at-medford-sports-complex/"
    },
    {
     "date": "2026-06-29",
@@ -642,6 +727,18 @@
     "people": "1",
     "summary": "A former high school basketball coach was sentenced to 90 months in prison for sending sexually explicit material to students.",
     "source_url": "https://www.justice.gov/usao-edmo/pr/former-basketball-coach-sentenced-90-months-prison-sending-sexually-explicit-photos"
+   },
+   {
+    "date": "2026-04-28",
+    "stage": "Arrested or charged",
+    "category": "Fraud and corruption",
+    "sport": "Youth sports club",
+    "level": "Youth",
+    "state": "Maryland",
+    "place": "Pasadena",
+    "people": "1",
+    "summary": "The former treasurer of a youth athletic club was charged with stealing more than $238,000 from the club.",
+    "source_url": "https://www.aacounty.org/node/16199"
    },
    {
     "date": "2026-04-28",
@@ -872,9 +969,9 @@
     "source_url": "https://www.justice.gov/usao-mdfl/pr/sports-agent-indicted-embezzling-hundreds-thousands-dollars-clients"
    }
   ],
-  "total_logged": 46,
-  "pending_review": 0,
-  "last_review": "2026-12-25T07:09Z",
+  "total_logged": 54,
+  "pending_review": 7,
+  "last_review": "2026-12-25T08:40Z",
   "categories": [
    "Betting and game-fixing",
    "Doping and drug trafficking",

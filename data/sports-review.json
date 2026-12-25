@@ -1,12 +1,4 @@
 {
- "news-9167eed3e3fd": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
- },
- "news-246b80b413b9": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
- },
  "news-e11cef58fbc2": {
   "at": "2026-12-25T07:09Z",
   "decision": "not sport-related crime or no court step"
@@ -31,37 +23,30 @@
   "at": "2026-12-25T07:09Z",
   "decision": "not sport-related crime or no court step"
  },
- "news-28516be9e5df": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
- },
- "news-0ccefcbca2fe": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
- },
- "news-51e86a007277": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
- },
  "news-e4134e945b05": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "medford-coach"
  },
  "news-e89510185653": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-dcb096fb669a": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-a94102df6824": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-667823b17432": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "fake-49er"
  },
  "news-5a614b0c1566": {
   "at": "2026-12-25T07:09Z",
@@ -215,14 +200,6 @@
   "at": "2026-12-25T07:09Z",
   "decision": "not sport-related crime or no court step"
  },
- "news-e7579aef7ec6": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
- },
- "news-fef4bb39f048": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
- },
  "news-ee8a30c0dc5c": {
   "at": "2026-12-25T07:09Z",
   "decision": "not sport-related crime or no court step"
@@ -236,32 +213,39 @@
   "decision": "not sport-related crime or no court step"
  },
  "news-60f163848b30": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-2d4ce825af08": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-3195d33d5a80": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-142a810c81d2": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-9739505e1890": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-79746d3cc373": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-2d79393d8008": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "hockey-ref-attleboro"
  },
  "news-3342576e9245": {
   "at": "2026-12-25T07:09Z",
@@ -476,16 +460,19 @@
   "decision": "not sport-related crime or no court step"
  },
  "news-83441df17567": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "rowing-coach-cape"
  },
  "news-6f9e2c2da364": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "rowing-coach-cape"
  },
  "news-6a0d6da8a7ce": {
-  "at": "2026-12-25T07:09Z",
-  "decision": "not sport-related crime or no court step"
+  "at": "2026-12-25T08:40Z",
+  "decision": "logged",
+  "case": "youth-club-treasurer-md"
  },
  "news-69ad59ba394d": {
   "at": "2026-12-25T07:09Z",
