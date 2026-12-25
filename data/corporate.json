@@ -1,0 +1,148 @@
+{
+ "updated": "2026-12-25T09:59Z",
+ "log": {
+  "since": "2025-12-25",
+  "events_12m": 0,
+  "cases_12m": 0,
+  "companies_12m": 0,
+  "people_charged_12m": 0,
+  "penalties_12m": 0,
+  "penalties_by_category": {},
+  "by_category": {},
+  "by_stage": {},
+  "by_offender": {},
+  "by_industry": {},
+  "by_state": {},
+  "by_month": {
+   "2026-01": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-02": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-03": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-04": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-05": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-06": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-07": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-08": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-09": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-10": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-11": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   },
+   "2026-12": {
+    "Fraud": 0,
+    "Environmental crime": 0,
+    "Worker safety": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
+   }
+  },
+  "penalties_by_month": {
+   "2026-01": 0,
+   "2026-02": 0,
+   "2026-03": 0,
+   "2026-04": 0,
+   "2026-05": 0,
+   "2026-06": 0,
+   "2026-07": 0,
+   "2026-08": 0,
+   "2026-09": 0,
+   "2026-10": 0,
+   "2026-11": 0,
+   "2026-12": 0
+  },
+  "latest_all": [],
+  "total_logged": 0,
+  "pending_review": 783,
+  "last_review": null,
+  "categories": [
+   "Fraud",
+   "Environmental crime",
+   "Worker safety",
+   "Bribery and corruption",
+   "Price-fixing and bid-rigging",
+   "Sanctions, export and customs"
+  ],
+  "stages": [
+   "Charged",
+   "Deferred or non-prosecution agreement",
+   "Pleaded guilty",
+   "Convicted at trial",
+   "Sentenced"
+  ]
+ }
+}
