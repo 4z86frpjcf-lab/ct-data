@@ -1,0 +1,13 @@
+<div class="report nc" id="report" aria-label="Weekly crime report">
+<div class="nc-top"><span class="nc-live"><i></i>WEEKLY REPORT</span><span class="nc-date" id="ctl-wr-title">This week</span><span class="nc-time" id="ctl-nc-time"></span></div>
+<div class="nc-body">
+<button type="button" class="play" id="ctl-wr-play" aria-label="Play the weekly report" style="border:0;padding:0;cursor:pointer;opacity:.5" disabled><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#0F172A"/></svg></button>
+<div class="nc-screen">
+<div class="nc-card off" id="ctl-nc-card" aria-hidden="true"><span class="nc-h" id="ctl-nc-h"></span><span class="nc-big" id="ctl-nc-big"></span><span class="nc-unit" id="ctl-nc-unit"></span><span class="nc-note" id="ctl-nc-note"></span></div>
+<p class="nc-cap idle" id="ctl-nc-cap">Loading this week&rsquo;s report&hellip;</p>
+</div>
+</div>
+<div class="nc-bar" aria-hidden="true"><i id="ctl-nc-prog"></i></div>
+<div class="nc-foot"><span id="ctl-wr-meta">Read by our AI news reporter, with captions</span><a href="#" id="ctl-wr-read" hidden>Read it</a></div>
+<div id="ctl-wr-text" hidden style="color:#CBD5E1;font-size:14px;line-height:1.6;max-height:320px;overflow:auto"></div>
+</div>

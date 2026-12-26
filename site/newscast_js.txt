@@ -1,0 +1,24 @@
+<script>
+(function(){var $=function(i){return document.getElementById(i)};var P=$('ctl-wr-play'),T=$('ctl-wr-title'),C=$('ctl-nc-cap'),K=$('ctl-nc-card'),G=$('ctl-nc-prog'),TM=$('ctl-nc-time'),R=$('ctl-wr-read'),X=$('ctl-wr-text'),BOX=$('report');if(!P||P.getAttribute('data-done'))return;P.setAttribute('data-done','1');
+var W=null,A=null,state='idle',cur=-2,sec=-2,ss=window.speechSynthesis;var IDLE='';
+var PLAY='<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#0F172A"/></svg>',PAUSE='<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="#0F172A"/></svg>';
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function mmss(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
+function set(s){state=s;P.innerHTML=s==='playing'?PAUSE:PLAY;P.setAttribute('aria-label',s==='playing'?'Pause the weekly report':'Play the weekly report');BOX.classList.toggle('on',s==='playing')}
+function caption(t,idle){C.style.opacity=0;setTimeout(function(){C.textContent=t;C.classList.toggle('idle',!!idle);C.style.opacity=1},120)}
+function card(i){if(i===sec)return;sec=i;if(i<0||!W.cards||!W.cards[i]){K.classList.add('off');return}var c=W.cards[i];K.classList.add('off');setTimeout(function(){$('ctl-nc-h').textContent=c.heading;$('ctl-nc-big').textContent=c.big||'';$('ctl-nc-unit').textContent=c.unit||'';var n=$('ctl-nc-note');n.textContent=c.note||'';n.className='nc-note'+(/\u25bc/.test(c.note||'')?' down':'');K.classList.remove('off')},200)}
+function reset(){cur=-2;sec=-2;K.classList.add('off');G.style.width='0';caption(IDLE,true);if(W)TM.textContent=mmss(W.audio_seconds||0);set('idle')}
+function tick(){if(!A||!W.cues)return;var t=A.currentTime,d=A.duration||W.audio_seconds||1;G.style.width=(100*t/d)+'%';TM.textContent=mmss(d-t);var i=-1;for(var k=0;k<W.cues.length;k++){if(W.cues[k].s<=t+0.05)i=k;else break}if(i>=0&&i!==cur){cur=i;caption(W.cues[i].text);card(W.cues[i].sec)}}
+P.addEventListener('click',function(){if(!W)return;
+if(A){if(state==='playing'){A.pause();set('paused');return}var pr=A.play();set('playing');if(pr&&pr.catch)pr.catch(function(){A=null;set('idle');caption('Sorry, the recording could not be played. Tap Read it for the text.',true)});return}
+if(ss){if(state==='playing'){ss.pause();set('paused');return}if(state==='paused'){ss.resume();set('playing');return}ss.cancel();var u=new SpeechSynthesisUtterance(W.script);u.lang='en-US';u.rate=0.98;u.onend=reset;u.onerror=reset;ss.speak(u);set('playing');caption('Playing this week\u2019s report. Tap Read it to follow the text.',true);return}
+X.hidden=false});
+R.addEventListener('click',function(e){e.preventDefault();X.hidden=!X.hidden;R.textContent=X.hidden?'Read it':'Hide text'});
+fetch('https://raw.githubusercontent.com/4z86frpjcf-lab/ct-data/main/data/weekly.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){W=j;
+T.textContent=(j.title||'').replace(/^Weekly Crime Report:\s*/,'');
+IDLE='Press play for this week\u2019s crime news'+(j.audio_seconds?' \u2014 about '+(j.audio_seconds<90?'a minute':Math.round(j.audio_seconds/60)+' minutes'):'')+'.';
+X.innerHTML='<p>'+esc(j.intro)+'</p>'+j.sections.map(function(s){return '<p><strong style="color:#fff">'+esc(s.heading)+'.</strong> '+esc(s.text)+'</p>'}).join('')+'<p>'+esc(j.outro)+'</p>';R.hidden=false;
+if(j.audio){A=new Audio('https://cdn.jsdelivr.net/gh/4z86frpjcf-lab/ct-data@main/data/'+j.audio);A.preload='metadata';A.addEventListener('timeupdate',tick);A.addEventListener('ended',function(){A.currentTime=0;reset()})}
+if(!A&&!ss){IDLE='Tap Read it for this week\u2019s report.';P.style.display='none'}
+P.disabled=false;P.style.opacity='1';reset()}).catch(function(){caption('This week\u2019s report could not be loaded.',true)})})();
+</script>

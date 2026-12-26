@@ -1,0 +1,25 @@
+#ctl-home .report{gap:10px;padding:14px 16px;border:1px solid #334155}
+#ctl-home .nc-top{display:flex;align-items:center;gap:10px;font-size:12px;color:#94A3B8;letter-spacing:.04em}
+#ctl-home .nc-live{display:inline-flex;align-items:center;gap:6px;background:#DC2626;color:#fff;font-weight:700;letter-spacing:.08em;padding:3px 8px;border-radius:4px;font-size:11px}
+#ctl-home .nc-live i{width:7px;height:7px;border-radius:50%;background:#fff;display:inline-block}
+#ctl-home .nc.on .nc-live i{animation:ctlblink 1.2s infinite}
+@keyframes ctlblink{50%{opacity:.25}}
+#ctl-home .nc-date{color:#E2E8F0;font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ctl-home .nc-time{font-variant-numeric:tabular-nums}
+#ctl-home .nc-body{display:flex;gap:14px;align-items:center}
+#ctl-home .nc .play{flex:none;width:52px;height:52px}
+#ctl-home .nc-screen{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+#ctl-home .nc-card{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;min-height:26px;transition:opacity .35s}
+#ctl-home .nc-card.off{opacity:0}
+#ctl-home .nc-h{background:#fff;color:#0F172A;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:3px}
+#ctl-home .nc-big{font-family:'Space Grotesk',Inter,sans-serif;font-size:22px;font-weight:700;color:#fff;line-height:1}
+#ctl-home .nc-unit{font-size:14px;color:#CBD5E1}
+#ctl-home .nc-note{font-size:13px;font-weight:600;color:#FCA5A5}
+#ctl-home .nc-note.down{color:#86EFAC}
+#ctl-home .nc-cap{margin:0;font-size:16px;line-height:1.45;color:#fff;min-height:4.35em;transition:opacity .25s}
+#ctl-home .nc-cap.idle{color:#CBD5E1;font-size:15px}
+#ctl-home .nc-bar{height:4px;border-radius:2px;background:#334155;overflow:hidden}
+#ctl-home .nc-bar i{display:block;height:100%;width:0;background:#DC2626;transition:width .25s linear}
+#ctl-home .nc-foot{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#94A3B8}
+#ctl-home .nc-foot a{color:#fff;font-weight:600}
+@media (max-width:640px){#ctl-home .nc-cap{font-size:15px}#ctl-home .nc-big{font-size:20px}}
