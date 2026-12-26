@@ -27,5 +27,99 @@
  "built": "2026-12-23T21:30Z",
  "audio": "weekly/2026-12-20.mp3",
  "audio_seconds": 68,
- "voice": "en_US-ryan-high"
+ "voice": "en_US-ryan-high",
+ "cues": [
+  {
+   "s": 0.0,
+   "e": 5.68,
+   "sec": -1,
+   "text": "This is the Crimetracker Live weekly report for the week of December 14 to 20, 2026."
+  },
+  {
+   "s": 6.03,
+   "e": 16.74,
+   "sec": 0,
+   "text": "Across the 17 cities and counties we follow, police recorded 10,364 serious crimes in their latest full week of figures, 8 percent fewer than the week before."
+  },
+  {
+   "s": 17.09,
+   "e": 25.78,
+   "sec": 0,
+   "text": "Of these, 1,861 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults."
+  },
+  {
+   "s": 26.13,
+   "e": 29.15,
+   "sec": 0,
+   "text": "The biggest fall was in Austin, down 15 percent."
+  },
+  {
+   "s": 29.5,
+   "e": 40.25,
+   "sec": 1,
+   "text": "In the 9 cities and counties whose 911 records we follow, people made 52,616 calls to police in the latest week, 6 percent fewer than the week before."
+  },
+  {
+   "s": 40.6,
+   "e": 49.13,
+   "sec": 2,
+   "text": "Police in the 8 cities and counties we follow made 1,874 arrests in the latest week, 4 percent fewer than the week before."
+  },
+  {
+   "s": 49.48,
+   "e": 54.23,
+   "sec": 3,
+   "text": "We logged one escape from custody this week, involving one person, in Georgia."
+  },
+  {
+   "s": 54.58,
+   "e": 56.48,
+   "sec": 3,
+   "text": "The person has already been caught."
+  },
+  {
+   "s": 56.83,
+   "e": 60.49,
+   "sec": -1,
+   "text": "These figures come from city open data and news reports we have checked."
+  },
+  {
+   "s": 60.84,
+   "e": 65.5,
+   "sec": -1,
+   "text": "Each city publishes on its own timetable, so some figures run a few days behind."
+  },
+  {
+   "s": 65.85,
+   "e": 68.47,
+   "sec": -1,
+   "text": "You can look up your own city at crimetracker.live."
+  }
+ ],
+ "cards": [
+  {
+   "heading": "Reported crimes",
+   "big": "10,364",
+   "unit": "serious crimes",
+   "note": "\u25bc 8% on the week before"
+  },
+  {
+   "heading": "911 calls",
+   "big": "52,616",
+   "unit": "calls",
+   "note": "\u25bc 6% on the week before"
+  },
+  {
+   "heading": "Arrests",
+   "big": "1,874",
+   "unit": "arrests",
+   "note": "\u25bc 4% on the week before"
+  },
+  {
+   "heading": "Escapes",
+   "big": "1",
+   "unit": "escape",
+   "note": ""
+  }
+ ]
 }
