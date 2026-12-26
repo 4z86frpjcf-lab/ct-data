@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T18:51Z",
+ "updated": "2026-12-26T19:38Z",
  "log": {
   "since": "2025-12-26",
-  "events_12m": 131,
-  "cases_12m": 116,
-  "companies_12m": 37,
-  "people_charged_12m": 62,
+  "events_12m": 132,
+  "cases_12m": 117,
+  "companies_12m": 38,
+  "people_charged_12m": 63,
   "penalties_12m": 6837000269,
   "penalties_by_category": {
    "Fraud": 5395479025,
@@ -20,13 +20,13 @@
    "Fraud": 60,
    "Money laundering": 6,
    "Environmental crime": 19,
-   "Safety crimes": 15,
+   "Safety crimes": 16,
    "Bribery and corruption": 15,
    "Price-fixing and bid-rigging": 7,
    "Sanctions, export and customs": 9
   },
   "by_stage": {
-   "Charged": 29,
+   "Charged": 30,
    "Deferred or non-prosecution agreement": 9,
    "Pleaded guilty": 36,
    "Convicted at trial": 11,
@@ -35,7 +35,7 @@
   "by_offender": {
    "Company": 26,
    "Executives": 92,
-   "Company and executives": 13
+   "Company and executives": 14
   },
   "by_industry": {
    "Health care": 23,
@@ -102,7 +102,7 @@
     "Fraud": 7,
     "Money laundering": 0,
     "Environmental crime": 3,
-    "Safety crimes": 0,
+    "Safety crimes": 1,
     "Bribery and corruption": 2,
     "Price-fixing and bid-rigging": 1,
     "Sanctions, export and customs": 0
@@ -1378,6 +1378,20 @@
    },
    {
     "date": "2026-05-12",
+    "stage": "Charged",
+    "category": "Safety crimes",
+    "offender": "Company and executives",
+    "company": "Synergy Marine Pte Ltd and Synergy Maritime Pte Ltd",
+    "industry": "Shipping",
+    "state": "Maryland",
+    "place": "Baltimore",
+    "people": "1",
+    "penalty_usd": "0",
+    "summary": "The operators of the container ship that struck and collapsed a Baltimore bridge, killing six workers, and their technical superintendent were indicted for conspiracy, failing to report a known hazardous condition to the Coast Guard, obstructing the federal investigation and lying to investigators, and the companies also for pollution violations.",
+    "source_url": "https://www.justice.gov/opa/pr/foreign-operators-and-technical-superintendent-mv-dali-indicted-roles-key-bridge-crash"
+   },
+   {
+    "date": "2026-05-12",
     "stage": "Pleaded guilty",
     "category": "Bribery and corruption",
     "offender": "Executives",
@@ -2021,9 +2035,9 @@
     "source_url": "https://www.justice.gov/opa/pr/south-carolina-laboratory-pleads-guilty-and-agrees-pay-least-68m-settle-allegations"
    }
   ],
-  "total_logged": 131,
-  "pending_review": 38,
-  "last_review": "2026-12-25T19:40Z",
+  "total_logged": 132,
+  "pending_review": 0,
+  "last_review": "2026-12-26T19:45Z",
   "categories": [
    "Fraud",
    "Money laundering",
