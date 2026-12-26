@@ -22,4 +22,4 @@
 #ctl-home .nc-bar i{display:block;height:100%;width:0;background:#DC2626;transition:width .25s linear}
 #ctl-home .nc-foot{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#94A3B8}
 #ctl-home .nc-foot a{color:#fff;font-weight:600;white-space:nowrap}
-@media (max-width:640px){#ctl-home .nc-card{min-height:68px}#ctl-home .nc-cap,#ctl-home .nc-cap.idle{font-size:15px;height:63px}#ctl-home .nc-big{font-size:20px}}
+@media (max-width:640px){#ctl-home .nc-card{min-height:68px}#ctl-home .nc-cap,#ctl-home .nc-cap.idle{font-size:15px;line-height:1.4;height:64px}#ctl-home .nc-big{font-size:20px}}
