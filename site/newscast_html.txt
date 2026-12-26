@@ -8,6 +8,6 @@
 </div>
 </div>
 <div class="nc-bar" aria-hidden="true"><i id="ctl-nc-prog"></i></div>
-<div class="nc-foot"><span id="ctl-wr-meta">Read by our AI news reporter, with captions</span><a href="#" id="ctl-wr-read" hidden>Read it</a></div>
+<div class="nc-foot"><span id="ctl-wr-meta">Read by our AI news reporter</span><a href="#" id="ctl-wr-read" hidden>Read it</a></div>
 <div id="ctl-wr-text" hidden style="color:#CBD5E1;font-size:14px;line-height:1.6;max-height:320px;overflow:auto"></div>
 </div>

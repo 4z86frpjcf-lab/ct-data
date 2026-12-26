@@ -16,7 +16,7 @@ if(ss){if(state==='playing'){ss.pause();set('paused');return}if(state==='paused'
 X.hidden=false});
 R.addEventListener('click',function(e){e.preventDefault();X.hidden=!X.hidden;R.textContent=X.hidden?'Read it':'Hide text'});
 fetch('https://raw.githubusercontent.com/4z86frpjcf-lab/ct-data/main/data/weekly.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){W=j;
-T.textContent=(j.title||'').replace(/^Weekly Crime Report:\s*/,'');
+var M3=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];try{var a=new Date(j.week_start+'T12:00:00'),b=new Date(j.week_end+'T12:00:00');T.textContent=M3[a.getMonth()]+' '+a.getDate()+'\u2013'+(a.getMonth()===b.getMonth()?'':M3[b.getMonth()]+' ')+b.getDate()+', '+b.getFullYear();T.title=j.title}catch(e){T.textContent=(j.title||'').replace(/^Weekly Crime Report:\s*/,'')}
 IDLE='Press play for this week\u2019s crime news'+(j.audio_seconds?' \u2014 about '+(j.audio_seconds<90?'a minute':Math.round(j.audio_seconds/60)+' minutes'):'')+'.';
 X.innerHTML='<p>'+esc(j.intro)+'</p>'+j.sections.map(function(s){return '<p><strong style="color:#fff">'+esc(s.heading)+'.</strong> '+esc(s.text)+'</p>'}).join('')+'<p>'+esc(j.outro)+'</p>';R.hidden=false;
 chunks();if(j.audio){A=new Audio('https://cdn.jsdelivr.net/gh/4z86frpjcf-lab/ct-data@main/data/'+j.audio);A.preload='metadata';A.addEventListener('timeupdate',tick);A.addEventListener('ended',function(){A.currentTime=0;reset()})}
