@@ -229,6 +229,21 @@ minneapolis-mn,2026-12-22,Citation,0
 minneapolis-mn,2026-12-22,No arrest,9
 minneapolis-mn,2026-12-22,Not recorded,0
 minneapolis-mn,2026-12-22,Report written,2
+minneapolis-mn,2026-12-23,Arrest,0
+minneapolis-mn,2026-12-23,Citation,1
+minneapolis-mn,2026-12-23,No arrest,2
+minneapolis-mn,2026-12-23,Not recorded,0
+minneapolis-mn,2026-12-23,Report written,0
+minneapolis-mn,2026-12-24,Arrest,0
+minneapolis-mn,2026-12-24,Citation,0
+minneapolis-mn,2026-12-24,No arrest,3
+minneapolis-mn,2026-12-24,Not recorded,0
+minneapolis-mn,2026-12-24,Report written,0
+minneapolis-mn,2026-12-25,Arrest,0
+minneapolis-mn,2026-12-25,Citation,1
+minneapolis-mn,2026-12-25,No arrest,6
+minneapolis-mn,2026-12-25,Not recorded,0
+minneapolis-mn,2026-12-25,Report written,1
 philadelphia-pa,2026-11-07,Arrest,8
 philadelphia-pa,2026-11-07,Citation,0
 philadelphia-pa,2026-11-07,No arrest,18
@@ -334,9 +349,9 @@ philadelphia-pa,2026-11-27,Citation,0
 philadelphia-pa,2026-11-27,No arrest,13
 philadelphia-pa,2026-11-27,Not recorded,0
 philadelphia-pa,2026-11-27,Report written,0
-philadelphia-pa,2026-11-28,Arrest,6
+philadelphia-pa,2026-11-28,Arrest,7
 philadelphia-pa,2026-11-28,Citation,0
-philadelphia-pa,2026-11-28,No arrest,27
+philadelphia-pa,2026-11-28,No arrest,35
 philadelphia-pa,2026-11-28,Not recorded,0
 philadelphia-pa,2026-11-28,Report written,0
 philadelphia-pa,2026-11-29,Arrest,11
@@ -369,6 +384,41 @@ philadelphia-pa,2026-12-04,Citation,0
 philadelphia-pa,2026-12-04,No arrest,15
 philadelphia-pa,2026-12-04,Not recorded,0
 philadelphia-pa,2026-12-04,Report written,0
+philadelphia-pa,2026-12-05,Arrest,3
+philadelphia-pa,2026-12-05,Citation,0
+philadelphia-pa,2026-12-05,No arrest,19
+philadelphia-pa,2026-12-05,Not recorded,0
+philadelphia-pa,2026-12-05,Report written,0
+philadelphia-pa,2026-12-06,Arrest,13
+philadelphia-pa,2026-12-06,Citation,0
+philadelphia-pa,2026-12-06,No arrest,21
+philadelphia-pa,2026-12-06,Not recorded,0
+philadelphia-pa,2026-12-06,Report written,0
+philadelphia-pa,2026-12-07,Arrest,6
+philadelphia-pa,2026-12-07,Citation,0
+philadelphia-pa,2026-12-07,No arrest,10
+philadelphia-pa,2026-12-07,Not recorded,0
+philadelphia-pa,2026-12-07,Report written,0
+philadelphia-pa,2026-12-08,Arrest,14
+philadelphia-pa,2026-12-08,Citation,0
+philadelphia-pa,2026-12-08,No arrest,21
+philadelphia-pa,2026-12-08,Not recorded,0
+philadelphia-pa,2026-12-08,Report written,0
+philadelphia-pa,2026-12-09,Arrest,10
+philadelphia-pa,2026-12-09,Citation,0
+philadelphia-pa,2026-12-09,No arrest,17
+philadelphia-pa,2026-12-09,Not recorded,0
+philadelphia-pa,2026-12-09,Report written,0
+philadelphia-pa,2026-12-10,Arrest,4
+philadelphia-pa,2026-12-10,Citation,0
+philadelphia-pa,2026-12-10,No arrest,23
+philadelphia-pa,2026-12-10,Not recorded,0
+philadelphia-pa,2026-12-10,Report written,0
+philadelphia-pa,2026-12-11,Arrest,8
+philadelphia-pa,2026-12-11,Citation,0
+philadelphia-pa,2026-12-11,No arrest,16
+philadelphia-pa,2026-12-11,Not recorded,0
+philadelphia-pa,2026-12-11,Report written,0
 seattle-wa,2026-11-07,Arrest,3
 seattle-wa,2026-11-07,Citation,1
 seattle-wa,2026-11-07,No arrest,7
@@ -599,8 +649,13 @@ seattle-wa,2026-12-22,Citation,0
 seattle-wa,2026-12-22,No arrest,3
 seattle-wa,2026-12-22,Not recorded,0
 seattle-wa,2026-12-22,Report written,1
-seattle-wa,2026-12-23,Arrest,1
+seattle-wa,2026-12-23,Arrest,2
 seattle-wa,2026-12-23,Citation,0
-seattle-wa,2026-12-23,No arrest,4
+seattle-wa,2026-12-23,No arrest,6
 seattle-wa,2026-12-23,Not recorded,0
-seattle-wa,2026-12-23,Report written,0
+seattle-wa,2026-12-23,Report written,1
+seattle-wa,2026-12-24,Arrest,1
+seattle-wa,2026-12-24,Citation,0
+seattle-wa,2026-12-24,No arrest,5
+seattle-wa,2026-12-24,Not recorded,0
+seattle-wa,2026-12-24,Report written,0

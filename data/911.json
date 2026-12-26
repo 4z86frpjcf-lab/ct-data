@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:02Z",
+ "updated": "2026-12-26T18:46Z",
  "categories": [
   "Violence or threats",
   "Theft or break-in",
@@ -67,251 +67,251 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, Call Data",
    "source_url": "https://data.seattle.gov/d/33kz-ixgy",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "phoenix-az": {
-   "data_through": "2026-12-16",
+   "data_through": "2026-12-18",
    "latest_day": {
-    "date": "2026-12-16",
-    "calls": 1517
+    "date": "2026-12-18",
+    "calls": 1490
    },
    "week": {
-    "start": "2026-12-10",
-    "end": "2026-12-16",
-    "calls": 10462
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "calls": 10298
    },
    "previous_week": {
-    "start": "2026-12-03",
-    "end": "2026-12-09",
-    "calls": 10808
+    "start": "2026-12-05",
+    "end": "2026-12-11",
+    "calls": 10591
    },
-   "change_pct": -3.2,
+   "change_pct": -2.8,
    "by_type": {
-    "Violence or threats": 2048,
-    "Theft or break-in": 1034,
-    "Disturbance": 2388,
-    "Traffic": 1585,
-    "Other": 3407
+    "Violence or threats": 1994,
+    "Theft or break-in": 1020,
+    "Disturbance": 2310,
+    "Traffic": 1597,
+    "Other": 3377
    },
    "latest_calls": [
     {
-     "time": "2026-12-16T23:59",
-     "type": "Judicial interference",
-     "category": "Other",
-     "area": "40XX W Seldon La"
+     "time": "2026-12-18T23:59",
+     "type": "Shoplifting",
+     "category": "Theft or break-in",
+     "area": "18XX W Grant St"
     },
     {
-     "time": "2026-12-16T23:56",
-     "type": "Trespassing",
-     "category": "Disturbance",
-     "area": "70XX N 19th Av"
-    },
-    {
-     "time": "2026-12-16T23:53",
-     "type": "Traffic hazard",
-     "category": "Traffic",
-     "area": "S 7th Av & W Watkins St"
-    },
-    {
-     "time": "2026-12-16T23:48",
+     "time": "2026-12-18T23:59",
      "type": "Burglary alarm",
      "category": "Other",
-     "area": "12XX E Washington St"
+     "area": "60XX E Hearn Rd"
     },
     {
-     "time": "2026-12-16T23:47",
-     "type": "Illegal parking",
-     "category": "Traffic",
-     "area": "285XX N Black Canyon Ac"
+     "time": "2026-12-18T23:56",
+     "type": "Fight",
+     "category": "Violence or threats",
+     "area": "2XX E Washington St"
+    },
+    {
+     "time": "2026-12-18T23:51",
+     "type": "Trespassing",
+     "category": "Disturbance",
+     "area": "210XX N Tatum Bl"
+    },
+    {
+     "time": "2026-12-18T23:51",
+     "type": "Shots fired",
+     "category": "Violence or threats",
+     "area": "N 29th St & E Beverly La"
     }
    ],
    "name": "Phoenix, AZ",
    "source": "Phoenix Police Department, Calls for Service",
    "source_url": "https://www.phoenixopendata.com/dataset/calls-for-service",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "san-francisco-ca": {
-   "data_through": "2026-12-24",
+   "data_through": "2026-12-25",
    "latest_day": {
-    "date": "2026-12-24",
-    "calls": 536
+    "date": "2026-12-25",
+    "calls": 498
    },
    "week": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "calls": 3630
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "calls": 3518
    },
    "previous_week": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
-    "calls": 4419
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "calls": 4439
    },
-   "change_pct": -17.9,
+   "change_pct": -20.7,
    "by_type": {
-    "Violence or threats": 925,
+    "Violence or threats": 912,
     "Theft or break-in": 276,
-    "Disturbance": 945,
-    "Traffic": 202,
-    "Other": 1282
+    "Disturbance": 935,
+    "Traffic": 171,
+    "Other": 1224
    },
    "latest_calls": [
     {
-     "time": "2026-12-24T23:50",
-     "type": "Noise nuisance",
+     "time": "2026-12-25T23:37",
+     "type": "Trespasser",
      "category": "Disturbance",
-     "area": "Tenderloin"
+     "area": "Mission"
     },
     {
-     "time": "2026-12-24T23:47",
-     "type": "Fight no weapon",
-     "category": "Violence or threats",
-     "area": "Financial District/South Beach"
+     "time": "2026-12-25T23:32",
+     "type": "Prowler",
+     "category": "Disturbance",
+     "area": "Outer Richmond"
     },
     {
-     "time": "2026-12-24T23:36",
-     "type": "Strongarm robbery",
-     "category": "Violence or threats",
-     "area": "Tenderloin"
+     "time": "2026-12-25T23:31",
+     "type": "Trespasser",
+     "category": "Disturbance",
+     "area": "Mission"
     },
     {
-     "time": "2026-12-24T23:36",
-     "type": "Complaint unkn",
-     "category": "Other",
-     "area": "Tenderloin"
+     "time": "2026-12-25T23:20",
+     "type": "Suspicious vehicle",
+     "category": "Disturbance",
+     "area": "South of Market"
     },
     {
-     "time": "2026-12-24T23:35",
-     "type": "Assault / battery",
-     "category": "Violence or threats",
-     "area": "Treasure Island"
+     "time": "2026-12-25T23:10",
+     "type": "Trespasser",
+     "category": "Disturbance",
+     "area": "Castro/Upper Market"
     }
    ],
    "name": "San Francisco, CA",
    "source": "SF Dept. of Emergency Management, Dispatched Calls for Service (Closed)",
    "source_url": "https://data.sf.gov/d/2zdj-bwza",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "baltimore-md": {
-   "data_through": "2026-12-24",
+   "data_through": "2026-12-25",
    "latest_day": {
-    "date": "2026-12-24",
-    "calls": 1374
+    "date": "2026-12-25",
+    "calls": 1214
    },
    "week": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "calls": 9556
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "calls": 9305
    },
    "previous_week": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
-    "calls": 9872
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "calls": 9785
    },
-   "change_pct": -3.2,
+   "change_pct": -4.9,
    "by_type": {
-    "Violence or threats": 708,
-    "Theft or break-in": 825,
-    "Disturbance": 1892,
-    "Traffic": 1016,
-    "Other": 5115
+    "Violence or threats": 705,
+    "Theft or break-in": 775,
+    "Disturbance": 1896,
+    "Traffic": 898,
+    "Other": 5031
    },
    "latest_calls": [
     {
-     "time": "2026-12-24T23:59",
-     "type": "Disorderly",
-     "category": "Disturbance",
-     "area": "Waverly"
-    },
-    {
-     "time": "2026-12-24T23:59",
-     "type": "Disorderly",
-     "category": "Disturbance",
-     "area": "Highlandtown"
-    },
-    {
-     "time": "2026-12-24T23:57",
-     "type": "Other",
-     "category": "Other",
-     "area": "Orchard Ridge"
-    },
-    {
-     "time": "2026-12-24T23:56",
-     "type": "Disorderly",
-     "category": "Disturbance",
-     "area": "Reservoir Hill"
-    },
-    {
-     "time": "2026-12-24T23:54",
+     "time": "2026-12-25T23:57",
      "type": "911/no voice",
      "category": "Other",
-     "area": "Gay Street"
+     "area": "Cherry Hill"
+    },
+    {
+     "time": "2026-12-25T23:56",
+     "type": "Disorderly",
+     "category": "Disturbance",
+     "area": "Cherry Hill"
+    },
+    {
+     "time": "2026-12-25T23:55",
+     "type": "Aggrav assault",
+     "category": "Violence or threats",
+     "area": "Canton Industrial Area"
+    },
+    {
+     "time": "2026-12-25T23:55",
+     "type": "Other",
+     "category": "Other",
+     "area": "Greenspring"
+    },
+    {
+     "time": "2026-12-25T23:54",
+     "type": "911/no voice",
+     "category": "Other",
+     "area": "Little Italy"
     }
    ],
    "name": "Baltimore, MD",
    "source": "Baltimore Police, 911 Calls for Service",
    "source_url": "https://data.baltimorecity.gov/",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "new-orleans-la": {
-   "data_through": "2026-12-24",
+   "data_through": "2026-12-25",
    "latest_day": {
-    "date": "2026-12-24",
-    "calls": 489
+    "date": "2026-12-25",
+    "calls": 431
    },
    "week": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "calls": 2794
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "calls": 3227
    },
    "previous_week": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
-    "calls": 3909
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "calls": 3317
    },
-   "change_pct": -28.5,
+   "change_pct": -2.7,
    "by_type": {
-    "Violence or threats": 358,
-    "Theft or break-in": 234,
-    "Disturbance": 484,
-    "Traffic": 406,
-    "Other": 1312
+    "Violence or threats": 411,
+    "Theft or break-in": 253,
+    "Disturbance": 579,
+    "Traffic": 453,
+    "Other": 1531
    },
    "latest_calls": [
     {
-     "time": "2026-12-24T23:53",
-     "type": "Discharging firearm",
-     "category": "Violence or threats",
-     "area": "Police District 1"
+     "time": "2026-12-25T23:45",
+     "type": "Burglar alarm, silent",
+     "category": "Other",
+     "area": "Police District 7"
     },
     {
-     "time": "2026-12-24T23:48",
-     "type": "Disturbance (other)",
+     "time": "2026-12-25T23:37",
+     "type": "Suspicious person",
      "category": "Disturbance",
      "area": "Police District 7"
     },
     {
-     "time": "2026-12-24T23:48",
+     "time": "2026-12-25T23:36",
      "type": "Complaint other",
      "category": "Other",
-     "area": "Police District 1"
+     "area": "Police District 5"
     },
     {
-     "time": "2026-12-24T23:47",
-     "type": "Burglar alarm, silent",
-     "category": "Other",
-     "area": "Police District 4"
-    },
-    {
-     "time": "2026-12-24T23:42",
+     "time": "2026-12-25T23:34",
      "type": "Complaint other",
      "category": "Other",
-     "area": "Police District 7"
+     "area": "Police District 6"
+    },
+    {
+     "time": "2026-12-25T23:32",
+     "type": "Noise complaint",
+     "category": "Disturbance",
+     "area": "Police District 2"
     }
    ],
    "name": "New Orleans, LA",
    "source": "New Orleans Police Department, Calls for Service",
    "source_url": "https://data.nola.gov/d/es9j-6y5d",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "los-angeles-ca": {
    "data_through": "2026-12-18",
@@ -372,68 +372,68 @@
    "name": "Los Angeles, CA",
    "source": "Los Angeles Police Department, Calls for Service",
    "source_url": "https://data.lacity.org/d/xjgu-z4ju",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "cincinnati-oh": {
-   "data_through": "2026-12-24",
+   "data_through": "2026-12-25",
    "latest_day": {
-    "date": "2026-12-24",
-    "calls": 417
+    "date": "2026-12-25",
+    "calls": 366
    },
    "week": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "calls": 3034
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "calls": 2935
    },
    "previous_week": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
-    "calls": 3115
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "calls": 3118
    },
-   "change_pct": -2.6,
+   "change_pct": -5.9,
    "by_type": {
-    "Violence or threats": 541,
-    "Theft or break-in": 237,
-    "Disturbance": 592,
-    "Traffic": 218,
-    "Other": 1446
+    "Violence or threats": 542,
+    "Theft or break-in": 230,
+    "Disturbance": 565,
+    "Traffic": 197,
+    "Other": 1401
    },
    "latest_calls": [
     {
-     "time": "2026-12-24T23:56",
-     "type": "911 Open Line",
+     "time": "2026-12-25T23:59",
+     "type": "Vehicle",
      "category": "Other",
-     "area": "Avondale"
+     "area": "Northside"
     },
     {
-     "time": "2026-12-24T23:55",
-     "type": "Law Alarm - General",
-     "category": "Other",
-     "area": "Westwood"
+     "time": "2026-12-25T23:52",
+     "type": "Noise Complaint",
+     "category": "Disturbance",
+     "area": "College Hill"
     },
     {
-     "time": "2026-12-24T23:54",
-     "type": "Shots Fired",
-     "category": "Violence or threats",
-     "area": "Mt. Airy"
-    },
-    {
-     "time": "2026-12-24T23:53",
-     "type": "911 Open Line",
-     "category": "Other",
-     "area": "Unknown or Outside of City Limits"
-    },
-    {
-     "time": "2026-12-24T23:52",
+     "time": "2026-12-25T23:51",
      "type": "Other - Not Specified",
      "category": "Other",
-     "area": "Oakley"
+     "area": "Roll Hill"
+    },
+    {
+     "time": "2026-12-25T23:49",
+     "type": "Other - Not Specified",
+     "category": "Other",
+     "area": "West Price Hill"
+    },
+    {
+     "time": "2026-12-25T23:44",
+     "type": "911 Open Line",
+     "category": "Other",
+     "area": "Mt. Airy"
     }
    ],
    "name": "Cincinnati, OH",
    "source": "Cincinnati Police Department, Calls for Service",
    "source_url": "https://data.cincinnati-oh.gov/d/y8vb-stgi",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "kansas-city-mo": {
    "data_through": "2026-12-04",
@@ -449,9 +449,9 @@
    "previous_week": {
     "start": "2026-11-21",
     "end": "2026-11-27",
-    "calls": 2899
+    "calls": 2449
    },
-   "change_pct": 11.1,
+   "change_pct": 31.5,
    "by_type": {
     "Violence or threats": 200,
     "Theft or break-in": 8,
@@ -494,68 +494,68 @@
    "name": "Kansas City, MO",
    "source": "Kansas City Police Department, 911 Calls for Service",
    "source_url": "https://data.kcmo.org/d/4cef-rqti",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   },
   "montgomery-county-md": {
-   "data_through": "2026-12-24",
+   "data_through": "2026-12-25",
    "latest_day": {
-    "date": "2026-12-24",
-    "calls": 478
+    "date": "2026-12-25",
+    "calls": 382
    },
    "week": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "calls": 3366
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "calls": 3237
    },
    "previous_week": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
-    "calls": 3285
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "calls": 3343
    },
-   "change_pct": 2.5,
+   "change_pct": -3.2,
    "by_type": {
-    "Violence or threats": 477,
-    "Theft or break-in": 433,
+    "Violence or threats": 472,
+    "Theft or break-in": 408,
     "Disturbance": 646,
-    "Traffic": 640,
-    "Other": 1170
+    "Traffic": 594,
+    "Other": 1117
    },
    "latest_calls": [
     {
-     "time": "2026-12-24T23:57",
-     "type": "Misc-admin (document, lost or found property, messages,",
-     "category": "Other",
-     "area": "District 1"
-    },
-    {
-     "time": "2026-12-24T23:51",
-     "type": "Weapons/firearms",
+     "time": "2026-12-25T23:59",
+     "type": "Assault",
      "category": "Violence or threats",
-     "area": "District 4"
-    },
-    {
-     "time": "2026-12-24T23:50",
-     "type": "Weapons/firearms",
-     "category": "Violence or threats",
-     "area": "District 4"
-    },
-    {
-     "time": "2026-12-24T23:48",
-     "type": "Suspicious circ, persons, vehicle",
-     "category": "Disturbance",
      "area": "District 2"
     },
     {
-     "time": "2026-12-24T23:45",
-     "type": "Rescue with frs",
-     "category": "Other",
+     "time": "2026-12-25T23:53",
+     "type": "Traffic violation",
+     "category": "Traffic",
      "area": "District 1"
+    },
+    {
+     "time": "2026-12-25T23:50",
+     "type": "Administrative (document, lost or found property, messages,",
+     "category": "Other",
+     "area": "District 4"
+    },
+    {
+     "time": "2026-12-25T23:36",
+     "type": "Suspicious circ, persons, vehicle",
+     "category": "Disturbance",
+     "area": "District 6"
+    },
+    {
+     "time": "2026-12-25T23:18",
+     "type": "Burglary - occurred earlier",
+     "category": "Theft or break-in",
+     "area": "District 3"
     }
    ],
    "name": "Montgomery County, MD",
    "source": "Montgomery County Police, Dispatched Incidents",
    "source_url": "https://data.montgomerycountymd.gov/d/98cc-bc7d",
-   "collected": "2026-12-25T15:02Z"
+   "collected": "2026-12-26T18:46Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:04Z",
+ "updated": "2026-12-26T18:49Z",
  "california": {
   "report_url": "https://www.cdcr.ca.gov/research/wp-content/uploads/sites/174/2026/12/Incident_Report_Public_d2611.pdf",
   "months": [
@@ -199,17 +199,15 @@
   }
  },
  "news": {
-  "since": "2026-11-25",
-  "incidents_30d": 2,
-  "people_30d": 2,
-  "recaptured_30d": 2,
+  "since": "2026-11-26",
+  "incidents_30d": 1,
+  "people_30d": 1,
+  "recaptured_30d": 1,
   "by_custody": {
-   "Police custody": 1,
-   "Court or transport": 1
+   "Police custody": 1
   },
   "by_state": {
-   "Georgia": 1,
-   "New Mexico": 1
+   "Georgia": 1
   },
   "latest": [
    {
@@ -244,7 +242,7 @@
    }
   ],
   "total_logged": 3,
-  "pending_review": 17,
-  "last_review": "2026-12-24T18:42Z"
+  "pending_review": 33,
+  "last_review": "2026-12-25T18:41Z"
  }
 }

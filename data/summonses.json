@@ -1,86 +1,86 @@
 {
- "updated": "2026-12-25T15:04Z",
+ "updated": "2026-12-26T18:49Z",
  "cities": {
   "new-york-ny": {
-   "data_through": "2026-12-06",
+   "data_through": "2026-12-12",
    "latest_day": {
-    "date": "2026-12-06",
-    "summonses": 162
+    "date": "2026-12-12",
+    "summonses": 114
    },
    "week": {
-    "start": "2026-11-30",
-    "end": "2026-12-06",
-    "summonses": 927
+    "start": "2026-12-06",
+    "end": "2026-12-12",
+    "summonses": 759
    },
    "previous_week": {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
-    "summonses": 1197
+    "start": "2026-11-29",
+    "end": "2026-12-05",
+    "summonses": 1317
    },
-   "change_pct": -22.6,
+   "change_pct": -42.4,
    "offenses": {
-    "Open container consumption of alcohol on streets": 425,
-    "Public urination": 83,
-    "Not recorded": 82,
-    "Unlicensed general vendor including cont d unlicensed activity": 35,
-    "Right of way - failure to yield, physical injury": 32,
-    "Unlawful bicycle riding on sidewalk": 31,
-    "Everything else": 239
+    "Open container consumption of alcohol on streets": 312,
+    "Public urination": 95,
+    "Not recorded": 60,
+    "Unlawful bicycle riding on sidewalk": 36,
+    "Right of way - failure to yield, physical injury": 28,
+    "Unlicensed general vendor including cont d unlicensed activity": 25,
+    "Everything else": 203
    },
-   "typical_fine": 25,
+   "typical_fine": 50,
    "top_areas": [
     {
      "area": "Brooklyn",
-     "summonses": 310
+     "summonses": 236
     },
     {
      "area": "Manhattan",
-     "summonses": 276
+     "summonses": 214
     },
     {
      "area": "Queens",
-     "summonses": 239
+     "summonses": 165
     },
     {
      "area": "Bronx",
-     "summonses": 81
+     "summonses": 114
     },
     {
      "area": "Staten Island",
-     "summonses": 10
+     "summonses": 26
     }
    ],
    "latest_summonses": [
     {
-     "time": "2026-12-06T23:32",
-     "offense": "Unlicensed general vendor including cont d unlicensed activity",
-     "area": "Manhattan"
-    },
-    {
-     "time": "2026-12-06T23:20",
-     "offense": "Open container consumption of alcohol on streets",
-     "area": "Queens"
-    },
-    {
-     "time": "2026-12-06T23:03",
+     "time": "2026-12-12T23:53",
      "offense": "Open container consumption of alcohol on streets",
      "area": "Bronx"
     },
     {
-     "time": "2026-12-06T23:02",
-     "offense": "Open container consumption of alcohol on streets",
-     "area": "Queens"
+     "time": "2026-12-12T23:53",
+     "offense": "Littering",
+     "area": "Bronx"
     },
     {
-     "time": "2026-12-06T23:00",
+     "time": "2026-12-12T23:46",
      "offense": "Open container consumption of alcohol on streets",
-     "area": "Queens"
+     "area": "Bronx"
+    },
+    {
+     "time": "2026-12-12T23:20",
+     "offense": "Open container consumption of alcohol on streets",
+     "area": "Brooklyn"
+    },
+    {
+     "time": "2026-12-12T23:04",
+     "offense": "Open container consumption of alcohol on streets",
+     "area": "Bronx"
     }
    ],
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-25T15:04Z"
+   "collected": "2026-12-26T18:49Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-15",
@@ -151,7 +151,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-25T15:04Z"
+   "collected": "2026-12-26T18:49Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-22",
@@ -171,13 +171,13 @@
    },
    "change_pct": -24.8,
    "offenses": {
-    "Trespass": 21,
-    "Shoplifting": 20,
+    "Shoplifting": 21,
+    "Trespass": 19,
     "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 5,
     "Camping Prohibited - Public Property": 5,
     "Park hours": 5,
     "Possession of Drug Paraphernalia": 4,
-    "Everything else": 37
+    "Everything else": 38
    },
    "typical_fine": null,
    "top_areas": [
@@ -211,7 +211,7 @@
     },
     {
      "time": "2026-12-22T14:38",
-     "offense": "Shoplifting",
+     "offense": "Trespass",
      "area": "Gold Hill division"
     },
     {
@@ -228,7 +228,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-25T15:04Z"
+   "collected": "2026-12-26T18:49Z"
   }
  }
 }

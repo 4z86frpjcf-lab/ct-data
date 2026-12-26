@@ -1,5 +1,175 @@
 [
  {
+  "id": "news-79dba83a12a9",
+  "kind": "News",
+  "title": "Indian-Origin CEO Pleads Guilty To H-1B Visa Fraud In US; Faces 30 Years In Prison - Dynamite News",
+  "source": "Dynamite News",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHZQS2VNNmxBTnBiRlBOd2h5eDFpek9VWDhIRW81WGI4OEl5bHEzMGlkUHFDUlFnM3lCaDZCM0JEWl9lYmdUZWRzbXVERFBSUi1oZXZaODhWZlliM19tY1ZNYjBkLWFwdEVNTVZOcHdwVVJMVzZ0dXlfX3dRTlY0aG9KNHZyOVV3Q3lQVVgtT1M4WWlzck5RWXJn0gGfAUFVX3lxTE5PQVBQOWFwLUMwZlBaRzljblN5U3dFLW0wVEJMTkpwMXZ2RmxpejBKeXpOSUFrcEVNYmI5YXBqSV9hWERpRllkSmxoUjRTTlgwQlF4NmtVaGVzcHcweEZzWVJYd2h6cVZNMTZrU0xJRjB3VzJRS2ZnSHIzbGhfVXdLT3IxQWZzOTJNNFA0cGN6LVF5b19KMEE4Vkd1RmJJTQ?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-95317dedee08",
+  "kind": "News",
+  "title": "Indian-origin CEO pleads guilty in US over H-1B visa applications fraud - The Indian Express",
+  "source": "The Indian Express",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDNORVlrVy1uSFdYWXQzU3ZzdHFkN1dhM3BLMHJTdWhVeS1rZmtJeWFSQXpHTGR5Y3pkMkQxS2k1VTZ6UF85R0p1QVJMdFJOWGNzRXAxLXRxNFB3c0N5ZmNBdkctS3lsSGtBanJFOV8yUkJZZ3JUSHoyZDN5N2ozLVB2SmY0aGdtOWd5aEdXaTFLMGE2NFNwMzRsQ2tHSEk4MU5sTmRHNllDRmF4R0kxUWMyTXBGaEM5RjZQQnUxWGQ2MjRBZE9ZWkdfbDYtanPSAdYBQVVfeXFMUGVPR3NOMmt2VGdBWmI4LXJhSV81UUZVQlBReGRZZlJ4SmE1ZWt0TktHSEdmdjBsRV9nek5xS29qRjloV2hSMEROdFRPcy1OTDVRbkxaX2pVSUZsdXNveEJwMzZ0bGJuSm9sVGZZN3owdUxuZ3NtbFU3TzRFNFRmc1RsLTgyU1duX1FYNmtzeDhMeld2cFNFeVdJN09yRlJYOXIxUkVTUXFhTE9LU00wdks3aWlGdFA4ZjVmWEZmUUVfSmUzQmZ0N0VNUk0xNUVSQmY0TVZ2dw?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-27bfe2320d17",
+  "kind": "News",
+  "title": "Silicon Valley executive pleads guilty to H-1B visa fraud, pandemic loan abuse - The Pioneer",
+  "source": "The Pioneer",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeGVNVUhIX3JHbUhIUHI2N0RqVWJMaE12c0tVS2dXMi1sdG9Ic19oeGx4QVZVdWFMdy05bnVuYmZXcEpMYS16ZXJ6QmJETUh5ajg0VUlqWHdzRzNkeVREQ2tVOVFuMU1QNGFYRzNMZWVUZGdEMjUtZmFqTFBSWHNtRWc0MUvSAZIBQVVfeXFMUDViNWo0cDFCWkpVcEVlSkM5R1ZnZnFzMDFwYzhNSWpBX2NqMXVveUZkQTRkLWRUbHVrb19FUERYRlRiTEtJdk5KeUNVY2p5aVdxSFBNVndIVE1acXhjNHNfWEFsT2JXby1lYmRwTnJaNjNSUVRZWkFDZVBzcFpkVjhGMTdrX0dYTEdBSF82dzhxLUE?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-b4160eb2d355",
+  "kind": "News",
+  "title": "Minnesota: A man pleads guilty to participating in a $3.4 million Medicaid fraud scheme - voz.us",
+  "source": "voz.us",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX1BYNExUYUctZl91YS1OMk9RNmpDVHkzaVBZWUl6d0M0dXp0Q2p5LUhWOGstZjZ1c29CaGx2TUhURjZKTmZqR29iYXhZZUloUi0tandvbExDTm9DRnJQT0hFSFNvSUVBZmRVLXZ0M0VyUnZUZS1YQnZNc0licDd1LXFWYzBYWEJKTU5RcHIxY2J1RnlaRnJqQWg4T0JCbWNuSUt3cDJzbWtQczdaampLSGxZb245ZXZpVk01a3E2WXR2WXp0MmhiRjdoMA?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-a801313e7d1e",
+  "kind": "News",
+  "title": "Indian-Origin Tech CEO Admits To H-1B Visa Fraud In US, Faces Up To 30 Years In Prison - News Mobile",
+  "source": "News Mobile",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMmhlel9pSEJJNnFjd0xPS1hIdW0zVkJ5Mk5wQlQ2Nmtvd2pGV3c1RmdJZjhTOE1RQzVXYzNWTUhvMHBXNUlKYkJCeWM5dy1zS0lKbUR5c0Z2Z3ZpeDZUMjl2cHVWa25zR3ZUWHhjU1JtMHRuUlZxTlN4QXh3RjJkSVRKQ3RQdjZOb1JkLWVSTVVPTlJLQzRzYU5vRzB0dlc4TUlLU3Z3VDFXeG1tYlVaemY4bU5STDBDajJKS2tIaVIyWk5uTFE?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-8ab07d76aa23",
+  "kind": "News",
+  "title": "Washington Man Pleads Guilty to Harassing Endangered Hawaiian Monk Seal by Hurling Large Rock at Its Head - Howl.link",
+  "source": "Howl.link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGdjlIZzFndk1heUhFaGV5OVBTMXpMRlNMR19IS21haE4yTjBIcXhFRm5VLW1EN3FJc1d3?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-b5802da07b44",
+  "kind": "News",
+  "title": "Washington man pleads guilty in monk seal attack - The Garden Island",
+  "source": "The Garden Island",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVG5OVVpoU0dTZU1zUW1Td1lvMHlMSHJhZlY2MHBZMkVDZ3VqWGFlQW4xN0p4aTNEU1VoUlB6NVd3SzhfQnB0anF2VGYzbEFVbS1sOE1iWnA2UE9aWG41c2l0aWhTYmM0VFBLZGhmam1idG9IYUlRaU50WEx4RDZQNjlISmVyUTloMENmeVU5NDNKMkhzRk9HNnZNMFB2M2FCNHM5VVllVQ?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-e3bc2d21cd8c",
+  "kind": "News",
+  "title": "Minneapolis man pleads guilty in $3.4M Medicaid fraud case - Just The News",
+  "source": "Just The News",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmpxOXNEZDdIQzMyeVItemxIMmxNT09UODdscFBPTWNwZFBsWDdOMzZLanNHMWRuLTZWODdXUE5SQmxCeEs0R1FXVW92RHZmM3loNnNQekhJZjRIT3M1aS1lZkxiZUNzUG83QW9zaDdWNXViY2wxMnN4cXAtaFp6LUlnQWRhYm45NGU1V2tSS1pEbzV6RzlPaHRheG1UbHI5SXVFVjNFbGM?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-4407bd173feb",
+  "kind": "News",
+  "title": "Trump Says He Will Sign Tough New AI Chip Restrictions While Megaspeed Faces Singapore Charges, But Viewers Are Asking Why Now? - The Union Star",
+  "source": "The Union Star",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUkRtM3VQMERSeXRsbUZLRUlzeFkzYlRKOEIzSTR6TGVBSlM4VkItMGtpb3E5bGJ4bGdsU2U5VGZGaVo0dklPbS1IWnZyeWRjc3lCU01kSjI1cHc1WkJDZDN3d3dwdlEtd0h1WmpmQnZfUVhpRlVLd3BpeXE4a1hzdnlqYzRBUlpJZ01ZTVpsS3d3MHdTdlo1MWoyS1Q2Z1VhclllQ0FjQk1TNTQzWTJTM2VGeU1jdDR3SFFHbVR5emhnTDRrR09LZ1k4NS1LeExEZnpNMG43TFUxblZETDJ3R2RFR2U2eVBxWUtr?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-1a3e520b99f2",
+  "kind": "News",
+  "title": "MyScore CEO sentenced to 5 years after $1 credit report trick bilked victims out of $6.8 million - Yahoo Finance",
+  "source": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVJfeGVPV014ajNZMVZfVFprc1l3ZS1hY2hCejBkU1N0TE5sM2tFbHB0TDNWQzNtdmZwbjZtZGtRU3UwcVpTc2FZWmVYbmhXY3Yta09Ma29BYVU5ZDJ1OV8xVFh1aWZXQl82ZjZoSEgweW1ja2gyTFM2ZVVXREwtQ2NtMk5OcVpWd1FGT3RwU0tSQmxKalFXTGlB?oc=5",
+  "published": "2026-12-26",
+  "found": "2026-12-26T18:51Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-cbef512d73d4",
+  "kind": "News",
+  "title": "Minneapolis man pleads guilty in $3.4 million Medicaid fraud scheme - FOX 9 Minneapolis-St. Paul",
+  "source": "FOX 9 Minneapolis-St. Paul",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMndxaExmZWFIc2UxS2VSSlNQVzhUUFhKYUdzbm80NFlCamV0Y0YyMjVETFNpWXVkMUJDcmZ1MkF0U2JGVUg4dG1NSXJOWUJWWURqNEkyaU1Qbk5OOTg2anYtZGVJRnc5X3hrQzExcjhRYWliVV9iZ0lpOW1fVV84bHFTQnU2dTNqbkNUV243RGxzcnPSAZgBQVVfeXFMUFI4ZkRXdkFCR1VIUnhPX3psemlIT3V5LTM0aDVxLW1EMWVHM3F5Tmx3RGJfZUNZS3RDVEl6MVFTaDlfUVBGai1ndXFlczdZNFVHYXFjY0ExZjltRWs0aVVCOTllbnBZcXNOWlJkX3FTbEVCc1U0clBGRzBFOFdOV3hneElZR1lZVHpiT1c4NHhtU2hFSUpGalQ?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-0ebc64a1e9f2",
+  "kind": "News",
+  "title": "United States: Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program - The St Kitts Nevis Observer",
+  "source": "The St Kitts Nevis Observer",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUXdlZWp0cjVKRDhKWDdoa3luUWVZVE85ZmNYZGVCU2ltbTU5bVc5QTRkQzRLQm1BZUIxX1ZMUEE3X2xaUjZSc1R2a2lWdENjc0w2bGc5Y1RWSkQ2amdPa01CclJiRnFoUW4xVzFaWEdVRFBXYzE2SEhZNVRSbldCUklNZ0R6OF8xZVhkVnFrdlFBaFA4d0U1UEcxbFhDeFFMazUzQ1pEUDZHNnJGSEIyQ3pxRzJyVjRlRjk1YS11X1FpWVk4ZlRlSWpkVzlKS0ZrWE5HclN1Q0lPeFlLTjh3?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-94f94ee507e9",
+  "kind": "News",
+  "title": "Former Houston NASA contractor pleads guilty to stealing a $40,000 rover wheel and trying to flip it on Facebook - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRW1DcjZrU1g0UXloUlZHaUlJOVB3NTlMVjVfenl4ZFk4aEFfODVHcE82RU1nelo4V3hrNExkdzNlS0hFdjRZYS1tU0ZKMlJDV0JpMU9iXy1WX1VhSHZ6bWNRTGt6U3Rqa0VyQ3ZPRkNxUlNJcXIzR3Y3bGsyNjdxY3Q5aFdCdVo0MnZtZkdDQTgtcHFPUW9BZ2x3cTRsNzJjT001bEtmNTJNbzEyc0s1LXE1cmpSOVlIWFg0MTJDSGJabjNQNkpRMG83WVNQbmdGRzZHbDYwaVQ4MllVVUlnUVpVMUZremtXd3k4bURvTEtjeHE4YWNtU3RvckpjMV9TcGlv?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-a82664c7d8f6",
+  "kind": "News",
+  "title": "Serbia marks first final conviction against company for pollution - Balkan Green Energy News",
+  "source": "Balkan Green Energy News",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFJkZEQ2cktSS0ZxbFZqSWkxeHYzR0piV1JGMnk0UGd2S3JNQXBaZWg3Rko0QXdVZU84XzBMcUdvSGhuQW9tYWxMTVhIWUxJM2Z5azBDcmUyZUZFSkttWHlmTmZfM2RzUmM5UUlaZ1Z2OVplU0xuYkhMY05RUUw5eWhSVllYS0FHaVNLZ2UxdEZUMTB6SnpHcEtwY3o5V1lYeXc?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-26T18:51Z",
+  "query": "hazardous waste criminal charges company"
+ },
+ {
+  "id": "news-dabf37b090cd",
+  "kind": "News",
+  "title": "DOJ says fraud is a priority, but Trump has pardoned more than 100 of those convicted of it - MS NOW",
+  "source": "MS NOW",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkdfUlVwTXhqOGpHSnZwODF5NDJ2MlZtRk1vYWpkbFZFS3ZEdkJ0Y1JQam1FcXZWLV9BVWV0ZV93UGxJUXRpYUZuakZDTVFEMzRVM0J2amxydkdtbVFyenhKei14ZV92M0x6SWhoQnRVVW0tQ2hfelNvNHNLSXhaZUktS003dVhJRlBSMFI2WFh3ZXZMbEN3WFEyUy1YTGx6cHRiYjlOSXVpU3hhWXl2RjJTZlc?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-26T18:51Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-045b61ccfe10",
+  "kind": "News",
+  "title": "2 foreign companies, supervisor indicted in Baltimore bridge crash as $2.5B settlement reached with state of Maryland - ABC News - Breaking News, Latest News and Videos",
+  "source": "ABC News - Breaking News, Latest News and Videos",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1U4REd0cjc2ektVTzdzZDE3SjV0NTdUeFhtM0E5aF9pakNwa2N1RkY4d2pWTEhKU2ZmREhicDBtdTdYSEdVZ21hdFQtbDhFTE15TThtMVdBUlAweTVxdnV5RGllVy15QTRyR2ZzaXg2NW00VEpBZkhmdVkwTGNtNmVweDFGMlBVX0U5VHFuSm5mWHVLcWFMb2tMNEJmYm1pMDNtRmNR0gGrAUFVX3lxTE1OUGdnTTk3TmpNQTVHbVpGeHlqS0YyNjI3ci1ScDRCdkNTVFBHTmxCSktNSVhVZDR4V05MVHhlbnQzSkFZQzhkRm9LUFpoSVpfY0JGM0JqSzlyMkdQdlRRSDhldUlsLXhEWk1lMVRkaEtyN0MyZWp1NmFjeUtrZjhqSW5KNDhoN2Vob3liX0Z0SVZCZzVxUTZ5ZGMwa1F0aTg5Y05HMnAyQktDUQ?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-26T18:51Z",
+  "query": "company indicted manslaughter"
+ },
+ {
+  "id": "news-daa945e207d8",
+  "kind": "News",
+  "title": "Tesla Driver and Stalled Kia Driver Charged in CHP Officer's Death - EVXL.co",
+  "source": "EVXL.co",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQampxVUFZQV9MNmtvOFIxVDJnVWtJRWNqWWlEWHZZOV9fUUhpVUh5UWtkdW0xTWp5MEFPT2lCT1VGT0RRdVNDRjFJNnNHTEtGLWVmMHpiRWtibmZMVy1YYTV0NmN1eHhId0dMc2xMUjQ2aXNqWW5FdFVucGExS214YzRLdlhtdUtNbXZSUENOOE5UZmRORVI0N1NiRjR5UTRIcmJJYw?oc=5",
+  "published": "2026-12-25",
+  "found": "2026-12-26T18:51Z",
+  "query": "company indicted manslaughter"
+ },
+ {
   "id": "news-2902d8d9db1c",
   "kind": "News",
   "title": "Indian-Origin CEO Charged In $5.9 Million H-1B Visa, Loan Fraud - NDTV",
@@ -88,6 +258,186 @@
   "published": "2026-12-25",
   "found": "2026-12-25T15:07Z",
   "query": "CEO charged securities fraud"
+ },
+ {
+  "id": "news-c37a25891246",
+  "kind": "News",
+  "title": "California man pleads guilty to role in Utah Ponzi scheme - KSL News",
+  "source": "KSL News",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0pFSVJGd0FlYmNQUTBPRnRTUmVxX0sxUjZBeEktRnZxWkRsRmVvRnlYZVBPRW1qY2JkSHlCVVlqTEhyTUV5dnRhZ2R6VXJkWS0zTFRmVTRFTzRibFpndHJDR0NVeFlSemk3UThwRGFvYVJUWTFPT0hzN0NQUktLVlNTVlJGb2o3QU13N0ZFX29hdjR3MXdiQ1hR?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-bbfdda56f87f",
+  "kind": "News",
+  "title": "Woman pleads to $63,000 theft from Haverford camp network - Delco Times",
+  "source": "Delco Times",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT014THVRclJFMmh1bVVPdjZXc3VnOUliZHR0NjZtWlFaMW5fWGdLMjJMNkg2SlpEa3FJSWNCZlZVSndEUk9zVzRkcUFvWENBcFFvenRlcFpWNFpJdVlXd0VUa3R1cmdsR0RWRzRFVVlodEhxQVFtR2tqTG1Hc2ktM0R4UzZCa3VyRUgwVkJQRzV2SGJVT1dwODJn?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-6e4f44b9121c",
+  "kind": "News",
+  "title": "Visa overstay, US elderly fraud from prison: How Indian man ran the scam - Business Standard",
+  "source": "Business Standard",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb000YkpyRTdEOG5kSmM5cU1MaFpiSDd3UHJMNWNsYWFBZ1oyUGVFWldRbUszb1JLTFV2MEJQYmI2dkFoVDJucTQ0VXUybnVXcmxHME1JbmtZMXpXbVUxUURqTHpMaVFHREdqUWJjQjVGV1Z2eWMwQmdwcVJEdEh4MHdLNkNiOFRJZHFZYWdSYlVDREJQWXBFV3Z2MWNQYTBzMlJWQzlDWTQ0ZUFuUnZlOElJZFh6dXZ2RE9vd2ZYSkdBRkhoNFYwSmNLb1Q3X0dzeHfSAdcBQVVfeXFMUFB5YnpaNkdmVTk2MTZuZzVmUTlsYlJOWGpKYXVvaE9uazFxTG1hVjhxNW5wZzd3R0l2d0N0a1Ewamk2Y3hwLXloT25hZi0xQVFQRzd6ZS1pRWYxV29jXzhPd3c2YlZhcWRIUWpPMXVKUmtuUjFvcEZJNURVWXFyS25tbzJVcHFWdGxudS1ObGhheUJ1SjF4Y3dUVVd2ODRXenNLOW1KMUN3UjBkaTNQS0x6SnhlYnUtdFRxZ093eTJxZlUyQTlGdnkzT3F1ajVsWWliRWFXbTQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-f8906ed7d565",
+  "kind": "News",
+  "title": "Former SantaCon organizer pleads guilty to federal tax fraud - AOL.co.uk",
+  "source": "AOL.co.uk",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXROTkZ4RVBDTDJhR1ZFUFRaZ0lQYXJwaHFOMEI0NHoza3pLdWZUN2xfWXVFUU94N1RfNXdNZXlwU0xJSzJuU2ZMbzRucC1oNVFvTUNmVnBXOExyNVowblJ4MlYwZm5Ua1Zsc3FJNkNtcGQ2NnVqS1V0VHBQVWN6NVkxVEpOY3dBa0FtVHp3?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-69f148110e76",
+  "kind": "News",
+  "title": "Nigerian man Erinfolami Dolapo sentenced to over 2 years in UK prison - Legit.ng",
+  "source": "Legit.ng",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWF82WmtNeldnZTJqc1VJTzE1Q0h1cU4zX3Y4QWxBRGpiLWJQYVRhWnVqZHBfS1N0ZEkyemlsdmM2dUdZWkhwTDJ6VEJPclRsZEdua3hPZ3U0UUpHSk5UYWRhR0NhWmxGeVMzLWR2ZTJIYnUtMmczNFNDYkdreXFoV2h2a19mclk1d1ZEMDkzTlNkZGNwcXB0SGp2dW5KRnlTcEZlRWUyNzE5RlpBNVNwN2o5LW1zUE95?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-79f650a5a851",
+  "kind": "News",
+  "title": "Minnesota Man Pleads Guilty in $3.4M Medicaid Housing Fraud That Helped Shut Down Statewide Program - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc042aHd2ekRLdTRSMUpqcFVockpmRFJFdHg1RHo0SWhZemd6U0k1MjRmWDVSanBfODNLR2c2VFRZQkdiQlpzMXZIRkJrNjBTQmxrTWdOWEJENmlqaUZKWjd4elgwQ0dTLVR0aVlnRmhUX01ubG1Ha2tKMi0xMjQxa2t5NFZjSHlJMEw0elBDQWFwdDBDY2pTTXFySG0weVktc2kxTnMxcmxORWpqZFltM2s3RmV3SDU3eWpjSmRSaUdWeHo2UXY2X3JYWFVhZlZDVENxYWlPSGFhWW1hV3RDaHdRcjNMZ1I1UnR3RW1QbXVkSlJI?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-ab3f982e92fd",
+  "kind": "News",
+  "title": "Minneapolis man pleads guilty in $3.4M Medicaid fraud case - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdlZCTC1WUEVONVZTYXNob1pmVUROVTE2WE9uTi1oNWN6dEFiOVVLV1RGdG5GNTN4bU9WMWZlS1dYTk1yOHF6T05zcFJKamlueW5VaHk2RU5CZVN0ckNLQlhIbHJweURvRERpOWFZWlRKT2hxNHVCNjAzQWVzS0I2VE5CcWIzX01GdWZqd3pSSHBKOHVhOHpEMk8tZlQtRllCTmRRcGdvSXJPUWhGRHhmM29YdnNaUTljbUJSTmNsMA?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-0a6913f26e24",
+  "kind": "News",
+  "title": "California man pleads guilty to grand theft after stealing $110K in cash and gold from three seniors in pop-up ad scam - Yahoo Finance",
+  "source": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFM0TjhVdmMxWHo5RTJtNVppOTJqd2FTd0VmR2RMX1dNUVZkeGxzSjJIZk53ajNhLXl6SHlweEdaSVBvRkpPV0pYbDRKLW1RVm5Xd2laNzQ5VjFhUHhJMzVaMktNYTExaS1hSUVQcmN6SkFaY252RnhPZDBsX3dReHBJTTAxS2J5UDNoMUY1VmhkVXRCbHp2Tkc0Yl90NnRi?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-800931756213",
+  "kind": "News",
+  "title": "New York Liberty general manager arrested on charge of taking Amazon driver\u2019s phone after argument - The Mercury News",
+  "source": "The Mercury News",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZdDVhUC1JdFFXelB3Z1hNUjZIdnhBM2hyakhWcnVnamc4NWFXam9IRnJsTzVMVlhWbFU1VEd2em8tMlZWVjVUM0E1bTh5eUFEQWRLMEN5bl84enhBVXZOOWlKeE9GSEczc2tPYWNEQ1Q1NWMta1Z1T1ZtUUg?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-5cb15153b190",
+  "kind": "News",
+  "title": "Former Geneva City Councilor pleads guilty to selling cocaine - WHEC.com",
+  "source": "WHEC.com",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGtVeGcwLTNyd2JKLThqOE13WDVZWGpOZ3huclN2V1g1Zi1yTmNiY2ZQZGtKUkpDUkcwWFpGQVdsZG1tTlNDZmIwVlNHS2NoemlYY0FvTXdyTzNzaHBkOGlzbnFpYWREUXhSQm1WWHREMkxKYkFfbVBQWGpWWk5QclVOOHN6OXFYeXR4MF9jQVFTa1k?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-e1423583ac53",
+  "kind": "News",
+  "title": "Former SantaCon organizer pleads guilty in federal tax fraud case - WKRN News 2",
+  "source": "WKRN News 2",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbC1qcDVhTkxXSWNqcENmODlLa3oyTlhfV0ZNc3RxTnN1TENpM3VyZjczVVBQQVRQSVh2bk5vZG1KdzRVY2dXMGNyM1hOc0pPMlRNbzFmRE8wOWRlNXVMTWIzbldwR2FLYmhIMXRKSE9RUTdpTzFHOFJQRFZqOThHSjhXVmdrcEJhRnZJeGF1S2ptcGhaSTQ4VVZfZnhrTC1rWkZZ0gGoAUFVX3lxTE45aWR6djBEdFBKZm9INUZmbWJ6SEZNRkNNak14ektPUkx4RDQzY2JCRnpOeXVucVJSS3JxVXg4bjFHc0cwR3ppdms4M3RHOVZiRTZVSWdEcVhuTXdmaTA3eFVtOUxQT3o2dVE2R0l0OFFKQWxKUlAtNzdXcFc0MFhaNEpFZXpwRW5oR1V0el9UN2FpV3RGUExGbDRWOXgySERYUFJwWDFrag?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-91ca3ccbd9b2",
+  "kind": "News",
+  "title": "#5 of 2026: Mother pleads guilty in Brantford cold case - CTV News",
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTVlSlVnNFl2VU95LW94M1VQUWRYdzJGZVJ0Sk11QnVNdEZVM2NBV21ka2VvbVJVSkZPcGtyNzVQcDZncXhYOHVYcE1TY3NSR2dWaFNLSlU3bDVJcmw1VGpBSm1BSFVINDBNd0hDN0RpQmtHQVVqdlVtMERjenlwcDZQMEg3V1B3TW8xSlNLN19zanNrLXJjb2dXc25DVDRteXJrdTB4OTU5cXY2YWJLcmVYQ2NZLWZxa1E?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-acba1e972412",
+  "kind": "News",
+  "title": "Nonprofit Founder Pleads Guilty After Prosecutors Allege She Stole $1.1 Million - The Daily Caller",
+  "source": "The Daily Caller",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBucEhsdzh6ejJVVzFQZWZJYnNHMmE1RHAwZ3JZWkNnNlgxeHNhMEVwSGZUMHFHczNzQXNUcHk2UV95NGlkX2ZYVFBSUW5VTGx1VVdqNmZlUnNBNERjMnUwSXNTM1dPcm0xbnNZeHlUU0s5RGNHYlR6VDVOaWRFUQ?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
+  "id": "news-435bd421057b",
+  "kind": "News",
+  "title": "2 charged over illegal dumping at Antelope Valley\u2019s \u2018wall of trash\u2019 - Los Angeles Daily News",
+  "source": "Los Angeles Daily News",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdU9NQmNlU3hrN1Z6bUFycWdkMmxJWDloMFZpVERWaV90QlZxYS1CQ1BRZEQya0ZIeUpPZzRfeGlNdmltTkMxOFBBVWx1WFlvZ21XV0JhQW1LRThhVXFBU2lXWHJOUVFqVklrcksxb2dZelNOOTRuYVdmczdpMS0xcXRyQld4OHhiNm1FWWJfNEF5dlE5dHQ3OWRWU2VGYmc1TVpQbg?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "hazardous waste criminal charges company"
+ },
+ {
+  "id": "news-defaae26a046",
+  "kind": "News",
+  "title": "Singapore to charge Megaspeed, firm at centre of Nvidia chip-smuggling scandal - Newswav",
+  "source": "Newswav",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmd4LUUwSUx2R2N3aTdXY3EzR0NYVXI3UFBNc05zRWgtTjE4RmhyZTdXendMN3RKanNYb3NMZWs2eEJ4MkpaaVFxUkgyZW9lRmZrVGFEakpfODk5bDVBZk5WMEZCNkk1T05DOXN0SEZVTmZJOGdrZVczNG9PYmhtLWw1Sy12alNBaHBHVlVMVlBlY3J5RnFVMUxCbmJiQjV3MVp2aVZ4bzFZeEwydmxUc1k2RnJ4eWM?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-20a2a9dba422",
+  "kind": "News",
+  "title": "Singapore to charge Megaspeed in court on Monday - The Star",
+  "source": "The Star",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzFYMVkwUWEwQk1Ed2tCa29qNEJyaE1FcFYtdThBcm9uQWUxN1A1QllxSVpuN2VNaVk2VnU3MWJzcnhrNGpJbjhkd3RSTVZnU3FOYkM2Zk9tcVN5Y3dsTC1aYW9SdzJxWjVoemNybzJJbEt5azZyMTFqUlplc1lnSEF4aHJGbDkyaFo0dTZWQThrR2tWdEEyRFRzczBoZDBxdEZCV0VSUWN4T1htY2c?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-a98c0866170d",
+  "kind": "News",
+  "title": "CHINESE COMPANY FACES A MILLION-DINAR FINE: Zijin found guilty in final ruling over arsenic, mercury and lead pollution in Bor! - Serbiantimes.info",
+  "source": "Serbiantimes.info",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV0lmeFNUd1ZkaWdydkFXclpFR3o0UHVNcmNIMFRPWTNDOVA1OGhtVGxCWFN1VVdzSk40YWxIbDh0RzliZlNMQmJfWERZMGhqVU55TkVmU1lBSExZT0F1MU02Tm1RZ1d1UGdjckRyVnp0ZmRsRHVsaUk3aG9KVm00dUs0RVFaRHRWTUE5Z1FWbVpKMXB2LXZQV0ExTWZsamZrVEd0US1yUTRmMVZvLTVUM2RhMWpTbm0tVU4zLWlpZ2plV0xiN3RmeF82R1J2czZkMkpDVTEyWV9FczdLQnZtQ0FydFUwOWRnNVE?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "sanctions violations company guilty"
+ },
+ {
+  "id": "news-aa4c559367d1",
+  "kind": "News",
+  "title": "Man linked to Isla Bell's death pleads guilty to charges - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+  "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1JNNGJIUG13NGV5ZGVydjAyd1RVRURod3RZemd1TEVSVmJCLS01WF85S0pBbG43TE5mU1hXODJPVXMwa2RvLUNXS3RvcnE3NGdWcmpUWl9zMzJ0SXpxaDdDQ25UZW8zd1FNVTAxRUQ2SUx4c2JHQm8tQWVweEdJUkotVjZ3QnJ3WEtycUZqRFNmdUE?oc=5",
+  "published": "2026-12-24",
+  "found": "2026-12-26T18:51Z",
+  "query": "company indicted manslaughter"
  },
  {
   "id": "news-f8854f31311e",
@@ -508,6 +858,36 @@
   "published": "2026-12-24",
   "found": "2026-12-25T15:07Z",
   "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-42d1d832458f",
+  "kind": "News",
+  "title": "Sheng Thao's conviction follows an alleged 2022 campaign bribery deal - qz.com",
+  "source": "qz.com",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zMmNhZmo4VFM1cTJZRm5LZmxBQ2JjczJESDA3dVFjcnFKdEQ5eXhnRDN0cmptQzhGenNSdmRxWTdyc3Z5U0Jmd2dfN2pkcWFQcVdYbk5UVFJGb0F6WGhYQ3djbjVZZFVYUktYZzcxRmt2c3k5cFk0YQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-ef66df49b9a3",
+  "kind": "News",
+  "title": "Vietnamese 'trash king' faces up to 75 years in US prison for fraud, bribery - VnExpress International",
+  "source": "VnExpress International",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN25VX2huWG9MOGN4dHk2U1B4Ty10VVA4WVZNbGg0S3QyNlc4Q01hc25IeEFxZkxYcUphN1NNa0dITFN3Sm5WQlZTRm1ocFBVUjNwV2J4M2IxSENlRVpBeUg1YzRBbURENFp1bmc2TVY3cjFtNlZVbFJGcXFQaWhuOUR3cWQyc0Nhal9ZSEFzOGptUlhTVHRZcmp4NHdnRHpLTU4wemZzQ1h3aG5acUNGS25WZW03aklnODdzRkhRMEtjQnh5?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-095c1bc65795",
+  "kind": "News",
+  "title": "SantaCon Told Ticket Buyers Their Money Went to Charity. Its Former Organizer Just Pleaded Guilty to Tax Fraud - AOL.co.uk",
+  "source": "AOL.co.uk",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjJURWhXZGtHWS1RRTBTSnNZUHhJWVpqSUhaczJOZi1CcngwY0Y0bm9rRGU5bW9PLW82TjkzOHVjVVVqdnFsQnpwRlhrMVVxZTBfc2RrT1NQU2JRN1lYQk9uQkNSc0JGbXJkVzBTcUQzYmYxNTFDRkt1Z1luQWtmODFXcGFuUQ?oc=5",
+  "published": "2026-12-23",
+  "found": "2026-12-26T18:51Z",
+  "query": "company \"pleaded guilty\" fraud"
  },
  {
   "id": "news-7699d3a7996a",

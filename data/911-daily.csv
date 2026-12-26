@@ -179,6 +179,11 @@ baltimore-md,2026-12-24,Other,757
 baltimore-md,2026-12-24,Theft or break-in,115
 baltimore-md,2026-12-24,Traffic,153
 baltimore-md,2026-12-24,Violence or threats,96
+baltimore-md,2026-12-25,Disturbance,284
+baltimore-md,2026-12-25,Other,671
+baltimore-md,2026-12-25,Theft or break-in,68
+baltimore-md,2026-12-25,Traffic,83
+baltimore-md,2026-12-25,Violence or threats,108
 cincinnati-oh,2026-11-19,Disturbance,83
 cincinnati-oh,2026-11-19,Other,234
 cincinnati-oh,2026-11-19,Theft or break-in,27
@@ -359,6 +364,11 @@ cincinnati-oh,2026-12-24,Other,212
 cincinnati-oh,2026-12-24,Theft or break-in,32
 cincinnati-oh,2026-12-24,Traffic,21
 cincinnati-oh,2026-12-24,Violence or threats,72
+cincinnati-oh,2026-12-25,Disturbance,66
+cincinnati-oh,2026-12-25,Other,175
+cincinnati-oh,2026-12-25,Theft or break-in,22
+cincinnati-oh,2026-12-25,Traffic,14
+cincinnati-oh,2026-12-25,Violence or threats,89
 kansas-city-mo,2026-11-19,Disturbance,199
 kansas-city-mo,2026-11-19,Other,146
 kansas-city-mo,2026-11-19,Theft or break-in,3
@@ -769,6 +779,11 @@ montgomery-county-md,2026-12-24,Other,146
 montgomery-county-md,2026-12-24,Theft or break-in,64
 montgomery-county-md,2026-12-24,Traffic,102
 montgomery-county-md,2026-12-24,Violence or threats,69
+montgomery-county-md,2026-12-25,Disturbance,94
+montgomery-county-md,2026-12-25,Other,140
+montgomery-county-md,2026-12-25,Theft or break-in,27
+montgomery-county-md,2026-12-25,Traffic,46
+montgomery-county-md,2026-12-25,Violence or threats,75
 new-orleans-la,2026-11-19,Disturbance,105
 new-orleans-la,2026-11-19,Other,331
 new-orleans-la,2026-11-19,Theft or break-in,44
@@ -940,10 +955,15 @@ new-orleans-la,2026-12-23,Theft or break-in,38
 new-orleans-la,2026-12-23,Traffic,84
 new-orleans-la,2026-12-23,Violence or threats,69
 new-orleans-la,2026-12-24,Disturbance,95
-new-orleans-la,2026-12-24,Other,236
-new-orleans-la,2026-12-24,Theft or break-in,37
+new-orleans-la,2026-12-24,Other,240
+new-orleans-la,2026-12-24,Theft or break-in,35
 new-orleans-la,2026-12-24,Traffic,55
 new-orleans-la,2026-12-24,Violence or threats,66
+new-orleans-la,2026-12-25,Disturbance,95
+new-orleans-la,2026-12-25,Other,215
+new-orleans-la,2026-12-25,Theft or break-in,21
+new-orleans-la,2026-12-25,Traffic,47
+new-orleans-la,2026-12-25,Violence or threats,53
 phoenix-az,2026-11-19,Disturbance,290
 phoenix-az,2026-11-19,Other,470
 phoenix-az,2026-11-19,Theft or break-in,169
@@ -1084,6 +1104,16 @@ phoenix-az,2026-12-16,Other,494
 phoenix-az,2026-12-16,Theft or break-in,158
 phoenix-az,2026-12-16,Traffic,257
 phoenix-az,2026-12-16,Violence or threats,267
+phoenix-az,2026-12-17,Disturbance,280
+phoenix-az,2026-12-17,Other,471
+phoenix-az,2026-12-17,Theft or break-in,127
+phoenix-az,2026-12-17,Traffic,243
+phoenix-az,2026-12-17,Violence or threats,271
+phoenix-az,2026-12-18,Disturbance,342
+phoenix-az,2026-12-18,Other,466
+phoenix-az,2026-12-18,Theft or break-in,145
+phoenix-az,2026-12-18,Traffic,250
+phoenix-az,2026-12-18,Violence or threats,287
 san-francisco-ca,2026-11-19,Disturbance,13
 san-francisco-ca,2026-11-19,Other,9
 san-francisco-ca,2026-11-19,Theft or break-in,4
@@ -1259,11 +1289,16 @@ san-francisco-ca,2026-12-23,Other,213
 san-francisco-ca,2026-12-23,Theft or break-in,50
 san-francisco-ca,2026-12-23,Traffic,36
 san-francisco-ca,2026-12-23,Violence or threats,146
-san-francisco-ca,2026-12-24,Disturbance,131
-san-francisco-ca,2026-12-24,Other,185
-san-francisco-ca,2026-12-24,Theft or break-in,48
-san-francisco-ca,2026-12-24,Traffic,26
-san-francisco-ca,2026-12-24,Violence or threats,146
+san-francisco-ca,2026-12-24,Disturbance,145
+san-francisco-ca,2026-12-24,Other,199
+san-francisco-ca,2026-12-24,Theft or break-in,55
+san-francisco-ca,2026-12-24,Traffic,29
+san-francisco-ca,2026-12-24,Violence or threats,154
+san-francisco-ca,2026-12-25,Disturbance,145
+san-francisco-ca,2026-12-25,Other,157
+san-francisco-ca,2026-12-25,Theft or break-in,39
+san-francisco-ca,2026-12-25,Traffic,15
+san-francisco-ca,2026-12-25,Violence or threats,142
 seattle-wa,2026-11-19,Disturbance,200
 seattle-wa,2026-11-19,Other,218
 seattle-wa,2026-11-19,Theft or break-in,84
