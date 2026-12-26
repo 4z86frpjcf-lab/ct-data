@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T18:50Z",
+ "updated": "2026-12-26T19:09Z",
  "log": {
   "since": "2025-12-26",
-  "events_12m": 55,
-  "cases_12m": 36,
-  "people_charged_12m": 67,
-  "events_30d": 11,
+  "events_12m": 56,
+  "cases_12m": 37,
+  "people_charged_12m": 68,
+  "events_30d": 12,
   "by_category": {
    "Betting and game-fixing": 15,
    "Doping and drug trafficking": 6,
    "Fraud and corruption": 17,
    "Violence at games": 3,
-   "Abuse in sport": 14
+   "Abuse in sport": 15
   },
   "by_stage": {
-   "Arrested or charged": 19,
+   "Arrested or charged": 20,
    "Pleaded guilty": 19,
    "Convicted at trial": 4,
    "Sentenced": 13
@@ -22,13 +22,13 @@
   "by_level": {
    "Professional": 15,
    "College": 9,
-   "High school": 6,
+   "High school": 7,
    "Youth": 17,
    "Amateur or other": 1,
    "Not specific": 7
   },
   "by_sport": {
-   "Basketball": 18,
+   "Basketball": 19,
    "Multiple": 5,
    "Gymnastics": 4,
    "Bodybuilding and fitness": 4,
@@ -41,7 +41,7 @@
   },
   "by_state": {
    "Pennsylvania": 10,
-   "Florida": 5,
+   "Florida": 6,
    "Maryland": 5,
    "New York": 5,
    "Missouri": 4,
@@ -134,7 +134,7 @@
     "Doping and drug trafficking": 0,
     "Fraud and corruption": 2,
     "Violence at games": 2,
-    "Abuse in sport": 3
+    "Abuse in sport": 4
    }
   },
   "latest": [
@@ -185,6 +185,18 @@
     "people": "11",
     "summary": "Eleven students were charged after fights broke out in a school parking lot following a high school basketball game.",
     "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPek53V3o4cUg0cF9WbExBN3BMU0tkejBtd25peVJ0U2lKWFR3Y2NzN2k4VnpVSmk0OTR6M081U3hUMkRpczdoTEgxZTE1Rnd6Vjh0X2l6Yl9nRTdYc3JaN29jUTA2YlBTekdSSGtRUXhYVjZRM0p4Y2p5MTlmMWNIeGdyc25YUndDdmtBYUpjMGwwZnpILTF0c2YtZTBwWVVyQkg2QTJvUkdkVTdNSGZn0gG0AUFVX3lxTFBUOE1rOGZLQjMtT21SRUpWc2xDU3MzTGh5Mnc2Mm0xMFpva1lpYkdRdURGZExFUDRjc1Bna1pnVGg4SFFTQWstOXFSRWFGYlJLMVlYZXhnWFZjNDJ1ampIVzRoQTBNam9pNDBfSnQ2OXE3Nzd1eXJiRkJqcDNDUVNBNC1NZFJhQkI3dmx3U3NfTnBYNmotOFNjTW00cm42T2gyN2IxQ2VOcnhxWWtpTmtyajYtcw?oc=5"
+   },
+   {
+    "date": "2026-12-21",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Basketball",
+    "level": "High school",
+    "state": "Florida",
+    "place": "Monticello",
+    "people": "1",
+    "summary": "A junior varsity basketball coach was arrested on 47 felony charges, including child sexual abuse material counts, accused of soliciting explicit images from teen athletes and students.",
+    "source_url": "https://www.yahoo.com/news/us/articles/florida-basketball-coach-arrested-47-161608220.html"
    },
    {
     "date": "2026-12-21",
@@ -305,18 +317,6 @@
     "people": "1",
     "summary": "A former youth rowing coach was arrested on child rape charges involving a rower he coached on Cape Cod in 2007-2009; 26 more counts followed in December after a second accuser came forward.",
     "source_url": "https://www.nbcboston.com/news/local/cape-cod-rowing-coach-new-counts/4067086/"
-   },
-   {
-    "date": "2026-10-30",
-    "stage": "Pleaded guilty",
-    "category": "Fraud and corruption",
-    "sport": "Youth sports club",
-    "level": "Youth",
-    "state": "Maryland",
-    "place": "Pasadena",
-    "people": "1",
-    "summary": "The former youth athletic club treasurer pleaded guilty to a theft scheme of more than $238,000 and filing a false tax return.",
-    "source_url": "https://www.wmar2news.com/news/region/anne-arundel-county/kelley-ann-haley-former-pasadena-youth-club-treasurer-guilty-plea-stealing-nov-5-2026"
    }
   ],
   "latest_all": [
@@ -367,6 +367,18 @@
     "people": "11",
     "summary": "Eleven students were charged after fights broke out in a school parking lot following a high school basketball game.",
     "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPek53V3o4cUg0cF9WbExBN3BMU0tkejBtd25peVJ0U2lKWFR3Y2NzN2k4VnpVSmk0OTR6M081U3hUMkRpczdoTEgxZTE1Rnd6Vjh0X2l6Yl9nRTdYc3JaN29jUTA2YlBTekdSSGtRUXhYVjZRM0p4Y2p5MTlmMWNIeGdyc25YUndDdmtBYUpjMGwwZnpILTF0c2YtZTBwWVVyQkg2QTJvUkdkVTdNSGZn0gG0AUFVX3lxTFBUOE1rOGZLQjMtT21SRUpWc2xDU3MzTGh5Mnc2Mm0xMFpva1lpYkdRdURGZExFUDRjc1Bna1pnVGg4SFFTQWstOXFSRWFGYlJLMVlYZXhnWFZjNDJ1ampIVzRoQTBNam9pNDBfSnQ2OXE3Nzd1eXJiRkJqcDNDUVNBNC1NZFJhQkI3dmx3U3NfTnBYNmotOFNjTW00cm42T2gyN2IxQ2VOcnhxWWtpTmtyajYtcw?oc=5"
+   },
+   {
+    "date": "2026-12-21",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Basketball",
+    "level": "High school",
+    "state": "Florida",
+    "place": "Monticello",
+    "people": "1",
+    "summary": "A junior varsity basketball coach was arrested on 47 felony charges, including child sexual abuse material counts, accused of soliciting explicit images from teen athletes and students.",
+    "source_url": "https://www.yahoo.com/news/us/articles/florida-basketball-coach-arrested-47-161608220.html"
    },
    {
     "date": "2026-12-21",
@@ -981,9 +993,9 @@
     "source_url": "https://www.justice.gov/usao-mdfl/pr/sports-agent-indicted-embezzling-hundreds-thousands-dollars-clients"
    }
   ],
-  "total_logged": 55,
-  "pending_review": 50,
-  "last_review": "2026-12-25T19:08Z",
+  "total_logged": 56,
+  "pending_review": 0,
+  "last_review": "2026-12-26T19:09Z",
   "categories": [
    "Betting and game-fixing",
    "Doping and drug trafficking",
