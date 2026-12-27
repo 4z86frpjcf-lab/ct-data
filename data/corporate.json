@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T19:03Z",
+ "updated": "2026-12-27T19:38Z",
  "log": {
   "since": "2025-12-27",
-  "events_12m": 132,
-  "cases_12m": 117,
+  "events_12m": 133,
+  "cases_12m": 118,
   "companies_12m": 38,
-  "people_charged_12m": 63,
+  "people_charged_12m": 65,
   "penalties_12m": 6837000269,
   "penalties_by_category": {
    "Fraud": 5395479025,
@@ -17,7 +17,7 @@
    "Bribery and corruption": 29918729
   },
   "by_category": {
-   "Fraud": 60,
+   "Fraud": 61,
    "Money laundering": 6,
    "Environmental crime": 19,
    "Safety crimes": 16,
@@ -26,7 +26,7 @@
    "Sanctions, export and customs": 9
   },
   "by_stage": {
-   "Charged": 30,
+   "Charged": 31,
    "Deferred or non-prosecution agreement": 9,
    "Pleaded guilty": 36,
    "Convicted at trial": 11,
@@ -34,7 +34,7 @@
   },
   "by_offender": {
    "Company": 26,
-   "Executives": 92,
+   "Executives": 93,
    "Company and executives": 14
   },
   "by_industry": {
@@ -45,12 +45,12 @@
    "Waste and recycling": 7,
    "Medical devices": 7,
    "Manufacturing": 7,
+   "Food and beverage": 7,
    "Pharmaceuticals": 6,
-   "Food and beverage": 6,
    "Finance": 6
   },
   "by_state": {
-   "New York": 28,
+   "New York": 29,
    "California": 20,
    "Florida": 16,
    "Massachusetts": 11,
@@ -162,7 +162,7 @@
     "Sanctions, export and customs": 1
    },
    "2026-12": {
-    "Fraud": 6,
+    "Fraud": 7,
     "Money laundering": 1,
     "Environmental crime": 4,
     "Safety crimes": 2,
@@ -409,6 +409,20 @@
     "penalty_usd": "11000000",
     "summary": "A nationwide chemical company and three subsidiaries pleaded guilty and were fined $11 million for years of air, water and land pollution crimes in four states.",
     "source_url": "https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple"
+   },
+   {
+    "date": "2026-12-07",
+    "stage": "Charged",
+    "category": "Fraud",
+    "offender": "Executives",
+    "company": "",
+    "industry": "Food and beverage",
+    "state": "New York",
+    "place": "New York",
+    "people": "2",
+    "penalty_usd": "0",
+    "summary": "The founders of a Tennessee whiskey company were indicted for securities fraud, wire fraud and money laundering conspiracy for allegedly inflating the company's sales to investors and lenders, faking barrel sales and diverting investor money, in a scheme involving more than $250 million.",
+    "source_url": "https://www.justice.gov/usao-sdny/pr/founders-uncle-nearest-whiskey-charged-defrauding-investors-and-lenders-over-250"
    },
    {
     "date": "2026-12-04",
@@ -2035,9 +2049,9 @@
     "source_url": "https://www.justice.gov/opa/pr/south-carolina-laboratory-pleads-guilty-and-agrees-pay-least-68m-settle-allegations"
    }
   ],
-  "total_logged": 132,
-  "pending_review": 51,
-  "last_review": "2026-12-26T19:45Z",
+  "total_logged": 133,
+  "pending_review": 0,
+  "last_review": "2026-12-27T19:38Z",
   "categories": [
    "Fraud",
    "Money laundering",
