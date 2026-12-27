@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:00Z",
+ "updated": "2026-12-27T19:00Z",
  "california": {
   "report_url": "https://www.cdcr.ca.gov/research/wp-content/uploads/sites/174/2026/12/Incident_Report_Public_d2611.pdf",
   "months": [
@@ -200,16 +200,39 @@
  },
  "news": {
   "since": "2026-11-27",
-  "incidents_30d": 1,
-  "people_30d": 1,
-  "recaptured_30d": 1,
+  "incidents_30d": 3,
+  "people_30d": 3,
+  "recaptured_30d": 2,
   "by_custody": {
+   "State or federal prison": 1,
+   "County jail": 1,
    "Police custody": 1
   },
   "by_state": {
-   "Georgia": 1
+   "Georgia": 2,
+   "California": 1
   },
   "latest": [
+   {
+    "escape_date": "2026-12-26",
+    "state": "Georgia",
+    "place": "Bacon County",
+    "custody": "County jail",
+    "number_escaped": "1",
+    "recaptured": "yes",
+    "summary": "Inmate escaped the Bacon County Detention Center, possibly aided by a diversion, and was quickly taken back into custody",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeENUU3ZLWFhORVdNb1lETFZlSEtoRlJpLWFVMzY3M0ZXejNFV3RESU9xajlvLWQ5V0xiOVpsb1dWM3FtbllVekdDUmt6Um1vblhlNFhWamFsQnhDLWdQRE1iZkozUWRIUWk5Y2RUZTgtVGxwM3Ywc3dxdXZzTVAyVW1aTWpqR21lNWVvUFpySnhNVWQ3Y3N1VkYzaXJYVEJBd09NYWs1SzhZejFHVTF4NDllMko?oc=5"
+   },
+   {
+    "escape_date": "2026-12-25",
+    "state": "California",
+    "place": "Northern California",
+    "custody": "State or federal prison",
+    "number_escaped": "1",
+    "recaptured": "unknown",
+    "summary": "Incarcerated person walked away from a state fire camp in Northern California; authorities searching",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4T0Y5Z0l4LTBxY1JQNUJBcUV3OThycjEtLXoxMGZsemdtcDVMS2NUZzlqWWlFS0NmSm5TNjVqdEVlRnFQNXJnNTg1X3gtblhaYnlnQ1RycGdXSlhuMF9Ha0ZrVTVCSWxBT0JYS3Vn0gFuQVVfeXFMT21FOTJUdm41UVZST1VyVHVDSW00VFhxX0JTZ3RaNjZRWHphNFBxOXN1OHRaaHVXZVR3SjN2cEJsN1VsYVBVQzktcnZsVWkzMTlwa1M0cnlOVGluVDFNZ2x3Y3ljdWtaQzcxeXpCYlE?oc=5"
+   },
    {
     "escape_date": "2026-12-18",
     "state": "Georgia",
@@ -241,8 +264,8 @@
     "source_url": "https://abc7.com/story/convicted-murderer-escapes-tennessee-prison-authorities/19981623/"
    }
   ],
-  "total_logged": 3,
-  "pending_review": 46,
-  "last_review": "2026-12-25T18:41Z"
+  "total_logged": 5,
+  "pending_review": 1,
+  "last_review": "2026-12-27T18:48Z"
  }
 }

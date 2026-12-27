@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:04Z",
+ "updated": "2026-12-27T19:04Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -29,22 +29,22 @@
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1500,
+   "rows": 1505,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 2907,
+   "rows": 2952,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1422,
+   "rows": 1434,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {
    "file": "../frisk-daily.csv",
-   "rows": 660,
+   "rows": 675,
    "description": "Stop-and-frisk stops by city, day and outcome"
   },
   {
@@ -64,12 +64,12 @@
   },
   {
    "file": "../shootings-log.csv",
-   "rows": 228,
+   "rows": 311,
    "description": "Murders and shootings log"
   },
   {
    "file": "../escapes-log.csv",
-   "rows": 3,
+   "rows": 5,
    "description": "Escapes from prisons, jails and police custody"
   },
   {

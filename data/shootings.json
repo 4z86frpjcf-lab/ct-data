@@ -1,273 +1,273 @@
 {
- "updated": "2026-12-27T14:47Z",
+ "updated": "2026-12-27T18:49Z",
  "last_7_days": {
   "since": "2026-12-20",
-  "incidents": 228,
-  "killed": 121,
-  "injured": 176
+  "incidents": 311,
+  "killed": 177,
+  "injured": 237
  },
  "last_30_days": {
   "since": "2026-11-27",
-  "incidents": 228,
-  "killed": 121,
-  "injured": 176
+  "incidents": 311,
+  "killed": 177,
+  "injured": 237
  },
  "by_type": {
-  "Fatal shooting": 86,
-  "Non-fatal shooting": 102,
-  "Killing by other means": 14,
-  "Police shooting": 26
+  "Fatal shooting": 128,
+  "Non-fatal shooting": 135,
+  "Killing by other means": 20,
+  "Police shooting": 28
  },
  "by_state": {
-  "TX": 20,
-  "OH": 18,
-  "FL": 17,
-  "TN": 13,
-  "NY": 13,
-  "IL": 12,
-  "CA": 11,
-  "GA": 10,
-  "NC": 9,
-  "WI": 9
+  "TX": 29,
+  "FL": 28,
+  "OH": 23,
+  "TN": 17,
+  "NY": 16,
+  "IL": 15,
+  "CA": 14,
+  "GA": 14,
+  "LA": 13,
+  "NC": 12
  },
  "top_cities": [
   {
-   "city": "New York, NY",
-   "incidents": 8
-  },
-  {
-   "city": "Memphis, TN",
-   "incidents": 8
+   "city": "Houston, TX",
+   "incidents": 11
   },
   {
    "city": "Chicago, IL",
-   "incidents": 7
+   "incidents": 10
+  },
+  {
+   "city": "New York, NY",
+   "incidents": 10
+  },
+  {
+   "city": "Memphis, TN",
+   "incidents": 10
   },
   {
    "city": "Milwaukee, WI",
+   "incidents": 8
+  },
+  {
+   "city": "New Orleans, LA",
    "incidents": 7
   },
   {
-   "city": "Houston, TX",
+   "city": "Toledo, OH",
    "incidents": 5
   },
   {
-   "city": "Tulsa, OK",
-   "incidents": 4
-  },
-  {
    "city": "Columbus, OH",
-   "incidents": 4
-  },
-  {
-   "city": "Phoenix, AZ",
-   "incidents": 3
+   "incidents": 5
   }
  ],
  "latest": [
   {
-   "incident_date": "2026-12-25",
-   "state": "IL",
-   "city": "Chicago",
+   "incident_date": "2026-12-27",
+   "state": "MS",
+   "city": "Meridian",
    "type": "Fatal shooting",
    "killed": "1",
    "injured": "0",
-   "summary": "Male found fatally shot in Jackson Park.",
-   "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1dtRVlDZDVXcmFta0lvd09fRlVPUkFFazdVaFZCSWpFeG01Q0pubGlEVGljbEg4Y3VjcGVTYldTUFVwNTNRR0xUaDBsWlVwZTEycHdhWnE2Z3dPZzdtSjJxVngwS3A0cThZZHZLeEVaR0VyanI3RWN0N1FZbkQtRE5SMDBpSXhGY2Jn?oc=5"
+   "summary": "Police investigating a fatal shooting.",
+   "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWxKbGhyZVJJaFRVUkdlSjVZRDZOREZhMkNBZlVvZ2FvM1QtZHVPUndoOWVUdWQtX0pwc0dTM2ROMng5ckZRanNrTlJ4NHVmYmlRa2RsTkZsNjN2Tnl4bl9GcXFjMm9SODFVZnFjZ2lXY21YQy1DazRLdUJyVFZVWkppZ0xTckNxLXBCd19JLUJ6Z9IBpgFBVV95cUxNcG5HNE55bVlnRS0wdXNjaVNKSXZuYXBwM3FOQmc2WkpBb3lfNzdaUFF2U3B2ZGJhQWJkUFdxSU8tdU1GQlBINEg2TVpnUTRzN1FsS2owRTRUa3psQWFLU0J2ZTJnc3FkLVZTQTJ4X2lIVkVFN05LakV5R0NJaXVWRFQ5Y0NEU1VfMU81N3NkYkV2VUVPUWswZ1NvOGNfRm9pbWE5TkdB?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
-   "state": "VA",
-   "city": "Norfolk",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Man severely injured in a shooting on Robin Hood Road.",
-   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVF5OTgxTGxhM2tzUTdyMDdxd056MzhpUFZuMmNCdm1vWFNSR05xdEV3aGlPWlFjZXpiS1JscXNXaGhHUWJYaXl3cjBKR1JhX1VQM09zUXVPQThpSkpwSTRvOG90TW9EQmNqT3hnWE1ycUYwUTJxa3RrMmhBaG4zNEQyS2M2a0xnalFwTGhGLWFnLVVWZDVDZWZlTHNQdE5XcGFZbnRTbFRhUWkwUWdIVg?oc=5"
+   "incident_date": "2026-12-27",
+   "state": "CA",
+   "city": "Westminster",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Fatal shooting on Christmas night; a local man was arrested.",
+   "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGRwR3Zya0hWa1NadW9naU9lYVNQMXYxNEZSemJjaVZ4U25sMG4xYmdOaXdCbG1tem41RWN5OExxUmtmVUlybHRWRmp2U29IcU0xdHFsVkVUN2sxOEd1R2dOTkRNVE1vVE8tTGR6UHNJWGJvRThSaXlmV1diR2RwWm1FOUlZX1gtLXdrcFhQcGZ1R29iSTIxSVVRRVpadUp1RHJB?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
+   "incident_date": "2026-12-27",
    "state": "TX",
-   "city": "Fort Worth",
-   "type": "Fatal shooting",
-   "killed": "1",
-   "injured": "0",
-   "summary": "Man shot and killed outside an east Fort Worth apartment on Christmas Eve.",
-   "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvekZqRlJ4M0lXQlVuLVU1UnhxQ2Z3XzV6ZVBpdmxXQ2JfQzJZWF90cEQ3aVZPcnhRU3laREJpVDJFbXMzQml4QmVTdzdwelI0WmpuV01QX2ZWNFJIVG5BaWVEeXhIQndIQTJNMmFqX1hDWGJBLWx6VW5wM0Zadw?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "OH",
-   "city": "Columbus",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Man shot in the hand during a robbery on South Ashburton Road.",
-   "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQVl4dzZiQkZKTURPNnU3QTZiNDJpMzloY21SVXVFMGN6aGJIbjlEMVNIM3JOaG9jTUticE13YUJxeGZOWE9aSmFMSTNoenlfem9YZlVwVkx4SlpVS0ZJMmhTU2pmSWwtVDdkWl96WnBGR2JMV2d4a1lWT2JYQ1FlYWJ1YlRmeVBVMGdRRWplV2UtR2hZTF9uRE90OTR0aDYyMXJkLU1lU0ppM1k2ZVdPajFIRmFSdHY1Vkk4RFlDbjdxWkV3OXRqMURLRi0tOC02STY1bE5DQkJ3VEJuLWhaTzJ3OXhXYTNlWEwwM3FkUG5hRmxaYkdrUmlGVkk5dw?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "MD",
-   "city": "Baltimore",
-   "type": "Killing by other means",
-   "killed": "1",
-   "injured": "0",
-   "summary": "Man stabbed multiple times in central Baltimore died on Christmas.",
-   "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVBkYzNzOFNMb01BcnVrdGpHcHFHTlNrSVNFY3h6ZS1tNkk3b1d3NUpVa1I4clZlTC10eHF3eVp5Rk50ekQwRVNpWHctYllXTUVkYXg5WmNOSUFFbGhKV29mNmFFUGZIRy1QUnEzYzgyd0NzaDExNDlpaXVVWWw4ZENHSQ?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "IN",
-   "city": "South Bend",
+   "city": "Houston",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "3",
-   "summary": "Three people injured in a shooting on West Dubail Street.",
-   "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHVTME9UWHpYNEZoVXBveUcyeVgzd29qUDVubU4zRnc4NVVZUW80YnJwS2t3WTR3SjBsWkpGWXVLT2prVF9vSm56Q1BPNnRmY3d1cWJpTV9zenJ5c3BtalppUFNGMUlYaU96d2ItVzJXSGRnTTZLWGk0VDExRUlSTEJIaEdkTlpiUzZjSm83eGtDeHdodGo4T3VrQWhSSjl2bkp0eWlDbnJmNkd1UlRWVHZQUXBkN01uVS00eE95d01rbHF4bmhyUGFfOHppQXJRVmtSLXRRLVNvcXpzc280S0JBTE85bkx6UXc?oc=5"
+   "summary": "Three people hurt in a shooting in Westchase; two people arrested.",
+   "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSkh4RmlkQl80cmpNNTRoSmd4NzRNWERYZmtIeTFhbzgwcElnMWptUUZaUDBtWk5TSEdWT3RSSVlOMDNPaXk0Q3hTbXIzcHMxa3ZkTU93RWZ4RHRxR0syQWMxSmNZaE1EdzdkNU00RkNyOGlHSUQ1RnFtUi02XzdWUjRzRXQ4WGQ1RTBFWlhQNGptUUdiQldXODVYblBMbk1adWZzaXpBQkJ3VjlrR3czZkpXa2pHdHJCNHJ5TUZFdGTSAcYBQVVfeXFMUHF4c3NjcnNjQ0ZNZEk3ZHEyXzhSbU9UT2ExbnZsSXVIMzd1VTBYV0J6Z2ZZbVFVZ29SWWcxcXVvRDZaYlJBTlBmQUhqZEdrejhGN3ZBQklyMzZ2WnNMd3MydGVzSVZ4eENHZ09FSzYzRkkwTGpnbUxMOTE5VkZObEhKOVd5bkc0enJwY3laamFtMHh2bmN6dkdBQW5rY2NPZnlaR19pd082OGVoQzRnd0Jia1R4c0RfZTNWQVh5STNyNVQ2N0VB?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
+   "incident_date": "2026-12-27",
+   "state": "PA",
+   "city": "Pittsburgh",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "1",
+   "summary": "Man shot on Lincoln Avenue in Homewood West; no arrests.",
+   "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHE4NE8wSkpVc0RCUjA2d1c1YWtMMkJFQ1EtMUtoOW9oWjJYenZOR25KZWFubDMwN0VNYTBzb1JfZ3V0dFhsUC1jRGJCM2NHY1RubWxHWWRDRFBpYVQ4cHZFZTJvZmZaX2dHQXhDOWtxSjJnT2VkZ05jRGxQVHgyOFV6OVdDNWJCRVVpSW1Zcy1zNDE4aDlIcnEwSExTYkV5THBfZURrYlNoZFdhR2RsVF9DVmh0NXJsdVR0MkowMURxbXM?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
    "state": "TX",
-   "city": "Irving",
-   "type": "Police shooting",
+   "city": "Houston",
+   "type": "Fatal shooting",
    "killed": "1",
-   "injured": "0",
-   "summary": "Man fatally shot by police responding to a Christmas Eve mental health call.",
-   "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWEFXOGZHS1FlcWdPRU5nSFlhdGxCZXdwaWZqWW9lWEdDSzNtM2NqcU4zT1B6R3M5dGxsRmNxSGtJTDYzVklpYi1wM1JteVQtbjhuNXNXYWpPTXhsZHdiM2dCc1F4NlJ4S2FUTEFSZnNxTXhuakJxZmtDeXNTWVQwdnk0eGRrQm1STDV1c0xMbll6bElhcHlvT3dpMVZpQ3pWYzhWS1NtaDhmbV9idFFod1laVENaZWNpZGNyNXQydnJmdzA?oc=5"
+   "injured": "3",
+   "summary": "Teen killed and three other teens hurt in a shootout after a robbery at a west Houston apartment complex.",
+   "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmxaSENJQkMwLWJDLWlDUmxaWXRmU2JZc0UwQS1jai0xOEYwYjlJUjEtRnVCdnpDZ0RvTXpZT1I2SS0yWW80cEZCUlB2M284bGdzRGRBMmVNMy1IdnNxZERwMzBCMmJUblBGeWFycVVpYnJJcTFCR0lfNHAzVl8tcFEwSHV4ck9ZblIxUDVJSW4ySTE4Zk9yWmNTNGoycHBqNjVBdFN1U1BVT0I3SHRnMkdKVHJqX2NMVUtrRFRCNmJJay1rQ0I0cDNEVFRseXY4LTZzNWZGNFVCRGc?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
-   "state": "CA",
-   "city": "Fallbrook",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Man with a gunshot wound dropped off at a fire station on Christmas Eve.",
-   "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRk9GWWtzY3JQY3dwT1UtUXFVN1JFUjM0MHJiOGpIdzBsNVkxUFFENjhtYWxQdlZmUk9RSlNBUUxhcnMtLS1GaThyS243WDNXTjIwa1V5NUFJX3l6dDE0OTEzVDh0UldEX0xnX3VVRUljblZjUzBlN18xdnN0bWZZSkM0Z1o5Q09fZEVqc1dLS3ZaMjUxOEpQaGNXeVliMVhwbE5feUx2eDVrOERlaF9Wa0tRYnpPOU5WVDRxeEVXdkJnMHNzZGR1cnl5TDE0ZHVqWUdRWA?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "WI",
-   "city": "Milwaukee",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Man wounded in a vehicle on West Silver Spring Drive; the car had at least 15 bullet holes.",
-   "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0FOeWNtYUZHaGtaNUFDRVZUYUt4c3diVlRSZzhmYkJ0bUw4N19Sck5mRnJiVVVieS1BcFFQbHJXYTJYY19Id3U3aGhBZGhDNVlFVXNoNEthSGEyZ3JJRjJOdkpNSDEtTjRhdEM3OVpsaHZVUHRWUVZUMGJzSHZqcXBhZ0FOQnlQZWtGdk1mV0ZXZw?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "FL",
-   "city": "Miami-Dade County",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "1",
-   "summary": "Woman hospitalized after being shot in northwest Miami-Dade.",
-   "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQTBiVTlRclBVNTJfQkpjZ2JEZkJzWUU2WG9pMGVKQ1FLUmQ3VEtVdXhiSE1MaFZPbjczYVpFUF9QLS1saVQ2VEphcHd3ZmdCUjFQbEVwU0I0Ynl0N3daUHdMeXpIdDNfUWZab2VQUm9wZFB3QkZqU0VuR3AtMHFYLVZEMUx5ck1pZ3o0Y0xnVk5MY0NpMGdTS1pNd0JKRzRMNFQ1b3NxMXhDZw?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "WV",
-   "city": "Charleston",
+   "incident_date": "2026-12-27",
+   "state": "TX",
+   "city": "Houston",
    "type": "Fatal shooting",
    "killed": "1",
    "injured": "0",
-   "summary": "Man shot and killed after forcibly entering a home on the East End on Christmas morning.",
-   "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcXQwTnRVUEhNby1qNktGWV9PeEJlbFlZUkxRODFvbFB2ZnNiUmJ3VHNLUW12UEw1aDdoZUZ1dWo0R0JOWnRwczcwSEs0alFQYlpwOGdEWEZldFZhZ0J4V3BPbDBNY3h6blA2S0Jkbm52djBvY2xQd0dldWhlWHBfeUlxejhzNDZCYXFxdHVROUJXZndTYm5JbnRrSXJaSld3LXVKZUo5Q1VKV1JOTEdlNnI1MVF5bUZmT01MVkdmUDNPSWR2eW9uazNjclpGY3VoeGpBOWlzYmN0QzYxNHg3cjdtUzZtX2FQT2FaSy1MWDNZWjcyeUxWQ09zS1paN3BIeFpjOFJvRkc?oc=5"
+   "summary": "Teen shot dead at a hotel; two friends were detained.",
+   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXVJYUw1Q3dvSk5ZaERvMVczSWVQMUhJLTUxM3BGUFZOU2xWTUpQWTdkMkF3VzdEanVEcGpmOXZKcS1UQUxRM0hSQ3p4d2xYVlFOTlpmOG5lU0w1Rm12Z2ZPdW9lNV9jemxzeW4tM0NHdndpQTJjX19pd2pHZnA3QTNHTGp6aEZwbkVpWm95NFF2REVxajVhTFR5MEJjV0FJcUdqcG9pcFhGUl9mZGQ0?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
+   "incident_date": "2026-12-27",
+   "state": "OK",
+   "city": "Oklahoma City",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "2",
+   "summary": "Two people hospitalized after an overnight shooting at a Midtown nightclub near NW 6th and Shartel.",
+   "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QSWtXSjRDaHYxSW5VVHd2YlJUWmFCbGxwWThRUUxXc1JSTXRjbDU4M2xtV0phcEs0QzB2dUwzUGlZaXlodjVfbVF3MG9MUDJ6aG10R2xGZzhRVS12MVY2RVlweGluanhyQXJfa1RQWjBnczTSAXhBVV95cUxOVl9Pak05Q1dPRzJITm9FT1BCQzYxWU90cVhiM0ZwMnJnek8xYmowV3BBOVk0MjNiNWI3dmpFaFE1S2NweU1nR0UyTVhtN25OV1VzbzB5MDYweFlXbG9xaUZCU1QxaDB2U3h6QzNnYmNobzk1M29KNE4?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
+   "state": "PA",
+   "city": "Philadelphia",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "4",
+   "summary": "Four people shot during a suspected illegal car meet along Kelly Drive.",
+   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3ZHQU1hM2lLR2t1QlRuOTZ4bDVjVUJfQndDUnRvaE9HVTc0dW93Z1BCSGx5Y2hTcWpoMXVQdjNpMC1jazdNN0FabU51ZDF6MG1YUUEyUHBMcEtoLThKam8zQXdxX0J4T2J2RlBKTVRhb1AwUnNYV3EtcC04UUZnZ0Vtd1JUTmlOemlJLU1LbGotcE9nYTA1UEdVdkxQZnZIYjc1bnRYcXF3X0lzeXZyd25KeHJRS00?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
+   "state": "PA",
+   "city": "Philadelphia",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Man, 35, shot and killed in Kensington; one person in custody.",
+   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOER4TTYyeERfTEVpcGpTUnVVaDlfU3pMZmxlLXJ1R0NCNTRpVmpKaHBlcnJuSGgtUmNhRC1VN2cteGh6ajJtMG0weWJraUJDZ0ZmUjViREZEempSWDh0S3Z5M0RRd2pUaEw3TWw1YmZjTVRkLWlIdGc3VnJIdkFpRVFUUmM5dnpjaEJUX3dRWG1Wd3dFOWJrZnM3czFkQnlaMnpvb0d0R2dOdlZ1UmZmcGVJdnB0SzDSAb8BQVVfeXFMUHREamdoRWJiV0xxRHVQbWxnaUlBZVBLMnVfQzlCbURjLXlSajBxdV9ybExkWDg5X2c3c2h6aWtUdDFxMFhtX0dYVUZ3M3E3amlhV0tKb081ZGNnTWxwMDhMN2xnT21oRU1hbXgwdUtQWDdyUkoxeUZkaVBnZkxLdEcxdy1rNVM1Si1aeEFVMzFDVW5XMTJnN1RHREUxeFNfbm1lRUMxb2RsbmtmS3JFYWJEOHBiUnVSSy1GX0hjdFE?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
+   "state": "TN",
+   "city": "Nashville",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "2",
+   "summary": "Two people shot.",
+   "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFRDbkFGbEJuSFBZZ25zRVBkbWFnYUpzeUdDTlY2RXdhNlVrdFFqNzVjT296NFVsSFdIN3RDWFVlUWVNR0pESTF2cHk3a0NjTG5saWQxT2VJc3JnZkUwa0FiRG1vcDY1clBMVi1IZGtKdlB5aDVjWU9ObnFYZi1FeE5yMFFWbUtnNDJKekx3YnrSAZYBQVVfeXFMT1FTTzRhYVZuV2YtZkJ1dEJZLVF0Umo4YXpxZWRSSVE2NUV3TXBuWG9MaUxfRzhQbE02anoxWEVOTDhPcGFseHpDWkdldjZ3LWIwb3hiV2hQRWNGcFdHNUhhZngxMTE4bFN2ZEkySWlWbnpkLUdCRTlYRWhaNXMyU0VDSzFUd3c0SEQ4SElvUFV2SmhrZWx3?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
    "state": "FL",
-   "city": "Wesley Chapel",
+   "city": "Hollywood",
    "type": "Fatal shooting",
    "killed": "1",
-   "injured": "1",
-   "summary": "Man dead and a woman critically injured at an I-75 rest area in an apparent attempted murder-suicide on Christmas morning.",
-   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeThHWXlxdFhsSG1wbnZWWVVEM0hFeTlSVUcyck1sejNPazl1S3B6bGJNcndadVpMR1E2V2JoZHFOeUxFZnlkUWhDTDAxYllkb0dIWW9ma0hDOEJlMDEwaW04VDdLTXZfS0RhNVlqZFRIN3JkUnNad3dzTnFvXzRjS0YyTnNicHJYb05DVHhKekdINHJZV25fSkpGcGJkNEg1Xzl3cnZnc0ZQUUViVjdrOTZHNA?oc=5"
+   "injured": "0",
+   "summary": "One person killed in an overnight shooting in the downtown nightlife district.",
+   "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLWh4bjQ1M3h4MGZrR2lFMmdmM2RWejJXZFNJUi1VdzFXVGJQR0Vwc0NuUExDV0ZjSHoxUDdSZWNRYkhBTkN5YmdnS015RWlOZkZEb1hQY3dXODdBRnBvU051eUdRZWxDZTNnVW0tbnhOa3RTdURianlCWkloZWQ3YTFyWFVFUQ?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
-   "state": "TX",
-   "city": "DeKalb",
+   "incident_date": "2026-12-27",
+   "state": "OH",
+   "city": "Canton",
    "type": "Fatal shooting",
    "killed": "1",
-   "injured": "1",
-   "summary": "Gunman died and a 19-year-old was critically wounded in a Christmas morning domestic shooting.",
-   "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRVFmam5vVTlkMS1rXzhwNHRqOEwzZklrck0ydHU5cTJxb0ZLVG1lWlhnR1Uwd0NtNnRHZEpDVVk0WDRxNEtfbzRaWk5Sd2F3UWJLSWo3bXhybTQ3VEx0UVZoS0VSUXFoRUpOaThGdnFtbFlMTG9UQ0NaSVpTSldXQnczaTdwbFNSdzFfQ0toeWRycUlPd0tvbHNIcW5nSEVoRnVmTjJxdXJNT3Nxclo3SHBHQmw0bGtPU3c0VDZ2RW90Q25QbHk0bFJlS1lic1FoNG5aTjJMNXl0QUdwWWM3cFppeG1qZ1VVNVRFUlhzem00Z3M?oc=5"
+   "injured": "0",
+   "summary": "Man fatally shot at home; his brother is in custody.",
+   "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWU04SWhUeEtkUXZEa0dnZy1mQlNWbVFGcV95OERJQklwSlFpaVd1NmpHOW05UHZoWjYxRzI3ZDVsb1lLYjFsR1dGX1c2aWFfMG1CeWZDVWZBMHJQV0kyMlBsUFZBN2szQ05aQnV3NmRyUXpQclY4QUJOc25ac181SURQQ3MtTUF1OXlISVVicUNndGI4THJLUkxKWm1kNWp5cXJHbTBIZkNWMlllSVh5N3F3cUQtMkhTZ1JLX2xzei1GZnBYUHIwS2l6ekRSZF9QVmNkUG5ZQlAtUXZjZGhzU3JPbW5EQUVYcTB2aXZGcmpyeWRHeEZjbEh6Y3pyQzNZ?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
+   "incident_date": "2026-12-27",
+   "state": "LA",
+   "city": "New Orleans",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "1",
+   "summary": "One person injured in a shooting in Central City.",
+   "source_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOSDJZOFpoUk1mTDNCNVNod3ZuZkIwMGtBbU1fY3Vwb3lsS1g2Ui1MdG5jWDhGajc2ODIzeWR0c2JWak5ocWp6bUJMZ3luVmxhTTB4a3BNN2VUclZoX3pXR0tseC00dWJXd2x1TGplMl9FdnB1MXZpeWZXMmlVTm1nekdmZ1FIc2szbElSRnJnckh1UTZ2azllZFVQUUpfbEZ2ajJUaWJKWjc0bmg4aXN3MEtFS29vazZyNGh6UzZWYXdWTmV0bXVTMUxfRFNPb2FKMFBUNEp1NHhfNE9JTGNqTXBPOThYQ25NYzd0YUhxNURVYzdqdW5vNl95T0xYM2tCSm83U3RscmQ3THpvekpidnBudzQ1dmQtX2RNQzJBQVpMSlVDOGNHd1R1b1lKY1FiRFphSWYzLV9qSzNpZEE?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
+   "state": "NY",
+   "city": "Syracuse",
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "1",
+   "summary": "Man shot multiple times during a fight on Gordon Avenue.",
+   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbFNPdHZQSmxUblZ5RHVaeXNnbHd3bGRtdWJOczREMWc1dDFrSDQ1SC1WekdERTJ2RnZxQmtSV0NZWXZibkVqTjRoUmROalBwTGV3R1YtRTd0SFRBSURQV1Z5dk5qeXQ2b1owNmE3YXdSdHlUd0hnSGpEUm1nR0JqcjR4NlpkLVktSmZJck41ZGtldk1OXzRQSEhPY2lWcDlvNWJZTXNLMkI2a29JSUE?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
+   "state": "MN",
+   "city": "Eagan",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Man found shot dead in an outlet mall parking lot; the suspect turned themself in.",
+   "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWk1ZdEdZdVlrOXZkTDRuVldoY2l3SUt5MEJxX3VYdGF1Z2c2MmpramVSdVF4cmQ2X25ZeDJRM1dZRU9COUhhUWhfamhybWFPcWQ1NXBnelZldGF5QUpfbjV5NThlSHNiamZOMzJrbW5uVG5nOFppR1IxTGc3YWFlNmlmSzJpY1ZJcTRGT3Ryaw?oc=5"
+  },
+  {
+   "incident_date": "2026-12-27",
    "state": "IL",
    "city": "Chicago",
-   "type": "Fatal shooting",
-   "killed": "2",
-   "injured": "0",
-   "summary": "Two men shot to death inside a car in West Garfield Park on Christmas.",
-   "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPek9ZSEZyTGNkemRxMFNPT3FkZEpqYk1lTlVhSFViWUo1SEN6UEtSRkZuSkZucnlYcWZXMWxGcHZGWWllbE51SEwxQkoxdlo4TkVHckdRVFA2VXhmV2pmZ2JfZkhhRjBocUIwbzVRMGk2NGpyVzBnRUhVSzJLb3U2aWVISGdTZGJqUXRZSA?oc=5"
+   "type": "Non-fatal shooting",
+   "killed": "0",
+   "injured": "2",
+   "summary": "Two people shot, one critically, in Logan Square on Sunday morning.",
+   "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb0NMRmdxb3luVFZta3NTVlJCc2xILTJJWE80eDJUczJDLWFNd0RhNHVjQUhTX2lMdWFfUm5WTTMtYl96SmpCb09VckRGbGxVYzlSa0x5bjdsZnFrT19PbGN1TlJORUthY2V6bU54RV9Ea2ZDeEk3OVhPWDlBMUpES1l2Y2VrNS1lbzhMWnlNcnN6Wm1MZDdqVDU0NXZHdm5iT1lvT1loUWRhRHFxcWQyekFrWkIyRlJfeHk4MHZ3dVkyVnFDUkVZc2pFS184RTNLeUdfUXhxckpwR0wwQmfSAeMBQVVfeXFMTng4a3lWN0JGZTg0NlVQeU4wTHFkX3BZMWtnZHNmVTZjT3Y0ZmdrSklDeWEwVWZxMmhEZXVuTC1VSWc5QVFtWE43cnMwYUVJcjFpM1NEMWN6NGFwQnJtMF9idmRlUVM2OEhjLUVIc0Z3R1FqSHA2cTJIcDZhLUpRalJNYXJIa1lMZ19pTklpVlFDS3hjRFFyM2VIaUk2eGRKZXUwQ1B6WmU2Y0pKbGJfbHdSNkY5LTZBaGdRNjBPMjJoWWtCenZ4ZGtSblNnN2lHWXBjMWtyTFZLMmw5eU1zZ256WnM?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
-   "state": "MS",
-   "city": "Olive Branch",
-   "type": "Fatal shooting",
-   "killed": "1",
-   "injured": "1",
-   "summary": "Argument between customers at a Waffle House ended in a shooting that killed one and injured another on Christmas morning.",
-   "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVU9NYXBMdC1TbHdUQXQwNnN3S1lsX2VOaHNEYWtLS3dZd1pyTmZidFNMcDlMUC1ZWjMxREMzcWFCSFQ0bnpSc2s2YUVzQ2JfWmhfbXR4SUpyR0JNUVBZVWR1MUl4ZUZ1MEMtdW1GMTNwWG4xZzRfS0NQZmR4TTZoaWE3eGp4YW9xb3MtS3ZR0gGTAUFVX3lxTE5wSUc3Z0phenJjaURrY29PZmdYeGhBSlNWQzREZ2VPVlktVEI0bHFuQXQzQ2k3T2RxS3pUbkxPeVgyR2xNYmNNejBPdnExemozb2lVQWNLclFSWmxKdFlrT1AtXzI4djVTUDdCUlNJajh0Um1fZUNrbnZQM050NnhNOWM0ZWR0Zm9aTHM2XzVNaE8yZw?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "NY",
-   "city": "New York",
-   "type": "Fatal shooting",
-   "killed": "1",
-   "injured": "1",
-   "summary": "Man killed and another wounded in a Christmas morning shooting outside a nightclub on Liberty Avenue in Queens.",
-   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzM2ZXBySWp2Y0RwR3dXdzJFOVBfV3VmeTFFeVcycmo0WVhVbDg3djFkdUdodkhHM1ZYRnFTMzBEWVFiYnZTb2tjYVlXdDRtRFVzRm1GblVIRTVfX2toWVF1ZERzeHJLQnhVNzdwUzQ0OGc2NFVacUt1TmNiaXdFbXJUZzZqLTkzbHFWcmszMV9EWWk2ZmFMZTJpRkxYV29mcFFFcDdfUWtTSlo5UjZB0gG0AUFVX3lxTE1QRzFZMFRTcVZWc3cxQlVxd2pkMi1Kc1NMSXIxWXdkOVlxV2JieXU3MVB4Y3Nxb2JJRGwyNlltY0tDYlBuYWt0SlZsNTh6cEdCUmgyVHVUSmttUTg1cFIzWENhcU1ERkxobTNFbHBYWWQ4NjA4T3F0WDVLVW5nMm1lRng3Y1pJZEotLVlkdjFNMTY5dElYVG54bVRqdDM1MFlZUGdHa0xacm9QLWdrUkdIWXNIZg?oc=5"
-  },
-  {
-   "incident_date": "2026-12-25",
-   "state": "CO",
-   "city": "Aurora",
+   "incident_date": "2026-12-26",
+   "state": "MD",
+   "city": "Baltimore",
    "type": "Fatal shooting",
    "killed": "1",
    "injured": "0",
-   "summary": "Teenage girl shot and killed near East Jewell Avenue and South Havana Street.",
-   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVE9EZFczN0hIekRqbVpXWGhkbTNpXzUxZ0hQbk1sclJZZk5MazRjek1qUkV2R2otcjdGamwyclRUUm1fUUlabWgxZ2toOUpWMXRDR2JZRWdET2I3NHFXbTcyM0pSblJvWTRrU0lraXBicDJ0N2o0RmJsbHdBRGV2RGUwa3dSdGUtbU4xeDdSb0lwZl90dHJsaw?oc=5"
+   "summary": "Man killed in a Christmas Day shooting in west Baltimore.",
+   "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTVFQS2V0emlIbWNnN0hyUmpmbzc4cEtlRFFERmZLakNFX3dia3QwZlhKQ0hYbHg0Smw1SFBCcDQxTnVlRHI5Qm1qOU9rc0dvTjJXUnB3MlhsYkp6VUxtSVM4cmVPUENCc2pBbGMwcHZDVi1fQXdTZ3F4OFgzZTlQZHAwbWJvWmdFWHQwd0dQQlRiQ1ZRX3Z3Z3dUdkIzYk9GRlhtUzllb0EtSXdxaXk0MElSY1dJVUQ0ZFlPZHdkT1lOZ1hwM0E?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
-   "state": "IL",
-   "city": "Decatur",
-   "type": "Police shooting",
+   "incident_date": "2026-12-26",
+   "state": "MI",
+   "city": "Saginaw",
+   "type": "Fatal shooting",
    "killed": "1",
    "injured": "0",
-   "summary": "Suspect died after an officer-involved shooting that followed a high-speed chase on Christmas.",
-   "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTE5JMHV6YU9LeHFUTHdHWWpSTVpWSDlmZlB1RmgwT3ZXVXk1MF9IVmxMemcybDlCQkZfMjJNVlBncTZvMlNtbTJPTTluT0l2MkFtRURlZUc0TXBMMC0zcU8ydGkzd3JELXBpdnBFWUY4RHNCRzNuWUMzWklNMGtGajdXdmxXdVAwY3VGMWlieVhHX20yZFFhekpmS0poUVhSX2ptZkh4YmZSMXEtTWx1MnNKUkxwbVBHMVdJbmoxOGEzZWkwMmZvTjNRakdUeGFhbU1NRVZ5T04xTUl4SWswdUJqblk5ZVR2?oc=5"
+   "summary": "Man, 24, killed in a shooting.",
+   "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0NFbzJWdWJlVHJfUkVfeGREaEhXTTZyQlJ0VjJBTmtRYlc2TzAwRVNYMjVvXzF2LXZNVDRpOWxDZDdYNzBCeGp6YWtEeGlJLVlaQXFWOExlV2lzekNMNXZtcEVJSEYxcU14cmZvNkJDMzlWLWwwcFdfaTNZYzRmNzJIREFKMFVwVmc?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
-   "state": "OH",
-   "city": "Circleville",
+   "incident_date": "2026-12-26",
+   "state": "LA",
+   "city": "New Orleans",
    "type": "Non-fatal shooting",
    "killed": "0",
    "injured": "1",
-   "summary": "Juvenile shot when a gun discharged.",
-   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXlJMC1XVjVsVVh1ZTZuSEU4a1dZVENad3I0VDhSbVhkN2NfQ0dGeVVrZGNHd19mZFNVQnpxNnpNbnh3VkJXUlZIV1k0Y2JvTmdXNXZVRFpDS2tvZ1hyRWJqaUw2T2RCUDRSZnlNVmdnQkRFUGM5UUxvZEZiSFFmS09IQVQtZmN3dnZfc3YtUk9neDNIZWE2UG5DMUQ1Z0xZNHFMYmJQNjhKQk14WDNtTGJn?oc=5"
+   "summary": "Woman arrived at a hospital with a gunshot wound to the hip.",
+   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0tqeTk0V1A4cUcwc184aE5TNGRZRk9NSE5wOWRHcTRuMlkzUmQzQmw3T2dSUUIwSUg5WTdTbDRDazhOS1VDNjM0akdmNmwxb2FBeC04RXZpeDJZYmE1LUhHVmR2NWRYLWdhQ1ZEcFpvZlc3S2NxT0Uxa0d3QWVPRGdkVU00SFZndGR0RVRHSm5HS05OdlZES0FqcDBGVDctbEdMdzhQWEhDSEVWNjRPSGN3?oc=5"
   },
   {
-   "incident_date": "2026-12-25",
-   "state": "AR",
-   "city": "North Little Rock",
-   "type": "Non-fatal shooting",
-   "killed": "0",
-   "injured": "6",
-   "summary": "Six people injured in a shooting at an apartment complex on Christmas.",
-   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTdBd2RObkJnMkRTVUx0T0N1NW9mVDkwUGpHVTlDOWV4NXJtZmZtdGFtWWhwRjlCaXRselhNekZTVDlnNnBCLXJfTUtLTldweFhMc2VwQjl1a29FQjJFemRGQlB3TkYxYnZGbXdSNWtZTmloUkZkSDRJb3ZJNlBuOUduQTBieldaVEhsbmc1QmNZdXpQa3hWQUUwN0RJY0Z1NS1vOEtJRWpnaE0?oc=5"
+   "incident_date": "2026-12-26",
+   "state": "TN",
+   "city": "Savannah",
+   "type": "Fatal shooting",
+   "killed": "1",
+   "injured": "0",
+   "summary": "Deadly Christmas Day shooting; the district attorney asked state investigators to take the case.",
+   "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ROWV1R2I5OEwtb3B3WUhpLUYxSVlaM3NxRlZiM2JDcUxUTDFFY29OU3pMTkYwUFVYTWI0?oc=5"
   }
  ],
- "total_logged": 228,
- "pending_review": 1018,
- "last_review": "2026-12-25T18:41Z",
+ "total_logged": 311,
+ "pending_review": 189,
+ "last_review": "2026-12-27T18:48Z",
  "log_started": "2026-12-21"
 }

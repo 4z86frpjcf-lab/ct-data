@@ -175,15 +175,15 @@ seattle-wa,2026-10,South precinct,428,58
 seattle-wa,2026-10,Southwest precinct,318,33
 seattle-wa,2026-10,West precinct,966,133
 seattle-wa,2026-11,East precinct,651,104
-seattle-wa,2026-11,North precinct,996,99
+seattle-wa,2026-11,North precinct,997,99
 seattle-wa,2026-11,South precinct,441,92
 seattle-wa,2026-11,Southwest precinct,304,29
-seattle-wa,2026-11,West precinct,911,124
-seattle-wa,2026-12,East precinct,373,53
-seattle-wa,2026-12,North precinct,637,72
-seattle-wa,2026-12,South precinct,306,60
-seattle-wa,2026-12,Southwest precinct,256,26
-seattle-wa,2026-12,West precinct,660,92
+seattle-wa,2026-11,West precinct,912,124
+seattle-wa,2026-12,East precinct,387,56
+seattle-wa,2026-12,North precinct,657,72
+seattle-wa,2026-12,South precinct,312,63
+seattle-wa,2026-12,Southwest precinct,266,27
+seattle-wa,2026-12,West precinct,682,95
 san-francisco-ca,2023-12,Bayview Hunters Point,223,35
 san-francisco-ca,2023-12,Bernal Heights,88,10
 san-francisco-ca,2023-12,Castro/Upper Market,90,8
@@ -2431,10 +2431,10 @@ philadelphia-pa,2026-11,District 16,186,43
 philadelphia-pa,2026-11,District 17,222,17
 philadelphia-pa,2026-11,District 18,258,52
 philadelphia-pa,2026-11,District 19,256,57
-philadelphia-pa,2026-11,District 2,487,38
+philadelphia-pa,2026-11,District 2,488,38
 philadelphia-pa,2026-11,District 22,424,85
 philadelphia-pa,2026-11,District 24,416,86
-philadelphia-pa,2026-11,District 25,387,87
+philadelphia-pa,2026-11,District 25,388,88
 philadelphia-pa,2026-11,District 26,358,65
 philadelphia-pa,2026-11,District 3,300,24
 philadelphia-pa,2026-11,District 35,310,60
@@ -2443,28 +2443,28 @@ philadelphia-pa,2026-11,District 5,113,3
 philadelphia-pa,2026-11,District 7,154,15
 philadelphia-pa,2026-11,District 77,34,0
 philadelphia-pa,2026-11,District 8,314,23
-philadelphia-pa,2026-11,District 9,565,77
-philadelphia-pa,2026-12,District 1,115,14
-philadelphia-pa,2026-12,District 12,196,35
-philadelphia-pa,2026-12,District 14,239,49
-philadelphia-pa,2026-12,District 15,472,63
-philadelphia-pa,2026-12,District 16,147,37
-philadelphia-pa,2026-12,District 17,155,8
-philadelphia-pa,2026-12,District 18,213,24
-philadelphia-pa,2026-12,District 19,227,40
-philadelphia-pa,2026-12,District 2,389,40
-philadelphia-pa,2026-12,District 22,351,73
-philadelphia-pa,2026-12,District 24,391,59
-philadelphia-pa,2026-12,District 25,302,60
-philadelphia-pa,2026-12,District 26,326,29
-philadelphia-pa,2026-12,District 3,296,18
-philadelphia-pa,2026-12,District 35,236,40
-philadelphia-pa,2026-12,District 39,227,58
-philadelphia-pa,2026-12,District 5,85,4
-philadelphia-pa,2026-12,District 7,133,8
-philadelphia-pa,2026-12,District 77,28,0
-philadelphia-pa,2026-12,District 8,230,24
-philadelphia-pa,2026-12,District 9,443,52
+philadelphia-pa,2026-11,District 9,564,76
+philadelphia-pa,2026-12,District 1,118,14
+philadelphia-pa,2026-12,District 12,199,36
+philadelphia-pa,2026-12,District 14,247,49
+philadelphia-pa,2026-12,District 15,480,63
+philadelphia-pa,2026-12,District 16,150,39
+philadelphia-pa,2026-12,District 17,159,8
+philadelphia-pa,2026-12,District 18,216,24
+philadelphia-pa,2026-12,District 19,229,42
+philadelphia-pa,2026-12,District 2,399,42
+philadelphia-pa,2026-12,District 22,365,76
+philadelphia-pa,2026-12,District 24,401,61
+philadelphia-pa,2026-12,District 25,315,65
+philadelphia-pa,2026-12,District 26,334,31
+philadelphia-pa,2026-12,District 3,310,18
+philadelphia-pa,2026-12,District 35,240,41
+philadelphia-pa,2026-12,District 39,236,61
+philadelphia-pa,2026-12,District 5,86,4
+philadelphia-pa,2026-12,District 7,134,8
+philadelphia-pa,2026-12,District 77,31,0
+philadelphia-pa,2026-12,District 8,240,25
+philadelphia-pa,2026-12,District 9,449,51
 dallas-tx,2023-12,Cbd division,190,7
 dallas-tx,2023-12,Central division,770,35
 dallas-tx,2023-12,North Central division,566,30
@@ -5788,13 +5788,13 @@ colorado-springs-co,2026-10,Gold Hill division,389,81
 colorado-springs-co,2026-10,Sand Creek division,398,77
 colorado-springs-co,2026-10,Stetson Hills division,380,72
 colorado-springs-co,2026-11,Falcon division,296,26
-colorado-springs-co,2026-11,Gold Hill division,347,72
+colorado-springs-co,2026-11,Gold Hill division,348,72
 colorado-springs-co,2026-11,Sand Creek division,331,64
 colorado-springs-co,2026-11,Stetson Hills division,335,55
-colorado-springs-co,2026-12,Falcon division,167,17
-colorado-springs-co,2026-12,Gold Hill division,215,32
-colorado-springs-co,2026-12,Sand Creek division,178,32
-colorado-springs-co,2026-12,Stetson Hills division,243,32
+colorado-springs-co,2026-12,Falcon division,162,17
+colorado-springs-co,2026-12,Gold Hill division,219,32
+colorado-springs-co,2026-12,Sand Creek division,174,33
+colorado-springs-co,2026-12,Stetson Hills division,240,31
 cincinnati-oh,2023-12,Avondale,66,10
 cincinnati-oh,2023-12,Bond Hill,20,6
 cincinnati-oh,2023-12,CUF,42,4
@@ -7871,11 +7871,11 @@ atlanta-ga,2026-11,Zone 4,168,53
 atlanta-ga,2026-11,Zone 5,263,33
 atlanta-ga,2026-11,Zone 6,249,29
 atlanta-ga,2026-11,Zone Airport,37,1
-atlanta-ga,2026-12,Zone 1,214,53
-atlanta-ga,2026-12,Zone 2,170,17
-atlanta-ga,2026-12,Zone 3,166,52
-atlanta-ga,2026-12,Zone 4,154,39
-atlanta-ga,2026-12,Zone 5,222,30
+atlanta-ga,2026-12,Zone 1,215,53
+atlanta-ga,2026-12,Zone 2,172,17
+atlanta-ga,2026-12,Zone 3,165,51
+atlanta-ga,2026-12,Zone 4,156,40
+atlanta-ga,2026-12,Zone 5,223,30
 atlanta-ga,2026-12,Zone 6,196,24
 atlanta-ga,2026-12,Zone Airport,36,0
 baltimore-md,2023-12,Central district,355,87
