@@ -184,6 +184,11 @@ baltimore-md,2026-12-25,Other,671
 baltimore-md,2026-12-25,Theft or break-in,68
 baltimore-md,2026-12-25,Traffic,83
 baltimore-md,2026-12-25,Violence or threats,108
+baltimore-md,2026-12-26,Disturbance,236
+baltimore-md,2026-12-26,Other,664
+baltimore-md,2026-12-26,Theft or break-in,90
+baltimore-md,2026-12-26,Traffic,91
+baltimore-md,2026-12-26,Violence or threats,96
 cincinnati-oh,2026-11-19,Disturbance,83
 cincinnati-oh,2026-11-19,Other,234
 cincinnati-oh,2026-11-19,Theft or break-in,27
@@ -369,6 +374,11 @@ cincinnati-oh,2026-12-25,Other,175
 cincinnati-oh,2026-12-25,Theft or break-in,22
 cincinnati-oh,2026-12-25,Traffic,14
 cincinnati-oh,2026-12-25,Violence or threats,89
+cincinnati-oh,2026-12-26,Disturbance,68
+cincinnati-oh,2026-12-26,Other,186
+cincinnati-oh,2026-12-26,Theft or break-in,24
+cincinnati-oh,2026-12-26,Traffic,32
+cincinnati-oh,2026-12-26,Violence or threats,83
 kansas-city-mo,2026-11-19,Disturbance,199
 kansas-city-mo,2026-11-19,Other,146
 kansas-city-mo,2026-11-19,Theft or break-in,3
@@ -784,6 +794,11 @@ montgomery-county-md,2026-12-25,Other,140
 montgomery-county-md,2026-12-25,Theft or break-in,27
 montgomery-county-md,2026-12-25,Traffic,46
 montgomery-county-md,2026-12-25,Violence or threats,75
+montgomery-county-md,2026-12-26,Disturbance,98
+montgomery-county-md,2026-12-26,Other,165
+montgomery-county-md,2026-12-26,Theft or break-in,45
+montgomery-county-md,2026-12-26,Traffic,77
+montgomery-county-md,2026-12-26,Violence or threats,49
 new-orleans-la,2026-11-19,Disturbance,105
 new-orleans-la,2026-11-19,Other,331
 new-orleans-la,2026-11-19,Theft or break-in,44
@@ -959,11 +974,16 @@ new-orleans-la,2026-12-24,Other,240
 new-orleans-la,2026-12-24,Theft or break-in,35
 new-orleans-la,2026-12-24,Traffic,55
 new-orleans-la,2026-12-24,Violence or threats,66
-new-orleans-la,2026-12-25,Disturbance,95
-new-orleans-la,2026-12-25,Other,215
+new-orleans-la,2026-12-25,Disturbance,96
+new-orleans-la,2026-12-25,Other,217
 new-orleans-la,2026-12-25,Theft or break-in,21
-new-orleans-la,2026-12-25,Traffic,47
-new-orleans-la,2026-12-25,Violence or threats,53
+new-orleans-la,2026-12-25,Traffic,49
+new-orleans-la,2026-12-25,Violence or threats,58
+new-orleans-la,2026-12-26,Disturbance,95
+new-orleans-la,2026-12-26,Other,194
+new-orleans-la,2026-12-26,Theft or break-in,47
+new-orleans-la,2026-12-26,Traffic,50
+new-orleans-la,2026-12-26,Violence or threats,76
 phoenix-az,2026-11-19,Disturbance,290
 phoenix-az,2026-11-19,Other,470
 phoenix-az,2026-11-19,Theft or break-in,169
@@ -1294,11 +1314,16 @@ san-francisco-ca,2026-12-24,Other,199
 san-francisco-ca,2026-12-24,Theft or break-in,55
 san-francisco-ca,2026-12-24,Traffic,29
 san-francisco-ca,2026-12-24,Violence or threats,154
-san-francisco-ca,2026-12-25,Disturbance,145
-san-francisco-ca,2026-12-25,Other,157
-san-francisco-ca,2026-12-25,Theft or break-in,39
-san-francisco-ca,2026-12-25,Traffic,15
-san-francisco-ca,2026-12-25,Violence or threats,142
+san-francisco-ca,2026-12-25,Disturbance,157
+san-francisco-ca,2026-12-25,Other,161
+san-francisco-ca,2026-12-25,Theft or break-in,43
+san-francisco-ca,2026-12-25,Traffic,16
+san-francisco-ca,2026-12-25,Violence or threats,147
+san-francisco-ca,2026-12-26,Disturbance,125
+san-francisco-ca,2026-12-26,Other,201
+san-francisco-ca,2026-12-26,Theft or break-in,54
+san-francisco-ca,2026-12-26,Traffic,13
+san-francisco-ca,2026-12-26,Violence or threats,132
 seattle-wa,2026-11-19,Disturbance,200
 seattle-wa,2026-11-19,Other,218
 seattle-wa,2026-11-19,Theft or break-in,84
@@ -1464,3 +1489,13 @@ seattle-wa,2026-12-21,Other,288
 seattle-wa,2026-12-21,Theft or break-in,84
 seattle-wa,2026-12-21,Traffic,82
 seattle-wa,2026-12-21,Violence or threats,54
+seattle-wa,2026-12-22,Disturbance,202
+seattle-wa,2026-12-22,Other,202
+seattle-wa,2026-12-22,Theft or break-in,79
+seattle-wa,2026-12-22,Traffic,106
+seattle-wa,2026-12-22,Violence or threats,62
+seattle-wa,2026-12-23,Disturbance,195
+seattle-wa,2026-12-23,Other,188
+seattle-wa,2026-12-23,Theft or break-in,77
+seattle-wa,2026-12-23,Traffic,93
+seattle-wa,2026-12-23,Violence or threats,60

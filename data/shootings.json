@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T18:38Z",
+ "updated": "2026-12-27T14:47Z",
  "last_7_days": {
-  "since": "2026-12-19",
+  "since": "2026-12-20",
   "incidents": 228,
   "killed": 121,
   "injured": 176
  },
  "last_30_days": {
-  "since": "2026-11-26",
+  "since": "2026-11-27",
   "incidents": 228,
   "killed": 121,
   "injured": 176
@@ -267,7 +267,7 @@
   }
  ],
  "total_logged": 228,
- "pending_review": 512,
+ "pending_review": 1018,
  "last_review": "2026-12-25T18:41Z",
  "log_started": "2026-12-21"
 }

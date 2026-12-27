@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:49Z",
+ "updated": "2026-12-27T15:00Z",
  "california": {
   "report_url": "https://www.cdcr.ca.gov/research/wp-content/uploads/sites/174/2026/12/Incident_Report_Public_d2611.pdf",
   "months": [
@@ -199,7 +199,7 @@
   }
  },
  "news": {
-  "since": "2026-11-26",
+  "since": "2026-11-27",
   "incidents_30d": 1,
   "people_30d": 1,
   "recaptured_30d": 1,
@@ -242,7 +242,7 @@
    }
   ],
   "total_logged": 3,
-  "pending_review": 33,
+  "pending_review": 46,
   "last_review": "2026-12-25T18:41Z"
  }
 }

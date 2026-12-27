@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:53Z",
+ "updated": "2026-12-27T15:04Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -8,7 +8,7 @@
   },
   {
    "file": "crime-by-area-monthly.csv",
-   "rows": 8839,
+   "rows": 8840,
    "description": "Serious and violent crimes by month for each police district, precinct or neighborhood (last 3 years)"
   },
   {
@@ -24,22 +24,22 @@
   },
   {
    "file": "../crimes-daily.csv",
-   "rows": 6072,
+   "rows": 6136,
    "description": "Reported crimes by city, day and crime group"
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1465,
+   "rows": 1500,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 2889,
+   "rows": 2907,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1368,
+   "rows": 1422,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {
@@ -74,12 +74,12 @@
   },
   {
    "file": "../sports-log.csv",
-   "rows": 55,
+   "rows": 56,
    "description": "Crime in sports: arrests, charges, pleas and sentences"
   },
   {
    "file": "../corporate-log.csv",
-   "rows": 131,
+   "rows": 132,
    "description": "Corporate crime: criminal cases against companies and executives"
   }
  ]

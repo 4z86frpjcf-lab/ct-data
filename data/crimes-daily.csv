@@ -40,9 +40,9 @@ atlanta-ga,2026-11-12,Robbery,0
 atlanta-ga,2026-11-12,Theft,35
 atlanta-ga,2026-11-12,Vehicle theft,5
 atlanta-ga,2026-11-13,Aggravated assault,6
-atlanta-ga,2026-11-13,Burglary,4
+atlanta-ga,2026-11-13,Burglary,3
 atlanta-ga,2026-11-13,Murder,0
-atlanta-ga,2026-11-13,Other offenses,117
+atlanta-ga,2026-11-13,Other offenses,116
 atlanta-ga,2026-11-13,Rape and sexual assault,0
 atlanta-ga,2026-11-13,Robbery,1
 atlanta-ga,2026-11-13,Theft,28
@@ -98,7 +98,7 @@ atlanta-ga,2026-11-19,Vehicle theft,6
 atlanta-ga,2026-11-20,Aggravated assault,4
 atlanta-ga,2026-11-20,Burglary,5
 atlanta-ga,2026-11-20,Murder,0
-atlanta-ga,2026-11-20,Other offenses,99
+atlanta-ga,2026-11-20,Other offenses,100
 atlanta-ga,2026-11-20,Rape and sexual assault,1
 atlanta-ga,2026-11-20,Robbery,0
 atlanta-ga,2026-11-20,Theft,24
@@ -218,10 +218,10 @@ atlanta-ga,2026-12-04,Vehicle theft,9
 atlanta-ga,2026-12-05,Aggravated assault,5
 atlanta-ga,2026-12-05,Burglary,1
 atlanta-ga,2026-12-05,Murder,0
-atlanta-ga,2026-12-05,Other offenses,81
+atlanta-ga,2026-12-05,Other offenses,80
 atlanta-ga,2026-12-05,Rape and sexual assault,1
-atlanta-ga,2026-12-05,Robbery,3
-atlanta-ga,2026-12-05,Theft,35
+atlanta-ga,2026-12-05,Robbery,4
+atlanta-ga,2026-12-05,Theft,34
 atlanta-ga,2026-12-05,Vehicle theft,7
 atlanta-ga,2026-12-06,Aggravated assault,13
 atlanta-ga,2026-12-06,Burglary,3
@@ -254,7 +254,7 @@ atlanta-ga,2026-12-09,Other offenses,79
 atlanta-ga,2026-12-09,Rape and sexual assault,1
 atlanta-ga,2026-12-09,Robbery,2
 atlanta-ga,2026-12-09,Theft,34
-atlanta-ga,2026-12-09,Vehicle theft,3
+atlanta-ga,2026-12-09,Vehicle theft,4
 atlanta-ga,2026-12-10,Aggravated assault,3
 atlanta-ga,2026-12-10,Burglary,2
 atlanta-ga,2026-12-10,Murder,0
@@ -274,7 +274,7 @@ atlanta-ga,2026-12-11,Vehicle theft,2
 atlanta-ga,2026-12-12,Aggravated assault,9
 atlanta-ga,2026-12-12,Burglary,0
 atlanta-ga,2026-12-12,Murder,1
-atlanta-ga,2026-12-12,Other offenses,101
+atlanta-ga,2026-12-12,Other offenses,104
 atlanta-ga,2026-12-12,Rape and sexual assault,2
 atlanta-ga,2026-12-12,Robbery,0
 atlanta-ga,2026-12-12,Theft,37
@@ -290,7 +290,7 @@ atlanta-ga,2026-12-13,Vehicle theft,8
 atlanta-ga,2026-12-14,Aggravated assault,6
 atlanta-ga,2026-12-14,Burglary,6
 atlanta-ga,2026-12-14,Murder,0
-atlanta-ga,2026-12-14,Other offenses,61
+atlanta-ga,2026-12-14,Other offenses,62
 atlanta-ga,2026-12-14,Rape and sexual assault,3
 atlanta-ga,2026-12-14,Robbery,2
 atlanta-ga,2026-12-14,Theft,21
@@ -304,7 +304,7 @@ atlanta-ga,2026-12-15,Robbery,1
 atlanta-ga,2026-12-15,Theft,24
 atlanta-ga,2026-12-15,Vehicle theft,3
 atlanta-ga,2026-12-16,Aggravated assault,6
-atlanta-ga,2026-12-16,Burglary,2
+atlanta-ga,2026-12-16,Burglary,3
 atlanta-ga,2026-12-16,Murder,0
 atlanta-ga,2026-12-16,Other offenses,89
 atlanta-ga,2026-12-16,Rape and sexual assault,0
@@ -312,36 +312,36 @@ atlanta-ga,2026-12-16,Robbery,1
 atlanta-ga,2026-12-16,Theft,33
 atlanta-ga,2026-12-16,Vehicle theft,4
 atlanta-ga,2026-12-17,Aggravated assault,6
-atlanta-ga,2026-12-17,Burglary,3
+atlanta-ga,2026-12-17,Burglary,4
 atlanta-ga,2026-12-17,Murder,0
 atlanta-ga,2026-12-17,Other offenses,87
 atlanta-ga,2026-12-17,Rape and sexual assault,2
 atlanta-ga,2026-12-17,Robbery,2
-atlanta-ga,2026-12-17,Theft,30
+atlanta-ga,2026-12-17,Theft,29
 atlanta-ga,2026-12-17,Vehicle theft,4
 atlanta-ga,2026-12-18,Aggravated assault,6
 atlanta-ga,2026-12-18,Burglary,4
 atlanta-ga,2026-12-18,Murder,0
-atlanta-ga,2026-12-18,Other offenses,93
+atlanta-ga,2026-12-18,Other offenses,95
 atlanta-ga,2026-12-18,Rape and sexual assault,1
 atlanta-ga,2026-12-18,Robbery,1
-atlanta-ga,2026-12-18,Theft,26
-atlanta-ga,2026-12-18,Vehicle theft,4
+atlanta-ga,2026-12-18,Theft,25
+atlanta-ga,2026-12-18,Vehicle theft,5
 atlanta-ga,2026-12-19,Aggravated assault,7
 atlanta-ga,2026-12-19,Burglary,0
 atlanta-ga,2026-12-19,Murder,1
-atlanta-ga,2026-12-19,Other offenses,68
+atlanta-ga,2026-12-19,Other offenses,69
 atlanta-ga,2026-12-19,Rape and sexual assault,0
 atlanta-ga,2026-12-19,Robbery,1
-atlanta-ga,2026-12-19,Theft,31
+atlanta-ga,2026-12-19,Theft,32
 atlanta-ga,2026-12-19,Vehicle theft,5
 atlanta-ga,2026-12-20,Aggravated assault,8
 atlanta-ga,2026-12-20,Burglary,4
 atlanta-ga,2026-12-20,Murder,2
-atlanta-ga,2026-12-20,Other offenses,69
+atlanta-ga,2026-12-20,Other offenses,68
 atlanta-ga,2026-12-20,Rape and sexual assault,1
 atlanta-ga,2026-12-20,Robbery,0
-atlanta-ga,2026-12-20,Theft,28
+atlanta-ga,2026-12-20,Theft,27
 atlanta-ga,2026-12-20,Vehicle theft,3
 atlanta-ga,2026-12-21,Aggravated assault,5
 atlanta-ga,2026-12-21,Burglary,3
@@ -351,6 +351,22 @@ atlanta-ga,2026-12-21,Rape and sexual assault,1
 atlanta-ga,2026-12-21,Robbery,1
 atlanta-ga,2026-12-21,Theft,29
 atlanta-ga,2026-12-21,Vehicle theft,3
+atlanta-ga,2026-12-22,Aggravated assault,2
+atlanta-ga,2026-12-22,Burglary,1
+atlanta-ga,2026-12-22,Murder,0
+atlanta-ga,2026-12-22,Other offenses,53
+atlanta-ga,2026-12-22,Rape and sexual assault,1
+atlanta-ga,2026-12-22,Robbery,0
+atlanta-ga,2026-12-22,Theft,25
+atlanta-ga,2026-12-22,Vehicle theft,6
+atlanta-ga,2026-12-23,Aggravated assault,3
+atlanta-ga,2026-12-23,Burglary,2
+atlanta-ga,2026-12-23,Murder,0
+atlanta-ga,2026-12-23,Other offenses,66
+atlanta-ga,2026-12-23,Rape and sexual assault,0
+atlanta-ga,2026-12-23,Robbery,1
+atlanta-ga,2026-12-23,Theft,26
+atlanta-ga,2026-12-23,Vehicle theft,6
 austin-tx,2026-11-08,Aggravated assault,5
 austin-tx,2026-11-08,Burglary,10
 austin-tx,2026-11-08,Murder,0
@@ -1088,7 +1104,7 @@ baton-rouge-la,2026-11-14,Robbery,3
 baton-rouge-la,2026-11-14,Theft,13
 baton-rouge-la,2026-11-14,Vehicle theft,2
 baton-rouge-la,2026-11-15,Aggravated assault,4
-baton-rouge-la,2026-11-15,Burglary,4
+baton-rouge-la,2026-11-15,Burglary,5
 baton-rouge-la,2026-11-15,Murder,0
 baton-rouge-la,2026-11-15,Other offenses,39
 baton-rouge-la,2026-11-15,Rape and sexual assault,0
@@ -1128,14 +1144,14 @@ baton-rouge-la,2026-11-19,Robbery,0
 baton-rouge-la,2026-11-19,Theft,20
 baton-rouge-la,2026-11-19,Vehicle theft,4
 baton-rouge-la,2026-11-20,Aggravated assault,5
-baton-rouge-la,2026-11-20,Burglary,8
+baton-rouge-la,2026-11-20,Burglary,9
 baton-rouge-la,2026-11-20,Murder,0
 baton-rouge-la,2026-11-20,Other offenses,53
 baton-rouge-la,2026-11-20,Rape and sexual assault,0
 baton-rouge-la,2026-11-20,Robbery,1
 baton-rouge-la,2026-11-20,Theft,14
-baton-rouge-la,2026-11-20,Vehicle theft,4
-baton-rouge-la,2026-11-21,Aggravated assault,3
+baton-rouge-la,2026-11-20,Vehicle theft,5
+baton-rouge-la,2026-11-21,Aggravated assault,4
 baton-rouge-la,2026-11-21,Burglary,6
 baton-rouge-la,2026-11-21,Murder,0
 baton-rouge-la,2026-11-21,Other offenses,49
@@ -1226,13 +1242,13 @@ baton-rouge-la,2026-12-01,Vehicle theft,3
 baton-rouge-la,2026-12-02,Aggravated assault,6
 baton-rouge-la,2026-12-02,Burglary,6
 baton-rouge-la,2026-12-02,Murder,0
-baton-rouge-la,2026-12-02,Other offenses,45
+baton-rouge-la,2026-12-02,Other offenses,48
 baton-rouge-la,2026-12-02,Rape and sexual assault,0
 baton-rouge-la,2026-12-02,Robbery,1
 baton-rouge-la,2026-12-02,Theft,11
 baton-rouge-la,2026-12-02,Vehicle theft,2
 baton-rouge-la,2026-12-03,Aggravated assault,5
-baton-rouge-la,2026-12-03,Burglary,5
+baton-rouge-la,2026-12-03,Burglary,6
 baton-rouge-la,2026-12-03,Murder,0
 baton-rouge-la,2026-12-03,Other offenses,54
 baton-rouge-la,2026-12-03,Rape and sexual assault,0
@@ -1301,7 +1317,7 @@ baton-rouge-la,2026-12-11,Murder,0
 baton-rouge-la,2026-12-11,Other offenses,53
 baton-rouge-la,2026-12-11,Rape and sexual assault,1
 baton-rouge-la,2026-12-11,Robbery,1
-baton-rouge-la,2026-12-11,Theft,14
+baton-rouge-la,2026-12-11,Theft,17
 baton-rouge-la,2026-12-11,Vehicle theft,4
 baton-rouge-la,2026-12-12,Aggravated assault,6
 baton-rouge-la,2026-12-12,Burglary,4
@@ -1314,7 +1330,7 @@ baton-rouge-la,2026-12-12,Vehicle theft,5
 baton-rouge-la,2026-12-13,Aggravated assault,8
 baton-rouge-la,2026-12-13,Burglary,3
 baton-rouge-la,2026-12-13,Murder,0
-baton-rouge-la,2026-12-13,Other offenses,51
+baton-rouge-la,2026-12-13,Other offenses,53
 baton-rouge-la,2026-12-13,Rape and sexual assault,0
 baton-rouge-la,2026-12-13,Robbery,1
 baton-rouge-la,2026-12-13,Theft,17
@@ -1322,7 +1338,7 @@ baton-rouge-la,2026-12-13,Vehicle theft,4
 baton-rouge-la,2026-12-14,Aggravated assault,1
 baton-rouge-la,2026-12-14,Burglary,10
 baton-rouge-la,2026-12-14,Murder,0
-baton-rouge-la,2026-12-14,Other offenses,25
+baton-rouge-la,2026-12-14,Other offenses,32
 baton-rouge-la,2026-12-14,Rape and sexual assault,0
 baton-rouge-la,2026-12-14,Robbery,2
 baton-rouge-la,2026-12-14,Theft,9
@@ -1330,7 +1346,7 @@ baton-rouge-la,2026-12-14,Vehicle theft,3
 baton-rouge-la,2026-12-15,Aggravated assault,6
 baton-rouge-la,2026-12-15,Burglary,3
 baton-rouge-la,2026-12-15,Murder,0
-baton-rouge-la,2026-12-15,Other offenses,44
+baton-rouge-la,2026-12-15,Other offenses,45
 baton-rouge-la,2026-12-15,Rape and sexual assault,1
 baton-rouge-la,2026-12-15,Robbery,0
 baton-rouge-la,2026-12-15,Theft,16
@@ -1342,15 +1358,39 @@ baton-rouge-la,2026-12-16,Other offenses,33
 baton-rouge-la,2026-12-16,Rape and sexual assault,1
 baton-rouge-la,2026-12-16,Robbery,1
 baton-rouge-la,2026-12-16,Theft,19
-baton-rouge-la,2026-12-16,Vehicle theft,2
+baton-rouge-la,2026-12-16,Vehicle theft,3
 baton-rouge-la,2026-12-17,Aggravated assault,5
 baton-rouge-la,2026-12-17,Burglary,4
 baton-rouge-la,2026-12-17,Murder,0
 baton-rouge-la,2026-12-17,Other offenses,43
 baton-rouge-la,2026-12-17,Rape and sexual assault,1
 baton-rouge-la,2026-12-17,Robbery,2
-baton-rouge-la,2026-12-17,Theft,13
+baton-rouge-la,2026-12-17,Theft,17
 baton-rouge-la,2026-12-17,Vehicle theft,4
+baton-rouge-la,2026-12-18,Aggravated assault,1
+baton-rouge-la,2026-12-18,Burglary,3
+baton-rouge-la,2026-12-18,Murder,0
+baton-rouge-la,2026-12-18,Other offenses,33
+baton-rouge-la,2026-12-18,Rape and sexual assault,0
+baton-rouge-la,2026-12-18,Robbery,0
+baton-rouge-la,2026-12-18,Theft,13
+baton-rouge-la,2026-12-18,Vehicle theft,6
+baton-rouge-la,2026-12-19,Aggravated assault,2
+baton-rouge-la,2026-12-19,Burglary,3
+baton-rouge-la,2026-12-19,Murder,0
+baton-rouge-la,2026-12-19,Other offenses,30
+baton-rouge-la,2026-12-19,Rape and sexual assault,1
+baton-rouge-la,2026-12-19,Robbery,1
+baton-rouge-la,2026-12-19,Theft,16
+baton-rouge-la,2026-12-19,Vehicle theft,3
+baton-rouge-la,2026-12-20,Aggravated assault,3
+baton-rouge-la,2026-12-20,Burglary,3
+baton-rouge-la,2026-12-20,Murder,0
+baton-rouge-la,2026-12-20,Other offenses,26
+baton-rouge-la,2026-12-20,Rape and sexual assault,1
+baton-rouge-la,2026-12-20,Robbery,2
+baton-rouge-la,2026-12-20,Theft,11
+baton-rouge-la,2026-12-20,Vehicle theft,3
 chicago-il,2026-11-08,Aggravated assault,39
 chicago-il,2026-11-08,Burglary,12
 chicago-il,2026-11-08,Murder,2
@@ -1554,7 +1594,7 @@ chicago-il,2026-12-02,Vehicle theft,50
 chicago-il,2026-12-03,Aggravated assault,34
 chicago-il,2026-12-03,Burglary,19
 chicago-il,2026-12-03,Murder,0
-chicago-il,2026-12-03,Other offenses,315
+chicago-il,2026-12-03,Other offenses,314
 chicago-il,2026-12-03,Rape and sexual assault,1
 chicago-il,2026-12-03,Robbery,14
 chicago-il,2026-12-03,Theft,170
@@ -1568,12 +1608,12 @@ chicago-il,2026-12-04,Robbery,15
 chicago-il,2026-12-04,Theft,167
 chicago-il,2026-12-04,Vehicle theft,46
 chicago-il,2026-12-05,Aggravated assault,42
-chicago-il,2026-12-05,Burglary,21
+chicago-il,2026-12-05,Burglary,20
 chicago-il,2026-12-05,Murder,2
 chicago-il,2026-12-05,Other offenses,340
 chicago-il,2026-12-05,Rape and sexual assault,8
 chicago-il,2026-12-05,Robbery,22
-chicago-il,2026-12-05,Theft,181
+chicago-il,2026-12-05,Theft,182
 chicago-il,2026-12-05,Vehicle theft,45
 chicago-il,2026-12-06,Aggravated assault,42
 chicago-il,2026-12-06,Burglary,32
@@ -1612,7 +1652,7 @@ chicago-il,2026-12-10,Burglary,12
 chicago-il,2026-12-10,Murder,0
 chicago-il,2026-12-10,Other offenses,260
 chicago-il,2026-12-10,Rape and sexual assault,1
-chicago-il,2026-12-10,Robbery,11
+chicago-il,2026-12-10,Robbery,10
 chicago-il,2026-12-10,Theft,136
 chicago-il,2026-12-10,Vehicle theft,48
 chicago-il,2026-12-11,Aggravated assault,43
@@ -1621,15 +1661,15 @@ chicago-il,2026-12-11,Murder,0
 chicago-il,2026-12-11,Other offenses,263
 chicago-il,2026-12-11,Rape and sexual assault,3
 chicago-il,2026-12-11,Robbery,19
-chicago-il,2026-12-11,Theft,138
+chicago-il,2026-12-11,Theft,139
 chicago-il,2026-12-11,Vehicle theft,37
 chicago-il,2026-12-12,Aggravated assault,34
 chicago-il,2026-12-12,Burglary,8
 chicago-il,2026-12-12,Murder,4
-chicago-il,2026-12-12,Other offenses,283
+chicago-il,2026-12-12,Other offenses,284
 chicago-il,2026-12-12,Rape and sexual assault,8
 chicago-il,2026-12-12,Robbery,18
-chicago-il,2026-12-12,Theft,140
+chicago-il,2026-12-12,Theft,143
 chicago-il,2026-12-12,Vehicle theft,40
 chicago-il,2026-12-13,Aggravated assault,37
 chicago-il,2026-12-13,Burglary,15
@@ -1653,7 +1693,7 @@ chicago-il,2026-12-15,Murder,1
 chicago-il,2026-12-15,Other offenses,255
 chicago-il,2026-12-15,Rape and sexual assault,0
 chicago-il,2026-12-15,Robbery,17
-chicago-il,2026-12-15,Theft,132
+chicago-il,2026-12-15,Theft,133
 chicago-il,2026-12-15,Vehicle theft,29
 chicago-il,2026-12-16,Aggravated assault,32
 chicago-il,2026-12-16,Burglary,18
@@ -1661,16 +1701,24 @@ chicago-il,2026-12-16,Murder,2
 chicago-il,2026-12-16,Other offenses,279
 chicago-il,2026-12-16,Rape and sexual assault,2
 chicago-il,2026-12-16,Robbery,16
-chicago-il,2026-12-16,Theft,111
+chicago-il,2026-12-16,Theft,114
 chicago-il,2026-12-16,Vehicle theft,35
 chicago-il,2026-12-17,Aggravated assault,32
 chicago-il,2026-12-17,Burglary,10
 chicago-il,2026-12-17,Murder,0
-chicago-il,2026-12-17,Other offenses,263
+chicago-il,2026-12-17,Other offenses,264
 chicago-il,2026-12-17,Rape and sexual assault,4
 chicago-il,2026-12-17,Robbery,11
-chicago-il,2026-12-17,Theft,150
+chicago-il,2026-12-17,Theft,151
 chicago-il,2026-12-17,Vehicle theft,44
+chicago-il,2026-12-18,Aggravated assault,25
+chicago-il,2026-12-18,Burglary,18
+chicago-il,2026-12-18,Murder,3
+chicago-il,2026-12-18,Other offenses,295
+chicago-il,2026-12-18,Rape and sexual assault,6
+chicago-il,2026-12-18,Robbery,15
+chicago-il,2026-12-18,Theft,157
+chicago-il,2026-12-18,Vehicle theft,52
 cincinnati-oh,2026-11-08,Aggravated assault,2
 cincinnati-oh,2026-11-08,Burglary,3
 cincinnati-oh,2026-11-08,Murder,0
@@ -2450,7 +2498,7 @@ dallas-tx,2026-11-23,Vehicle theft,12
 dallas-tx,2026-11-24,Aggravated assault,1
 dallas-tx,2026-11-24,Burglary,13
 dallas-tx,2026-11-24,Murder,0
-dallas-tx,2026-11-24,Other offenses,154
+dallas-tx,2026-11-24,Other offenses,155
 dallas-tx,2026-11-24,Rape and sexual assault,0
 dallas-tx,2026-11-24,Robbery,3
 dallas-tx,2026-11-24,Theft,38
@@ -2461,7 +2509,7 @@ dallas-tx,2026-11-25,Murder,0
 dallas-tx,2026-11-25,Other offenses,167
 dallas-tx,2026-11-25,Rape and sexual assault,0
 dallas-tx,2026-11-25,Robbery,2
-dallas-tx,2026-11-25,Theft,62
+dallas-tx,2026-11-25,Theft,63
 dallas-tx,2026-11-25,Vehicle theft,17
 dallas-tx,2026-11-26,Aggravated assault,6
 dallas-tx,2026-11-26,Burglary,8
@@ -2474,7 +2522,7 @@ dallas-tx,2026-11-26,Vehicle theft,17
 dallas-tx,2026-11-27,Aggravated assault,5
 dallas-tx,2026-11-27,Burglary,7
 dallas-tx,2026-11-27,Murder,0
-dallas-tx,2026-11-27,Other offenses,180
+dallas-tx,2026-11-27,Other offenses,181
 dallas-tx,2026-11-27,Rape and sexual assault,0
 dallas-tx,2026-11-27,Robbery,4
 dallas-tx,2026-11-27,Theft,66
@@ -2482,7 +2530,7 @@ dallas-tx,2026-11-27,Vehicle theft,16
 dallas-tx,2026-11-28,Aggravated assault,9
 dallas-tx,2026-11-28,Burglary,11
 dallas-tx,2026-11-28,Murder,0
-dallas-tx,2026-11-28,Other offenses,202
+dallas-tx,2026-11-28,Other offenses,204
 dallas-tx,2026-11-28,Rape and sexual assault,0
 dallas-tx,2026-11-28,Robbery,1
 dallas-tx,2026-11-28,Theft,77
@@ -2490,7 +2538,7 @@ dallas-tx,2026-11-28,Vehicle theft,22
 dallas-tx,2026-11-29,Aggravated assault,9
 dallas-tx,2026-11-29,Burglary,16
 dallas-tx,2026-11-29,Murder,0
-dallas-tx,2026-11-29,Other offenses,169
+dallas-tx,2026-11-29,Other offenses,173
 dallas-tx,2026-11-29,Rape and sexual assault,0
 dallas-tx,2026-11-29,Robbery,5
 dallas-tx,2026-11-29,Theft,50
@@ -2514,7 +2562,7 @@ dallas-tx,2026-12-01,Vehicle theft,9
 dallas-tx,2026-12-02,Aggravated assault,2
 dallas-tx,2026-12-02,Burglary,12
 dallas-tx,2026-12-02,Murder,0
-dallas-tx,2026-12-02,Other offenses,183
+dallas-tx,2026-12-02,Other offenses,184
 dallas-tx,2026-12-02,Rape and sexual assault,0
 dallas-tx,2026-12-02,Robbery,2
 dallas-tx,2026-12-02,Theft,43
@@ -2522,13 +2570,13 @@ dallas-tx,2026-12-02,Vehicle theft,13
 dallas-tx,2026-12-03,Aggravated assault,5
 dallas-tx,2026-12-03,Burglary,10
 dallas-tx,2026-12-03,Murder,0
-dallas-tx,2026-12-03,Other offenses,165
+dallas-tx,2026-12-03,Other offenses,166
 dallas-tx,2026-12-03,Rape and sexual assault,0
 dallas-tx,2026-12-03,Robbery,3
 dallas-tx,2026-12-03,Theft,59
 dallas-tx,2026-12-03,Vehicle theft,18
 dallas-tx,2026-12-04,Aggravated assault,4
-dallas-tx,2026-12-04,Burglary,13
+dallas-tx,2026-12-04,Burglary,14
 dallas-tx,2026-12-04,Murder,0
 dallas-tx,2026-12-04,Other offenses,231
 dallas-tx,2026-12-04,Rape and sexual assault,0
@@ -2538,7 +2586,7 @@ dallas-tx,2026-12-04,Vehicle theft,20
 dallas-tx,2026-12-05,Aggravated assault,7
 dallas-tx,2026-12-05,Burglary,6
 dallas-tx,2026-12-05,Murder,1
-dallas-tx,2026-12-05,Other offenses,225
+dallas-tx,2026-12-05,Other offenses,226
 dallas-tx,2026-12-05,Rape and sexual assault,0
 dallas-tx,2026-12-05,Robbery,2
 dallas-tx,2026-12-05,Theft,67
@@ -2554,7 +2602,7 @@ dallas-tx,2026-12-06,Vehicle theft,22
 dallas-tx,2026-12-07,Aggravated assault,3
 dallas-tx,2026-12-07,Burglary,6
 dallas-tx,2026-12-07,Murder,1
-dallas-tx,2026-12-07,Other offenses,202
+dallas-tx,2026-12-07,Other offenses,203
 dallas-tx,2026-12-07,Rape and sexual assault,0
 dallas-tx,2026-12-07,Robbery,3
 dallas-tx,2026-12-07,Theft,54
@@ -2562,7 +2610,7 @@ dallas-tx,2026-12-07,Vehicle theft,18
 dallas-tx,2026-12-08,Aggravated assault,0
 dallas-tx,2026-12-08,Burglary,10
 dallas-tx,2026-12-08,Murder,0
-dallas-tx,2026-12-08,Other offenses,134
+dallas-tx,2026-12-08,Other offenses,136
 dallas-tx,2026-12-08,Rape and sexual assault,0
 dallas-tx,2026-12-08,Robbery,4
 dallas-tx,2026-12-08,Theft,52
@@ -2570,15 +2618,15 @@ dallas-tx,2026-12-08,Vehicle theft,13
 dallas-tx,2026-12-09,Aggravated assault,3
 dallas-tx,2026-12-09,Burglary,10
 dallas-tx,2026-12-09,Murder,0
-dallas-tx,2026-12-09,Other offenses,148
+dallas-tx,2026-12-09,Other offenses,150
 dallas-tx,2026-12-09,Rape and sexual assault,0
 dallas-tx,2026-12-09,Robbery,3
-dallas-tx,2026-12-09,Theft,49
+dallas-tx,2026-12-09,Theft,51
 dallas-tx,2026-12-09,Vehicle theft,13
 dallas-tx,2026-12-10,Aggravated assault,1
 dallas-tx,2026-12-10,Burglary,5
 dallas-tx,2026-12-10,Murder,0
-dallas-tx,2026-12-10,Other offenses,160
+dallas-tx,2026-12-10,Other offenses,162
 dallas-tx,2026-12-10,Rape and sexual assault,0
 dallas-tx,2026-12-10,Robbery,0
 dallas-tx,2026-12-10,Theft,59
@@ -2592,12 +2640,12 @@ dallas-tx,2026-12-11,Robbery,2
 dallas-tx,2026-12-11,Theft,74
 dallas-tx,2026-12-11,Vehicle theft,15
 dallas-tx,2026-12-12,Aggravated assault,5
-dallas-tx,2026-12-12,Burglary,11
+dallas-tx,2026-12-12,Burglary,12
 dallas-tx,2026-12-12,Murder,0
-dallas-tx,2026-12-12,Other offenses,178
+dallas-tx,2026-12-12,Other offenses,183
 dallas-tx,2026-12-12,Rape and sexual assault,0
 dallas-tx,2026-12-12,Robbery,3
-dallas-tx,2026-12-12,Theft,65
+dallas-tx,2026-12-12,Theft,66
 dallas-tx,2026-12-12,Vehicle theft,12
 dallas-tx,2026-12-13,Aggravated assault,4
 dallas-tx,2026-12-13,Burglary,13
@@ -2629,12 +2677,12 @@ dallas-tx,2026-12-16,Murder,0
 dallas-tx,2026-12-16,Other offenses,140
 dallas-tx,2026-12-16,Rape and sexual assault,0
 dallas-tx,2026-12-16,Robbery,3
-dallas-tx,2026-12-16,Theft,63
+dallas-tx,2026-12-16,Theft,64
 dallas-tx,2026-12-16,Vehicle theft,18
 dallas-tx,2026-12-17,Aggravated assault,3
 dallas-tx,2026-12-17,Burglary,10
 dallas-tx,2026-12-17,Murder,0
-dallas-tx,2026-12-17,Other offenses,163
+dallas-tx,2026-12-17,Other offenses,164
 dallas-tx,2026-12-17,Rape and sexual assault,0
 dallas-tx,2026-12-17,Robbery,3
 dallas-tx,2026-12-17,Theft,41
@@ -2642,7 +2690,7 @@ dallas-tx,2026-12-17,Vehicle theft,14
 dallas-tx,2026-12-18,Aggravated assault,3
 dallas-tx,2026-12-18,Burglary,8
 dallas-tx,2026-12-18,Murder,0
-dallas-tx,2026-12-18,Other offenses,197
+dallas-tx,2026-12-18,Other offenses,198
 dallas-tx,2026-12-18,Rape and sexual assault,0
 dallas-tx,2026-12-18,Robbery,4
 dallas-tx,2026-12-18,Theft,54
@@ -2650,34 +2698,34 @@ dallas-tx,2026-12-18,Vehicle theft,20
 dallas-tx,2026-12-19,Aggravated assault,5
 dallas-tx,2026-12-19,Burglary,7
 dallas-tx,2026-12-19,Murder,0
-dallas-tx,2026-12-19,Other offenses,180
+dallas-tx,2026-12-19,Other offenses,185
 dallas-tx,2026-12-19,Rape and sexual assault,0
 dallas-tx,2026-12-19,Robbery,2
-dallas-tx,2026-12-19,Theft,44
+dallas-tx,2026-12-19,Theft,46
 dallas-tx,2026-12-19,Vehicle theft,14
 dallas-tx,2026-12-20,Aggravated assault,8
 dallas-tx,2026-12-20,Burglary,4
 dallas-tx,2026-12-20,Murder,0
-dallas-tx,2026-12-20,Other offenses,145
+dallas-tx,2026-12-20,Other offenses,150
 dallas-tx,2026-12-20,Rape and sexual assault,0
 dallas-tx,2026-12-20,Robbery,9
-dallas-tx,2026-12-20,Theft,55
+dallas-tx,2026-12-20,Theft,56
 dallas-tx,2026-12-20,Vehicle theft,17
 dallas-tx,2026-12-21,Aggravated assault,6
 dallas-tx,2026-12-21,Burglary,18
 dallas-tx,2026-12-21,Murder,0
-dallas-tx,2026-12-21,Other offenses,151
+dallas-tx,2026-12-21,Other offenses,153
 dallas-tx,2026-12-21,Rape and sexual assault,0
 dallas-tx,2026-12-21,Robbery,2
-dallas-tx,2026-12-21,Theft,46
+dallas-tx,2026-12-21,Theft,50
 dallas-tx,2026-12-21,Vehicle theft,17
 dallas-tx,2026-12-22,Aggravated assault,1
 dallas-tx,2026-12-22,Burglary,11
 dallas-tx,2026-12-22,Murder,0
-dallas-tx,2026-12-22,Other offenses,146
+dallas-tx,2026-12-22,Other offenses,157
 dallas-tx,2026-12-22,Rape and sexual assault,0
 dallas-tx,2026-12-22,Robbery,2
-dallas-tx,2026-12-22,Theft,50
+dallas-tx,2026-12-22,Theft,51
 dallas-tx,2026-12-22,Vehicle theft,13
 denver-co,2026-11-07,Aggravated assault,2
 denver-co,2026-11-07,Burglary,1
@@ -2719,14 +2767,14 @@ denver-co,2026-11-11,Rape and sexual assault,0
 denver-co,2026-11-11,Robbery,0
 denver-co,2026-11-11,Theft,5
 denver-co,2026-11-11,Vehicle theft,2
-denver-co,2026-11-12,Aggravated assault,7
-denver-co,2026-11-12,Burglary,13
+denver-co,2026-11-12,Aggravated assault,1
+denver-co,2026-11-12,Burglary,4
 denver-co,2026-11-12,Murder,0
-denver-co,2026-11-12,Other offenses,64
+denver-co,2026-11-12,Other offenses,8
 denver-co,2026-11-12,Rape and sexual assault,0
 denver-co,2026-11-12,Robbery,1
-denver-co,2026-11-12,Theft,45
-denver-co,2026-11-12,Vehicle theft,12
+denver-co,2026-11-12,Theft,3
+denver-co,2026-11-12,Vehicle theft,2
 denver-co,2026-11-13,Aggravated assault,5
 denver-co,2026-11-13,Burglary,20
 denver-co,2026-11-13,Murder,0
@@ -3178,7 +3226,7 @@ detroit-mi,2026-11-23,Vehicle theft,13
 detroit-mi,2026-11-24,Aggravated assault,18
 detroit-mi,2026-11-24,Burglary,10
 detroit-mi,2026-11-24,Murder,0
-detroit-mi,2026-11-24,Other offenses,107
+detroit-mi,2026-11-24,Other offenses,108
 detroit-mi,2026-11-24,Rape and sexual assault,2
 detroit-mi,2026-11-24,Robbery,3
 detroit-mi,2026-11-24,Theft,35
@@ -3192,7 +3240,7 @@ detroit-mi,2026-11-25,Robbery,3
 detroit-mi,2026-11-25,Theft,39
 detroit-mi,2026-11-25,Vehicle theft,19
 detroit-mi,2026-11-26,Aggravated assault,18
-detroit-mi,2026-11-26,Burglary,12
+detroit-mi,2026-11-26,Burglary,13
 detroit-mi,2026-11-26,Murder,0
 detroit-mi,2026-11-26,Other offenses,143
 detroit-mi,2026-11-26,Rape and sexual assault,4
@@ -3234,7 +3282,7 @@ detroit-mi,2026-11-30,Vehicle theft,30
 detroit-mi,2026-12-01,Aggravated assault,14
 detroit-mi,2026-12-01,Burglary,19
 detroit-mi,2026-12-01,Murder,0
-detroit-mi,2026-12-01,Other offenses,121
+detroit-mi,2026-12-01,Other offenses,122
 detroit-mi,2026-12-01,Rape and sexual assault,0
 detroit-mi,2026-12-01,Robbery,5
 detroit-mi,2026-12-01,Theft,37
@@ -3317,7 +3365,7 @@ detroit-mi,2026-12-11,Murder,0
 detroit-mi,2026-12-11,Other offenses,121
 detroit-mi,2026-12-11,Rape and sexual assault,0
 detroit-mi,2026-12-11,Robbery,1
-detroit-mi,2026-12-11,Theft,46
+detroit-mi,2026-12-11,Theft,47
 detroit-mi,2026-12-11,Vehicle theft,24
 detroit-mi,2026-12-12,Aggravated assault,24
 detroit-mi,2026-12-12,Burglary,19
@@ -3357,12 +3405,12 @@ detroit-mi,2026-12-16,Murder,0
 detroit-mi,2026-12-16,Other offenses,96
 detroit-mi,2026-12-16,Rape and sexual assault,0
 detroit-mi,2026-12-16,Robbery,1
-detroit-mi,2026-12-16,Theft,29
+detroit-mi,2026-12-16,Theft,30
 detroit-mi,2026-12-16,Vehicle theft,13
 detroit-mi,2026-12-17,Aggravated assault,21
 detroit-mi,2026-12-17,Burglary,15
 detroit-mi,2026-12-17,Murder,0
-detroit-mi,2026-12-17,Other offenses,101
+detroit-mi,2026-12-17,Other offenses,102
 detroit-mi,2026-12-17,Rape and sexual assault,2
 detroit-mi,2026-12-17,Robbery,2
 detroit-mi,2026-12-17,Theft,31
@@ -3378,7 +3426,7 @@ detroit-mi,2026-12-18,Vehicle theft,16
 detroit-mi,2026-12-19,Aggravated assault,21
 detroit-mi,2026-12-19,Burglary,19
 detroit-mi,2026-12-19,Murder,1
-detroit-mi,2026-12-19,Other offenses,122
+detroit-mi,2026-12-19,Other offenses,123
 detroit-mi,2026-12-19,Rape and sexual assault,2
 detroit-mi,2026-12-19,Robbery,1
 detroit-mi,2026-12-19,Theft,34
@@ -3386,15 +3434,15 @@ detroit-mi,2026-12-19,Vehicle theft,14
 detroit-mi,2026-12-20,Aggravated assault,22
 detroit-mi,2026-12-20,Burglary,16
 detroit-mi,2026-12-20,Murder,0
-detroit-mi,2026-12-20,Other offenses,139
+detroit-mi,2026-12-20,Other offenses,141
 detroit-mi,2026-12-20,Rape and sexual assault,1
 detroit-mi,2026-12-20,Robbery,7
-detroit-mi,2026-12-20,Theft,37
+detroit-mi,2026-12-20,Theft,38
 detroit-mi,2026-12-20,Vehicle theft,13
 detroit-mi,2026-12-21,Aggravated assault,17
 detroit-mi,2026-12-21,Burglary,14
 detroit-mi,2026-12-21,Murder,0
-detroit-mi,2026-12-21,Other offenses,106
+detroit-mi,2026-12-21,Other offenses,107
 detroit-mi,2026-12-21,Rape and sexual assault,1
 detroit-mi,2026-12-21,Robbery,3
 detroit-mi,2026-12-21,Theft,34
@@ -3402,18 +3450,18 @@ detroit-mi,2026-12-21,Vehicle theft,19
 detroit-mi,2026-12-22,Aggravated assault,20
 detroit-mi,2026-12-22,Burglary,8
 detroit-mi,2026-12-22,Murder,0
-detroit-mi,2026-12-22,Other offenses,138
+detroit-mi,2026-12-22,Other offenses,140
 detroit-mi,2026-12-22,Rape and sexual assault,1
 detroit-mi,2026-12-22,Robbery,4
-detroit-mi,2026-12-22,Theft,28
+detroit-mi,2026-12-22,Theft,30
 detroit-mi,2026-12-22,Vehicle theft,16
 detroit-mi,2026-12-23,Aggravated assault,23
 detroit-mi,2026-12-23,Burglary,10
 detroit-mi,2026-12-23,Murder,1
-detroit-mi,2026-12-23,Other offenses,97
+detroit-mi,2026-12-23,Other offenses,100
 detroit-mi,2026-12-23,Rape and sexual assault,0
 detroit-mi,2026-12-23,Robbery,4
-detroit-mi,2026-12-23,Theft,27
+detroit-mi,2026-12-23,Theft,29
 detroit-mi,2026-12-23,Vehicle theft,14
 kansas-city-mo,2026-11-08,Aggravated assault,14
 kansas-city-mo,2026-11-08,Burglary,5
@@ -4282,7 +4330,7 @@ minneapolis-mn,2026-12-11,Vehicle theft,9
 minneapolis-mn,2026-12-12,Aggravated assault,9
 minneapolis-mn,2026-12-12,Burglary,5
 minneapolis-mn,2026-12-12,Murder,0
-minneapolis-mn,2026-12-12,Other offenses,55
+minneapolis-mn,2026-12-12,Other offenses,56
 minneapolis-mn,2026-12-12,Rape and sexual assault,1
 minneapolis-mn,2026-12-12,Robbery,1
 minneapolis-mn,2026-12-12,Theft,36
@@ -4316,7 +4364,7 @@ minneapolis-mn,2026-12-16,Burglary,0
 minneapolis-mn,2026-12-16,Murder,0
 minneapolis-mn,2026-12-16,Other offenses,40
 minneapolis-mn,2026-12-16,Rape and sexual assault,3
-minneapolis-mn,2026-12-16,Robbery,1
+minneapolis-mn,2026-12-16,Robbery,2
 minneapolis-mn,2026-12-16,Theft,19
 minneapolis-mn,2026-12-16,Vehicle theft,1
 minneapolis-mn,2026-12-17,Aggravated assault,5
@@ -4342,15 +4390,15 @@ minneapolis-mn,2026-12-19,Other offenses,59
 minneapolis-mn,2026-12-19,Rape and sexual assault,2
 minneapolis-mn,2026-12-19,Robbery,1
 minneapolis-mn,2026-12-19,Theft,33
-minneapolis-mn,2026-12-19,Vehicle theft,8
-minneapolis-mn,2026-12-20,Aggravated assault,6
+minneapolis-mn,2026-12-19,Vehicle theft,9
+minneapolis-mn,2026-12-20,Aggravated assault,7
 minneapolis-mn,2026-12-20,Burglary,3
 minneapolis-mn,2026-12-20,Murder,0
-minneapolis-mn,2026-12-20,Other offenses,67
+minneapolis-mn,2026-12-20,Other offenses,66
 minneapolis-mn,2026-12-20,Rape and sexual assault,2
 minneapolis-mn,2026-12-20,Robbery,1
 minneapolis-mn,2026-12-20,Theft,30
-minneapolis-mn,2026-12-20,Vehicle theft,9
+minneapolis-mn,2026-12-20,Vehicle theft,10
 montgomery-county-md,2026-11-08,Aggravated assault,0
 montgomery-county-md,2026-11-08,Burglary,2
 montgomery-county-md,2026-11-08,Murder,0
@@ -4442,7 +4490,7 @@ montgomery-county-md,2026-11-18,Vehicle theft,4
 montgomery-county-md,2026-11-19,Aggravated assault,1
 montgomery-county-md,2026-11-19,Burglary,2
 montgomery-county-md,2026-11-19,Murder,0
-montgomery-county-md,2026-11-19,Other offenses,83
+montgomery-county-md,2026-11-19,Other offenses,84
 montgomery-county-md,2026-11-19,Rape and sexual assault,1
 montgomery-county-md,2026-11-19,Robbery,0
 montgomery-county-md,2026-11-19,Theft,27
@@ -4466,7 +4514,7 @@ montgomery-county-md,2026-11-21,Vehicle theft,5
 montgomery-county-md,2026-11-22,Aggravated assault,1
 montgomery-county-md,2026-11-22,Burglary,5
 montgomery-county-md,2026-11-22,Murder,0
-montgomery-county-md,2026-11-22,Other offenses,66
+montgomery-county-md,2026-11-22,Other offenses,67
 montgomery-county-md,2026-11-22,Rape and sexual assault,0
 montgomery-county-md,2026-11-22,Robbery,3
 montgomery-county-md,2026-11-22,Theft,34
@@ -4509,7 +4557,7 @@ montgomery-county-md,2026-11-27,Murder,0
 montgomery-county-md,2026-11-27,Other offenses,56
 montgomery-county-md,2026-11-27,Rape and sexual assault,2
 montgomery-county-md,2026-11-27,Robbery,1
-montgomery-county-md,2026-11-27,Theft,40
+montgomery-county-md,2026-11-27,Theft,41
 montgomery-county-md,2026-11-27,Vehicle theft,6
 montgomery-county-md,2026-11-28,Aggravated assault,2
 montgomery-county-md,2026-11-28,Burglary,2
@@ -4517,7 +4565,7 @@ montgomery-county-md,2026-11-28,Murder,0
 montgomery-county-md,2026-11-28,Other offenses,65
 montgomery-county-md,2026-11-28,Rape and sexual assault,1
 montgomery-county-md,2026-11-28,Robbery,3
-montgomery-county-md,2026-11-28,Theft,28
+montgomery-county-md,2026-11-28,Theft,29
 montgomery-county-md,2026-11-28,Vehicle theft,3
 montgomery-county-md,2026-11-29,Aggravated assault,2
 montgomery-county-md,2026-11-29,Burglary,1
@@ -4530,7 +4578,7 @@ montgomery-county-md,2026-11-29,Vehicle theft,11
 montgomery-county-md,2026-11-30,Aggravated assault,2
 montgomery-county-md,2026-11-30,Burglary,1
 montgomery-county-md,2026-11-30,Murder,0
-montgomery-county-md,2026-11-30,Other offenses,63
+montgomery-county-md,2026-11-30,Other offenses,64
 montgomery-county-md,2026-11-30,Rape and sexual assault,2
 montgomery-county-md,2026-11-30,Robbery,0
 montgomery-county-md,2026-11-30,Theft,36
@@ -4557,7 +4605,7 @@ montgomery-county-md,2026-12-03,Murder,0
 montgomery-county-md,2026-12-03,Other offenses,72
 montgomery-county-md,2026-12-03,Rape and sexual assault,1
 montgomery-county-md,2026-12-03,Robbery,3
-montgomery-county-md,2026-12-03,Theft,32
+montgomery-county-md,2026-12-03,Theft,33
 montgomery-county-md,2026-12-03,Vehicle theft,8
 montgomery-county-md,2026-12-04,Aggravated assault,1
 montgomery-county-md,2026-12-04,Burglary,4
@@ -4602,10 +4650,10 @@ montgomery-county-md,2026-12-08,Vehicle theft,4
 montgomery-county-md,2026-12-09,Aggravated assault,1
 montgomery-county-md,2026-12-09,Burglary,1
 montgomery-county-md,2026-12-09,Murder,0
-montgomery-county-md,2026-12-09,Other offenses,61
+montgomery-county-md,2026-12-09,Other offenses,62
 montgomery-county-md,2026-12-09,Rape and sexual assault,2
 montgomery-county-md,2026-12-09,Robbery,1
-montgomery-county-md,2026-12-09,Theft,28
+montgomery-county-md,2026-12-09,Theft,30
 montgomery-county-md,2026-12-09,Vehicle theft,3
 montgomery-county-md,2026-12-10,Aggravated assault,3
 montgomery-county-md,2026-12-10,Burglary,1
@@ -4613,12 +4661,12 @@ montgomery-county-md,2026-12-10,Murder,0
 montgomery-county-md,2026-12-10,Other offenses,81
 montgomery-county-md,2026-12-10,Rape and sexual assault,0
 montgomery-county-md,2026-12-10,Robbery,4
-montgomery-county-md,2026-12-10,Theft,44
+montgomery-county-md,2026-12-10,Theft,45
 montgomery-county-md,2026-12-10,Vehicle theft,5
 montgomery-county-md,2026-12-11,Aggravated assault,0
 montgomery-county-md,2026-12-11,Burglary,4
 montgomery-county-md,2026-12-11,Murder,0
-montgomery-county-md,2026-12-11,Other offenses,65
+montgomery-county-md,2026-12-11,Other offenses,69
 montgomery-county-md,2026-12-11,Rape and sexual assault,1
 montgomery-county-md,2026-12-11,Robbery,0
 montgomery-county-md,2026-12-11,Theft,23
@@ -4626,7 +4674,7 @@ montgomery-county-md,2026-12-11,Vehicle theft,9
 montgomery-county-md,2026-12-12,Aggravated assault,1
 montgomery-county-md,2026-12-12,Burglary,5
 montgomery-county-md,2026-12-12,Murder,0
-montgomery-county-md,2026-12-12,Other offenses,44
+montgomery-county-md,2026-12-12,Other offenses,45
 montgomery-county-md,2026-12-12,Rape and sexual assault,0
 montgomery-county-md,2026-12-12,Robbery,0
 montgomery-county-md,2026-12-12,Theft,23
@@ -4634,7 +4682,7 @@ montgomery-county-md,2026-12-12,Vehicle theft,5
 montgomery-county-md,2026-12-13,Aggravated assault,1
 montgomery-county-md,2026-12-13,Burglary,0
 montgomery-county-md,2026-12-13,Murder,0
-montgomery-county-md,2026-12-13,Other offenses,60
+montgomery-county-md,2026-12-13,Other offenses,62
 montgomery-county-md,2026-12-13,Rape and sexual assault,0
 montgomery-county-md,2026-12-13,Robbery,1
 montgomery-county-md,2026-12-13,Theft,22
@@ -4658,11 +4706,27 @@ montgomery-county-md,2026-12-15,Vehicle theft,2
 montgomery-county-md,2026-12-16,Aggravated assault,2
 montgomery-county-md,2026-12-16,Burglary,3
 montgomery-county-md,2026-12-16,Murder,0
-montgomery-county-md,2026-12-16,Other offenses,54
+montgomery-county-md,2026-12-16,Other offenses,55
 montgomery-county-md,2026-12-16,Rape and sexual assault,1
 montgomery-county-md,2026-12-16,Robbery,0
 montgomery-county-md,2026-12-16,Theft,23
 montgomery-county-md,2026-12-16,Vehicle theft,6
+montgomery-county-md,2026-12-17,Aggravated assault,1
+montgomery-county-md,2026-12-17,Burglary,2
+montgomery-county-md,2026-12-17,Murder,0
+montgomery-county-md,2026-12-17,Other offenses,56
+montgomery-county-md,2026-12-17,Rape and sexual assault,4
+montgomery-county-md,2026-12-17,Robbery,0
+montgomery-county-md,2026-12-17,Theft,14
+montgomery-county-md,2026-12-17,Vehicle theft,1
+montgomery-county-md,2026-12-18,Aggravated assault,2
+montgomery-county-md,2026-12-18,Burglary,1
+montgomery-county-md,2026-12-18,Murder,0
+montgomery-county-md,2026-12-18,Other offenses,65
+montgomery-county-md,2026-12-18,Rape and sexual assault,1
+montgomery-county-md,2026-12-18,Robbery,3
+montgomery-county-md,2026-12-18,Theft,19
+montgomery-county-md,2026-12-18,Vehicle theft,6
 nashville-tn,2026-11-08,Aggravated assault,13
 nashville-tn,2026-11-08,Burglary,7
 nashville-tn,2026-11-08,Murder,0
