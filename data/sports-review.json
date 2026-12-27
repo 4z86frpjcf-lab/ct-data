@@ -1355,5 +1355,185 @@
   "at": "2026-12-26T19:09Z",
   "decision": "duplicate",
   "case": "pennridge-brawl"
+ },
+ "news-fcd71c484a28": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-c7db1ab3bafe": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-fc5657a6ad5f": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-cde54e8c2482": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-39566ab41bfa": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "prediction-market bet on military intel, outside US, not sport"
+ },
+ "news-02e1b9b65059": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "civil lawsuit, not sport"
+ },
+ "news-6cfe8777b977": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-13b8cdcc2b10": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "outside the United States (Israel)"
+ },
+ "news-ddbc201694c5": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "police investigation only, no one charged"
+ },
+ "news-437998245773": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "police investigation only, no one charged"
+ },
+ "news-635a146c7069": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "police investigation only, no one charged"
+ },
+ "news-db2dcc0f0de3": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "police investigation only, no one charged"
+ },
+ "news-8b0756389c79": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "logged",
+  "case": "ufc-fight-fixing"
+ },
+ "news-adb86244d817": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "priest, not sport"
+ },
+ "news-179fbbe759eb": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-41114caec307": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "logged",
+  "case": "boxing-coach-garland"
+ },
+ "news-421da6c88522": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "duplicate",
+  "case": "boxing-coach-garland"
+ },
+ "news-3295f94a6307": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "duplicate",
+  "case": "boxing-coach-garland"
+ },
+ "news-9769755b01ba": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "outside the United States (India), not sport"
+ },
+ "news-96a062579bfc": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "outside the United States, not sport"
+ },
+ "news-fb43dfa8bf21": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "outside the United States, not sport"
+ },
+ "news-4ac4b486ea56": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-c0a6f3d7219e": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "game report, no crime"
+ },
+ "news-681786336395": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "athlete crime unrelated to sport (speeding)"
+ },
+ "news-8d55e7213382": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-af7a819045a9": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-b3f959e0ed8f": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "duplicate",
+  "case": "jv-bball-coach-jefferson-fl"
+ },
+ "news-7b12ed8652dd": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "duplicate",
+  "case": "jv-bball-coach-jefferson-fl"
+ },
+ "news-e8e502186dfe": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "duplicate",
+  "case": "jv-bball-coach-jefferson-fl"
+ },
+ "news-7ffac1a9e416": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "priest, not sport"
+ },
+ "news-1a65656378c7": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-e45dc4041f26": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-5199181d285c": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "school failure-to-report case, not sport; not-guilty plea"
+ },
+ "news-3b7b79f1060d": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-c575e21699d5": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "not sport-related crime or no court step"
+ },
+ "news-4cfd5ff35092": {
+  "at": "2026-12-27T19:09Z",
+  "decision": "rejected",
+  "reason": "school employee, no sport connection"
  }
 }

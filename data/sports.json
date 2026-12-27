@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-27T19:01Z",
+ "updated": "2026-12-27T19:09Z",
  "log": {
   "since": "2025-12-27",
-  "events_12m": 56,
-  "cases_12m": 37,
-  "people_charged_12m": 68,
-  "events_30d": 12,
+  "events_12m": 58,
+  "cases_12m": 39,
+  "people_charged_12m": 75,
+  "events_30d": 13,
   "by_category": {
-   "Betting and game-fixing": 15,
+   "Betting and game-fixing": 16,
    "Doping and drug trafficking": 6,
    "Fraud and corruption": 17,
    "Violence at games": 3,
-   "Abuse in sport": 15
+   "Abuse in sport": 16
   },
   "by_stage": {
-   "Arrested or charged": 20,
+   "Arrested or charged": 22,
    "Pleaded guilty": 19,
    "Convicted at trial": 4,
    "Sentenced": 13
   },
   "by_level": {
-   "Professional": 15,
+   "Professional": 16,
    "College": 9,
    "High school": 7,
-   "Youth": 17,
+   "Youth": 18,
    "Amateur or other": 1,
    "Not specific": 7
   },
@@ -42,11 +42,11 @@
   "by_state": {
    "Pennsylvania": 10,
    "Florida": 6,
+   "New York": 6,
    "Maryland": 5,
-   "New York": 5,
    "Missouri": 4,
+   "Texas": 4,
    "California": 3,
-   "Texas": 3,
    "Louisiana": 3,
    "Massachusetts": 3,
    "Illinois": 2
@@ -127,10 +127,10 @@
     "Doping and drug trafficking": 1,
     "Fraud and corruption": 0,
     "Violence at games": 0,
-    "Abuse in sport": 1
+    "Abuse in sport": 2
    },
    "2026-12": {
-    "Betting and game-fixing": 4,
+    "Betting and game-fixing": 5,
     "Doping and drug trafficking": 0,
     "Fraud and corruption": 2,
     "Violence at games": 2,
@@ -236,6 +236,18 @@
    },
    {
     "date": "2026-12-10",
+    "stage": "Arrested or charged",
+    "category": "Betting and game-fixing",
+    "sport": "Mixed martial arts",
+    "level": "Professional",
+    "state": "New York",
+    "place": "Brooklyn",
+    "people": "6",
+    "summary": "A former UFC fighter turned coach, two other fighters and two professional gamblers were indicted on charges of bribing fighters to lose bouts for bets, with a sixth former fighter charged separately.",
+    "source_url": "https://www.nbcdfw.com/news/sports/former-ufc-fighters-coach-charged-fight-fixing-case/4117106/"
+   },
+   {
+    "date": "2026-12-10",
     "stage": "Pleaded guilty",
     "category": "Betting and game-fixing",
     "sport": "Basketball",
@@ -305,18 +317,6 @@
     "people": "4",
     "summary": "Four members of a multistate steroid-trafficking organization were indicted on federal drug conspiracy charges.",
     "source_url": "https://www.justice.gov/usao-edla/pr/members-multistate-steroid-trafficking-organization-indicted-drug-conspiracy"
-   },
-   {
-    "date": "2026-11-05",
-    "stage": "Arrested or charged",
-    "category": "Abuse in sport",
-    "sport": "Rowing",
-    "level": "Youth",
-    "state": "Massachusetts",
-    "place": "Barnstable",
-    "people": "1",
-    "summary": "A former youth rowing coach was arrested on child rape charges involving a rower he coached on Cape Cod in 2007-2009; 26 more counts followed in December after a second accuser came forward.",
-    "source_url": "https://www.nbcboston.com/news/local/cape-cod-rowing-coach-new-counts/4067086/"
    }
   ],
   "latest_all": [
@@ -418,6 +418,18 @@
    },
    {
     "date": "2026-12-10",
+    "stage": "Arrested or charged",
+    "category": "Betting and game-fixing",
+    "sport": "Mixed martial arts",
+    "level": "Professional",
+    "state": "New York",
+    "place": "Brooklyn",
+    "people": "6",
+    "summary": "A former UFC fighter turned coach, two other fighters and two professional gamblers were indicted on charges of bribing fighters to lose bouts for bets, with a sixth former fighter charged separately.",
+    "source_url": "https://www.nbcdfw.com/news/sports/former-ufc-fighters-coach-charged-fight-fixing-case/4117106/"
+   },
+   {
+    "date": "2026-12-10",
     "stage": "Pleaded guilty",
     "category": "Betting and game-fixing",
     "sport": "Basketball",
@@ -487,6 +499,18 @@
     "people": "4",
     "summary": "Four members of a multistate steroid-trafficking organization were indicted on federal drug conspiracy charges.",
     "source_url": "https://www.justice.gov/usao-edla/pr/members-multistate-steroid-trafficking-organization-indicted-drug-conspiracy"
+   },
+   {
+    "date": "2026-11-11",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Boxing",
+    "level": "Youth",
+    "state": "Texas",
+    "place": "Garland",
+    "people": "1",
+    "summary": "A youth boxing coach at a police-run boxing gym was arrested on child sexual assault and indecency charges, with a further charge added after police identified a teenage gym member as a victim.",
+    "source_url": "https://www.nbcdfw.com/news/local/affidavit-reveals-details-about-sexual-assault-investigation-of-garland-youth-boxing-coach/4121827/"
    },
    {
     "date": "2026-11-05",
@@ -993,9 +1017,9 @@
     "source_url": "https://www.justice.gov/usao-mdfl/pr/sports-agent-indicted-embezzling-hundreds-thousands-dollars-clients"
    }
   ],
-  "total_logged": 56,
-  "pending_review": 36,
-  "last_review": "2026-12-26T19:09Z",
+  "total_logged": 58,
+  "pending_review": 0,
+  "last_review": "2026-12-27T19:09Z",
   "categories": [
    "Betting and game-fixing",
    "Doping and drug trafficking",
