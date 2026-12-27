@@ -628,5 +628,235 @@
     "decision": "rejected",
     "reason": "escape from 1990; not a current incident",
     "at": "2026-12-25T18:41Z"
+  },
+  "84d190ec50b5": {
+    "decision": "confirmed",
+    "incident_id": "2026-GA-002",
+    "at": "2026-12-27T18:48Z"
+  },
+  "d79d491b844d": {
+    "decision": "duplicate",
+    "incident_id": "2026-GA-002",
+    "at": "2026-12-27T18:48Z"
+  },
+  "5a71fd318035": {
+    "decision": "confirmed",
+    "incident_id": "2026-CA-001",
+    "at": "2026-12-27T18:48Z"
+  },
+  "81d49441d9e8": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "9c84d843f7b3": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States",
+    "at": "2026-12-27T18:48Z"
+  },
+  "7d93f05f2ff7": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "9be50a1ff5cb": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "837cd1835c6c": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "4774fc9dcc1a": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "44284de3a22f": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "74e5110ce713": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "4d8d1e57c3f2": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "3d9e15eb8fee": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "e8b214919ea5": {
+    "decision": "rejected",
+    "reason": "not a custody escape (game/sports)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "0077ec3b9e87": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States",
+    "at": "2026-12-27T18:48Z"
+  },
+  "c96f022e90fb": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States",
+    "at": "2026-12-27T18:48Z"
+  },
+  "daf4f169a1a5": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "d480e651d1bc": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "6015f205988f": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "c70c8b33b84d": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "45a5960fa44f": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "8dc1ad7404bc": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "fa9d4c32d63a": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "c30324f5a371": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "4886e74f3954": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "f369f8ead300": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "ed18df5125cd": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "54906d824861": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "9a3c544b92f4": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "f9d6b4c24551": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "667231bbb5ed": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "c4e5aaab2d4e": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "62d3958f03a2": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "ef22bf560dd0": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "00483afa8eff": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "073ae8d61e33": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "5f62a0a00499": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "a46820479ff0": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "11db2d072889": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "2c26f02e2fe1": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "3721d83ae1ff": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "8d96fa99b2ca": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States (India)",
+    "at": "2026-12-27T18:48Z"
+  },
+  "b638ebc737d2": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States",
+    "at": "2026-12-27T18:48Z"
+  },
+  "c6b1938dd88a": {
+    "decision": "rejected",
+    "reason": "escape occurred outside the United States",
+    "at": "2026-12-27T18:48Z"
+  },
+  "55e9bdba758a": {
+    "decision": "rejected",
+    "reason": "person walked away from an adult care facility; not criminal custody",
+    "at": "2026-12-27T18:48Z"
+  },
+  "47213f17c80f": {
+    "decision": "rejected",
+    "reason": "not a custody escape (game/sports)",
+    "at": "2026-12-27T18:48Z"
   }
 }
