@@ -858,5 +858,10 @@
     "decision": "rejected",
     "reason": "not a custody escape (game/sports)",
     "at": "2026-12-27T18:48Z"
+  },
+  "00a2f0a186ec": {
+    "decision": "rejected",
+    "reason": "outside the US (South Africa)",
+    "at": "2026-12-28T18:46Z"
   }
 }
