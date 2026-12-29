@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:00Z",
+ "updated": "2026-12-29T21:40Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-12",
@@ -15,17 +15,17 @@
    "previous_week": {
     "start": "2026-11-29",
     "end": "2026-12-05",
-    "summonses": 1318
+    "summonses": 1317
    },
    "change_pct": -42.3,
    "offenses": {
     "Open container consumption of alcohol on streets": 312,
     "Public urination": 95,
-    "Not recorded": 61,
+    "Not recorded": 60,
     "Unlawful bicycle riding on sidewalk": 36,
     "Right of way - failure to yield, physical injury": 28,
     "Unlicensed general vendor including cont d unlicensed activity": 25,
-    "Everything else": 203
+    "Everything else": 204
    },
    "typical_fine": 50,
    "top_areas": [
@@ -80,117 +80,122 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-27T19:00Z"
+   "collected": "2026-12-29T21:40Z"
   },
   "seattle-wa": {
-   "data_through": "2026-12-15",
+   "data_through": "2026-12-20",
    "latest_day": {
-    "date": "2026-12-15",
+    "date": "2026-12-20",
     "summonses": 0
    },
    "week": {
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "summonses": 13
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "summonses": 12
    },
    "previous_week": {
-    "start": "2026-12-02",
-    "end": "2026-12-08",
-    "summonses": 13
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "summonses": 12
    },
    "change_pct": 0.0,
    "offenses": {
-    "Driving under the influence": 13
+    "Driving under the influence": 11,
+    "Theft from motor vehicle": 1
    },
    "typical_fine": null,
    "top_areas": [
     {
      "area": "Southwest precinct",
-     "summonses": 5
-    },
-    {
-     "area": "North precinct",
-     "summonses": 3
+     "summonses": 4
     },
     {
      "area": "West precinct",
      "summonses": 3
     },
     {
-     "area": "South precinct",
+     "area": "North precinct",
      "summonses": 2
+    },
+    {
+     "area": "East precinct",
+     "summonses": 2
+    },
+    {
+     "area": "South precinct",
+     "summonses": 1
     }
    ],
    "latest_summonses": [
     {
-     "time": "2026-12-14T21:52",
+     "time": "2026-12-18T20:23",
+     "offense": "Driving under the influence",
+     "area": "East precinct"
+    },
+    {
+     "time": "2026-12-18T02:34",
      "offense": "Driving under the influence",
      "area": "Southwest precinct"
     },
     {
-     "time": "2026-12-14T00:31",
-     "offense": "Driving under the influence",
-     "area": "West precinct"
-    },
-    {
-     "time": "2026-12-13T21:44",
-     "offense": "Driving under the influence",
-     "area": "Southwest precinct"
-    },
-    {
-     "time": "2026-12-13T19:54",
+     "time": "2026-12-17T23:31",
      "offense": "Driving under the influence",
      "area": "North precinct"
     },
     {
-     "time": "2026-12-13T00:04",
+     "time": "2026-12-17T22:03",
      "offense": "Driving under the influence",
-     "area": "Southwest precinct"
+     "area": "West precinct"
+    },
+    {
+     "time": "2026-12-17T05:41",
+     "offense": "Driving under the influence",
+     "area": "East precinct"
     }
    ],
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-27T19:00Z"
+   "collected": "2026-12-29T21:40Z"
   },
   "colorado-springs-co": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-28",
    "latest_day": {
-    "date": "2026-12-22",
-    "summonses": 6
+    "date": "2026-12-28",
+    "summonses": 11
    },
    "week": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "summonses": 97
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "summonses": 101
    },
    "previous_week": {
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "summonses": 129
+    "start": "2026-12-15",
+    "end": "2026-12-21",
+    "summonses": 121
    },
-   "change_pct": -24.8,
+   "change_pct": -16.5,
    "offenses": {
-    "Trespass": 20,
-    "Shoplifting": 19,
-    "Possession of Drug Paraphernalia": 6,
-    "Camping Prohibited - Public Property": 5,
-    "Park hours": 5,
-    "Assault": 4,
-    "Everything else": 38
+    "Trespass": 23,
+    "Shoplifting": 18,
+    "Possession of Drug Paraphernalia": 7,
+    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 4,
+    "Open burning prohibited": 4,
+    "Interference with Public Official": 4,
+    "Everything else": 41
    },
    "typical_fine": null,
    "top_areas": [
     {
      "area": "Gold Hill division",
-     "summonses": 32
-    },
-    {
-     "area": "Sand Creek division",
-     "summonses": 21
+     "summonses": 38
     },
     {
      "area": "Falcon division",
+     "summonses": 19
+    },
+    {
+     "area": "Sand Creek division",
      "summonses": 16
     },
     {
@@ -200,35 +205,35 @@
    ],
    "latest_summonses": [
     {
-     "time": "2026-12-22T21:53",
-     "offense": "Trespass",
-     "area": "Gold Hill division"
+     "time": "2026-12-28T23:51",
+     "offense": "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)",
+     "area": "Falcon division"
     },
     {
-     "time": "2026-12-22T20:12",
+     "time": "2026-12-28T22:20",
+     "offense": "2nd Degree Criminal Tampering",
+     "area": "Sand Creek division"
+    },
+    {
+     "time": "2026-12-28T18:00",
+     "offense": "Theft - < $300 Shoplifting",
+     "area": "Stetson Hills division"
+    },
+    {
+     "time": "2026-12-28T13:05",
      "offense": "Shoplifting",
      "area": "Gold Hill division"
     },
     {
-     "time": "2026-12-22T14:38",
-     "offense": "Trespass",
+     "time": "2026-12-28T12:25",
+     "offense": "Unlawful to throw stones or missiles",
      "area": "Gold Hill division"
-    },
-    {
-     "time": "2026-12-22T10:38",
-     "offense": "Unlawful Possession < =1 g Fentanyl, Carfentanil, Benzimidazole Opiate, or Analog",
-     "area": null
-    },
-    {
-     "time": "2026-12-22T09:10",
-     "offense": "Theft",
-     "area": "Sand Creek division"
     }
    ],
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-27T19:00Z"
+   "collected": "2026-12-29T21:40Z"
   }
  }
 }

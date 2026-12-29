@@ -1,97 +1,148 @@
 {
- "title": "Weekly Crime Report: December 14 to 20, 2026",
- "week_start": "2026-12-14",
- "week_end": "2026-12-20",
- "intro": "This is the Crimetracker Live weekly report for the week of December 14 to 20, 2026.",
+ "title": "Weekly Crime Report: December 21 to 27, 2026",
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "intro": "This is the Crimetracker Live weekly report for the week of December 21 to 27, 2026.",
  "sections": [
   {
    "heading": "Reported crimes",
-   "text": "Across the 17 cities and counties we follow, police recorded 10,364 serious crimes in their latest full week of figures, 8 percent fewer than the week before. Of these, 1,861 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults. The biggest fall was in Austin, down 15 percent."
+   "text": "Across the 17 cities and counties we follow, police recorded 10,125 serious crimes in their latest full week of figures, 7 percent fewer than the week before. Of these, 1,839 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults. The biggest fall was in Montgomery County, down 25 percent."
+  },
+  {
+   "heading": "Murders and shootings",
+   "text": "News reports we checked this week describe 329 killings and shootings, in which 192 people were killed and 244 injured. 28 of these were shootings by police. The most reports came from Florida, Texas and Ohio. This is a sample of what made the news, not a full count."
   },
   {
    "heading": "911 calls",
-   "text": "In the 9 cities and counties whose 911 records we follow, people made 52,616 calls to police in the latest week, 6 percent fewer than the week before."
+   "text": "In the 9 cities and counties whose 911 records we follow, people made 53,039 calls to police in the latest week, 4 percent more than the week before."
   },
   {
    "heading": "Arrests",
-   "text": "Police in the 8 cities and counties we follow made 1,874 arrests in the latest week, 4 percent fewer than the week before."
+   "text": "Police in the 8 cities and counties we follow made 1,781 arrests in the latest week, 7 percent fewer than the week before."
   },
   {
    "heading": "Escapes",
-   "text": "We logged one escape from custody this week, involving one person, in Georgia. The person has already been caught."
+   "text": "We logged two escapes from custody this week, involving two people, in California and Georgia. One has already been caught."
+  },
+  {
+   "heading": "Crime in sports",
+   "text": "In crime connected with sport, we logged six court steps this week in six cases, involving abuse in sport, fraud and corruption and violence at games."
+  },
+  {
+   "heading": "Corporate crime",
+   "text": "In corporate crime, we logged three court steps this week in three cases against companies or their executives, involving bribery and corruption, environmental crime and safety crimes. Criminal penalties announced came to about 75 million dollars."
   }
  ],
  "outro": "These figures come from city open data and news reports we have checked. Each city publishes on its own timetable, so some figures run a few days behind. You can look up your own city at crimetracker.live.",
- "script": "This is the Crimetracker Live weekly report for the week of December 14 to 20, 2026. Across the 17 cities and counties we follow, police recorded 10,364 serious crimes in their latest full week of figures, 8 percent fewer than the week before. Of these, 1,861 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults. The biggest fall was in Austin, down 15 percent. In the 9 cities and counties whose 911 records we follow, people made 52,616 calls to police in the latest week, 6 percent fewer than the week before. Police in the 8 cities and counties we follow made 1,874 arrests in the latest week, 4 percent fewer than the week before. We logged one escape from custody this week, involving one person, in Georgia. The person has already been caught. These figures come from city open data and news reports we have checked. Each city publishes on its own timetable, so some figures run a few days behind. You can look up your own city at crimetracker.live.",
- "words": 174,
- "built": "2026-12-23T21:30Z",
- "audio": "weekly/2026-12-20.mp3",
- "audio_seconds": 68,
- "voice": "en_US-ryan-high",
+ "script": "This is the Crimetracker Live weekly report for the week of December 21 to 27, 2026. Across the 17 cities and counties we follow, police recorded 10,125 serious crimes in their latest full week of figures, 7 percent fewer than the week before. Of these, 1,839 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults. The biggest fall was in Montgomery County, down 25 percent. News reports we checked this week describe 329 killings and shootings, in which 192 people were killed and 244 injured. 28 of these were shootings by police. The most reports came from Florida, Texas and Ohio. This is a sample of what made the news, not a full count. In the 9 cities and counties whose 911 records we follow, people made 53,039 calls to police in the latest week, 4 percent more than the week before. Police in the 8 cities and counties we follow made 1,781 arrests in the latest week, 7 percent fewer than the week before. We logged two escapes from custody this week, involving two people, in California and Georgia. One has already been caught. In crime connected with sport, we logged six court steps this week in six cases, involving abuse in sport, fraud and corruption and violence at games. In corporate crime, we logged three court steps this week in three cases against companies or their executives, involving bribery and corruption, environmental crime and safety crimes. Criminal penalties announced came to about 75 million dollars. These figures come from city open data and news reports we have checked. Each city publishes on its own timetable, so some figures run a few days behind. You can look up your own city at crimetracker.live.",
+ "words": 287,
+ "built": "2026-12-29T21:44Z",
  "cues": [
   {
    "s": 0.0,
-   "e": 5.68,
+   "e": 6.19,
    "sec": -1,
-   "text": "This is the Crimetracker Live weekly report for the week of December 14 to 20, 2026."
+   "text": "This is the Crimetracker Live weekly report for the week of December 21 to 27, 2026."
   },
   {
-   "s": 6.03,
-   "e": 16.74,
+   "s": 6.54,
+   "e": 16.88,
    "sec": 0,
-   "text": "Across the 17 cities and counties we follow, police recorded 10,364 serious crimes in their latest full week of figures, 8 percent fewer than the week before."
+   "text": "Across the 17 cities and counties we follow, police recorded 10,125 serious crimes in their latest full week of figures, 7 percent fewer than the week before."
   },
   {
-   "s": 17.09,
-   "e": 25.78,
+   "s": 17.23,
+   "e": 25.81,
    "sec": 0,
-   "text": "Of these, 1,861 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults."
+   "text": "Of these, 1,839 were violent crimes: murders, rapes and sexual assaults, robberies and aggravated assaults."
   },
   {
-   "s": 26.13,
-   "e": 29.15,
+   "s": 26.16,
+   "e": 29.53,
    "sec": 0,
-   "text": "The biggest fall was in Austin, down 15 percent."
+   "text": "The biggest fall was in Montgomery County, down 25 percent."
   },
   {
-   "s": 29.5,
-   "e": 40.25,
+   "s": 29.88,
+   "e": 38.84,
    "sec": 1,
-   "text": "In the 9 cities and counties whose 911 records we follow, people made 52,616 calls to police in the latest week, 6 percent fewer than the week before."
+   "text": "News reports we checked this week describe 329 killings and shootings, in which 192 people were killed and 244 injured."
   },
   {
-   "s": 40.6,
-   "e": 49.13,
+   "s": 39.19,
+   "e": 41.53,
+   "sec": 1,
+   "text": "28 of these were shootings by police."
+  },
+  {
+   "s": 41.88,
+   "e": 45.16,
+   "sec": 1,
+   "text": "The most reports came from Florida, Texas and Ohio."
+  },
+  {
+   "s": 45.51,
+   "e": 48.29,
+   "sec": 1,
+   "text": "This is a sample of what made the news, not a full count."
+  },
+  {
+   "s": 48.64,
+   "e": 58.77,
    "sec": 2,
-   "text": "Police in the 8 cities and counties we follow made 1,874 arrests in the latest week, 4 percent fewer than the week before."
+   "text": "In the 9 cities and counties whose 911 records we follow, people made 53,039 calls to police in the latest week, 4 percent more than the week before."
   },
   {
-   "s": 49.48,
-   "e": 54.23,
+   "s": 59.12,
+   "e": 67.59,
    "sec": 3,
-   "text": "We logged one escape from custody this week, involving one person, in Georgia."
+   "text": "Police in the 8 cities and counties we follow made 1,781 arrests in the latest week, 7 percent fewer than the week before."
   },
   {
-   "s": 54.58,
-   "e": 56.48,
-   "sec": 3,
-   "text": "The person has already been caught."
+   "s": 67.94,
+   "e": 73.71,
+   "sec": 4,
+   "text": "We logged two escapes from custody this week, involving two people, in California and Georgia."
   },
   {
-   "s": 56.83,
-   "e": 60.49,
+   "s": 74.06,
+   "e": 75.68,
+   "sec": 4,
+   "text": "One has already been caught."
+  },
+  {
+   "s": 76.03,
+   "e": 85.16,
+   "sec": 5,
+   "text": "In crime connected with sport, we logged six court steps this week in six cases, involving abuse in sport, fraud and corruption and violence at games."
+  },
+  {
+   "s": 85.51,
+   "e": 96.2,
+   "sec": 6,
+   "text": "In corporate crime, we logged three court steps this week in three cases against companies or their executives, involving bribery and corruption, environmental crime and safety crimes."
+  },
+  {
+   "s": 96.55,
+   "e": 100.29,
+   "sec": 6,
+   "text": "Criminal penalties announced came to about 75 million dollars."
+  },
+  {
+   "s": 100.64,
+   "e": 104.31,
    "sec": -1,
    "text": "These figures come from city open data and news reports we have checked."
   },
   {
-   "s": 60.84,
-   "e": 65.5,
+   "s": 104.66,
+   "e": 109.28,
    "sec": -1,
    "text": "Each city publishes on its own timetable, so some figures run a few days behind."
   },
   {
-   "s": 65.85,
-   "e": 68.47,
+   "s": 109.63,
+   "e": 112.25,
    "sec": -1,
    "text": "You can look up your own city at crimetracker.live."
   }
@@ -99,27 +150,48 @@
  "cards": [
   {
    "heading": "Reported crimes",
-   "big": "10,364",
+   "big": "10,125",
    "unit": "serious crimes",
-   "note": "\u25bc 8% on the week before"
+   "note": "\u25bc 7% on the week before"
+  },
+  {
+   "heading": "Murders and shootings",
+   "big": "329",
+   "unit": "killings",
+   "note": ""
   },
   {
    "heading": "911 calls",
-   "big": "52,616",
+   "big": "53,039",
    "unit": "calls",
-   "note": "\u25bc 6% on the week before"
+   "note": "\u25b2 4% on the week before"
   },
   {
    "heading": "Arrests",
-   "big": "1,874",
+   "big": "1,781",
    "unit": "arrests",
-   "note": "\u25bc 4% on the week before"
+   "note": "\u25bc 7% on the week before"
   },
   {
    "heading": "Escapes",
-   "big": "1",
-   "unit": "escape",
+   "big": "2",
+   "unit": "escapes",
+   "note": ""
+  },
+  {
+   "heading": "Crime in sports",
+   "big": "6",
+   "unit": "court steps",
+   "note": ""
+  },
+  {
+   "heading": "Corporate crime",
+   "big": "$75 million",
+   "unit": "",
    "note": ""
   }
- ]
+ ],
+ "audio": "weekly/2026-12-27.mp3",
+ "audio_seconds": 112,
+ "voice": "en_US-ryan-high"
 }

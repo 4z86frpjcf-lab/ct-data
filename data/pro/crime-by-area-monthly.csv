@@ -164,26 +164,26 @@ seattle-wa,2026-08,North precinct,1018,127
 seattle-wa,2026-08,South precinct,601,103
 seattle-wa,2026-08,Southwest precinct,352,48
 seattle-wa,2026-08,West precinct,964,126
-seattle-wa,2026-09,East precinct,587,90
+seattle-wa,2026-09,East precinct,588,90
 seattle-wa,2026-09,North precinct,852,127
 seattle-wa,2026-09,South precinct,450,68
 seattle-wa,2026-09,Southwest precinct,315,39
 seattle-wa,2026-09,West precinct,905,134
-seattle-wa,2026-10,East precinct,662,87
-seattle-wa,2026-10,North precinct,960,106
+seattle-wa,2026-10,East precinct,663,87
+seattle-wa,2026-10,North precinct,961,106
 seattle-wa,2026-10,South precinct,428,58
 seattle-wa,2026-10,Southwest precinct,318,33
-seattle-wa,2026-10,West precinct,966,133
+seattle-wa,2026-10,West precinct,965,133
 seattle-wa,2026-11,East precinct,651,104
-seattle-wa,2026-11,North precinct,997,99
-seattle-wa,2026-11,South precinct,441,92
+seattle-wa,2026-11,North precinct,1000,99
+seattle-wa,2026-11,South precinct,442,92
 seattle-wa,2026-11,Southwest precinct,304,29
-seattle-wa,2026-11,West precinct,912,124
-seattle-wa,2026-12,East precinct,387,56
-seattle-wa,2026-12,North precinct,657,72
-seattle-wa,2026-12,South precinct,312,63
-seattle-wa,2026-12,Southwest precinct,266,27
-seattle-wa,2026-12,West precinct,682,95
+seattle-wa,2026-11,West precinct,916,124
+seattle-wa,2026-12,East precinct,434,59
+seattle-wa,2026-12,North precinct,740,74
+seattle-wa,2026-12,South precinct,336,63
+seattle-wa,2026-12,Southwest precinct,295,28
+seattle-wa,2026-12,West precinct,796,104
 san-francisco-ca,2023-12,Bayview Hunters Point,223,35
 san-francisco-ca,2023-12,Bernal Heights,88,10
 san-francisco-ca,2023-12,Castro/Upper Market,90,8
@@ -2434,7 +2434,7 @@ philadelphia-pa,2026-11,District 19,256,57
 philadelphia-pa,2026-11,District 2,488,38
 philadelphia-pa,2026-11,District 22,424,85
 philadelphia-pa,2026-11,District 24,416,86
-philadelphia-pa,2026-11,District 25,388,88
+philadelphia-pa,2026-11,District 25,387,88
 philadelphia-pa,2026-11,District 26,358,65
 philadelphia-pa,2026-11,District 3,300,24
 philadelphia-pa,2026-11,District 35,310,60
@@ -2444,27 +2444,27 @@ philadelphia-pa,2026-11,District 7,154,15
 philadelphia-pa,2026-11,District 77,34,0
 philadelphia-pa,2026-11,District 8,314,23
 philadelphia-pa,2026-11,District 9,564,76
-philadelphia-pa,2026-12,District 1,118,14
-philadelphia-pa,2026-12,District 12,199,36
-philadelphia-pa,2026-12,District 14,247,49
-philadelphia-pa,2026-12,District 15,480,63
-philadelphia-pa,2026-12,District 16,150,39
-philadelphia-pa,2026-12,District 17,159,8
-philadelphia-pa,2026-12,District 18,216,24
-philadelphia-pa,2026-12,District 19,229,42
-philadelphia-pa,2026-12,District 2,399,42
-philadelphia-pa,2026-12,District 22,365,76
-philadelphia-pa,2026-12,District 24,401,61
-philadelphia-pa,2026-12,District 25,315,65
-philadelphia-pa,2026-12,District 26,334,31
-philadelphia-pa,2026-12,District 3,310,18
-philadelphia-pa,2026-12,District 35,240,41
-philadelphia-pa,2026-12,District 39,236,61
-philadelphia-pa,2026-12,District 5,86,4
-philadelphia-pa,2026-12,District 7,134,8
-philadelphia-pa,2026-12,District 77,31,0
-philadelphia-pa,2026-12,District 8,240,25
-philadelphia-pa,2026-12,District 9,449,51
+philadelphia-pa,2026-12,District 1,127,14
+philadelphia-pa,2026-12,District 12,215,39
+philadelphia-pa,2026-12,District 14,266,56
+philadelphia-pa,2026-12,District 15,520,68
+philadelphia-pa,2026-12,District 16,153,41
+philadelphia-pa,2026-12,District 17,164,9
+philadelphia-pa,2026-12,District 18,229,27
+philadelphia-pa,2026-12,District 19,246,46
+philadelphia-pa,2026-12,District 2,424,47
+philadelphia-pa,2026-12,District 22,400,85
+philadelphia-pa,2026-12,District 24,427,67
+philadelphia-pa,2026-12,District 25,342,69
+philadelphia-pa,2026-12,District 26,362,36
+philadelphia-pa,2026-12,District 3,330,22
+philadelphia-pa,2026-12,District 35,265,51
+philadelphia-pa,2026-12,District 39,250,64
+philadelphia-pa,2026-12,District 5,93,5
+philadelphia-pa,2026-12,District 7,142,8
+philadelphia-pa,2026-12,District 77,32,0
+philadelphia-pa,2026-12,District 8,261,26
+philadelphia-pa,2026-12,District 9,477,56
 dallas-tx,2023-12,Cbd division,190,7
 dallas-tx,2023-12,Central division,770,35
 dallas-tx,2023-12,North Central division,566,30
@@ -2731,36 +2731,36 @@ dallas-tx,2026-08,Southeast division,322,54
 dallas-tx,2026-08,Southwest division,483,35
 dallas-tx,2026-09,Cbd division,60,2
 dallas-tx,2026-09,Central division,503,30
-dallas-tx,2026-09,North Central division,331,18
+dallas-tx,2026-09,North Central division,329,18
 dallas-tx,2026-09,Northeast division,459,26
 dallas-tx,2026-09,Northwest division,472,26
 dallas-tx,2026-09,South Central division,308,52
-dallas-tx,2026-09,Southeast division,319,45
-dallas-tx,2026-09,Southwest division,432,36
+dallas-tx,2026-09,Southeast division,320,46
+dallas-tx,2026-09,Southwest division,433,37
 dallas-tx,2026-10,Cbd division,118,10
 dallas-tx,2026-10,Central division,505,26
 dallas-tx,2026-10,North Central division,368,22
-dallas-tx,2026-10,Northeast division,490,35
+dallas-tx,2026-10,Northeast division,491,35
 dallas-tx,2026-10,Northwest division,513,32
 dallas-tx,2026-10,South Central division,282,43
-dallas-tx,2026-10,Southeast division,326,47
-dallas-tx,2026-10,Southwest division,509,60
+dallas-tx,2026-10,Southeast division,325,46
+dallas-tx,2026-10,Southwest division,508,59
 dallas-tx,2026-11,Cbd division,71,9
-dallas-tx,2026-11,Central division,386,16
-dallas-tx,2026-11,North Central division,395,20
+dallas-tx,2026-11,Central division,385,16
+dallas-tx,2026-11,North Central division,397,21
 dallas-tx,2026-11,Northeast division,425,31
 dallas-tx,2026-11,Northwest division,476,36
-dallas-tx,2026-11,South Central division,308,55
+dallas-tx,2026-11,South Central division,311,55
 dallas-tx,2026-11,Southeast division,272,40
-dallas-tx,2026-11,Southwest division,448,34
-dallas-tx,2026-12,Cbd division,59,3
-dallas-tx,2026-12,Central division,291,26
-dallas-tx,2026-12,North Central division,292,17
-dallas-tx,2026-12,Northeast division,311,15
-dallas-tx,2026-12,Northwest division,366,21
-dallas-tx,2026-12,South Central division,218,26
-dallas-tx,2026-12,Southeast division,174,25
-dallas-tx,2026-12,Southwest division,381,41
+dallas-tx,2026-11,Southwest division,450,34
+dallas-tx,2026-12,Cbd division,61,4
+dallas-tx,2026-12,Central division,315,27
+dallas-tx,2026-12,North Central division,316,18
+dallas-tx,2026-12,Northeast division,339,16
+dallas-tx,2026-12,Northwest division,388,24
+dallas-tx,2026-12,South Central division,244,29
+dallas-tx,2026-12,Southeast division,183,27
+dallas-tx,2026-12,Southwest division,399,47
 austin-tx,2023-12,Council district 1,347,35
 austin-tx,2023-12,Council district 10,179,10
 austin-tx,2023-12,Council district 2,327,43
@@ -3091,46 +3091,46 @@ austin-tx,2026-08,Council district 6,157,12
 austin-tx,2026-08,Council district 7,298,21
 austin-tx,2026-08,Council district 8,141,9
 austin-tx,2026-08,Council district 9,401,42
-austin-tx,2026-09,Council district 1,251,53
+austin-tx,2026-09,Council district 1,250,53
 austin-tx,2026-09,Council district 10,150,4
 austin-tx,2026-09,Council district 2,250,39
 austin-tx,2026-09,Council district 3,413,53
 austin-tx,2026-09,Council district 4,285,56
 austin-tx,2026-09,Council district 5,184,18
-austin-tx,2026-09,Council district 6,102,9
-austin-tx,2026-09,Council district 7,276,23
-austin-tx,2026-09,Council district 8,97,1
+austin-tx,2026-09,Council district 6,103,9
+austin-tx,2026-09,Council district 7,277,23
+austin-tx,2026-09,Council district 8,98,1
 austin-tx,2026-09,Council district 9,424,37
-austin-tx,2026-10,Council district 1,267,29
-austin-tx,2026-10,Council district 10,149,9
+austin-tx,2026-10,Council district 1,268,30
+austin-tx,2026-10,Council district 10,148,9
 austin-tx,2026-10,Council district 2,260,36
-austin-tx,2026-10,Council district 3,441,44
+austin-tx,2026-10,Council district 3,443,46
 austin-tx,2026-10,Council district 4,291,57
 austin-tx,2026-10,Council district 5,177,20
 austin-tx,2026-10,Council district 6,131,13
 austin-tx,2026-10,Council district 7,265,27
-austin-tx,2026-10,Council district 8,116,14
-austin-tx,2026-10,Council district 9,456,34
-austin-tx,2026-11,Council district 1,226,32
-austin-tx,2026-11,Council district 10,112,10
-austin-tx,2026-11,Council district 2,255,32
-austin-tx,2026-11,Council district 3,356,50
-austin-tx,2026-11,Council district 4,309,62
-austin-tx,2026-11,Council district 5,138,9
-austin-tx,2026-11,Council district 6,115,11
-austin-tx,2026-11,Council district 7,279,27
-austin-tx,2026-11,Council district 8,104,6
-austin-tx,2026-11,Council district 9,435,37
-austin-tx,2026-12,Council district 1,131,21
-austin-tx,2026-12,Council district 10,63,2
-austin-tx,2026-12,Council district 2,126,18
-austin-tx,2026-12,Council district 3,223,25
-austin-tx,2026-12,Council district 4,166,34
-austin-tx,2026-12,Council district 5,74,15
-austin-tx,2026-12,Council district 6,69,4
-austin-tx,2026-12,Council district 7,183,18
-austin-tx,2026-12,Council district 8,72,4
-austin-tx,2026-12,Council district 9,205,14
+austin-tx,2026-10,Council district 8,117,14
+austin-tx,2026-10,Council district 9,455,33
+austin-tx,2026-11,Council district 1,228,32
+austin-tx,2026-11,Council district 10,113,10
+austin-tx,2026-11,Council district 2,260,32
+austin-tx,2026-11,Council district 3,364,51
+austin-tx,2026-11,Council district 4,312,63
+austin-tx,2026-11,Council district 5,142,9
+austin-tx,2026-11,Council district 6,117,11
+austin-tx,2026-11,Council district 7,283,28
+austin-tx,2026-11,Council district 8,105,6
+austin-tx,2026-11,Council district 9,438,36
+austin-tx,2026-12,Council district 1,186,27
+austin-tx,2026-12,Council district 10,94,2
+austin-tx,2026-12,Council district 2,168,26
+austin-tx,2026-12,Council district 3,297,37
+austin-tx,2026-12,Council district 4,223,46
+austin-tx,2026-12,Council district 5,102,17
+austin-tx,2026-12,Council district 6,82,5
+austin-tx,2026-12,Council district 7,253,25
+austin-tx,2026-12,Council district 8,91,5
+austin-tx,2026-12,Council district 9,268,20
 chicago-il,2023-12,District 1,661,90
 chicago-il,2023-12,District 10,331,116
 chicago-il,2023-12,District 11,448,172
@@ -3911,7 +3911,7 @@ chicago-il,2026-09,District 18,636,71
 chicago-il,2026-09,District 19,570,50
 chicago-il,2026-09,District 2,503,110
 chicago-il,2026-09,District 20,195,30
-chicago-il,2026-09,District 22,239,51
+chicago-il,2026-09,District 22,240,51
 chicago-il,2026-09,District 24,263,52
 chicago-il,2026-09,District 25,434,78
 chicago-il,2026-09,District 3,510,172
@@ -3927,18 +3927,18 @@ chicago-il,2026-10,District 1,605,70
 chicago-il,2026-10,District 10,297,95
 chicago-il,2026-10,District 11,409,127
 chicago-il,2026-10,District 12,564,97
-chicago-il,2026-10,District 14,400,39
+chicago-il,2026-10,District 14,399,38
 chicago-il,2026-10,District 15,251,101
 chicago-il,2026-10,District 16,281,38
-chicago-il,2026-10,District 17,275,31
+chicago-il,2026-10,District 17,274,31
 chicago-il,2026-10,District 18,676,70
-chicago-il,2026-10,District 19,572,53
+chicago-il,2026-10,District 19,573,53
 chicago-il,2026-10,District 2,521,97
 chicago-il,2026-10,District 20,179,26
 chicago-il,2026-10,District 22,222,50
 chicago-il,2026-10,District 24,254,42
 chicago-il,2026-10,District 25,441,87
-chicago-il,2026-10,District 3,431,127
+chicago-il,2026-10,District 3,432,127
 chicago-il,2026-10,District 31,3,3
 chicago-il,2026-10,District 4,472,139
 chicago-il,2026-10,District 5,259,76
@@ -3946,54 +3946,54 @@ chicago-il,2026-10,District 6,502,148
 chicago-il,2026-10,District 61,27,25
 chicago-il,2026-10,District 7,307,96
 chicago-il,2026-10,District 8,573,105
-chicago-il,2026-10,District 9,393,88
+chicago-il,2026-10,District 9,394,88
 chicago-il,2026-11,District 1,509,56
-chicago-il,2026-11,District 10,284,77
+chicago-il,2026-11,District 10,285,77
 chicago-il,2026-11,District 11,327,107
 chicago-il,2026-11,District 12,575,87
 chicago-il,2026-11,District 14,356,42
 chicago-il,2026-11,District 15,225,67
 chicago-il,2026-11,District 16,245,29
-chicago-il,2026-11,District 17,252,31
-chicago-il,2026-11,District 18,640,51
-chicago-il,2026-11,District 19,486,34
-chicago-il,2026-11,District 2,435,80
+chicago-il,2026-11,District 17,254,31
+chicago-il,2026-11,District 18,641,51
+chicago-il,2026-11,District 19,487,34
+chicago-il,2026-11,District 2,436,81
 chicago-il,2026-11,District 20,164,36
-chicago-il,2026-11,District 22,208,46
-chicago-il,2026-11,District 24,260,53
-chicago-il,2026-11,District 25,385,78
+chicago-il,2026-11,District 22,209,46
+chicago-il,2026-11,District 24,261,53
+chicago-il,2026-11,District 25,386,78
 chicago-il,2026-11,District 3,433,121
 chicago-il,2026-11,District 31,2,2
 chicago-il,2026-11,District 4,393,93
-chicago-il,2026-11,District 5,269,68
+chicago-il,2026-11,District 5,270,68
 chicago-il,2026-11,District 6,481,126
 chicago-il,2026-11,District 61,23,23
 chicago-il,2026-11,District 7,314,98
-chicago-il,2026-11,District 8,541,109
-chicago-il,2026-11,District 9,411,86
-chicago-il,2026-12,District 1,306,27
-chicago-il,2026-12,District 10,127,37
-chicago-il,2026-12,District 11,194,79
-chicago-il,2026-12,District 12,330,43
-chicago-il,2026-12,District 14,210,22
-chicago-il,2026-12,District 15,179,58
-chicago-il,2026-12,District 16,111,13
-chicago-il,2026-12,District 17,137,28
-chicago-il,2026-12,District 18,305,34
-chicago-il,2026-12,District 19,263,30
-chicago-il,2026-12,District 2,257,36
-chicago-il,2026-12,District 20,111,18
-chicago-il,2026-12,District 22,112,33
-chicago-il,2026-12,District 24,132,24
-chicago-il,2026-12,District 25,224,42
-chicago-il,2026-12,District 3,236,85
-chicago-il,2026-12,District 4,233,67
-chicago-il,2026-12,District 5,126,29
-chicago-il,2026-12,District 6,253,67
-chicago-il,2026-12,District 61,5,5
-chicago-il,2026-12,District 7,135,43
-chicago-il,2026-12,District 8,314,64
-chicago-il,2026-12,District 9,283,68
+chicago-il,2026-11,District 8,542,109
+chicago-il,2026-11,District 9,412,86
+chicago-il,2026-12,District 1,349,31
+chicago-il,2026-12,District 10,144,40
+chicago-il,2026-12,District 11,214,83
+chicago-il,2026-12,District 12,365,50
+chicago-il,2026-12,District 14,239,25
+chicago-il,2026-12,District 15,198,66
+chicago-il,2026-12,District 16,129,14
+chicago-il,2026-12,District 17,148,30
+chicago-il,2026-12,District 18,355,44
+chicago-il,2026-12,District 19,293,36
+chicago-il,2026-12,District 2,285,45
+chicago-il,2026-12,District 20,118,19
+chicago-il,2026-12,District 22,127,36
+chicago-il,2026-12,District 24,148,26
+chicago-il,2026-12,District 25,262,50
+chicago-il,2026-12,District 3,269,96
+chicago-il,2026-12,District 4,257,74
+chicago-il,2026-12,District 5,140,33
+chicago-il,2026-12,District 6,285,74
+chicago-il,2026-12,District 61,7,7
+chicago-il,2026-12,District 7,161,53
+chicago-il,2026-12,District 8,357,74
+chicago-il,2026-12,District 9,318,78
 denver-co,2023-12,District 1,517,58
 denver-co,2023-12,District 2,567,63
 denver-co,2023-12,District 3,913,49
@@ -4232,8 +4232,8 @@ denver-co,2026-09,District 4,244,44
 denver-co,2026-09,District 5,357,38
 denver-co,2026-09,District 6,510,74
 denver-co,2026-09,District 7,34,1
-denver-co,2026-10,District 1,419,28
-denver-co,2026-10,District 2,447,57
+denver-co,2026-10,District 1,418,28
+denver-co,2026-10,District 2,446,56
 denver-co,2026-10,District 3,598,53
 denver-co,2026-10,District 4,231,33
 denver-co,2026-10,District 5,332,40
@@ -4242,16 +4242,16 @@ denver-co,2026-10,District 7,36,1
 denver-co,2026-11,District 1,406,36
 denver-co,2026-11,District 2,389,51
 denver-co,2026-11,District 3,566,48
-denver-co,2026-11,District 4,198,12
+denver-co,2026-11,District 4,197,12
 denver-co,2026-11,District 5,314,34
 denver-co,2026-11,District 6,448,56
 denver-co,2026-11,District 7,26,0
-denver-co,2026-12,District 1,294,26
-denver-co,2026-12,District 2,248,28
-denver-co,2026-12,District 3,411,37
-denver-co,2026-12,District 4,161,22
-denver-co,2026-12,District 5,242,13
-denver-co,2026-12,District 6,295,39
+denver-co,2026-12,District 1,320,28
+denver-co,2026-12,District 2,275,34
+denver-co,2026-12,District 3,438,42
+denver-co,2026-12,District 4,175,26
+denver-co,2026-12,District 5,264,16
+denver-co,2026-12,District 6,326,47
 denver-co,2026-12,District 7,34,0
 los-angeles-ca,2023-12,77th Street area,7,5
 los-angeles-ca,2023-12,Central area,9,4
@@ -5374,19 +5374,19 @@ baton-rouge-la,2026-09,District 3,283,45
 baton-rouge-la,2026-09,District 4,278,66
 baton-rouge-la,2026-09,District 5,38,5
 baton-rouge-la,2026-10,District 1,213,55
-baton-rouge-la,2026-10,District 2,214,33
+baton-rouge-la,2026-10,District 2,217,36
 baton-rouge-la,2026-10,District 3,249,38
 baton-rouge-la,2026-10,District 4,264,76
 baton-rouge-la,2026-10,District 5,19,3
-baton-rouge-la,2026-11,District 1,237,42
-baton-rouge-la,2026-11,District 2,194,22
-baton-rouge-la,2026-11,District 3,222,40
-baton-rouge-la,2026-11,District 4,269,46
+baton-rouge-la,2026-11,District 1,238,42
+baton-rouge-la,2026-11,District 2,193,22
+baton-rouge-la,2026-11,District 3,221,39
+baton-rouge-la,2026-11,District 4,268,46
 baton-rouge-la,2026-11,District 5,20,3
-baton-rouge-la,2026-12,District 1,172,35
-baton-rouge-la,2026-12,District 2,130,18
-baton-rouge-la,2026-12,District 3,156,29
-baton-rouge-la,2026-12,District 4,176,40
+baton-rouge-la,2026-12,District 1,182,40
+baton-rouge-la,2026-12,District 2,132,18
+baton-rouge-la,2026-12,District 3,161,30
+baton-rouge-la,2026-12,District 4,179,40
 baton-rouge-la,2026-12,District 5,10,0
 montgomery-county-md,2023-12,Bethesda,264,16
 montgomery-county-md,2023-12,Germantown,233,34
@@ -5626,7 +5626,7 @@ montgomery-county-md,2026-09,Rockville,158,13
 montgomery-county-md,2026-09,Silver Spring,318,26
 montgomery-county-md,2026-09,Takoma Park,31,3
 montgomery-county-md,2026-09,Wheaton,202,22
-montgomery-county-md,2026-10,Bethesda,177,15
+montgomery-county-md,2026-10,Bethesda,178,15
 montgomery-county-md,2026-10,Germantown,169,21
 montgomery-county-md,2026-10,Montgomery Village,177,21
 montgomery-county-md,2026-10,Rockville,176,25
@@ -5634,19 +5634,19 @@ montgomery-county-md,2026-10,Silver Spring,343,30
 montgomery-county-md,2026-10,Takoma Park,30,4
 montgomery-county-md,2026-10,Wheaton,221,39
 montgomery-county-md,2026-11,Bethesda,176,11
-montgomery-county-md,2026-11,Germantown,162,21
+montgomery-county-md,2026-11,Germantown,163,21
 montgomery-county-md,2026-11,Montgomery Village,168,27
 montgomery-county-md,2026-11,Rockville,176,20
 montgomery-county-md,2026-11,Silver Spring,340,33
 montgomery-county-md,2026-11,Takoma Park,34,3
 montgomery-county-md,2026-11,Wheaton,283,26
-montgomery-county-md,2026-12,Bethesda,134,7
-montgomery-county-md,2026-12,Germantown,94,14
-montgomery-county-md,2026-12,Montgomery Village,129,22
-montgomery-county-md,2026-12,Rockville,102,14
-montgomery-county-md,2026-12,Silver Spring,188,14
+montgomery-county-md,2026-12,Bethesda,142,7
+montgomery-county-md,2026-12,Germantown,104,14
+montgomery-county-md,2026-12,Montgomery Village,137,24
+montgomery-county-md,2026-12,Rockville,125,16
+montgomery-county-md,2026-12,Silver Spring,203,16
 montgomery-county-md,2026-12,Takoma Park,33,4
-montgomery-county-md,2026-12,Wheaton,167,19
+montgomery-county-md,2026-12,Wheaton,175,20
 colorado-springs-co,2023-12,Falcon division,325,31
 colorado-springs-co,2023-12,Gold Hill division,390,62
 colorado-springs-co,2023-12,Sand Creek division,514,95
@@ -5783,18 +5783,18 @@ colorado-springs-co,2026-09,Falcon division,297,40
 colorado-springs-co,2026-09,Gold Hill division,349,79
 colorado-springs-co,2026-09,Sand Creek division,399,83
 colorado-springs-co,2026-09,Stetson Hills division,397,71
-colorado-springs-co,2026-10,Falcon division,287,28
-colorado-springs-co,2026-10,Gold Hill division,389,81
+colorado-springs-co,2026-10,Falcon division,288,28
+colorado-springs-co,2026-10,Gold Hill division,390,82
 colorado-springs-co,2026-10,Sand Creek division,398,77
 colorado-springs-co,2026-10,Stetson Hills division,380,72
 colorado-springs-co,2026-11,Falcon division,296,26
-colorado-springs-co,2026-11,Gold Hill division,348,72
+colorado-springs-co,2026-11,Gold Hill division,352,73
 colorado-springs-co,2026-11,Sand Creek division,331,64
-colorado-springs-co,2026-11,Stetson Hills division,335,55
-colorado-springs-co,2026-12,Falcon division,162,17
-colorado-springs-co,2026-12,Gold Hill division,219,32
-colorado-springs-co,2026-12,Sand Creek division,174,33
-colorado-springs-co,2026-12,Stetson Hills division,240,31
+colorado-springs-co,2026-11,Stetson Hills division,340,56
+colorado-springs-co,2026-12,Falcon division,184,20
+colorado-springs-co,2026-12,Gold Hill division,248,40
+colorado-springs-co,2026-12,Sand Creek division,195,37
+colorado-springs-co,2026-12,Stetson Hills division,269,36
 cincinnati-oh,2023-12,Avondale,66,10
 cincinnati-oh,2023-12,Bond Hill,20,6
 cincinnati-oh,2023-12,CUF,42,4
@@ -7428,197 +7428,198 @@ cincinnati-oh,2026-08,West End,45,7
 cincinnati-oh,2026-08,West Price Hill,34,3
 cincinnati-oh,2026-08,Westwood,126,11
 cincinnati-oh,2026-08,Winton Hills,30,5
-cincinnati-oh,2026-09,Avondale,50,10
-cincinnati-oh,2026-09,Bond Hill,23,4
-cincinnati-oh,2026-09,CUF,66,6
-cincinnati-oh,2026-09,Camp Washington,17,2
+cincinnati-oh,2026-09,Avondale,47,9
+cincinnati-oh,2026-09,Bond Hill,24,4
+cincinnati-oh,2026-09,CUF,63,5
+cincinnati-oh,2026-09,Camp Washington,16,3
 cincinnati-oh,2026-09,Carthage,6,0
-cincinnati-oh,2026-09,Clifton,15,2
-cincinnati-oh,2026-09,College Hill,17,2
-cincinnati-oh,2026-09,Corryville,45,6
-cincinnati-oh,2026-09,Downtown,76,6
+cincinnati-oh,2026-09,Clifton,18,2
+cincinnati-oh,2026-09,College Hill,15,2
+cincinnati-oh,2026-09,Corryville,49,7
+cincinnati-oh,2026-09,Downtown,81,6
 cincinnati-oh,2026-09,East End,4,0
-cincinnati-oh,2026-09,East Price Hill,71,16
-cincinnati-oh,2026-09,East Walnut Hills,5,0
-cincinnati-oh,2026-09,East Westwood,5,2
+cincinnati-oh,2026-09,East Price Hill,69,16
+cincinnati-oh,2026-09,East Walnut Hills,6,1
+cincinnati-oh,2026-09,East Westwood,5,3
 cincinnati-oh,2026-09,English Woods_North Fairmount,2,0
-cincinnati-oh,2026-09,Evanston,13,3
-cincinnati-oh,2026-09,Hartwell,14,0
-cincinnati-oh,2026-09,Hyde Park,9,2
-cincinnati-oh,2026-09,Kennedy Heights,3,2
-cincinnati-oh,2026-09,Linwood,3,0
+cincinnati-oh,2026-09,Evanston,11,3
+cincinnati-oh,2026-09,Hartwell,15,0
+cincinnati-oh,2026-09,Hyde Park,8,1
+cincinnati-oh,2026-09,Kennedy Heights,2,1
+cincinnati-oh,2026-09,Linwood,2,0
 cincinnati-oh,2026-09,Lower Price Hill_Queensgate,21,5
 cincinnati-oh,2026-09,Madisonville,6,1
 cincinnati-oh,2026-09,Millvale,6,3
 cincinnati-oh,2026-09,Mt. Adams,1,0
-cincinnati-oh,2026-09,Mt. Airy,31,3
-cincinnati-oh,2026-09,Mt. Auburn,7,1
-cincinnati-oh,2026-09,Mt. Lookout,4,1
+cincinnati-oh,2026-09,Mt. Airy,30,3
+cincinnati-oh,2026-09,Mt. Auburn,4,1
+cincinnati-oh,2026-09,Mt. Lookout,5,2
 cincinnati-oh,2026-09,Mt. Washington,8,1
-cincinnati-oh,2026-09,North Avondale,10,2
+cincinnati-oh,2026-09,North Avondale,12,2
 cincinnati-oh,2026-09,North Fairmount,7,1
-cincinnati-oh,2026-09,Northside,24,4
+cincinnati-oh,2026-09,Northside,23,4
 cincinnati-oh,2026-09,Oakley,47,2
-cincinnati-oh,2026-09,Over-the-Rhine,66,8
+cincinnati-oh,2026-09,Over-the-Rhine,66,9
 cincinnati-oh,2026-09,Paddock Hills,9,1
-cincinnati-oh,2026-09,Pendleton,12,1
-cincinnati-oh,2026-09,Pleasant Ridge,7,2
+cincinnati-oh,2026-09,Pendleton,12,0
+cincinnati-oh,2026-09,Pleasant Ridge,8,2
 cincinnati-oh,2026-09,Riverside,2,0
 cincinnati-oh,2026-09,Riverside_Sedamsville,6,0
 cincinnati-oh,2026-09,Roll Hill,7,0
-cincinnati-oh,2026-09,Roselawn,28,6
+cincinnati-oh,2026-09,Roselawn,26,5
 cincinnati-oh,2026-09,Sayler Park,5,1
-cincinnati-oh,2026-09,South Cumminsville,1,0
+cincinnati-oh,2026-09,South Cumminsville,2,0
 cincinnati-oh,2026-09,South Fairmount,10,1
-cincinnati-oh,2026-09,Spring Grove Village,7,2
-cincinnati-oh,2026-09,Unknown / Outside City Limits,10,2
-cincinnati-oh,2026-09,Walnut Hills,43,7
-cincinnati-oh,2026-09,West End,43,11
-cincinnati-oh,2026-09,West Price Hill,41,9
-cincinnati-oh,2026-09,Westwood,112,8
-cincinnati-oh,2026-09,Winton Hills,28,14
-cincinnati-oh,2026-10,Avondale,44,12
-cincinnati-oh,2026-10,Bond Hill,19,3
-cincinnati-oh,2026-10,CUF,49,3
-cincinnati-oh,2026-10,Camp Washington,16,1
-cincinnati-oh,2026-10,Carthage,10,2
-cincinnati-oh,2026-10,Clifton,34,3
-cincinnati-oh,2026-10,College Hill,30,4
+cincinnati-oh,2026-09,Spring Grove Village,9,4
+cincinnati-oh,2026-09,Unknown / Outside City Limits,14,4
+cincinnati-oh,2026-09,Walnut Hills,45,7
+cincinnati-oh,2026-09,West End,40,10
+cincinnati-oh,2026-09,West Price Hill,41,8
+cincinnati-oh,2026-09,Westwood,113,8
+cincinnati-oh,2026-09,Winton Hills,26,12
+cincinnati-oh,2026-10,Avondale,45,11
+cincinnati-oh,2026-10,Bond Hill,16,3
+cincinnati-oh,2026-10,CUF,47,3
+cincinnati-oh,2026-10,Camp Washington,16,0
+cincinnati-oh,2026-10,Carthage,11,2
+cincinnati-oh,2026-10,Clifton,34,4
+cincinnati-oh,2026-10,College Hill,31,4
 cincinnati-oh,2026-10,Corryville,49,7
-cincinnati-oh,2026-10,Downtown,93,3
+cincinnati-oh,2026-10,Downtown,98,4
 cincinnati-oh,2026-10,East End,4,0
-cincinnati-oh,2026-10,East Price Hill,62,8
+cincinnati-oh,2026-10,East Price Hill,65,9
 cincinnati-oh,2026-10,East Walnut Hills,9,0
 cincinnati-oh,2026-10,East Westwood,3,1
-cincinnati-oh,2026-10,Evanston,9,3
-cincinnati-oh,2026-10,Hartwell,12,0
+cincinnati-oh,2026-10,Evanston,10,3
+cincinnati-oh,2026-10,Hartwell,13,0
 cincinnati-oh,2026-10,Hyde Park,6,0
 cincinnati-oh,2026-10,Kennedy Heights,3,1
 cincinnati-oh,2026-10,Linwood,1,0
-cincinnati-oh,2026-10,Lower Price Hill_Queensgate,12,0
+cincinnati-oh,2026-10,Lower Price Hill_Queensgate,11,0
 cincinnati-oh,2026-10,Madisonville,10,1
-cincinnati-oh,2026-10,Millvale,12,1
+cincinnati-oh,2026-10,Millvale,11,1
 cincinnati-oh,2026-10,Mt. Adams,1,0
 cincinnati-oh,2026-10,Mt. Airy,18,3
-cincinnati-oh,2026-10,Mt. Auburn,25,1
+cincinnati-oh,2026-10,Mt. Auburn,23,1
 cincinnati-oh,2026-10,Mt. Lookout,1,0
 cincinnati-oh,2026-10,Mt. Washington,9,1
-cincinnati-oh,2026-10,North Avondale,4,2
-cincinnati-oh,2026-10,North Fairmount,7,5
+cincinnati-oh,2026-10,North Avondale,2,1
+cincinnati-oh,2026-10,North Fairmount,9,5
 cincinnati-oh,2026-10,Northside,25,2
 cincinnati-oh,2026-10,Oakley,46,2
-cincinnati-oh,2026-10,Over-the-Rhine,85,6
-cincinnati-oh,2026-10,Paddock Hills,7,1
-cincinnati-oh,2026-10,Pendleton,26,1
+cincinnati-oh,2026-10,Over-the-Rhine,86,6
+cincinnati-oh,2026-10,Paddock Hills,9,2
+cincinnati-oh,2026-10,Pendleton,23,0
 cincinnati-oh,2026-10,Pleasant Ridge,11,3
-cincinnati-oh,2026-10,Riverside,2,1
+cincinnati-oh,2026-10,Riverside,1,0
 cincinnati-oh,2026-10,Riverside_Sedamsville,2,0
-cincinnati-oh,2026-10,Roll Hill,5,0
-cincinnati-oh,2026-10,Roselawn,26,5
-cincinnati-oh,2026-10,South Cumminsville,5,0
-cincinnati-oh,2026-10,South Fairmount,14,1
-cincinnati-oh,2026-10,Spring Grove Village,6,0
+cincinnati-oh,2026-10,Roll Hill,4,0
+cincinnati-oh,2026-10,Roselawn,28,5
+cincinnati-oh,2026-10,Sayler Park,1,1
+cincinnati-oh,2026-10,South Cumminsville,6,0
+cincinnati-oh,2026-10,South Fairmount,10,1
+cincinnati-oh,2026-10,Spring Grove Village,8,0
 cincinnati-oh,2026-10,Unknown / Outside City Limits,13,2
-cincinnati-oh,2026-10,Walnut Hills,44,4
-cincinnati-oh,2026-10,West End,25,7
-cincinnati-oh,2026-10,West Price Hill,37,2
-cincinnati-oh,2026-10,Westwood,118,10
-cincinnati-oh,2026-10,Winton Hills,11,4
-cincinnati-oh,2026-11,Avondale,53,11
+cincinnati-oh,2026-10,Walnut Hills,47,5
+cincinnati-oh,2026-10,West End,23,7
+cincinnati-oh,2026-10,West Price Hill,36,2
+cincinnati-oh,2026-10,Westwood,117,9
+cincinnati-oh,2026-10,Winton Hills,10,4
+cincinnati-oh,2026-11,Avondale,51,11
 cincinnati-oh,2026-11,Bond Hill,9,1
-cincinnati-oh,2026-11,CUF,90,3
-cincinnati-oh,2026-11,Camp Washington,29,4
+cincinnati-oh,2026-11,CUF,94,4
+cincinnati-oh,2026-11,Camp Washington,28,4
 cincinnati-oh,2026-11,Carthage,9,1
-cincinnati-oh,2026-11,Clifton,25,0
-cincinnati-oh,2026-11,College Hill,21,1
+cincinnati-oh,2026-11,Clifton,26,0
+cincinnati-oh,2026-11,College Hill,23,1
 cincinnati-oh,2026-11,Columbia Tusculum,1,0
-cincinnati-oh,2026-11,Corryville,27,2
-cincinnati-oh,2026-11,Downtown,101,5
-cincinnati-oh,2026-11,East Price Hill,51,6
-cincinnati-oh,2026-11,East Walnut Hills,7,1
+cincinnati-oh,2026-11,Corryville,24,1
+cincinnati-oh,2026-11,Downtown,104,5
+cincinnati-oh,2026-11,East Price Hill,52,6
+cincinnati-oh,2026-11,East Walnut Hills,3,1
 cincinnati-oh,2026-11,East Westwood,5,0
-cincinnati-oh,2026-11,English Woods_North Fairmount,3,1
-cincinnati-oh,2026-11,Evanston,16,2
+cincinnati-oh,2026-11,English Woods_North Fairmount,3,0
+cincinnati-oh,2026-11,Evanston,17,2
 cincinnati-oh,2026-11,Hartwell,8,1
 cincinnati-oh,2026-11,Hyde Park,11,0
 cincinnati-oh,2026-11,Kennedy Heights,2,0
 cincinnati-oh,2026-11,Linwood,3,0
 cincinnati-oh,2026-11,Lower Price Hill_Queensgate,12,0
-cincinnati-oh,2026-11,Madisonville,9,1
-cincinnati-oh,2026-11,Millvale,6,0
-cincinnati-oh,2026-11,Mt. Airy,19,4
-cincinnati-oh,2026-11,Mt. Auburn,19,2
+cincinnati-oh,2026-11,Madisonville,8,1
+cincinnati-oh,2026-11,Millvale,7,1
+cincinnati-oh,2026-11,Mt. Airy,17,4
+cincinnati-oh,2026-11,Mt. Auburn,19,1
 cincinnati-oh,2026-11,Mt. Lookout,1,0
 cincinnati-oh,2026-11,Mt. Washington,6,1
 cincinnati-oh,2026-11,North Avondale,4,0
 cincinnati-oh,2026-11,North Fairmount,9,1
 cincinnati-oh,2026-11,Northside,21,1
 cincinnati-oh,2026-11,Oakley,40,0
-cincinnati-oh,2026-11,Over-the-Rhine,78,5
+cincinnati-oh,2026-11,Over-the-Rhine,83,6
 cincinnati-oh,2026-11,Paddock Hills,1,0
 cincinnati-oh,2026-11,Pendleton,12,0
 cincinnati-oh,2026-11,Pleasant Ridge,10,0
-cincinnati-oh,2026-11,Riverside,1,0
+cincinnati-oh,2026-11,Riverside,2,0
 cincinnati-oh,2026-11,Riverside_Sedamsville,2,0
-cincinnati-oh,2026-11,Roll Hill,5,0
+cincinnati-oh,2026-11,Roll Hill,6,0
 cincinnati-oh,2026-11,Roselawn,30,7
 cincinnati-oh,2026-11,South Cumminsville,1,0
-cincinnati-oh,2026-11,South Fairmount,10,0
-cincinnati-oh,2026-11,Spring Grove Village,15,0
-cincinnati-oh,2026-11,Unknown / Outside City Limits,6,0
-cincinnati-oh,2026-11,Walnut Hills,40,7
-cincinnati-oh,2026-11,West End,40,3
-cincinnati-oh,2026-11,West Price Hill,54,3
-cincinnati-oh,2026-11,Westwood,130,17
-cincinnati-oh,2026-11,Winton Hills,11,2
-cincinnati-oh,2026-12,Avondale,32,7
-cincinnati-oh,2026-12,Bond Hill,12,1
-cincinnati-oh,2026-12,CUF,34,1
-cincinnati-oh,2026-12,Camp Washington,13,2
-cincinnati-oh,2026-12,Carthage,9,0
-cincinnati-oh,2026-12,Clifton,13,2
-cincinnati-oh,2026-12,College Hill,16,1
-cincinnati-oh,2026-12,Corryville,14,1
-cincinnati-oh,2026-12,Downtown,46,5
+cincinnati-oh,2026-11,South Fairmount,9,0
+cincinnati-oh,2026-11,Spring Grove Village,14,0
+cincinnati-oh,2026-11,Unknown / Outside City Limits,8,1
+cincinnati-oh,2026-11,Walnut Hills,43,7
+cincinnati-oh,2026-11,West End,33,3
+cincinnati-oh,2026-11,West Price Hill,50,4
+cincinnati-oh,2026-11,Westwood,132,15
+cincinnati-oh,2026-11,Winton Hills,10,2
+cincinnati-oh,2026-12,Avondale,44,12
+cincinnati-oh,2026-12,Bond Hill,14,0
+cincinnati-oh,2026-12,CUF,49,1
+cincinnati-oh,2026-12,Camp Washington,20,4
+cincinnati-oh,2026-12,Carthage,11,0
+cincinnati-oh,2026-12,Clifton,16,3
+cincinnati-oh,2026-12,College Hill,26,4
+cincinnati-oh,2026-12,Corryville,17,1
+cincinnati-oh,2026-12,Downtown,51,5
 cincinnati-oh,2026-12,East End,2,0
-cincinnati-oh,2026-12,East Price Hill,43,6
-cincinnati-oh,2026-12,East Walnut Hills,5,0
-cincinnati-oh,2026-12,East Westwood,1,1
+cincinnati-oh,2026-12,East Price Hill,56,7
+cincinnati-oh,2026-12,East Walnut Hills,6,0
+cincinnati-oh,2026-12,East Westwood,2,1
 cincinnati-oh,2026-12,English Woods_North Fairmount,1,0
-cincinnati-oh,2026-12,Evanston,10,1
-cincinnati-oh,2026-12,Hartwell,5,1
-cincinnati-oh,2026-12,Hyde Park,12,0
-cincinnati-oh,2026-12,Kennedy Heights,1,0
+cincinnati-oh,2026-12,Evanston,12,2
+cincinnati-oh,2026-12,Hartwell,6,1
+cincinnati-oh,2026-12,Hyde Park,16,1
+cincinnati-oh,2026-12,Kennedy Heights,3,0
 cincinnati-oh,2026-12,Lower Price Hill_Queensgate,8,0
-cincinnati-oh,2026-12,Madisonville,6,0
-cincinnati-oh,2026-12,Millvale,3,1
+cincinnati-oh,2026-12,Madisonville,8,0
+cincinnati-oh,2026-12,Millvale,5,2
 cincinnati-oh,2026-12,Mt. Adams,1,0
-cincinnati-oh,2026-12,Mt. Airy,17,4
-cincinnati-oh,2026-12,Mt. Auburn,4,1
+cincinnati-oh,2026-12,Mt. Airy,26,4
+cincinnati-oh,2026-12,Mt. Auburn,7,2
 cincinnati-oh,2026-12,Mt. Lookout,1,0
-cincinnati-oh,2026-12,Mt. Washington,5,1
+cincinnati-oh,2026-12,Mt. Washington,7,1
 cincinnati-oh,2026-12,North Avondale,2,0
-cincinnati-oh,2026-12,North Fairmount,4,1
-cincinnati-oh,2026-12,Northside,2,0
-cincinnati-oh,2026-12,Oakley,20,1
-cincinnati-oh,2026-12,Over-the-Rhine,37,4
-cincinnati-oh,2026-12,Paddock Hills,4,0
+cincinnati-oh,2026-12,North Fairmount,6,1
+cincinnati-oh,2026-12,Northside,7,0
+cincinnati-oh,2026-12,Oakley,30,3
+cincinnati-oh,2026-12,Over-the-Rhine,49,6
+cincinnati-oh,2026-12,Paddock Hills,6,1
 cincinnati-oh,2026-12,Pendleton,5,0
-cincinnati-oh,2026-12,Pleasant Ridge,2,0
+cincinnati-oh,2026-12,Pleasant Ridge,4,0
 cincinnati-oh,2026-12,Riverside,1,0
-cincinnati-oh,2026-12,Riverside_Sedamsville,2,0
-cincinnati-oh,2026-12,Roll Hill,8,1
-cincinnati-oh,2026-12,Roselawn,19,1
+cincinnati-oh,2026-12,Riverside_Sedamsville,5,0
+cincinnati-oh,2026-12,Roll Hill,6,0
+cincinnati-oh,2026-12,Roselawn,22,3
 cincinnati-oh,2026-12,Sayler Park,1,0
-cincinnati-oh,2026-12,South Cumminsville,3,0
-cincinnati-oh,2026-12,South Fairmount,12,3
-cincinnati-oh,2026-12,Spring Grove Village,3,1
+cincinnati-oh,2026-12,South Cumminsville,4,0
+cincinnati-oh,2026-12,South Fairmount,17,4
+cincinnati-oh,2026-12,Spring Grove Village,4,1
 cincinnati-oh,2026-12,Unknown / Outside City Limits,7,2
-cincinnati-oh,2026-12,Walnut Hills,24,4
-cincinnati-oh,2026-12,West End,21,1
-cincinnati-oh,2026-12,West Price Hill,33,5
-cincinnati-oh,2026-12,Westwood,65,11
-cincinnati-oh,2026-12,Winton Hills,11,2
+cincinnati-oh,2026-12,Walnut Hills,29,4
+cincinnati-oh,2026-12,West End,32,2
+cincinnati-oh,2026-12,West Price Hill,40,5
+cincinnati-oh,2026-12,Westwood,88,12
+cincinnati-oh,2026-12,Winton Hills,13,2
 atlanta-ga,2023-12,Zone 1,308,54
 atlanta-ga,2023-12,Zone 2,282,20
 atlanta-ga,2023-12,Zone 3,269,49
@@ -7871,13 +7872,13 @@ atlanta-ga,2026-11,Zone 4,168,53
 atlanta-ga,2026-11,Zone 5,263,33
 atlanta-ga,2026-11,Zone 6,249,29
 atlanta-ga,2026-11,Zone Airport,37,1
-atlanta-ga,2026-12,Zone 1,215,53
-atlanta-ga,2026-12,Zone 2,172,17
-atlanta-ga,2026-12,Zone 3,165,51
-atlanta-ga,2026-12,Zone 4,156,40
-atlanta-ga,2026-12,Zone 5,223,30
-atlanta-ga,2026-12,Zone 6,196,24
-atlanta-ga,2026-12,Zone Airport,36,0
+atlanta-ga,2026-12,Zone 1,238,58
+atlanta-ga,2026-12,Zone 2,183,20
+atlanta-ga,2026-12,Zone 3,179,54
+atlanta-ga,2026-12,Zone 4,176,48
+atlanta-ga,2026-12,Zone 5,246,34
+atlanta-ga,2026-12,Zone 6,221,30
+atlanta-ga,2026-12,Zone Airport,39,0
 baltimore-md,2023-12,Central district,355,87
 baltimore-md,2023-12,Eastern district,258,61
 baltimore-md,2023-12,Northeast district,413,104
@@ -8176,41 +8177,41 @@ baltimore-md,2026-08,Southern district,289,54
 baltimore-md,2026-08,Southwest district,218,52
 baltimore-md,2026-08,Western district,284,99
 baltimore-md,2026-09,Central district,410,107
-baltimore-md,2026-09,Eastern district,220,64
+baltimore-md,2026-09,Eastern district,219,64
 baltimore-md,2026-09,Northeast district,249,57
-baltimore-md,2026-09,Northern district,322,61
+baltimore-md,2026-09,Northern district,321,60
 baltimore-md,2026-09,Northwest district,332,74
-baltimore-md,2026-09,Southeast district,510,73
+baltimore-md,2026-09,Southeast district,511,73
 baltimore-md,2026-09,Southern district,290,63
 baltimore-md,2026-09,Southwest district,232,64
 baltimore-md,2026-09,Western district,278,88
-baltimore-md,2026-10,Central district,451,87
-baltimore-md,2026-10,Eastern district,252,62
-baltimore-md,2026-10,Northeast district,256,50
-baltimore-md,2026-10,Northern district,380,66
-baltimore-md,2026-10,Northwest district,354,79
-baltimore-md,2026-10,Southeast district,482,77
-baltimore-md,2026-10,Southern district,341,53
-baltimore-md,2026-10,Southwest district,252,63
+baltimore-md,2026-10,Central district,455,91
+baltimore-md,2026-10,Eastern district,254,63
+baltimore-md,2026-10,Northeast district,258,52
+baltimore-md,2026-10,Northern district,382,69
+baltimore-md,2026-10,Northwest district,355,80
+baltimore-md,2026-10,Southeast district,481,77
+baltimore-md,2026-10,Southern district,343,53
+baltimore-md,2026-10,Southwest district,251,63
 baltimore-md,2026-10,Western district,265,80
 baltimore-md,2026-11,Central district,372,78
-baltimore-md,2026-11,Eastern district,198,64
-baltimore-md,2026-11,Northeast district,241,47
-baltimore-md,2026-11,Northern district,327,46
-baltimore-md,2026-11,Northwest district,268,51
-baltimore-md,2026-11,Southeast district,408,66
-baltimore-md,2026-11,Southern district,255,56
+baltimore-md,2026-11,Eastern district,203,64
+baltimore-md,2026-11,Northeast district,243,48
+baltimore-md,2026-11,Northern district,328,46
+baltimore-md,2026-11,Northwest district,269,51
+baltimore-md,2026-11,Southeast district,410,66
+baltimore-md,2026-11,Southern district,257,57
 baltimore-md,2026-11,Southwest district,203,49
-baltimore-md,2026-11,Western district,265,78
-baltimore-md,2026-12,Central district,217,50
-baltimore-md,2026-12,Eastern district,143,46
-baltimore-md,2026-12,Northeast district,138,30
-baltimore-md,2026-12,Northern district,166,36
-baltimore-md,2026-12,Northwest district,178,40
-baltimore-md,2026-12,Southeast district,260,51
-baltimore-md,2026-12,Southern district,161,22
-baltimore-md,2026-12,Southwest district,122,23
-baltimore-md,2026-12,Western district,151,38
+baltimore-md,2026-11,Western district,264,78
+baltimore-md,2026-12,Central district,293,72
+baltimore-md,2026-12,Eastern district,196,61
+baltimore-md,2026-12,Northeast district,192,40
+baltimore-md,2026-12,Northern district,225,50
+baltimore-md,2026-12,Northwest district,232,45
+baltimore-md,2026-12,Southeast district,324,62
+baltimore-md,2026-12,Southern district,210,28
+baltimore-md,2026-12,Southwest district,165,33
+baltimore-md,2026-12,Western district,190,48
 minneapolis-mn,2023-12,Precinct 1,306,57
 minneapolis-mn,2023-12,Precinct 2,368,43
 minneapolis-mn,2023-12,Precinct 3,600,104
@@ -8388,14 +8389,14 @@ minneapolis-mn,2026-10,Precinct 4,311,96
 minneapolis-mn,2026-10,Precinct 5,399,54
 minneapolis-mn,2026-11,Precinct 1,318,58
 minneapolis-mn,2026-11,Precinct 2,225,22
-minneapolis-mn,2026-11,Precinct 3,485,86
+minneapolis-mn,2026-11,Precinct 3,488,86
 minneapolis-mn,2026-11,Precinct 4,270,69
 minneapolis-mn,2026-11,Precinct 5,419,63
-minneapolis-mn,2026-12,Precinct 1,225,33
-minneapolis-mn,2026-12,Precinct 2,201,17
-minneapolis-mn,2026-12,Precinct 3,301,54
-minneapolis-mn,2026-12,Precinct 4,212,59
-minneapolis-mn,2026-12,Precinct 5,260,38
+minneapolis-mn,2026-12,Precinct 1,229,34
+minneapolis-mn,2026-12,Precinct 2,202,17
+minneapolis-mn,2026-12,Precinct 3,312,55
+minneapolis-mn,2026-12,Precinct 4,216,59
+minneapolis-mn,2026-12,Precinct 5,264,42
 detroit-mi,2023-12,Precinct ,2,0
 detroit-mi,2023-12,Precinct 10,241,76
 detroit-mi,2023-12,Precinct 11,229,67

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:00Z",
+ "updated": "2026-12-29T21:40Z",
  "outcomes": [
   "Guilty at trial",
   "Not guilty at trial",
@@ -14,39 +14,39 @@
  ],
  "cities": {
   "san-francisco-ca": {
-   "data_through": "2026-12-18",
+   "data_through": "2026-12-23",
    "week": {
-    "start": "2026-12-12",
-    "end": "2026-12-18",
-    "cases": 96
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "cases": 103
    },
    "previous_week": {
-    "start": "2026-12-05",
-    "end": "2026-12-11",
-    "cases": 110
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "cases": 140
    },
-   "change_pct": -12.7,
+   "change_pct": -26.4,
    "outcomes": {
-    "Convicted (plea or trial)": 40,
-    "Dismissed or withdrawn": 19,
-    "Diversion": 19,
-    "Resolved with another case": 18
+    "Convicted (plea or trial)": 36,
+    "Dismissed or withdrawn": 20,
+    "Diversion": 28,
+    "Resolved with another case": 19
    },
    "trial": null,
    "offenses": {
-    "Burglary": 13,
-    "Assault and Battery": 12,
-    "Other": 10,
-    "DUI": 10,
-    "Petty Theft": 9,
-    "Assault": 7,
-    "Everything else": 35
+    "Assault and Battery": 14,
+    "Narcotics": 13,
+    "Assault": 12,
+    "Burglary": 11,
+    "DUI": 11,
+    "Petty Theft": 10,
+    "Everything else": 32
    },
    "top_areas": [],
    "name": "San Francisco, CA",
    "source": "San Francisco District Attorney's Office, Case Resolutions",
    "source_url": "https://data.sf.gov/d/ynfy-z5kt",
-   "collected": "2026-12-27T19:00Z"
+   "collected": "2026-12-29T21:40Z"
   },
   "philadelphia-pa": {
    "data_through": "2026-10-30",
@@ -108,7 +108,7 @@
    "name": "Philadelphia, PA",
    "source": "Philadelphia District Attorney's Office, Public Data Dashboard (case outcomes)",
    "source_url": "https://data.philadao.com/",
-   "collected": "2026-12-27T19:00Z"
+   "collected": "2026-12-29T21:40Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:04Z",
+ "updated": "2026-12-29T21:45Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -8,7 +8,7 @@
   },
   {
    "file": "crime-by-area-monthly.csv",
-   "rows": 8840,
+   "rows": 8841,
    "description": "Serious and violent crimes by month for each police district, precinct or neighborhood (last 3 years)"
   },
   {
@@ -19,52 +19,52 @@
   {
    "file": "race-weekly.csv",
    "locked": true,
-   "weeks": 2,
+   "weeks": 4,
    "description": "Race of people arrested, stopped or frisked, by city and week (Monday to Sunday), as recorded by police. Builds up week by week."
   },
   {
    "file": "../crimes-daily.csv",
-   "rows": 6136,
+   "rows": 6408,
    "description": "Reported crimes by city, day and crime group"
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1505,
+   "rows": 1605,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 2952,
+   "rows": 3105,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1434,
+   "rows": 1554,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {
    "file": "../frisk-daily.csv",
-   "rows": 675,
+   "rows": 690,
    "description": "Stop-and-frisk stops by city, day and outcome"
   },
   {
    "file": "../summonses-daily.csv",
-   "rows": 154,
+   "rows": 164,
    "description": "Summonses and citations by city, day and type"
   },
   {
    "file": "../verdicts-daily.csv",
-   "rows": 1290,
+   "rows": 1320,
    "description": "Court verdicts by place, day and outcome"
   },
   {
    "file": "../sentences-daily.csv",
-   "rows": 541,
+   "rows": 556,
    "description": "Sentences and plea deals by place, day and type"
   },
   {
    "file": "../shootings-log.csv",
-   "rows": 311,
+   "rows": 329,
    "description": "Murders and shootings log"
   },
   {
@@ -74,12 +74,12 @@
   },
   {
    "file": "../sports-log.csv",
-   "rows": 56,
+   "rows": 58,
    "description": "Crime in sports: arrests, charges, pleas and sentences"
   },
   {
    "file": "../corporate-log.csv",
-   "rows": 132,
+   "rows": 133,
    "description": "Corporate crime: criminal cases against companies and executives"
   }
  ]

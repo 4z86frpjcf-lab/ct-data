@@ -197,6 +197,18 @@ baltimore-md,2026-12-26,No further action,0
 baltimore-md,2026-12-26,Not recorded,461
 baltimore-md,2026-12-26,Report written,0
 baltimore-md,2026-12-26,Warning,0
+baltimore-md,2026-12-27,Arrest,0
+baltimore-md,2026-12-27,Citation,0
+baltimore-md,2026-12-27,No further action,0
+baltimore-md,2026-12-27,Not recorded,401
+baltimore-md,2026-12-27,Report written,0
+baltimore-md,2026-12-27,Warning,0
+baltimore-md,2026-12-28,Arrest,0
+baltimore-md,2026-12-28,Citation,0
+baltimore-md,2026-12-28,No further action,0
+baltimore-md,2026-12-28,Not recorded,243
+baltimore-md,2026-12-28,Report written,0
+baltimore-md,2026-12-28,Warning,0
 cincinnati-oh,2026-11-26,Arrest,0
 cincinnati-oh,2026-11-26,Citation,0
 cincinnati-oh,2026-11-26,No further action,0
@@ -383,6 +395,12 @@ cincinnati-oh,2026-12-26,No further action,0
 cincinnati-oh,2026-12-26,Not recorded,46
 cincinnati-oh,2026-12-26,Report written,0
 cincinnati-oh,2026-12-26,Warning,0
+cincinnati-oh,2026-12-27,Arrest,0
+cincinnati-oh,2026-12-27,Citation,0
+cincinnati-oh,2026-12-27,No further action,0
+cincinnati-oh,2026-12-27,Not recorded,62
+cincinnati-oh,2026-12-27,Report written,0
+cincinnati-oh,2026-12-27,Warning,0
 los-angeles-ca,2026-11-26,Arrest,0
 los-angeles-ca,2026-11-26,Citation,0
 los-angeles-ca,2026-11-26,No further action,0
@@ -518,9 +536,51 @@ los-angeles-ca,2026-12-17,Warning,0
 los-angeles-ca,2026-12-18,Arrest,0
 los-angeles-ca,2026-12-18,Citation,0
 los-angeles-ca,2026-12-18,No further action,0
-los-angeles-ca,2026-12-18,Not recorded,384
+los-angeles-ca,2026-12-18,Not recorded,399
 los-angeles-ca,2026-12-18,Report written,0
 los-angeles-ca,2026-12-18,Warning,0
+los-angeles-ca,2026-12-19,Arrest,0
+los-angeles-ca,2026-12-19,Citation,0
+los-angeles-ca,2026-12-19,No further action,0
+los-angeles-ca,2026-12-19,Not recorded,275
+los-angeles-ca,2026-12-19,Report written,0
+los-angeles-ca,2026-12-19,Warning,0
+los-angeles-ca,2026-12-20,Arrest,0
+los-angeles-ca,2026-12-20,Citation,0
+los-angeles-ca,2026-12-20,No further action,0
+los-angeles-ca,2026-12-20,Not recorded,238
+los-angeles-ca,2026-12-20,Report written,0
+los-angeles-ca,2026-12-20,Warning,0
+los-angeles-ca,2026-12-21,Arrest,0
+los-angeles-ca,2026-12-21,Citation,0
+los-angeles-ca,2026-12-21,No further action,0
+los-angeles-ca,2026-12-21,Not recorded,252
+los-angeles-ca,2026-12-21,Report written,0
+los-angeles-ca,2026-12-21,Warning,0
+los-angeles-ca,2026-12-22,Arrest,0
+los-angeles-ca,2026-12-22,Citation,0
+los-angeles-ca,2026-12-22,No further action,0
+los-angeles-ca,2026-12-22,Not recorded,393
+los-angeles-ca,2026-12-22,Report written,0
+los-angeles-ca,2026-12-22,Warning,0
+los-angeles-ca,2026-12-23,Arrest,0
+los-angeles-ca,2026-12-23,Citation,0
+los-angeles-ca,2026-12-23,No further action,0
+los-angeles-ca,2026-12-23,Not recorded,382
+los-angeles-ca,2026-12-23,Report written,0
+los-angeles-ca,2026-12-23,Warning,0
+los-angeles-ca,2026-12-24,Arrest,0
+los-angeles-ca,2026-12-24,Citation,0
+los-angeles-ca,2026-12-24,No further action,0
+los-angeles-ca,2026-12-24,Not recorded,138
+los-angeles-ca,2026-12-24,Report written,0
+los-angeles-ca,2026-12-24,Warning,0
+los-angeles-ca,2026-12-25,Arrest,0
+los-angeles-ca,2026-12-25,Citation,0
+los-angeles-ca,2026-12-25,No further action,0
+los-angeles-ca,2026-12-25,Not recorded,130
+los-angeles-ca,2026-12-25,Report written,0
+los-angeles-ca,2026-12-25,Warning,0
 minneapolis-mn,2026-11-24,Arrest,1
 minneapolis-mn,2026-11-24,Citation,1
 minneapolis-mn,2026-11-24,No further action,3
@@ -719,6 +779,18 @@ minneapolis-mn,2026-12-26,No further action,0
 minneapolis-mn,2026-12-26,Not recorded,0
 minneapolis-mn,2026-12-26,Report written,0
 minneapolis-mn,2026-12-26,Warning,13
+minneapolis-mn,2026-12-27,Arrest,1
+minneapolis-mn,2026-12-27,Citation,5
+minneapolis-mn,2026-12-27,No further action,5
+minneapolis-mn,2026-12-27,Not recorded,0
+minneapolis-mn,2026-12-27,Report written,2
+minneapolis-mn,2026-12-27,Warning,13
+minneapolis-mn,2026-12-28,Arrest,1
+minneapolis-mn,2026-12-28,Citation,3
+minneapolis-mn,2026-12-28,No further action,2
+minneapolis-mn,2026-12-28,Not recorded,2
+minneapolis-mn,2026-12-28,Report written,0
+minneapolis-mn,2026-12-28,Warning,11
 montgomery-county-md,2026-11-26,Arrest,0
 montgomery-county-md,2026-11-26,Citation,16
 montgomery-county-md,2026-11-26,No further action,0
@@ -899,6 +971,18 @@ montgomery-county-md,2026-12-25,No further action,0
 montgomery-county-md,2026-12-25,Not recorded,0
 montgomery-county-md,2026-12-25,Report written,0
 montgomery-county-md,2026-12-25,Warning,36
+montgomery-county-md,2026-12-26,Arrest,0
+montgomery-county-md,2026-12-26,Citation,16
+montgomery-county-md,2026-12-26,No further action,0
+montgomery-county-md,2026-12-26,Not recorded,0
+montgomery-county-md,2026-12-26,Report written,0
+montgomery-county-md,2026-12-26,Warning,41
+montgomery-county-md,2026-12-27,Arrest,0
+montgomery-county-md,2026-12-27,Citation,12
+montgomery-county-md,2026-12-27,No further action,0
+montgomery-county-md,2026-12-27,Not recorded,0
+montgomery-county-md,2026-12-27,Report written,0
+montgomery-county-md,2026-12-27,Warning,58
 phoenix-az,2026-11-24,Arrest,0
 phoenix-az,2026-11-24,Citation,67
 phoenix-az,2026-11-24,No further action,84
@@ -1055,6 +1139,18 @@ phoenix-az,2026-12-19,No further action,116
 phoenix-az,2026-12-19,Not recorded,0
 phoenix-az,2026-12-19,Report written,8
 phoenix-az,2026-12-19,Warning,0
+phoenix-az,2026-12-20,Arrest,0
+phoenix-az,2026-12-20,Citation,11
+phoenix-az,2026-12-20,No further action,72
+phoenix-az,2026-12-20,Not recorded,0
+phoenix-az,2026-12-20,Report written,9
+phoenix-az,2026-12-20,Warning,0
+phoenix-az,2026-12-21,Arrest,0
+phoenix-az,2026-12-21,Citation,57
+phoenix-az,2026-12-21,No further action,77
+phoenix-az,2026-12-21,Not recorded,0
+phoenix-az,2026-12-21,Report written,12
+phoenix-az,2026-12-21,Warning,0
 san-francisco-ca,2026-11-24,Arrest,3
 san-francisco-ca,2026-11-24,Citation,59
 san-francisco-ca,2026-11-24,No further action,8
@@ -1253,6 +1349,18 @@ san-francisco-ca,2026-12-26,No further action,1
 san-francisco-ca,2026-12-26,Not recorded,0
 san-francisco-ca,2026-12-26,Report written,0
 san-francisco-ca,2026-12-26,Warning,26
+san-francisco-ca,2026-12-27,Arrest,2
+san-francisco-ca,2026-12-27,Citation,17
+san-francisco-ca,2026-12-27,No further action,1
+san-francisco-ca,2026-12-27,Not recorded,0
+san-francisco-ca,2026-12-27,Report written,0
+san-francisco-ca,2026-12-27,Warning,27
+san-francisco-ca,2026-12-28,Arrest,0
+san-francisco-ca,2026-12-28,Citation,26
+san-francisco-ca,2026-12-28,No further action,3
+san-francisco-ca,2026-12-28,Not recorded,0
+san-francisco-ca,2026-12-28,Report written,0
+san-francisco-ca,2026-12-28,Warning,30
 seattle-wa,2026-11-24,Arrest,1
 seattle-wa,2026-11-24,Citation,6
 seattle-wa,2026-11-24,No further action,3
@@ -1433,3 +1541,15 @@ seattle-wa,2026-12-23,No further action,4
 seattle-wa,2026-12-23,Not recorded,0
 seattle-wa,2026-12-23,Report written,2
 seattle-wa,2026-12-23,Warning,11
+seattle-wa,2026-12-24,Arrest,0
+seattle-wa,2026-12-24,Citation,3
+seattle-wa,2026-12-24,No further action,1
+seattle-wa,2026-12-24,Not recorded,0
+seattle-wa,2026-12-24,Report written,3
+seattle-wa,2026-12-24,Warning,7
+seattle-wa,2026-12-25,Arrest,0
+seattle-wa,2026-12-25,Citation,1
+seattle-wa,2026-12-25,No further action,1
+seattle-wa,2026-12-25,Not recorded,0
+seattle-wa,2026-12-25,Report written,3
+seattle-wa,2026-12-25,Warning,2
