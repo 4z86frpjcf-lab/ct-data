@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T15:23Z",
+ "updated": "2026-12-30T19:44Z",
  "log": {
   "since": "2025-12-30",
-  "events_12m": 133,
-  "cases_12m": 118,
+  "events_12m": 135,
+  "cases_12m": 120,
   "companies_12m": 38,
-  "people_charged_12m": 65,
-  "penalties_12m": 6837000269,
+  "people_charged_12m": 67,
+  "penalties_12m": 6837469174,
   "penalties_by_category": {
    "Fraud": 5395479025,
-   "Safety crimes": 87409293,
+   "Safety crimes": 87878198,
    "Environmental crime": 15517500,
    "Price-fixing and bid-rigging": 0,
    "Money laundering": 1307700000,
@@ -17,28 +17,28 @@
    "Bribery and corruption": 29918729
   },
   "by_category": {
-   "Fraud": 61,
+   "Fraud": 62,
    "Money laundering": 6,
    "Environmental crime": 19,
-   "Safety crimes": 16,
+   "Safety crimes": 17,
    "Bribery and corruption": 15,
    "Price-fixing and bid-rigging": 7,
    "Sanctions, export and customs": 9
   },
   "by_stage": {
-   "Charged": 31,
+   "Charged": 32,
    "Deferred or non-prosecution agreement": 9,
    "Pleaded guilty": 36,
    "Convicted at trial": 11,
-   "Sentenced": 46
+   "Sentenced": 47
   },
   "by_offender": {
    "Company": 26,
-   "Executives": 93,
+   "Executives": 95,
    "Company and executives": 14
   },
   "by_industry": {
-   "Health care": 23,
+   "Health care": 24,
    "Technology": 13,
    "Construction": 11,
    "Investment": 10,
@@ -50,7 +50,7 @@
    "Finance": 6
   },
   "by_state": {
-   "New York": 29,
+   "New York": 31,
    "California": 20,
    "Florida": 16,
    "Massachusetts": 11,
@@ -162,10 +162,10 @@
     "Sanctions, export and customs": 1
    },
    "2026-12": {
-    "Fraud": 7,
+    "Fraud": 8,
     "Money laundering": 1,
     "Environmental crime": 4,
-    "Safety crimes": 2,
+    "Safety crimes": 3,
     "Bribery and corruption": 2,
     "Price-fixing and bid-rigging": 1,
     "Sanctions, export and customs": 2
@@ -183,7 +183,7 @@
    "2026-09": 96730425,
    "2026-10": 31149587,
    "2026-11": 6850000,
-   "2026-12": 1114377011
+   "2026-12": 1114845916
   },
   "latest_all": [
    {
@@ -297,6 +297,34 @@
     "penalty_usd": "61033282",
     "summary": "The chief executive behind a $69.5 million investment fraud was sentenced to 20 years in prison.",
     "source_url": "https://www.justice.gov/usao-wdtx/pr/san-antonio-ceo-sentenced-20-years-federal-prison-over-69-million-investment-fraud"
+   },
+   {
+    "date": "2026-12-15",
+    "stage": "Charged",
+    "category": "Fraud",
+    "offender": "Executives",
+    "company": "",
+    "industry": "Retail",
+    "state": "New York",
+    "place": "New York",
+    "people": "2",
+    "penalty_usd": "0",
+    "summary": "Two former executives of a travel retailer's North American unit were charged with securities and wire fraud for allegedly booking supplier income early, overstating the parent company's profit by about $40 million; the company received a conditional declination after self-reporting.",
+    "source_url": "https://www.justice.gov/usao-sdny/pr/executives-whsmith-north-america-charged-connection-accounting-fraud-scheme-following"
+   },
+   {
+    "date": "2026-12-14",
+    "stage": "Sentenced",
+    "category": "Safety crimes",
+    "offender": "Executives",
+    "company": "",
+    "industry": "Health care",
+    "state": "New York",
+    "place": "New York",
+    "people": "1",
+    "penalty_usd": "468905",
+    "summary": "The owner of a Manhattan beauty spa was sentenced to six months in prison for smuggling and injecting misbranded black-market Botox, one injection of which left a client hospitalized with botulism.",
+    "source_url": "https://www.americanmedspa.org/news/manhattan-spa-owner-sentenced-to-six-months-after-client-hospitalized-with-botulism/"
    },
    {
     "date": "2026-12-14",
@@ -2049,9 +2077,9 @@
     "source_url": "https://www.justice.gov/opa/pr/south-carolina-laboratory-pleads-guilty-and-agrees-pay-least-68m-settle-allegations"
    }
   ],
-  "total_logged": 133,
-  "pending_review": 170,
-  "last_review": "2026-12-27T19:38Z",
+  "total_logged": 135,
+  "pending_review": 0,
+  "last_review": "2026-12-30T19:45Z",
   "categories": [
    "Fraud",
    "Money laundering",
