@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T21:41Z",
+ "updated": "2026-12-30T15:21Z",
  "log": {
-  "since": "2025-12-29",
+  "since": "2025-12-30",
   "events_12m": 58,
   "cases_12m": 39,
   "people_charged_12m": 75,
@@ -1018,7 +1018,7 @@
    }
   ],
   "total_logged": 58,
-  "pending_review": 71,
+  "pending_review": 119,
   "last_review": "2026-12-27T19:09Z",
   "categories": [
    "Betting and game-fixing",

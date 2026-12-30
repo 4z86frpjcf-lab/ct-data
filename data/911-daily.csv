@@ -394,6 +394,16 @@ cincinnati-oh,2026-12-27,Other,178
 cincinnati-oh,2026-12-27,Theft or break-in,28
 cincinnati-oh,2026-12-27,Traffic,23
 cincinnati-oh,2026-12-27,Violence or threats,76
+cincinnati-oh,2026-12-28,Disturbance,83
+cincinnati-oh,2026-12-28,Other,218
+cincinnati-oh,2026-12-28,Theft or break-in,40
+cincinnati-oh,2026-12-28,Traffic,28
+cincinnati-oh,2026-12-28,Violence or threats,73
+cincinnati-oh,2026-12-29,Disturbance,76
+cincinnati-oh,2026-12-29,Other,179
+cincinnati-oh,2026-12-29,Theft or break-in,30
+cincinnati-oh,2026-12-29,Traffic,38
+cincinnati-oh,2026-12-29,Violence or threats,80
 kansas-city-mo,2026-11-19,Disturbance,199
 kansas-city-mo,2026-11-19,Other,146
 kansas-city-mo,2026-11-19,Theft or break-in,3
@@ -859,6 +869,11 @@ montgomery-county-md,2026-12-28,Other,186
 montgomery-county-md,2026-12-28,Theft or break-in,71
 montgomery-county-md,2026-12-28,Traffic,142
 montgomery-county-md,2026-12-28,Violence or threats,41
+montgomery-county-md,2026-12-29,Disturbance,87
+montgomery-county-md,2026-12-29,Other,159
+montgomery-county-md,2026-12-29,Theft or break-in,59
+montgomery-county-md,2026-12-29,Traffic,81
+montgomery-county-md,2026-12-29,Violence or threats,53
 new-orleans-la,2026-11-19,Disturbance,105
 new-orleans-la,2026-11-19,Other,331
 new-orleans-la,2026-11-19,Theft or break-in,44
@@ -1007,7 +1022,7 @@ new-orleans-la,2026-12-17,Violence or threats,42
 new-orleans-la,2026-12-19,Disturbance,4
 new-orleans-la,2026-12-19,Other,11
 new-orleans-la,2026-12-19,Theft or break-in,6
-new-orleans-la,2026-12-19,Traffic,7
+new-orleans-la,2026-12-19,Traffic,9
 new-orleans-la,2026-12-19,Violence or threats,12
 new-orleans-la,2026-12-20,Disturbance,91
 new-orleans-la,2026-12-20,Other,219
@@ -1049,11 +1064,16 @@ new-orleans-la,2026-12-27,Other,219
 new-orleans-la,2026-12-27,Theft or break-in,39
 new-orleans-la,2026-12-27,Traffic,84
 new-orleans-la,2026-12-27,Violence or threats,71
-new-orleans-la,2026-12-28,Disturbance,80
-new-orleans-la,2026-12-28,Other,230
+new-orleans-la,2026-12-28,Disturbance,81
+new-orleans-la,2026-12-28,Other,229
 new-orleans-la,2026-12-28,Theft or break-in,39
 new-orleans-la,2026-12-28,Traffic,49
-new-orleans-la,2026-12-28,Violence or threats,53
+new-orleans-la,2026-12-28,Violence or threats,55
+new-orleans-la,2026-12-29,Disturbance,99
+new-orleans-la,2026-12-29,Other,255
+new-orleans-la,2026-12-29,Theft or break-in,44
+new-orleans-la,2026-12-29,Traffic,56
+new-orleans-la,2026-12-29,Violence or threats,70
 phoenix-az,2026-11-19,Disturbance,290
 phoenix-az,2026-11-19,Other,470
 phoenix-az,2026-11-19,Theft or break-in,169
@@ -1414,11 +1434,16 @@ san-francisco-ca,2026-12-27,Other,218
 san-francisco-ca,2026-12-27,Theft or break-in,43
 san-francisco-ca,2026-12-27,Traffic,19
 san-francisco-ca,2026-12-27,Violence or threats,156
-san-francisco-ca,2026-12-28,Disturbance,139
-san-francisco-ca,2026-12-28,Other,200
-san-francisco-ca,2026-12-28,Theft or break-in,53
-san-francisco-ca,2026-12-28,Traffic,13
-san-francisco-ca,2026-12-28,Violence or threats,116
+san-francisco-ca,2026-12-28,Disturbance,148
+san-francisco-ca,2026-12-28,Other,210
+san-francisco-ca,2026-12-28,Theft or break-in,54
+san-francisco-ca,2026-12-28,Traffic,15
+san-francisco-ca,2026-12-28,Violence or threats,124
+san-francisco-ca,2026-12-29,Disturbance,117
+san-francisco-ca,2026-12-29,Other,192
+san-francisco-ca,2026-12-29,Theft or break-in,44
+san-francisco-ca,2026-12-29,Traffic,27
+san-francisco-ca,2026-12-29,Violence or threats,112
 seattle-wa,2026-11-19,Disturbance,200
 seattle-wa,2026-11-19,Other,218
 seattle-wa,2026-11-19,Theft or break-in,84

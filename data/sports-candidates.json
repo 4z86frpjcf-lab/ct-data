@@ -1,5 +1,465 @@
 [
  {
+  "id": "news-bdaa12af071d",
+  "kind": "News",
+  "title": "Damon Jones Sought to Replace Chauncey Billups as 'Face' of Alleged Poker Scheme, Prosecutors Claim - EssentiallySports",
+  "source": "EssentiallySports",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRUdJSGNYbFQ3QWF4YmJFVDZhRFRfUVdmM0pxTlBhYjZNUHdXRmFyUnNWR1F1S3ZsdHFvYnFWV1dpMVpoTlhJWFJUajFBaGdncFVzd2tKajhuckRubW9uUVNOWUVzSUdmYmZKZ0lmNmRpSGN6UWhHQk5WdlNBeTVsaVR3cXB3dTR6eHNmX1JtN1pDT3habWFzYmJxSlJ0S1RZUnVNZk93aV8xZzJFU1ZSbzYwY0NYRnNlLS1sREpicVVxcWJlMDNVdS1CUzRkYlhfQWNsdVVSRjZJXzNtN3EzaVRNYm04c3BUMldGX2d3NkQ?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-ceec0fb75f6f",
+  "kind": "News",
+  "title": "Prosecutors Say Damon Jones Eyed Billups\u2019 Alleged Poker Role - Dallas Hoops Journal",
+  "source": "Dallas Hoops Journal",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUDNHNDBxbUVOVUx0S1laWF9UZ2lOREc0dTN0THlnc1dNR0sxc21KV25QYWZBejEwd3ZsVXlHeUVadGFpTFdjSzA0NU9MZGVlZ29qM3BoZnlYUVphWDZRdlRqRHNuSldaQ0VyeWtmcVZHbWZRMlY2RWd2SW9Fb05LTGctZ05oRzZvZ2hidjdadUdXa2hpbkhzbm5Fb05fWFlmcEk5S0VzQzlHTDhSaG40?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-20fb7a07f331",
+  "kind": "News",
+  "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges - New York Post",
+  "source": "New York Post",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXd6OXVHTlNpTGJoLVdsNGhPLXBNUGQtdEk3T09NNGpEMnNqOEhzNFRYV3JYR0l3QnRqYUtiNHJySFBmUDdsYzd6Y2JHY3A0TmRSQkNBTlRDcGFkUWI5eUpuNGk5YXplM1FiR0dld0YxV2E3cDVibmZ5bE9sdVpLTjh4NlkwSEZaVWk5WWRVN2ZlTmZfVS16U0laOXFTTW5qYnpLb19Qdzg3ZXhIMGdlemtR?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-22ba6eee1289",
+  "kind": "News",
+  "title": "LeBron James accused of dramatics after routine foul - The Big Lead",
+  "source": "The Big Lead",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yV2NmRlV3eWFlLWpOTk8zUmd3QWwtUUZWUkZvQ0hGQ0doem00ZEhfajFrc0E1aTJDZEVSVU4taGtFa1FPNzBFXzZ1QnBKRV81aFVTTlRRODctUjMyX0JPRVBFUU1DckE?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-de93cb02ed6c",
+  "kind": "News",
+  "title": "United Airlines passenger severely burned after electronic charging device \u2018caught fire\u2019 onboard - New York Post",
+  "source": "New York Post",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2EwcmRPZ0VBY3VsS29yOVR3UkZCMGwwTDN0Y2hSTE5OZmZ1OXhUWEZqaXJMQk1tSFZ0VmRGMDBRdGNCTVVNWW1vSG4teEVTRGRCYnhBQ01NbXR0UzhNb0E3bnV1WXp3VklvN2FMbWp6UmpkdGRES1BMV1NrVTZqVGJMQTlMUzNSb09WUmZuMG9LVVdpcE1qWi1iQTNKNjRaZVlKM3Utbk1TTkF4MUJnSXdpZlZidw?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-a6a701f0422b",
+  "kind": "News",
+  "title": "Ipswich Town next manager: Sone Aluko 'likely' to remain in charge for Arsenal clash - Sports Mole",
+  "source": "Sports Mole",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ19wV1dZZXNKU20yaGZqemFHeHUtTWs3RGZMVXNVRDRveFJpUjdHdmxlcWN2MmZyR2dnQXdfS2Y1d3dnYmhfUlU0SmxwQU9LTE1rRFNDcm1id0xqMi1fM1AyRkFkS3Z4ZHR4aUgxYXZzRDRiaVBERzdEM0FqTjJGRUhFeThabW1CR0lGWldBQ3RXd1lRUW5hdWtKT0dHNmlXSzd5S1hyRl9nRGthOS1ONHozcjV6WUwxLWxCN25jX1p5N3Nh?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-9873165f6244",
+  "kind": "News",
+  "title": "Feds: Damon Jones sought to replace Chauncey Billups as 'face' of poker scheme - ESPN",
+  "source": "ESPN",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXI1cjVYMHBKOFNaLU5GWFRBQXNHYndCX29TX3lkU0xHdGE3SG9GVEtEenFxMGx0Tk1rems5X3E5NFJzR3BHSWVQcGhGUGtJT3h0YU5tMkdULTFNUks2LUl1VGdPQXg5ZzRkMXNSYWc3R3BJMWNmc1B2eG9ZaUx5dC1FUFROTF80RVVFRkY0VndyazJITjdhdjhlekc4dzVrUGFoNHI0Y2VPMEpzY1JR?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-823a13d972d0",
+  "kind": "News",
+  "title": "Ex-NBA Player Angled For \"Face\" Of Poker Scheme - American Top 40",
+  "source": "American Top 40",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFlPczN4QVVhWldJUk52ZHJiVndhdl9QdndILTRXaTdyZTF3QXlwYzhDMlFkU3FBdXZTRTBTeUZ0SFNzYl9iXzc4SFFfdUJzVFhPNHRRbHYyNUtrVGo5NExraUtocWZNNmxSRWhLNjNJRFFGWi1MaTFHVDluUWV2d0ZoVGRjTjNSdGU3WWJ1M19GUEUtWldkbExXbw?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-243917e81f6a",
+  "kind": "News",
+  "title": "Damon Jones Sentencing: How Much Prison Time Could the Former NBA Player Face? - Lawyer Monthly",
+  "source": "Lawyer Monthly",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93MmxWelRSZktDcWtBSkxrM2NQdVB3ckpuYTZabVpGcTNjMVNIcndOV3VTemIwRlViNURhLXRjX3pYZ3A0aWRlazFKTjVxYkI1bXFMU1BSUjBaMkd5Vlh2QjQzZm1hcklOVmc?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-6f4bdb2503ae",
+  "kind": "News",
+  "title": "Kalshi will have to respond to 8 allegations in Massachusetts - portalcripto.com.br",
+  "source": "portalcripto.com.br",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWC1NZGI0a2JKVkJNeUo4bG9sb3JxOGhyRnQwNWNJWjZpSjBqTXpkT21ZMUo5S2xzMU41WFlBNURITXRCSmJnc1JLTGd3cHBZeFc5NTZabFlPS09vOHQxejBNX25XelFuSmotUEpENWpNLXdOLUtKN3o5TzV4bWZvY0pwODZSQ2NUM3hWMi1KeDY1S3JBd2JF?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-1c10046a7f5f",
+  "kind": "News",
+  "title": "Prosecutors Say Damon Jones Asked For Billups' Alleged Poker Role - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQlpUZnQtTnpTRGh1SURtNzd3S3BGeTZvNkx6ZDZnSi00SFpDZ1Z6Q2poLWFvUm9qbnZpWXFjT3dRVFBRb3N0bjhiSGgtck5Td1J4d09rVGVUb1JDeHRMMTJLOEhRZzU1LVlLc1l3c1dwMHIzc24xN2VsQVFhek9lZGRmLUJTZ3kySzhsNC1tSWlSOU85d2VDZTIzSEYzRTA1UFY3am5xbVRlY2hYZ0xMajAtSU93TWZ0czljcTBhREZyNXFBWnYzc3NaclNBTnZzS3c?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" indicted"
+ },
+ {
+  "id": "news-5c2411accaf1",
+  "kind": "News",
+  "title": "Ex-NBA Player Angled For \"Face\" Of Poker Scheme - iHeart",
+  "source": "iHeart",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ3VaYzBZV2Rkb0dzeHFqdWxMbEVVX1RYb0FWSDlXTC1rRkVHaTdxaXYzRm1VXzlBT2pHaUx0dmdSbXZRNms1NnR3N3B6ZG5VTjFVSmxfY0lsa2pxSlVBdXlYTXc2dDYyZDBWcEJqanUwN29LX3FFNk9ySm85UDZkNzE3ZFlXbGlDMUpoQ2RVZjkwbTg?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" indicted"
+ },
+ {
+  "id": "news-25280ad97bfe",
+  "kind": "News",
+  "title": "Turkey\u2019s justice system: Has pretrial detention become punishment without conviction? | PA Turkey on Patreon - Howl.Link",
+  "source": "Howl.Link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOZDFlVnZIRUdTbk4taFJoUDE2amltTzZDQW9tQXpTZXRlU0ttS21EcjBDRmNVS0FTNmh3?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"match fixing\" charged"
+ },
+ {
+  "id": "news-1fd9aef0db79",
+  "kind": "News",
+  "title": "Shami vs Hasin Jahan In UP? Congress In-Charge Likely To Meet Cricketer's Estranged Wife Amid Her Poll Entry Buzz - The Daily Jagran",
+  "source": "The Daily Jagran",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObmkwbE5TUTZUX3l1VGV2TXN1V0NVcm5VNDdkTG1vVGNGQnk4YnV2Z1FtMWdXeWdaaVNZWDBYcFpIWF9EQ1d1eVlYZm4yczB5ZXl3aFZlOU5KcDhNNlBHemdiY1o3aVlEaDJldEptWU1Zdy1NSTdqYWtGeUpDelJoR1htWUR4ZkdBY291WDJnRm1zb3piUjRTWEUwRUdZWVlYRi1BQTZSVS0xQ2w4TWs4dHQwcTNodE5VbjRfUURQTmRmZldnQmJkVVFRN0FCTEhwZEdJZURZdDdKR0ZrWk9qY3Q1eGJ6TWd0dDAtblR5QXJSSUXSAfoBQVVfeXFMT0pSbmpNNXd2NWxIVVo1RTVtdFZoTGtobWRHeDFEcDBQc0xtdlFWUFFtbzVRZnZoeVVqSEF5STlNZHF5Q01ScHVDZGw2bjF0eHdzYXJoUWtQcGRraEs1Mkhlc0ZNNE9PN1JfYzVUMUFCeDVfMXFUZGlQa0N5eGtDX0d3X1NsOU4zOUgtMDlLWmtfVjNrTjRQOEJ5S1pWQnctZDI2aXMtU2Z4RW5EdktxUjZaSDBjS3dETlYteVB1R1c5NXplRURqY0Y2V0VzQjBYUE8zTjctQmREUDBLR3BDOXFQQWUtWnRzQ2dmSGNfbnNuaEhmRGFYQ2Rmdw?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"match fixing\" charged"
+ },
+ {
+  "id": "news-d3821f001963",
+  "kind": "News",
+  "title": "Driver flees after allegedly trying to ram Athens police during chase - eKathimerini.com",
+  "source": "eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGh0RTRxZk1UWjJqbjExSUJHbzJoWm11QnZkZy16ejRPbnFSb2daMnJ1N0U1MG5Cai02YUdrSjc1SGxwbThaR0xIS1VqNDRoNVJrdU9aVVNVWUJvS3MxQXB2bjAxV21wb3A2S1BBZEU2V0JydFAxVXZtNlN5eFRYRjItWkdCMnBjRS1wUnd2eElyX2N2Ymc2RGprVU5SMUM3MUJaSk9sUEZXSXBLNmhvajJB?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"illegal gambling\" sports arrested"
+ },
+ {
+  "id": "news-61dcd23c19cb",
+  "kind": "News",
+  "title": "15 Arrested in Raid on Alleged Illegal Gambling Venue - Greek City Times",
+  "source": "Greek City Times",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEMxOXFBVDhPUnVFQ193ajdEUHp2RDFBUkxJV0FhM056X0x0alhTQmJZVFVlaWo5OEdIb3kyaUZNdUFxTFdRZUxSOEFtR3Rra2ROUUpqYm0xaDQ4RzFRUTFQd3BXWm40R2ZuZGYwSVkzSm56ZGRDV1lBS01MeUNkRENLbGFVN1pscW85cTY0YktNZ01Ja25n?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"illegal gambling\" sports arrested"
+ },
+ {
+  "id": "news-43112f5bec31",
+  "kind": "News",
+  "title": "Arraignment for former Geauga County fire official accused of embezzling - Cleveland 19 News",
+  "source": "Cleveland 19 News",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzc5bnNpWEw0dDF5X1E4SDZMUC1neEtyc25weU52NExpVFBpUG13Z290bzlHZkIyV0VncmpLWVM1MzFTTVNJMkJxSVMwbWp3RnRJaXBucTFJbEQteENFc18tNkFfeTZNWm9tX1ZNb0xjRWhGeTR3T1E3TEg5OW9aR2RQWXNldlRtQkxRVW9oOHlkbWFmQXlwdGx3TmZjR2xVWmJvZFY1ekE?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach charged embezzlement"
+ },
+ {
+  "id": "news-e3c295d3052c",
+  "kind": "News",
+  "title": "Davis teacher David Lorin Bray enters plea in child sexual abuse image case - Yakima Herald-Republic",
+  "source": "Yakima Herald-Republic",
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY3FwRFByempQa3R1SGkxdkhWVGIzcW5EYkJULTljSy1QNEw0TmR6cFFsWFg3NWpuTmhlLUMwNEx6REllU0VTOXhlRlFWTjVha19IUUd1TW8wNW1mSjFrdEtTVTY1VnhsaFF2dGNuVGlDUWhySDVYdU5WcGt4X3NKVGJ5YTF6MVdXaWdQSFRmWDc3SnZmYmxkUGM2bEtMNmhzMUwxMmcxM3FaRjRNNmszWGZSbzlsUnE4djVfMEtWUlM0ZzJtX2xOQXk0TDEtaGtOWl9DVEU1Z09fVXNhN2E0dEJxOW1mMmgxSHh4SjAxci0zS0VuZF92MkFIMkh4TjgxdEIybU1QVE53LU42OHVR?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-d53c328d7f46",
+  "kind": "News",
+  "title": "Former Lewiston football coach sentenced to prison - The Lewiston Tribune",
+  "source": "The Lewiston Tribune",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWkzZVVYaFdGekhRR2NUVmNYVUhCcl93S1A2OE8xXzZRcndlWDBsZ1pueEtkUTFSWHNXclRIT3daTW1weU5ibGF5WGRMOHlOYkhUQ29QS2paMHVHS01QLUtOTFZiUkROdG9OUldqS2VyeU5PWC03cUYzQnBnZnh1T0laV01qZi1UZjdfVktnbk9kZVJobS1oZlh5SDc?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-a8b83388c586",
+  "kind": "News",
+  "title": "Campbellsville Man Arrested on Child Sexual Abuse Charges - 92.7 The Wave",
+  "source": "92.7 The Wave",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xXy12TUxVLWdTWHFkSkdQZ1MyMXZwRXNqZTZQTks4WW1WU0lVUGJLYmd2ak5kNWZyTnlhSkdycENJVkdaQmlMZzItWklzMHhXSDExMGRn?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-b38ca7c1d336",
+  "kind": "News",
+  "title": "Tucson man sentenced to 27 years for child sexual abuse material - KOLD",
+  "source": "KOLD",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYzZwcDFMSVZmTEhlWXhoMllqQ3l2SDFENERGV2lYRXhEZHc5RVo1RU9BUlhrT0tjUG1Ib2NscUNiRVVBR0RQRWVlRjZLLU44b1BjWkFKWjN2ZDNrS3F0R3ZtWlFpTnZGUkJnRjhhMDBqRFpobmRxSVZEMFNBcm4zN2MybUJ2Y2RlcTdPZkFsUGVtc0lF0gGoAUFVX3lxTE8wc29PVkQ0ckpyMkRCMjJGaElXd0JUa3pZQkNiazg0Z0MwbHE2TFBsYkZycWJiOW85cWpaaUdNVm1ER0ZSQnJFRWhfS0hRWTVfM0k2RS13ekJhejBRVVBYbUdpejFJekFGZ0tpRTB3N2FPNi0xeW5nRlRSQmRFM0F4cDRhcThTMWJXVE0wQzVVUTFUZjRmWkRfRUUwTXo2dW0xa0N4Z3dNSw?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-1c3de757cca8",
+  "kind": "News",
+  "title": "Chula Vista music teacher arrested, accused of lewd acts involving two students - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd29OcExiZFdYRlZxek5UNVJRdnlqc3M3OGtyaEs4VlFnQ0NoZ0U5aHc5ckFVNVd6Ykpkb1VNNjhheTczV1R1Z3pKU3FkRkQxQ3luVUpBeWhseWZoOEdHeEd1TG9xVEdMOXhkU0dyZ2RJVGFXb2dQY0pzdzFpUHdWZ0tJanVGZG1YY0VVRGtTU2wtV09oTTVDNkRScGNZRE5UVFpIeGVTY0JiN0FwQ1lRZ2VfVG43VnFlaUNHYWhmV0pEckVWWDB1RnpqdTlJNUtYVV84M28zNjVCQQ?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-e48bfe73a694",
+  "kind": "News",
+  "title": "Christian author's child abuse charges are dropped after she and husband were accused by their 14-year-old daughter - Daily Mail",
+  "source": "Daily Mail",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQU51MzFKU2Y2MkV6WFAtRUJSX3IzRWRNNE1sa19IcC16clBDZi1zNW9wVVlWcURSaG0teWNZZHdrSTc0NVNUVWN5LXRTSExZTV9aeURtcGFYYnMwbmF5YWgyRHJESGZCN3NBZlFsLW9xcG1JRTVPSm9hNWFtNUVuM3IyajFrQWloU1FPbVUwbWVUS0t2YTRrOFYwWndxSzJCc3RaY2V6ZWVrRHJWRTdWdEhGQV9CUQ?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-aa78a1e59bd8",
+  "kind": "News",
+  "title": "Anchorage man sentenced to 15 years in prison for sexual abuse of a minor - Anchorage Daily News",
+  "source": "Anchorage Daily News",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRjFFQlVxdjRVWVJGQVBkNFpqNHA5ZzQ0azdLMVFzVmJNNVlUVy1iSFVWQ0Jyekx3MXd5dEFQTTZwc1JXbnpVQy0wVUE5a0oySVBwUkZOUEtlYUFlTTA5Zzh2WEpCZF9PNk5DR2FxVjc4N3B5a3RfWVZUZWRlNjh5dGJUUVp1N0s0aFBmRHk1RFk4UGpXRWNSNlZDcEVuNk9OTmpJUWtwNzdTdGpXbHo0NER1U1ZMVmhiMDZWcjFHZFJ3UFZfX0gxdzVB?oc=5",
+  "published": "2026-12-30",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"youth sports\" coach charged"
+ },
+ {
+  "id": "news-52be1a8ebd38",
+  "kind": "News",
+  "title": "Nashville family court judge charged with domestic assault for allegedly attacking boyfriend - New York Post",
+  "source": "New York Post",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGhIUTVuV2pveFRxOUZ3MDRscFN3X0NTdXJVa1pUOFZnc0J2amxEOHJCYnlILWhPN2ozZGx5LXB6TUpTT0FMNXEzUndybTZ3blFKSkFxNnBrQ2s3WVZfOWk4ZFdnTktybXBLWHp0X054Mk9VNmxIVXpxcjk3ZlJlRTJWRXZGd1NNYWVsSnp0U1ZfYkxPLTJkWHkzb1Y1VkpxSm9TYU1ES001MlpZREhGcVFmYXdMZDNnOVF0amJwQjNnLXNrenQ0dVRGZw?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-a87e5850d1cb",
+  "kind": "News",
+  "title": "Exclusive | Neighbors hail bust of Starbucks serial thief arrested over 100 times \u2014 but grinning ex-con has chilling response to potential release - New York Post",
+  "source": "New York Post",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzdtMlhiY3oxRHNJLTV3UzA5SnpBWVppaklTcW5LVHR1Y1BZdWE0U21Bb0JpQ1UzVGE5VnpIOXV1c3JDMExWV29PMS11YzlJYzlPWHdBN3AyZlBfZkNjcVRldWhJakEyZ0l5R0Q1NHMyMlA4T09jdVlqTWpqa0VRWjdTSU9hRS1kZ1Yza1ZYaG9uUWkteG1WTEZqMHVHLTdXem04T0JiNlU5dGU5ZGk5bmxkRTRIRXFrRWpPekdjQWpaMjZxRnF6bklMOWJGRy1JQl9LNkVQT2hIZzhzOFVaUEd0T1FMLXh4bjZsYk4waEFXUQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-3bbdbfe38a58",
+  "kind": "News",
+  "title": "Brother of NYC man falsely accused of rape was the real suspect \u2014 before both men died in crash - New York Post",
+  "source": "New York Post",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnotNEFfQmZPaHA3dVVpUlNHcXB2V1VvX0pfR3ZqcDJmM3hNODM5cVkxYV95S3hqeDk3bVY1Rl9xRTEwSmY4TVpzZ09WZVhHd3lVOF9RQVI3RlNyZVJZVFhNdWNtZTh1czA5c1VUbVRrT3U5Unk1TldoTDJVQ092YmtHamNiTWx0VkMwaHJnYWxaR1daT3JlT2lJVC1YOVllX3dzQVpRT2luQzl4OWhjdm5fWDJMdENJeUhJU1dMNDJfYzgxS0tseWVSWkg?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-6155185facd1",
+  "kind": "News",
+  "title": "Winter Haven teen charged with attempted murder in shooting of classmate - WFTV",
+  "source": "WFTV",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm41emhiQVgxTjY0YTVtendzRGNIX1U5RV9rVVBSUEdLTElOR094dlRUNzg0STA5OElYUGxJc3BBUXVxamtBdXNyS3ZBS0t5M0RnY3AzNkpzSWpwQnVaa0dNVThHbk9WSjZhaWpCN1FJbUg3UklQUVFmYWthZklhQ2dnb2lZc25VXzRGU2JiWXhpQU1EVXdWajlHOFE2akw3dFd6SXZ0cThTVm5hYU1wQVVpMTNfVTRHWERUVHFlbHpGRm1a0gHYAUFVX3lxTE1HMDZsNVhfTnA3eVpwLVBES1FlYk9tYVJpbHdxZk9CSEpxdVRzUGE1WFV4VFc1TVZza21wM0pMaEczVGZHRC11M0xlOHRwdUtmQzQ0c0kzNmF4SF9aUW1CQ2RiRDd5VmFDM21SNEZEZVR0ZjlaemI0R25IWGplZExUZUo0Y3RSNWhSTDlzeUpNNzNFNDlPQnhmdlBpUkp4enp1ak85NmdLTmxhOTR1c2s4akhOZm9kMmNHdDFWQUd1NUNTbzlrZDdjU0xibW85RlJQcmI0WmxSUg?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-52670f9a7c63",
+  "kind": "News",
+  "title": "Local Man\u2019s Alleged Stolen Merchandise Spree Leads To More Charges, Victims - Caledonian Record",
+  "source": "Caledonian Record",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRUVtcTZOUGQ3cVpaUTB0LVNOQVpPYlQzYl8xLTlnblEydmFzZDJRTlhRMnlpZWZzRkNtX3NUMVBVVTAzbWV3OHAyZ3hTT3FfMU1Jc2t5YkFQTFRsaUxjOUNVT3diOTFva3FFZk5IYWtEeFZGaG1yNzNXVm1PTzFraV9pNWJkOGx2NjJzLVRsQW1QaExWbGxLTDUtZlBUbkpST0YyN1VkaUZYODFUWTZHZURaZDU2bmdoR1d4R3RUUnNXTWRFNEZrLTBQQklJaUJpcUctQUpMcmhUbGM1cnFWZnliU09qNkt6eGJMdmw1dy1aSmxWMnpwUlkyejg?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-7b2865a4820b",
+  "kind": "News",
+  "title": "Better Business Bureau scam alert: Free trial offers can lead to unexpected charges - herald-dispatch.com",
+  "source": "herald-dispatch.com",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQXzVLUkczRFMzVEthc0JYNG43QkNGOUI3UDRVSDh3dm1GY3FMdTU1dHBfdmxEZEprbGhab05aM1V5MlZyVUx2ZFNWdUJCVC1iTjB3M3F1c3phMW5ETGxrSlRrS3ZqVFY5dnc2YWJEWC1uSmlVOHNNeF93RlhrbVBmbHp6a1o2OURkU09hZGpLblpOdXlGZDNMQ2M0RG9wdHZhZkIydzNmTGNrTFFRNjZpUnJVeEVTbm9hSHRyajhsNDVwY2NmWUFVbFpxQ1JXWkRtVDFUVHJrd2lvRkVaQmdZUlViNm1CanJqZXBNZ2lzSmpCNllzQUxfS29PLWUxNUFfUnZvNGpfOUtiTkVTQXJsdWdkSFhlUQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-0790c736804f",
+  "kind": "News",
+  "title": "Man Charged With Threatening Jail Guard, Failing To Register As Sex Offender Amid Pending Rape Case - Caledonian Record",
+  "source": "Caledonian Record",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQLUtUUHFRdFVuMWlaNlhaOGF4YWZsUUJkbHJmU0NzU25Ncm1NY00wNkwxSGs1MXNZVWh1bVhFN2JTbnlfd1ZXNTJBazdIS2NDQVo2dk9hSG9XWVhnQWh1dXEtTjNZbGVMQ2hJMjdJVU91ZVo5bW9yS3haTGRKY1dJQ0RNOEVMQnhLMTl6TXV4REtMODRIeG02OHA1eU01TjNhNjVCMEZIbmV4V1NDTDRMWkNPTGw4cXFJNDd2VHhLYVVZQUU1VFZXT01yZkNmZndBcmlSNlUxeVlmVDA0b3ZaMXNFUlR1cGF4VzUxM0hXRUUwQUxfLVRZcXhhYnBrMkN4bllvZGFSbkJwc0lzNVR3VVdlV0RNUQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"sports betting\" indicted"
+ },
+ {
+  "id": "news-b710da409d94",
+  "kind": "News",
+  "title": "South Korean Telecom Fraud Syndicate Member Arrested in Angeles City - Daily Tribune",
+  "source": "Daily Tribune",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45TVJZQ2lNSEp3M0lpZkJnekEyUTZnbXlzdkVPcmRWSjJncHlpaGhJUlJ2ZFU2NGtoRS0yWmhhTkhUWXNfUk9qTHdiNXM2VVRvZ0N5YmtqSE1IS1NSTjMzcG5ieGNvZ3NheWV0RTRFNFRPZFMtVUxiaW9wYWtNdw?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"illegal gambling\" sports arrested"
+ },
+ {
+  "id": "news-77a69374d606",
+  "kind": "News",
+  "title": "325 most wanted persons among 858 arrested in CALABARZON - Daily Tribune",
+  "source": "Daily Tribune",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQTl4bEZIdjBJazhEVjJZSlBxUWJ4TC1hUHh4QTR0d3pwNl9XSHhCMkQyLTF3MzRuS2lWVnZFNVB0a1hOLW9kRmt1emlSbVVweEJNQ3c2U2lmdjNBWDhCMVdpbGU4UWFhSTlISFowSkRyMFd6MG5CWHdQYVVrVGpvZ1lFTXh2ejJrRVIyR09iWXZnS05k?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"illegal gambling\" sports arrested"
+ },
+ {
+  "id": "news-7d16c011bd84",
+  "kind": "News",
+  "title": "University High Band Booster volunteer faces multiple felonies following state police investigation - WV MetroNews",
+  "source": "WV MetroNews",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFVyTEREVWJIYXppQ19FMHZBRXhSdFN5QlhBYVIxaTVMQXNvSWZyY0ZaMHg1d3Y3cWpZZ0g3NnVKWjJGQ19rQmt5eHlTNXdWNW9LN2N6NnpDbUdTOUFtNTRBeFV1THprSXkxaXhYcWc4VGFlMkdfaDc5MzI1eU96NmJpNkhwdzMzTDFxOEI4TXQtbFotY2dvczc1OGo5bUdqRTNnTVBxcU94UW9PSGwwS1hZdnEyd0hJb0taV0tYTWd4VFlKb3RWT0pfVUV1R3JX?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach charged embezzlement"
+ },
+ {
+  "id": "news-ca02c1a6cae9",
+  "kind": "News",
+  "title": "Mayor of Iaeger arrested for alleged embezzlement, falsifying accounts - WOWK 13 News",
+  "source": "WOWK 13 News",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2NzOXFNOWYzRTA3QnhFREpKSHYwdldsempaWTNDMWlmWHoyNUZCSlZLRVh0Z3luRWE5ZThiM3pBSXMwRUZLUG10a1VNSEZOc3R0V0hjT1pxRHFPSFpmbVNDTHJzZWozcDRfdUVFNzhOTlBacmZPM3BmemhQN2lkWjZrNEJ2ZlR1NHVEMkZMWDhoZjhhTWtJdTNxVDg4UWU5ZDBFcFJVLURxdkt1YjRxaGhB0gG3AUFVX3lxTFBuQ2pWMHhGOTZVYUdVRUYyVlBwamMwZmZndE5yb1hyY0t2X09uTGYza3pWc0xMQU5sdE5wRzZEY2NRMEpObmZJSXdoZTN5MkU5TjA5RGgwTXY2VDJFbXBkWW9FUkZHbHVJeklVQXBDb2N6eS0wLVUyOTBiODk4THJsUFBDZmM2Nko2cU16cWxSVVdhLTlLTWx2YjJoRi1RdmgyM3NHaXJsQVJaYWFvRFVRRmFYYkJITQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach charged embezzlement"
+ },
+ {
+  "id": "news-4032f1c2e3db",
+  "kind": "News",
+  "title": "Former Rio Linda High Teacher Faces Theft Charges - Rio Linda Online",
+  "source": "Rio Linda Online",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1lWdFo3YjVhd1dWSXZyLUJjTWt2TVVwcGRHaVZZS2pvcno0ajFsaE5YYVpSNTZLWlE3bE0yLURuQnpVSVdtaEUzTHllbEpYcUFZRHB2RUZYV0dweDU3WDZvR3FNbWxYY00zX3RCWHNOX2JieXhiWE5WRTZXNDEyVW81aERpZGVN?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach charged embezzlement"
+ },
+ {
+  "id": "news-f5c425555073",
+  "kind": "News",
+  "title": "Former Junction City teacher arrested, accused of sexual assault - El Dorado News-Times",
+  "source": "El Dorado News-Times",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc25wYnB2S2dPRU9GcktHZHpaS0piN2ZWLVFsNDJkdW1sV1Z0M0xsZlc5VVZfM20wcjZFcjVNZnBXU04yWV9yRk1LNk5KRzVfWUsxSkJkNDRzWkVMYmlPb3AxYXZIVHZDYlE2QWstSXhONjA1UnMxWExxNmpCaHdJUlItU3FyNHZWZzFvb0RrZy1vTmJtTHJZQnBTSQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-7f414172b91d",
+  "kind": "News",
+  "title": "Former Lewiston High School Football Coach Sentenced to 10\u201325 Years in Prison for Child Sexual Abuse - Dailyfly News",
+  "source": "Dailyfly News",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODVwb2FKWFhVSEpFVU84WDl2dGlhTER6bHpvRU4tbjY2alJRNkFmaUpWanEwWHdRZHMxLWl2SHVLMzRyYnI2MHR4VDYxRnR6Z2IzR25KNjNMX0poTGZ0cnNfNjhaRjN6OFh4YTVyc3JsYWZwTjhPRTBmTGZxQWVMRUY2Um5SUVNzQnRyNEdfUkdzc2RTYzAwSTJFcHB3MEtxdlczZ3NtZXhaSFdZZWxKWHN0T3ZLQ0pFWGQzQmJfTFF4dGdIVTF0bU43MUREd0pCb1Jz?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-78bce5bad611",
+  "kind": "News",
+  "title": "Former central Ohio gymnastics coach indicted on sex crime charges - 10TV",
+  "source": "10TV",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORVo3bWxmRXhSZzZLQUt3UU9WRkZOTDk2N0dabG83c1dmcWNSaHRpdWJsVXJvbF9mNDRYRFVjVkhFVnFlbnJSUmRCQjgyN2F5bWduLXQ4WW5adXVHaVVsYzRLVEdvS1BvY01LMF9mSUhOZElFdjlCS0RuN0hYRFJxU01mT0NYeG1PMU9BUUt0bjdSNDQwN1BPMy1iamtobmZEcTNTbmR4SUJaQUx0N0RKaWczRm1ySnJSTS1PZ1pWQW52Z0x0OTBjSFpNbGlCZ1hDZ1VUaTFxSUdpRmJWQnA0ejZCemM?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-7ba6cf12fd5e",
+  "kind": "News",
+  "title": "Elkhart man accused of possessing child sexual abuse material - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkRfa2wxUGtnVEpndWRnQ3VveTg2NDZBSlBMd2VfVmNjUm1OdGpzc1pMbl85aGRrYWhBRE5QTjZjSW1Hb1hHMUxfblN1c2h3N2dJTEZPVm9QV0RNOWE0M093c1RVVUFHMXBSZllCTDlMLTE1VkxfMjNWcHFBYzh0d2kzS0IyTVRNZzdObWlONVhSeDEtNkx0eEJyUXdlajY3VmV4VmZGb3M1S2dDSHZmUmVjSlI?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-da84693832ba",
+  "kind": "News",
+  "title": "Lewiston High School football sentenced to 10-25 years in prison for sexual abuse of a child - NonStop Local KHQ",
+  "source": "NonStop Local KHQ",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU1RXSklCS0ZEX0ctQ0drVkEybjhXdGNYMnVVeXJkZmlmaDNEb1ptcmxURURIdG91WXRUR2Z0d2Vnb1VVR2p6OVROcXRzdUY5REZvVWI4VElnRERLTU9UMUhFUUhjWmZIUk1pVlZSQ3NMWW9ScTdkbldYazF4YWpnWVhRSkt5eU5kem9ZOEZST3phQU55TG9xbnIxd1ZGajdPMklyNmFJX2pscXV2LUYzbnZQc3QtTDFaQTZPdk5aa05aQlY1Ymc3TEZrc3U0Sm9zWnFnWUo5NXZZaFFMbGJmd2UweHl4dHp5a3BMS0ZLUFA?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-7db27c947f78",
+  "kind": "News",
+  "title": "Pierce County Sheriff's Office arrests man after child dies from self-inflicted gunshot wound - Hudson Star Observer",
+  "source": "Hudson Star Observer",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPLURuOEE2cUJJZjVYWnFrcklRM3V6MVRkenhLdHhIWjhLSERicTMxbFRneC1OUkhZeW5wSXpoZUlXN2RpbFNRNGRPWGk4c1JvaHJjNXdXNUNob2FnU3BVV1p0WjY3Yk1PTS1Ic2JsVUcwTURqdWs5WVNFX0lnaWZRUzJURVp4OEtZczA4VWI4UFFUU1RQb2J4djgxVWV0YVI4bTBJUDV2S1hDN1htZ0JOS3ZId0NTZXdmNDRjVjNkMEJFM2VkNUV3TzM5VXdfZmczN3hSaDhJSHFXbzhrT21FZ19ySm1oWWprdjFaTndFekRpa0doSlpJOHBBSDBPcmFqUWtPYldMdHdPQQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-7e530c113bb4",
+  "kind": "News",
+  "title": "Texas district attorney declines to prosecute Christian authors Seth and Heather Thompson Day - The Roys Report",
+  "source": "The Roys Report",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTzhlMktUeUZkMktGa3JDSXdOSWdpN21pdkdQSThSc1FyZ1ctbjZpU0d5TU5GRFVxZVhOZzZuUk9uR21VZFNOSjEtRnFCOWN2TnZIOVhDTFQxTTFza2tORlRhUi1pa0hjbmtVV3JGVFhxMmlNdTJWc05aVkxLV3BhSTR4bHdhSThBc2I1bmxkcGpKLU1qS3NyazlSSnFOeEgzVDdhYmdfQmprZ0ZUbWtZeTV4ZGt2TUth?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-b04d9a60664b",
+  "kind": "News",
+  "title": "Former Alaska youth sports coach sentenced to 15 years on sexual abuse charges - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONDAxcVFUamxFZGZWWExfcEVsbmR4Z3o2M29mV3BfUGZ5OUxvX0MwbkpIMDhPNElzbkJRVjF1THlpQjR1RjVBQk1DTXNFdTJPaDd1UHdxeFZCSU5XUnNXYU5nSjEtUHJpWFljTkVPTmlFdzN0NkJZanZxSVFmUXdCWllGWk9vTUtiTkg1Q3hRRzlMX3Y5eS1CSzNodGZsbGZtSGhPSTU3WUJ5RXJJMkxLdEdSTExpTGNNQkstZHJtQXdNd3hWWjRuVGlXUEU4TExybFR1VkZ0cEhPd3hFMm5V?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-8ed7919d1519",
+  "kind": "News",
+  "title": "Well-known English cricket personality spikes drink, sexually assaults woman | The man is reportedly in his 40s | Inshorts - Inshorts",
+  "source": "Inshorts",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUEJtUkRPSWJvRGc4enlKOUQwOHFwVF9oRGQyU3ZYbDhldmZ5Um0xcmNDSk1GeFlJM25pWW1mejQ5MVozRWNyYUlPMW5LU1EyUmx5R19GX1pVT3VFYWl0a2VCMjlkWWctaXBocllIbWdXNXM0VThDQVRJQWRmc0hJY0U1ay1MU1hMaGdhRGdkdFdCRS1sbEl5UW5KOFV0MWNYZWxoWHdJWGtyT25Pa2NKaFA0cFZrcmpZYlp30gHAAUFVX3lxTFBESmtsVVJ4RDMxX0JwNmx0c19GRUpYUk43U3hoQjNnZmNPMEFKWEhuUVNvQUJEb2RhdFlzTF95Z0ZjUGFPVnZkUjF6NVFwblRQdVZXQm1HM1htZDIzcU5zVHA3MGZrVUJYZG5qRm9WdldYVWNxMFdtRVlfQlQwU0otYkZsNWVWdkVjenpIb1RxWTF0ZEJDNVZpTEhrVHhDMDhpbVZXa1JXNGVIYWdSbjBfQ0xfQ3JuUXpScVhaN0ZreQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "umpire assaulted charged"
+ },
+ {
+  "id": "news-ba0f1d80b4f5",
+  "kind": "News",
+  "title": "Couple now faces felony charges after fight at Sugar Land youth softball game - Click2Houston",
+  "source": "Click2Houston",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMkZQTXhHckNCR3B0eHJCVFFQLVA1cDlwMndMQ21nRy1yem5jUms1R3BCZ2wzQnF6Y2xMSFh4UGFMVEtmZ21vNFVYc1VxOFptU1FHdUkzTlljMG40RFFrejhneldpdjNFLXZtUWgwcTBXVkxWX0U5QzFiMkd2R1A0U2oydjFFY213VGIyajM0Y3BEXzd3XzY3V1cybVdXdzhwdGdCcE93WjV0elo2SkYwUTFvNmZlaEVwdjFzN0hydDRHU0MwbWtsQmhn?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-30T15:21Z",
+  "query": "fans arrested brawl game"
+ },
+ {
   "id": "news-726341f3ed85",
   "kind": "News",
   "title": "Suspect arrested after fight leads to deadly stabbing near downtown Orlando - WFTV",
@@ -318,6 +778,26 @@
   "published": "2026-12-29",
   "found": "2026-12-29T21:41Z",
   "query": "fans arrested brawl game"
+ },
+ {
+  "id": "news-fa9b70333d97",
+  "kind": "News",
+  "title": "Cape Coral man sentenced in fatal overdose, racketeering cases - The News-Press",
+  "source": "The News-Press",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNExoRDZvY2drOGhmV1hTYzNWUnZJZ3lhRlFwQnNab1lVbGVLV2NYRDFKYWo0YTYwT0JjS1ZycW5XWVgwNVlNSGNUSk5VZndjc0NiS1N1QVZFVmdnVUt0MEpQYjVtcy1iaEtyZkJQWGRLSWNWWmRMal95cFIzZUIybXdhVGxIZzY0bjRXeDc5dUhhbzR3b0RLcEtsTV9rb0xqZTIzdnJIMlp0Sy1VekFtcGw4Rm9odw?oc=5",
+  "published": "2026-12-28",
+  "found": "2026-12-30T15:21Z",
+  "query": "\"athletic director\" charged"
+ },
+ {
+  "id": "news-3fd5a35c60b5",
+  "kind": "News",
+  "title": "Man charged with using AI to make nude photos of minors - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaW1HdmlLTG5hdUJLTDhibEtRb0ZXVlRnZUJ5dmdpRk00enVIbE9kMFFxaTN1eUdza3gxSnJiWmE4LUlNUGdCSVF4VkZRWFRwVUVsalJVZ01XcXlhZ3hjX25TUWVNdkdhUnF2Uzd2alIyc3NGNGNPVUZ2U0k3Mlc3LTM3NFpYSUwyWmpHODFfT3cyQ0FNT3BRblVRT3dlcFVLOUI0V1AtRnU2aWcwcThHNnR1UVJWQQ?oc=5",
+  "published": "2026-12-28",
+  "found": "2026-12-30T15:21Z",
+  "query": "coach arrested \"sexual abuse\""
  },
  {
   "id": "news-d3def1f93790",

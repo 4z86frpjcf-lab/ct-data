@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:40Z",
+ "updated": "2026-12-30T15:19Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-12",
@@ -53,12 +53,12 @@
    "latest_summonses": [
     {
      "time": "2026-12-12T23:53",
-     "offense": "Littering",
+     "offense": "Open container consumption of alcohol on streets",
      "area": "Bronx"
     },
     {
      "time": "2026-12-12T23:53",
-     "offense": "Open container consumption of alcohol on streets",
+     "offense": "Littering",
      "area": "Bronx"
     },
     {
@@ -80,7 +80,7 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-29T21:40Z"
+   "collected": "2026-12-30T15:19Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-20",
@@ -156,7 +156,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-29T21:40Z"
+   "collected": "2026-12-30T15:19Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-28",
@@ -177,12 +177,12 @@
    "change_pct": -16.5,
    "offenses": {
     "Trespass": 23,
-    "Shoplifting": 18,
+    "Shoplifting": 19,
     "Possession of Drug Paraphernalia": 7,
-    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 4,
+    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 6,
+    "Interference with Public Official": 5,
     "Open burning prohibited": 4,
-    "Interference with Public Official": 4,
-    "Everything else": 41
+    "Everything else": 37
    },
    "typical_fine": null,
    "top_areas": [
@@ -233,7 +233,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-29T21:40Z"
+   "collected": "2026-12-30T15:19Z"
   }
  }
 }
