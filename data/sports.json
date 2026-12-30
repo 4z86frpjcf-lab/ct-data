@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-30T15:21Z",
+ "updated": "2026-12-30T19:09Z",
  "log": {
   "since": "2025-12-30",
-  "events_12m": 58,
-  "cases_12m": 39,
-  "people_charged_12m": 75,
-  "events_30d": 13,
+  "events_12m": 61,
+  "cases_12m": 42,
+  "people_charged_12m": 78,
+  "events_30d": 16,
   "by_category": {
    "Betting and game-fixing": 16,
    "Doping and drug trafficking": 6,
    "Fraud and corruption": 17,
-   "Violence at games": 3,
-   "Abuse in sport": 16
+   "Violence at games": 4,
+   "Abuse in sport": 18
   },
   "by_stage": {
-   "Arrested or charged": 22,
+   "Arrested or charged": 24,
    "Pleaded guilty": 19,
    "Convicted at trial": 4,
-   "Sentenced": 13
+   "Sentenced": 14
   },
   "by_level": {
    "Professional": 16,
    "College": 9,
-   "High school": 7,
-   "Youth": 18,
+   "High school": 8,
+   "Youth": 20,
    "Amateur or other": 1,
    "Not specific": 7
   },
   "by_sport": {
    "Basketball": 19,
    "Multiple": 5,
-   "Gymnastics": 4,
+   "Gymnastics": 5,
+   "Softball": 4,
    "Bodybuilding and fitness": 4,
-   "Softball": 3,
-   "Football": 3,
+   "Football": 4,
    "Youth sports club": 3,
    "Motocross": 2,
    "Sports betting": 2,
@@ -44,8 +44,8 @@
    "Florida": 6,
    "New York": 6,
    "Maryland": 5,
+   "Texas": 5,
    "Missouri": 4,
-   "Texas": 4,
    "California": 3,
    "Louisiana": 3,
    "Massachusetts": 3,
@@ -133,11 +133,47 @@
     "Betting and game-fixing": 5,
     "Doping and drug trafficking": 0,
     "Fraud and corruption": 2,
-    "Violence at games": 2,
-    "Abuse in sport": 4
+    "Violence at games": 3,
+    "Abuse in sport": 6
    }
   },
   "latest": [
+   {
+    "date": "2026-12-29",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Gymnastics",
+    "level": "Youth",
+    "state": "Ohio",
+    "place": "Upper Arlington",
+    "people": "1",
+    "summary": "A former gymnastics coach was indicted on 13 counts including sexual battery and grooming involving a teenage gymnast he had trained since early childhood.",
+    "source_url": "https://www.whio.com/news/local/ohio-gymnastics-coach-indicted-13-counts-including-sexual-battery/KWZJIGW3EZFXVBEFYI42RZZE6M/"
+   },
+   {
+    "date": "2026-12-29",
+    "stage": "Arrested or charged",
+    "category": "Violence at games",
+    "sport": "Softball",
+    "level": "Youth",
+    "state": "Texas",
+    "place": "Sugar Land",
+    "people": "2",
+    "summary": "A grand jury upgraded assault charges to felonies against two parents accused of attacking other parents during a youth softball game.",
+    "source_url": "https://abc13.com/story/grand-jury-upgrades-charges-filed-parents-brawl-during-softball-game/20202855/"
+   },
+   {
+    "date": "2026-12-28",
+    "stage": "Sentenced",
+    "category": "Abuse in sport",
+    "sport": "Football",
+    "level": "High school",
+    "state": "Idaho",
+    "place": "Lewiston",
+    "people": "1",
+    "summary": "A former junior varsity high school football coach was sentenced to 10 to 25 years in prison for sexually abusing players on the team he coached.",
+    "source_url": "https://kxly920.com/2026/12/29/lewiston-high-school-football-coach-sentenced-to-prison-for-child-sexual-abuse/"
+   },
    {
     "date": "2026-12-24",
     "stage": "Pleaded guilty",
@@ -281,45 +317,45 @@
     "people": "3",
     "summary": "A jury convicted two former major-league pitchers and a third man of rigging individual pitches for bettors, bribery in sporting contests and money laundering.",
     "source_url": "https://www.justice.gov/usao-edny/pr/two-cleveland-guardians-baseball-players-and-third-individual-convicted-sports-betting"
-   },
-   {
-    "date": "2026-12-02",
-    "stage": "Sentenced",
-    "category": "Abuse in sport",
-    "sport": "Gymnastics",
-    "level": "Youth",
-    "state": "Missouri",
-    "place": "St. Louis",
-    "people": "1",
-    "summary": "A former gymnastics and cheer coach was sentenced to 30 years in prison for grooming two 13-year-olds he met through his programs.",
-    "source_url": "https://www.justice.gov/usao-edmo/pr/former-gymnastics-cheer-coach-sentenced-30-years-prison-sexual-activity-two-13-year"
-   },
-   {
-    "date": "2026-11-19",
-    "stage": "Sentenced",
-    "category": "Betting and game-fixing",
-    "sport": "Basketball",
-    "level": "College",
-    "state": "Pennsylvania",
-    "place": "Philadelphia",
-    "people": "2",
-    "summary": "Two former Division I players were sentenced for taking bribes to shave points in NCAA men's games.",
-    "source_url": "https://www.justice.gov/usao-edpa/pr/two-former-division-i-athletes-sentenced-roles-bribery-and-point-shaving-scheme-fix"
-   },
-   {
-    "date": "2026-11-19",
-    "stage": "Arrested or charged",
-    "category": "Doping and drug trafficking",
-    "sport": "Bodybuilding and fitness",
-    "level": "Not specific",
-    "state": "Louisiana",
-    "place": "New Orleans",
-    "people": "4",
-    "summary": "Four members of a multistate steroid-trafficking organization were indicted on federal drug conspiracy charges.",
-    "source_url": "https://www.justice.gov/usao-edla/pr/members-multistate-steroid-trafficking-organization-indicted-drug-conspiracy"
    }
   ],
   "latest_all": [
+   {
+    "date": "2026-12-29",
+    "stage": "Arrested or charged",
+    "category": "Abuse in sport",
+    "sport": "Gymnastics",
+    "level": "Youth",
+    "state": "Ohio",
+    "place": "Upper Arlington",
+    "people": "1",
+    "summary": "A former gymnastics coach was indicted on 13 counts including sexual battery and grooming involving a teenage gymnast he had trained since early childhood.",
+    "source_url": "https://www.whio.com/news/local/ohio-gymnastics-coach-indicted-13-counts-including-sexual-battery/KWZJIGW3EZFXVBEFYI42RZZE6M/"
+   },
+   {
+    "date": "2026-12-29",
+    "stage": "Arrested or charged",
+    "category": "Violence at games",
+    "sport": "Softball",
+    "level": "Youth",
+    "state": "Texas",
+    "place": "Sugar Land",
+    "people": "2",
+    "summary": "A grand jury upgraded assault charges to felonies against two parents accused of attacking other parents during a youth softball game.",
+    "source_url": "https://abc13.com/story/grand-jury-upgrades-charges-filed-parents-brawl-during-softball-game/20202855/"
+   },
+   {
+    "date": "2026-12-28",
+    "stage": "Sentenced",
+    "category": "Abuse in sport",
+    "sport": "Football",
+    "level": "High school",
+    "state": "Idaho",
+    "place": "Lewiston",
+    "people": "1",
+    "summary": "A former junior varsity high school football coach was sentenced to 10 to 25 years in prison for sexually abusing players on the team he coached.",
+    "source_url": "https://kxly920.com/2026/12/29/lewiston-high-school-football-coach-sentenced-to-prison-for-child-sexual-abuse/"
+   },
    {
     "date": "2026-12-24",
     "stage": "Pleaded guilty",
@@ -1017,9 +1053,9 @@
     "source_url": "https://www.justice.gov/usao-mdfl/pr/sports-agent-indicted-embezzling-hundreds-thousands-dollars-clients"
    }
   ],
-  "total_logged": 58,
-  "pending_review": 119,
-  "last_review": "2026-12-27T19:09Z",
+  "total_logged": 61,
+  "pending_review": 0,
+  "last_review": "2026-12-30T19:09Z",
   "categories": [
    "Betting and game-fixing",
    "Doping and drug trafficking",
