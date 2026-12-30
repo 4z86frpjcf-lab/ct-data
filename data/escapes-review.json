@@ -863,5 +863,140 @@
     "decision": "rejected",
     "reason": "outside the US (South Africa)",
     "at": "2026-12-28T18:46Z"
+  },
+  "1bced89763c7": {
+    "decision": "confirmed",
+    "incident_id": "2026-LA-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "3f4b23ab88ab": {
+    "decision": "duplicate",
+    "incident_id": "2026-LA-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "31db8f4027ee": {
+    "decision": "duplicate",
+    "incident_id": "2026-LA-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "1aea76b12fb1": {
+    "decision": "confirmed",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "7e4fb50ac639": {
+    "decision": "duplicate",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "68851acd3eb3": {
+    "decision": "duplicate",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "27867c2cc096": {
+    "decision": "duplicate",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "8ce6152f81b1": {
+    "decision": "duplicate",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "4c18e4223fa4": {
+    "decision": "duplicate",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "3f5a44213bee": {
+    "decision": "duplicate",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "9aec0edf5490": {
+    "decision": "duplicate",
+    "incident_id": "2026-OH-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "c0ef86b0048c": {
+    "decision": "confirmed",
+    "incident_id": "2026-ID-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "dc107eea167f": {
+    "decision": "duplicate",
+    "incident_id": "2026-ID-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "195b19d2632f": {
+    "decision": "duplicate",
+    "incident_id": "2026-CA-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "5f97bf567b52": {
+    "decision": "duplicate",
+    "incident_id": "2026-CA-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "ac9efd7f5ae0": {
+    "decision": "duplicate",
+    "incident_id": "2026-CA-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "dfaa15d25044": {
+    "decision": "duplicate",
+    "incident_id": "2026-CA-001",
+    "at": "2026-12-30T18:49Z"
+  },
+  "ab6efb5d84b9": {
+    "decision": "rejected",
+    "reason": "outside the US (Bangladesh)",
+    "at": "2026-12-30T18:49Z"
+  },
+  "a516416295dc": {
+    "decision": "rejected",
+    "reason": "not a custody escape (game)",
+    "at": "2026-12-30T18:49Z"
+  },
+  "d6893fe21848": {
+    "decision": "rejected",
+    "reason": "outside the US (Philippines)",
+    "at": "2026-12-30T18:49Z"
+  },
+  "1746f4f53d5b": {
+    "decision": "rejected",
+    "reason": "not a custody escape (entertainment)",
+    "at": "2026-12-30T18:49Z"
+  },
+  "682b31d06957": {
+    "decision": "rejected",
+    "reason": "historical/general feature, not a new escape",
+    "at": "2026-12-30T18:49Z"
+  },
+  "55f91338e9c9": {
+    "decision": "rejected",
+    "reason": "court ruling on an old escape, not a new escape",
+    "at": "2026-12-30T18:49Z"
+  },
+  "aa3012a4a8fa": {
+    "decision": "rejected",
+    "reason": "outside the US (India)",
+    "at": "2026-12-30T18:49Z"
+  },
+  "3a45648525dd": {
+    "decision": "rejected",
+    "reason": "outside the US (South Africa)",
+    "at": "2026-12-30T18:49Z"
+  },
+  "475e9c4cc416": {
+    "decision": "rejected",
+    "reason": "outside the US (Isle of Man)",
+    "at": "2026-12-30T18:49Z"
+  },
+  "ad872388a340": {
+    "decision": "rejected",
+    "reason": "outside the US (France)",
+    "at": "2026-12-30T18:49Z"
   }
 }
