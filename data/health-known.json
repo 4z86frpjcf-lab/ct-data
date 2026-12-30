@@ -1,0 +1,10 @@
+{
+  "issues": {
+    "crimes/detroit-mi": {"first_seen": "2026-12-30", "last_seen": "2026-12-30", "note": "Collector error every run since at least 2026-12-29: source returns HTTP 400 'Invalid query parameters'. Site keeps old data (through 2026-12-23, marked stale). Daily run still saves."},
+    "911/kansas-city-mo": {"first_seen": "2026-12-30", "last_seen": "2026-12-30", "note": "Stalled: data_through 2026-12-04, unchanged since at least 2026-12-24. Collector runs without error; the city's data portal has not added new calls."},
+    "crimes/los-angeles-ca": {"first_seen": "2026-12-30", "last_seen": "2026-12-30", "note": "Stalled: data_through 2026-12-11, unchanged since at least 2026-12-24. Collector runs without error; LAPD NIBRS dataset not updated."},
+    "arrests/austin-tx": {"first_seen": "2026-12-30", "last_seen": "2026-12-30", "note": "Stalled: data_through 2026-11-29, unchanged since at least 2026-12-24. Collector runs without error; Austin arrests dataset not updated."},
+    "verdicts+sentences/philadelphia-pa": {"first_seen": "2026-12-30", "last_seen": "2026-12-30", "note": "Watching: data_through 2026-10-30 (about 9 weeks behind; normal is about 7), unchanged since at least 2026-12-24. Collector runs without error."}
+  },
+  "checked": "2026-12-30T17:30Z"
+}
