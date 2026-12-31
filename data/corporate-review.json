@@ -3283,5 +3283,375 @@
     "at": "2026-12-30T19:45Z",
     "decision": "logged",
     "case": "nyc-medspa-fake-botox"
+  },
+  "news-72e0e2b7f53d": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Owner's $4.75M invoice fraud; under $10M (group c)"
+  },
+  "news-0224e6a42870": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-037bc8ee41c1": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "No new U.S. court step; executive returned to Brazil"
+  },
+  "news-d27f376e329f": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "CEO's $5.6M visa/PPP fraud; under $10M"
+  },
+  "news-20bb59f0edc7": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Owner's $4.75M invoice fraud; under $10M (group c)"
+  },
+  "news-dc6b4cd5d530": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Historical retrospective article, no new court step"
+  },
+  "news-7c3c4a33887e": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Historical retrospective article, no new court step"
+  },
+  "news-9f0e11549cbe": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-24c31149e8e3": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "South Korean law change, not a case"
+  },
+  "news-db12fe178892": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Bank directors charged with taking kickbacks to approve ~$4M loans; crime against their own bank, bank not charged"
+  },
+  "news-6506fe3cb9af": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Roundup feature, no new court step"
+  },
+  "news-2db60555e4c8": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Pardon, not a court step"
+  },
+  "news-8aaddb30b786": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Roundup feature, no new court step"
+  },
+  "news-1822c156aca8": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (South Korea)"
+  },
+  "news-1b76f0a2e1c7": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "duplicate",
+    "case": "gabriel-house"
+  },
+  "news-1cbf80b59ed8": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Individual launderer for criminal network; not shown to own/run the business"
+  },
+  "news-876281c0e430": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "CEO's $5.6M visa/PPP fraud; under $10M"
+  },
+  "news-7dc7d3f83a00": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "$1.9M COVID test kit fraud; under $10M"
+  },
+  "news-947e987c1f23": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (UK)"
+  },
+  "news-7f2598f206b2": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (South Korea)"
+  },
+  "news-f4f547474dbb": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-3be739bdf791": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "State law change, not a case"
+  },
+  "news-8b4d6ce31337": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Law firm commentary, not a case"
+  },
+  "news-277b0e768368": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Commentary on charges already logged (uncle-nearest)"
+  },
+  "doj-b82d41cb-71c": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Owner's $4.75M invoice fraud; under $10M (group c)"
+  },
+  "news-013172b739f1": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "CEO's $5.6M visa/PPP fraud; under $10M"
+  },
+  "news-9295ba1684a3": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-437845fa0419": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-23bf961ab697": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-961fd2e140f3": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-d91f56e7943e": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-60d347fbda71": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-7a1c29c684bb": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-6a45f7520111": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Not a U.S. corporate criminal case (Malaysia)"
+  },
+  "news-17a91140e78f": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-cd60412568bd": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-55b2ab75fa29": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-5849da2d3470": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-d576bb97634d": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Not a corporate crime; outside U.S."
+  },
+  "news-777ae2c098ac": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Owner's $4.75M invoice fraud; under $10M (group c)"
+  },
+  "news-de5b06922886": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-c63e4da41c58": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-6596da5c5091": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-f7fe4f4de7bb": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-c57b96e9c76f": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-f6132fb58650": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-44a899e8c8c4": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-af9458a1d1a7": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-b995395f244e": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-3583c6228e84": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-3f7b34b010c8": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-a05ca25cdec5": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (South Korea)"
+  },
+  "news-4f08b45afc09": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (South Korea)"
+  },
+  "news-9a4daa417eec": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Appeal/post-conviction litigation"
+  },
+  "news-9062e8eb72f3": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Appeal/post-conviction litigation"
+  },
+  "doj-8447748e-c97": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Drug trafficking, not corporate crime"
+  },
+  "doj-6d6dffce-d2e": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Not corporate crime"
+  },
+  "news-5d0f41807e22": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-f4840210be97": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "CEO's $5.6M visa/PPP fraud; under $10M"
+  },
+  "news-a9d197f63213": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-db02ce69880f": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-958015cbb75c": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-2194b7b859be": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-e5ef02b99526": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-405cdc2d2437": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-cc753011c4de": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-4a2be73a0e17": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-500e8cf5f28d": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-b52577bd7d0d": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-f2cc3de74705": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-f8bf401d6f6b": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-2b9ef357a749": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-f240a0b88d68": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
+  },
+  "news-e8be30615925": {
+    "at": "2026-12-31T19:38Z",
+    "decision": "rejected",
+    "reason": "Case outside the United States (Singapore charges against Megaspeed)"
   }
 }
