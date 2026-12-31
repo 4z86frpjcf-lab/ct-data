@@ -385,7 +385,7 @@ cincinnati-oh,2026-12-23,Theft or break-in,39
 cincinnati-oh,2026-12-23,Traffic,42
 cincinnati-oh,2026-12-23,Violence or threats,69
 cincinnati-oh,2026-12-24,Disturbance,80
-cincinnati-oh,2026-12-24,Other,212
+cincinnati-oh,2026-12-24,Other,213
 cincinnati-oh,2026-12-24,Theft or break-in,32
 cincinnati-oh,2026-12-24,Traffic,21
 cincinnati-oh,2026-12-24,Violence or threats,72
@@ -410,10 +410,15 @@ cincinnati-oh,2026-12-28,Theft or break-in,40
 cincinnati-oh,2026-12-28,Traffic,28
 cincinnati-oh,2026-12-28,Violence or threats,73
 cincinnati-oh,2026-12-29,Disturbance,76
-cincinnati-oh,2026-12-29,Other,179
+cincinnati-oh,2026-12-29,Other,180
 cincinnati-oh,2026-12-29,Theft or break-in,30
 cincinnati-oh,2026-12-29,Traffic,38
 cincinnati-oh,2026-12-29,Violence or threats,80
+cincinnati-oh,2026-12-30,Disturbance,73
+cincinnati-oh,2026-12-30,Other,210
+cincinnati-oh,2026-12-30,Theft or break-in,32
+cincinnati-oh,2026-12-30,Traffic,23
+cincinnati-oh,2026-12-30,Violence or threats,75
 kansas-city-mo,2026-11-19,Disturbance,199
 kansas-city-mo,2026-11-19,Other,146
 kansas-city-mo,2026-11-19,Theft or break-in,3
@@ -1264,6 +1269,11 @@ phoenix-az,2026-12-22,Other,505
 phoenix-az,2026-12-22,Theft or break-in,137
 phoenix-az,2026-12-22,Traffic,213
 phoenix-az,2026-12-22,Violence or threats,251
+phoenix-az,2026-12-23,Disturbance,275
+phoenix-az,2026-12-23,Other,492
+phoenix-az,2026-12-23,Theft or break-in,128
+phoenix-az,2026-12-23,Traffic,224
+phoenix-az,2026-12-23,Violence or threats,237
 san-francisco-ca,2026-11-19,Disturbance,13
 san-francisco-ca,2026-11-19,Other,9
 san-francisco-ca,2026-11-19,Theft or break-in,4

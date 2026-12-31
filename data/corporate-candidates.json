@@ -1,5 +1,45 @@
 [
  {
+  "id": "news-72e0e2b7f53d",
+  "kind": "News",
+  "title": "South Carolina trucking company owner pleads guilty in $4.75M invoice fraud scheme - TheTrucker.com",
+  "source": "TheTrucker.com",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcmxkX3hZaGtqYkFJTlhLOUtvN29Cdl9nNUQyNlR5dlN5d1R2NGFJYW1MZFRwR0VVTlJKUThCUlhULUpLUDZ0c0VfUFFiQ2lIV3FyZkw4al9MaC1JU3pwUFVoNHc0NnFWR2VPVUpJclBfZTJrTTFjaWlveXdSYnZJSnhqQjZDS2dkNEpZWWl1dU1iSWpGRDQxVkhyNHFkcnlZaTRyeGNvSTNhekFGQ3daVXNlc3g4Rkdvai1UUDRFbG5DS3FEVUp5MFVZSQ?oc=5",
+  "published": "2026-12-31",
+  "found": "2026-12-31T18:57Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-0224e6a42870",
+  "kind": "News",
+  "title": "Nvidia Tightens Grip on Chip Distribution as Singapore Charges Megaspeed Over 576 Servers - AD HOC NEWS",
+  "source": "AD HOC NEWS",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNGs4dk5KeEJNbEVvTkNybEQ4YUs2TTlST3VIV3pZeUVKdUpLUVZUSTJDQVRMTmdOVGhvTFY5ajVTSFdCUE9rSmVYX3dfU1JOZVFqYjdTZC1iRlVBRUlDdGladTJReXZRV2NSLUtLaUJSVjloeXNLRVY2LWFkcThPdVZwSENWMVRJaFV2bXgzbzNOc0huYzZ6ckJNZHJRQURLS0JLWXVKTFIyZDBFTVNxVmRERE9JYXNuUU5pZWtoVWZwQWVhRHBDUDYzYjVVYmNpel9SWC1Fa0VzdkF2ZER2Z1FmM1lGRHl0QjdOZzRRTG1hOVk?oc=5",
+  "published": "2026-12-31",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-037bc8ee41c1",
+  "kind": "News",
+  "title": "Executive charged in FIFA football probe now back in Brazil - Yahoo",
+  "source": "Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdUNIUVJGZmhHaWNqQUx1TXRfWWFvNC1WWF9qTlZIU1Q1dDc3VGdZcWFNUTZNSGllNFpoY3I3MGZRaDkwc1RBNFVGTFU2eVpJWHp4VEtQQVpfMEhaTjY4aG9UM3JCemRIcjVJTVp0SkFYNEx5dlJkckNGR1FMME9WWlI1VTgyZ0tYcGtSR3JNOWNvRmN4SlVtOFpnd0JkVm90?oc=5",
+  "published": "2026-12-31",
+  "found": "2026-12-31T18:57Z",
+  "query": "executive indicted fraud company"
+ },
+ {
+  "id": "news-d27f376e329f",
+  "kind": "News",
+  "title": "PerfectVIPs CEO pleads guilty in visa and pandemic loan fraud case - Traders Union",
+  "source": "Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUczLS10ckpvdFExaERORk9WQ2E5YWhoQmhjOU9TYkRiRFg5VjlieWVHa1o0Z1R1QmJHRUtvRjBkNm5WeVVWWUNaN0xCSTBpcG1oM2d6Wk81em9IVko3Z05nZVFJZ3JWam1vZ2pMMW1sM0lfbDZKeHRnalJNNkV0X0tHMFZsN2d2Z05rb0pZT3BKVmdQcHFBRE9WVQ?oc=5",
+  "published": "2026-12-31",
+  "found": "2026-12-31T18:57Z",
+  "query": "CEO sentenced fraud company"
+ },
+ {
   "id": "news-20bb59f0edc7",
   "kind": "News",
   "title": "Brian Enell Trucking Fraud: $4.75M Fake Shipments, Guilty Plea in SC - www.mcgoo.com.au",
@@ -358,6 +398,148 @@
   "published": "2026-12-30",
   "found": "2026-12-30T15:23Z",
   "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "doj-b82d41cb-71c",
+  "kind": "DOJ press release",
+  "title": "Lexington Trucking Company Owner Pleads to False Statements and $4.75 Million Shipping Invoice Fraud Scheme",
+  "source": "Federal Bureau of Investigation (FBI), USAO - South Carolina, U.S. Trustee Program",
+  "link": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "match": "Company Owner Plead",
+  "teaser": "",
+  "body": "Columbia, S.C. \u2014 Brian Marshall Enell, 59, of Lexington, has pleaded guilty to wire fraud and false statements in relation to a federal bankruptcy proceeding. As the owner and operator of BME Trucking Inc., Brian Enell was responsible for shipping fiberoptic cables and the returnable reels used to ship them. From January 2019 through July 2023, Enell engaged in a scheme to defraud one of BME's customers (the \u201cVictim Business\u201d), by billing for reel-return shipments that never occurred. To carry out the scheme, Enell submitted fraudulent bills of lading and invoices falsely representing that BME had transported hundreds of empty steel reels from the Victim Business customers back to the Victim Business facilities. In truth, the shipments that Enell billed for never occurred. Enell initiated false shipping requests, used forged signatures, and fabricated shipment information to make the deliveries appear legitimate, and submitted the fraudulent invoices for payment. He then used a factoring company to obtain immediate payment on the false claims. During the scheme, Enell billed for purported shipments completed by a driver who was deceased, a former driver who no longer worked for BME, and an individual who was never a commercial driver. Through the scheme, Enell and BME fraudulently obtained approximately $4.75 million from the Victim Business by billing for non-existent shipping services. After the fraud was discovered, Enell filed for Chapter 7 bankruptcy protection. In documents submitted to the U.S. Bankruptcy Court under penalty of perjury, Enell made multiple false declarations in his bankruptcy filings, including by understating assets and income, misreporting bank account balances, and by falsely denying an interest in a family trust. Enell\u2019s false declarations concealed assets and financial interests that creditors were entitled to evaluate in the bankruptcy proceeding. \u201cBankruptcy relief depends on honesty and transparency,\u201d said U.S. Attorney Bryan P. Stirling. \u201cAfter defrauding a customer out of millions of dollars, Brian Enell attempted to conceal assets and financial interests from the court and his creditors. This guilty plea reinforces that fraudulent criminal conduct, whether in business dealings or bankruptcy proceedings, carries serious consequences.\u201d \u201cThis case highlights the tremendous harm that fraud schemes can inflict on businesses and the trust essential to commercial relationships,\u201d said FBI Columbia Special Agent in Charge Anish Shukla. \u201cFor years, Enell used fraudulent records, false invoices, and deceptive business practices to obtain millions of dollars for services that were never performed. He then attempted to conceal assets through false statements in bankruptcy proceedings. Through the dedicated efforts of the FBI and our law enforcement partners, he has been held accountable, reinforcing our commitment to protecting businesses, safeguarding the integrity of the financial system, and pursuing those who seek to pro"
+ },
+ {
+  "id": "news-013172b739f1",
+  "kind": "News",
+  "title": "Indian-origin CEO pleads guilty to visa fraud in US - People Matters - HR News",
+  "source": "People Matters - HR News",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlJzb3ZzeEFXZUxlTUYwU0ZXWW9iM1hadno2ZWpvZDZIZVZSQjJLYW81c2pGeGhQTGxUV0FmWEEtSnhHTGdXdGlxUGt4ZXVXNl9aT2FaWW9hek9lRE80SDhETXpHWjRKeDVMby1LWS14UFVkTi1nUXQxRTI4SmxlR0xLWE1LaV9vQXVlY21tNEZxcHpfa2Nkbl9xRndBalhnMFZzT2FZbGlvZ3dP?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-9295ba1684a3",
+  "kind": "News",
+  "title": "Megaspeed charged in Singapore - Northwest Arkansas Democrat-Gazette",
+  "source": "Northwest Arkansas Democrat-Gazette",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wdmdpejNJNUc0NUdSWEVpYjhLQlYtd3NabnBrRk44Rm03cUtvZ21Lb01kTmVra1NpLUJKYnlYU0ZvYklINGdwS3FsaWxrWm9fclI5bDVUUmZDMkM3UDVub1Vmb3hDQkhJSDItSC1kX3BaRm9VUXd6Zm9LTFRpX2M?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-437845fa0419",
+  "kind": "News",
+  "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case - Data Center Knowledge",
+  "source": "Data Center Knowledge",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3ZoUXBwV0EtTmh1QTdKRUJwWHppelJwLW5JdFcxZ2R1ajBaLUoxMHl5ZHhWRE5lMG8xNTRIRGhQMUhLQzg3am1RU3VBeGt4S0NqN2NKVnc2OU02V1FtT1lFbmdZLTJpRlQwNW9BWFlVTC13cUZxTG9QSDdpLTA0VDlVa01pbnI2LVEwaDJCTmFfaVNZNmFwbHVWdnBzZHlmbi1HZTl0YjM1dWVIb3JMS2V2Tmg?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-23bf961ab697",
+  "kind": "News",
+  "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling - The Washington Post",
+  "source": "The Washington Post",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtWMHl5alZPa3k0ZEVjMTIzRlVBQ3hILTg3OEN5cHBPRUZZd3lteXdGOEZBQ0pVak4xc0ZIbXJYS3JBZEVPZTgwcF9nTm9ORjJOMlYzUnQ5Q3BUMnFpaTM1Y0F0YkhSZzM4Y3FyRWFGaElhNG42S3NlR0o0ekVkaHpzN0w1NnpvTGx6N1pHWWVfM1c3MWRqOW5GNFJ5VFB1b3lvbVJIZElJcG1HSy1v?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-961fd2e140f3",
+  "kind": "News",
+  "title": "Singapore charges Megaspeed over 576 Nvidia servers worth $162m - PPC Land",
+  "source": "PPC Land",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUdQMHJiblAzYmc3bUtpWlNiS3p4c3lNbjF1Szl2NWlFd0pnbTByN0RaOXlPY01LbzJRX2tvZGZ1eWtEajNwYV9aaUpDSVQ3anFUMGhoTW9QbkhOYjJNY3JkYkRVWDV2S1VtMlhXNV91VkxyRzg0T2xSSFUtMVgzWFFUdDlwZkE?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-d91f56e7943e",
+  "kind": "News",
+  "title": "Megaspeed Server Charges Target 576 Nvidia Systems - remio",
+  "source": "remio",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMEtJeVFFcThLa2gwbUlmVGdvaUUwMmlWbzJGSU1sRTdlT2NNTHI0a0xnMk0yTEFycDdzWElway1jWDVCU2syTGh0YVJPVHZFZ1E0QXVUenVXN1R6TURTNEJZd240VjlTaTNxUV9jR0d4QU80ZDA4WHA4ZVYzemllRF9LU3g1WWs?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-60d347fbda71",
+  "kind": "News",
+  "title": "Singapore Charges Megaspeed Over Resale of 576 Servers With Nvidia Chips - WinBuzzer",
+  "source": "WinBuzzer",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdC1OR1ZPWEdTVEw1eEdBWjhIeVZ1YkdwUkpLN2JXRDVEZlFYY0dJMGdLdjJLemJjelU2UVR2NXF6aWUxUmo3N3cyUzdZcTRpNHgwUVZ2UnFWSFB4Q2JnSkl0UUtUa05yTS0zRHFTb1FmODZEc2dXbEljUWZVZ2xvNUQxeDM4ekpNUmNGV2hDb3ZIUjFpOGZ2bFlrbHd1SU4zTzJWdEVQT1NUZFd6WXZNMGNraw?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-7a1c29c684bb",
+  "kind": "News",
+  "title": "Singapore charges Megaspeed over alleged illegal Nvidia AI chip transfers - ET CIO SEA",
+  "source": "ET CIO SEA",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN1gyd2syOGRta0x0OFJGWTRrdl8xczNqbFMyZEJyZmI4UjFORkI3X2VlaTA2WUxFNjlFbTdRaXpXTWNuYkZHNkVCdHZJRGdtNzlnMnpuYzVQb0N0RS1TVWl6WmhVT2hkTk9wSUllWUwybkNwY0gyOGVNdUlYZ1FiNnRlWklrS1daaWg4aGhBT3VRVmxfa3pCanRUNm5tazY4dXpfWHBvaG02cS1Sc3VkWUhONTNKS25XUFFQWW81MUJaRnpaUUE1elR3SHlFa3JrXzFVN2Z3?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-6a45f7520111",
+  "kind": "News",
+  "title": "Criminal Case Hits - Sarawak Tribune",
+  "source": "Sarawak Tribune",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wNzhTNnJQQktBMmw5bHQ0MzJFblVOck1RTld6YXZKaFZsTVlXQzhDUm9zSmUxdV95OU1udC1nM0NwZDZYVVowaDduT0w5dXNqaFQyMzNNLTRrMU1HekpV?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-17a91140e78f",
+  "kind": "News",
+  "title": "Singapore becomes first country to charge Megaspeed in NVIDIA chip smuggling case - varindia",
+  "source": "varindia",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1JNUDhBRGE3Q3BqZmNuLS1rVWZ3My1vUm5fV3M0SXRuaE5USlJ3TFBXTFJ4WUxHb29uQTlxT0dsZXV4dlVqLXJpYzF0QjZkS3paSTBBRjJLNnIzV1ZDMjhqelpwQVpmczh4QTd0U2ktN2w3cEp0WVVRNjVmTnphYWdHMEVXLS1TR1JxNk01VEdNTjJkN1JtTENQdElSMmJTczhqdU9sR3dDUTRSS2pXRg?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-cd60412568bd",
+  "kind": "News",
+  "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips - dailyasianage.com",
+  "source": "dailyasianage.com",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHVTZnpiNmRyTzc0RWdJMjNXQjZTQ2VvLWdZN2ZaTUZjTVJhalBYSEs4UVkydW40VDZMSnBSVVFBWHhNWUpNWkVaNDVuMlByLVE0RTN6WHhHNnprVEJXTllqRVFZbDZseWM5OTRxU0Q0RjhhQmdjaGpQNXBRUWRpUlN0QkktVEZSM2poTEdELUZzTEJqeC1IUEJ0NXVZYm5DSHNpSjFzZ25UQQ?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-55b2ab75fa29",
+  "kind": "News",
+  "title": "Singapore becomes first country to charge Megaspeed over alleged illegal transfer of 576 Nvidia-powered servers worth S$210M - The Independent Singapore",
+  "source": "The Independent Singapore",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcmRsSmE0QW1ZMElJTEVVVUlMR20wQ2JPU1AxUGVjc1NtdGxnRHdiQmJ4NHpkeWRnS2gtVmxYbXc2VUlraXcxd3RJVy1iTVhOSkExOW0wV1RQUUMyRElTanlpTUFUSWJCdzFtajJnYzREMjBJcUprd1NYYnhFU252ZU1xYTMxVDlnVERrUl93OXRidGI0UmRIRzg0TldmMTJJUjRXM0VKZkR5UFQ3bF9hZjE0SWNpNkl0RWFMSDZ3aTVtNVpta29DQlVhZER2TkphMHUtLWpVd0ZhUi1rT2VQZHFzM3U?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
+ },
+ {
+  "id": "news-5849da2d3470",
+  "kind": "News",
+  "title": "Megaspeed charged in Singapore over alleged transfer of Nvidia servers - London Daily News",
+  "source": "London Daily News",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHpKdVQ2cmNWQ2o1VEkwVm5VWXEtTV9ZR3lDNVlBZDNJeFlPWjJINlk3Rl9RcUpCRXp4Mi02bkU4WmxqQmFxdXBfdDJkZG5NWTVYbUYyZllLZEp4aDdERTR4ODJvSTZhMVhGOEI1M1dYS1J1ZWtQTGV3VnVtVC1BVkJVaXI5d1NuWFV4NTVrTXpMcVVNZG5JblFZa0RpLTRjVmc?oc=5",
+  "published": "2026-12-29",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
  },
  {
   "id": "news-d576bb97634d",
@@ -1398,6 +1580,40 @@
   "published": "2026-12-29",
   "found": "2026-12-29T21:43Z",
   "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "doj-8447748e-c97",
+  "kind": "DOJ press release",
+  "title": "Lincoln Man Sentenced to 10 Years for Possession with Intent to Distribute Methamphetamine",
+  "source": "USAO - Nebraska",
+  "link": "https://www.justice.gov/usao-ne/pr/lincoln-man-sentenced-10-years-possession-intent-distribute-methamphetamine-0",
+  "published": "2026-12-28",
+  "found": "2026-12-31T18:57Z",
+  "match": "incoln Man Sentenced",
+  "teaser": "Chase Larsen, 36, of Lincoln, Nebraska, was sentenced on December 4, 2026, in federal court in Lincoln, Nebraska, for possession with intent to distribute 50 grams or more of actual methamphetamine.",
+  "body": "United States Attorney Lesley A. Woods announced that Chase Larsen, 36, of Lincoln, Nebraska, was sentenced on December 4, 2026, in federal court in Lincoln, Nebraska, for possession with intent to distribute 50 grams or more of actual methamphetamine. United States District Judge Susan M. Bazis sentenced Larsen to 120 months\u2019 imprisonment. There is no parole in the federal system. After Larsen\u2019s release from prison, he will begin a 5-year term of supervised release. In December 2025, the Lincoln Police Department received information that Larsen was in possession of a large amount of methamphetamine and a firearm. Police also received information that Larsen stole a vehicle in Fremont, Nebraska, and drove it to Lincoln. On December 23, 2025, investigators went to Larsen\u2019s address and observed a Ford Taurus in the area. A VIN search confirmed that it was reported stolen out of Fremont. Fremont law enforcement provided a photo taken from surveillance video of the individual who stole the Taurus. Investigators recognized Larsen in the photo. Investigators who were watching Larsen\u2019s residence saw him leave the residence and walk toward the stolen Taurus. When officers contacted him, he took off running, taking off his jacket and backpack as he fled. After a foot pursuit, officers took him into custody. Officers recovered the jacket and found the key to the stolen Taurus in the jacket pocket. Officers searched the backpack and found 77 grams of methamphetamine, two meth pipes, and a scale with methamphetamine residue. Officers found a key fob, a bundle of $1,030 in U.S. currency, and a silver switchblade knife in Larsen\u2019s hat. Lab testing by the Nebraska State Patrol Crime Lab confirmed the presence of 66 grams of actual methamphetamine. The currency was forfeited to the United States. This case was investigated by the Lincoln Police Department and the Lincoln/Lancaster County Narcotics Task Force (LLCNTF)."
+ },
+ {
+  "id": "doj-6d6dffce-d2e",
+  "kind": "DOJ press release",
+  "title": "Alabaster Man Sentenced to More than 21 Years in Prison for Child-Exploitation Crimes",
+  "source": "USAO - Alabama, Northern",
+  "link": "https://www.justice.gov/usao-ndal/pr/alabaster-man-sentenced-more-21-years-prison-child-exploitation-crimes",
+  "published": "2026-12-28",
+  "found": "2026-12-31T18:57Z",
+  "match": "labaster Man Sentenced",
+  "teaser": "",
+  "body": "BIRMINGHAM, Ala. \u2013 An Alabaster man has been sentenced for child exploitation crimes, announced U.S. Attorney Phillip W. Williams Jr. U.S. District Court Judge Madeline H. Haikala sentenced Andre Von Kopp, 45, to 262 months in prison. In September, Von Kopp pleaded guilty to sexual exploitation of children and possession of child pornography. Von Kopp is a native and citizen of Germany and was a legal permanent resident at the time of the offenses. According to the plea agreement, on February 20, 2025, investigators executed a search warrant for Von Kopp\u2019s residence where they seized 5 electronic devices. Examination of those devices revealed more than 23,000 images and videos of child pornography. Investigators also discovered a video of child pornography that Von Kopp produced. \u201cThis 21-year sentence sends a clear message that those who fuel the demand for child sexual abuse material will face severe consequences,\u201d said U.S. Attorney Williams. \u201cEvery time these images are viewed or shared, these victims are victimized all over again. I commend our law enforcement partners and federal prosecutors for their tireless efforts to hold this defendant accountable and their unwavering commitment to protecting our most vulnerable.\u201d \u201cChild sexual exploitation causes lasting harm to victims, and those who produce or possess child sexual abuse material will be held accountable,\u201d said Ellen Johnson, Acting Special Agent in Charge of HSI in Georgia and Alabama. \u201cThis sentence reflects the seriousness of these crimes and demonstrates our commitment to protecting children. HSI will continue working with our law enforcement partners to investigate these offenses, identify and support victims, and ensure offenders face justice.\u201d This case was brought as part of Project Safe Childhood, a nationwide initiative to combat the growing epidemic of child sexual exploitation and abuse launched in May 2006 by the Department of Justice. Led by U.S. Attorneys\u2019 Offices and Child Exploitation and Obscenity Section, Project Safe Childhood marshals federal, state, and local resources to better locate, apprehend, and prosecute individuals who exploit children via the Internet, as well as to identify and rescue victims. For more information about Project Safe Childhood, please visit Justice.gov/PSC . If you suspect or become aware of possible online sexual exploitation, please make a report with the appropriate authorities. To report an incident, you can call the Department of Homeland Security\u2019s Know2Protect Tipline at 1-833-591-KNOW (5669) or contact the NCMEC CyberTipline online at report.cybertip.org. Homeland Security Investigations and the Shelby County Sheriff\u2019s Office investigated the case. Assistant U.S. Attorney Daniel S. McBrayer prosecuted the case."
+ },
+ {
+  "id": "news-5d0f41807e22",
+  "kind": "News",
+  "title": "Singapore Charges Firm In Nvidia Spy Scandal With Plotting Illegal AI Chip Transfer - AOL.co.uk",
+  "source": "AOL.co.uk",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd0lPWFRyT0xzMzBiVnEwNWg2Q01Xa1hFQV90WTZqOVVyRG1lZ2hVd0FCRXE2UkkycWtwQzBGRHkyQlBxMGlMTDJvRklTMmo0UktlVUFBM1VNcGVPNGdyWFZhYk9kTHFoaDJqYy1YVnZjSU04ZkFMektldk9kdXFlRlVNMjA1dw?oc=5",
+  "published": "2026-12-28",
+  "found": "2026-12-31T18:57Z",
+  "query": "\"export controls\" company charged"
  },
  {
   "id": "news-f4840210be97",

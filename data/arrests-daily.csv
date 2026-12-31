@@ -1561,8 +1561,8 @@ montgomery-county-md,2026-12-01,Drunk or drugged driving,0
 montgomery-county-md,2026-12-01,Other,1
 montgomery-county-md,2026-12-01,Property,3
 montgomery-county-md,2026-12-01,Public order,0
-montgomery-county-md,2026-12-01,Traffic,2
-montgomery-county-md,2026-12-01,Violence,1
+montgomery-county-md,2026-12-01,Traffic,0
+montgomery-county-md,2026-12-01,Violence,0
 montgomery-county-md,2026-12-01,Warrant,0
 montgomery-county-md,2026-12-01,Weapons,0
 montgomery-county-md,2026-12-02,Drugs,1
@@ -1821,11 +1821,11 @@ montgomery-county-md,2026-12-30,Drugs,1
 montgomery-county-md,2026-12-30,Drunk or drugged driving,0
 montgomery-county-md,2026-12-30,Other,0
 montgomery-county-md,2026-12-30,Property,9
-montgomery-county-md,2026-12-30,Public order,2
+montgomery-county-md,2026-12-30,Public order,3
 montgomery-county-md,2026-12-30,Traffic,1
 montgomery-county-md,2026-12-30,Violence,1
 montgomery-county-md,2026-12-30,Warrant,0
-montgomery-county-md,2026-12-30,Weapons,0
+montgomery-county-md,2026-12-30,Weapons,1
 providence-ri,2026-11-09,Drugs,0
 providence-ri,2026-11-09,Drunk or drugged driving,0
 providence-ri,2026-11-09,Other,0
@@ -2426,9 +2426,9 @@ richmond-ca,2026-11-24,Other,2
 richmond-ca,2026-11-24,Property,2
 richmond-ca,2026-11-24,Public order,0
 richmond-ca,2026-11-24,Traffic,0
-richmond-ca,2026-11-24,Violence,2
+richmond-ca,2026-11-24,Violence,1
 richmond-ca,2026-11-24,Warrant,0
-richmond-ca,2026-11-24,Weapons,1
+richmond-ca,2026-11-24,Weapons,2
 richmond-ca,2026-11-25,Drugs,1
 richmond-ca,2026-11-25,Drunk or drugged driving,1
 richmond-ca,2026-11-25,Other,2
@@ -2891,9 +2891,9 @@ seattle-wa,2026-11-25,Weapons,0
 seattle-wa,2026-11-26,Drugs,0
 seattle-wa,2026-11-26,Drunk or drugged driving,3
 seattle-wa,2026-11-26,Other,1
-seattle-wa,2026-11-26,Property,5
+seattle-wa,2026-11-26,Property,6
 seattle-wa,2026-11-26,Public order,1
-seattle-wa,2026-11-26,Traffic,1
+seattle-wa,2026-11-26,Traffic,0
 seattle-wa,2026-11-26,Violence,17
 seattle-wa,2026-11-26,Warrant,3
 seattle-wa,2026-11-26,Weapons,1
@@ -2998,10 +2998,10 @@ seattle-wa,2026-12-07,Warrant,2
 seattle-wa,2026-12-07,Weapons,0
 seattle-wa,2026-12-08,Drugs,4
 seattle-wa,2026-12-08,Drunk or drugged driving,1
-seattle-wa,2026-12-08,Other,3
+seattle-wa,2026-12-08,Other,2
 seattle-wa,2026-12-08,Property,8
 seattle-wa,2026-12-08,Public order,8
-seattle-wa,2026-12-08,Traffic,0
+seattle-wa,2026-12-08,Traffic,1
 seattle-wa,2026-12-08,Violence,8
 seattle-wa,2026-12-08,Warrant,5
 seattle-wa,2026-12-08,Weapons,4
@@ -3140,11 +3140,11 @@ seattle-wa,2026-12-23,Traffic,0
 seattle-wa,2026-12-23,Violence,5
 seattle-wa,2026-12-23,Warrant,4
 seattle-wa,2026-12-23,Weapons,2
-seattle-wa,2026-12-24,Drugs,2
+seattle-wa,2026-12-24,Drugs,1
 seattle-wa,2026-12-24,Drunk or drugged driving,3
 seattle-wa,2026-12-24,Other,1
 seattle-wa,2026-12-24,Property,6
-seattle-wa,2026-12-24,Public order,2
+seattle-wa,2026-12-24,Public order,3
 seattle-wa,2026-12-24,Traffic,0
 seattle-wa,2026-12-24,Violence,7
 seattle-wa,2026-12-24,Warrant,6
@@ -3169,8 +3169,8 @@ seattle-wa,2026-12-26,Warrant,1
 seattle-wa,2026-12-26,Weapons,0
 seattle-wa,2026-12-27,Drugs,2
 seattle-wa,2026-12-27,Drunk or drugged driving,4
-seattle-wa,2026-12-27,Other,5
-seattle-wa,2026-12-27,Property,8
+seattle-wa,2026-12-27,Other,4
+seattle-wa,2026-12-27,Property,9
 seattle-wa,2026-12-27,Public order,2
 seattle-wa,2026-12-27,Traffic,0
 seattle-wa,2026-12-27,Violence,6
@@ -3185,3 +3185,12 @@ seattle-wa,2026-12-28,Traffic,0
 seattle-wa,2026-12-28,Violence,8
 seattle-wa,2026-12-28,Warrant,5
 seattle-wa,2026-12-28,Weapons,0
+seattle-wa,2026-12-29,Drugs,2
+seattle-wa,2026-12-29,Drunk or drugged driving,1
+seattle-wa,2026-12-29,Other,3
+seattle-wa,2026-12-29,Property,6
+seattle-wa,2026-12-29,Public order,1
+seattle-wa,2026-12-29,Traffic,1
+seattle-wa,2026-12-29,Violence,4
+seattle-wa,2026-12-29,Warrant,3
+seattle-wa,2026-12-29,Weapons,0

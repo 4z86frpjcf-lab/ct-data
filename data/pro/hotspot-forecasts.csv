@@ -1,13 +1,13 @@
 city,city_name,forecast_month,area,forecast_serious,forecast_violent,last_month,avg_last_12,vs_avg_pct,share_pct,typical_error_pct
-seattle-wa,"Seattle, WA",2026-12,North precinct,1093,102,1001,1053.2,4,32.0,6
-seattle-wa,"Seattle, WA",2026-12,West precinct,1004,134,917,908.7,10,29.4,6
-seattle-wa,"Seattle, WA",2026-12,East precinct,630,93,651,629.2,0,18.5,6
-seattle-wa,"Seattle, WA",2026-12,South precinct,382,62,442,430.2,-11,11.2,6
+seattle-wa,"Seattle, WA",2026-12,North precinct,1094,102,1006,1053.7,4,32.0,6
+seattle-wa,"Seattle, WA",2026-12,West precinct,1004,134,919,908.8,11,29.4,6
+seattle-wa,"Seattle, WA",2026-12,East precinct,630,93,652,629.2,0,18.4,6
+seattle-wa,"Seattle, WA",2026-12,South precinct,382,62,442,430.3,-11,11.2,6
 seattle-wa,"Seattle, WA",2026-12,Southwest precinct,305,30,304,308.2,-1,8.9,6
 san-francisco-ca,"San Francisco, CA",2026-12,South of Market,334,46,309,318.1,5,14.7,18
-san-francisco-ca,"San Francisco, CA",2026-12,Tenderloin,233,44,170,222.0,5,10.2,18
+san-francisco-ca,"San Francisco, CA",2026-12,Tenderloin,233,44,170,222.1,5,10.2,18
 san-francisco-ca,"San Francisco, CA",2026-12,Mission,222,35,220,247.7,-10,9.8,18
-san-francisco-ca,"San Francisco, CA",2026-12,Financial District/South Beach,144,14,131,147.8,-2,6.3,18
+san-francisco-ca,"San Francisco, CA",2026-12,Financial District/South Beach,145,14,131,147.8,-2,6.4,18
 san-francisco-ca,"San Francisco, CA",2026-12,Bayview Hunters Point,116,18,109,137.2,-15,5.1,18
 san-francisco-ca,"San Francisco, CA",2026-12,Nob Hill,84,12,55,74.6,12,3.7,18
 san-francisco-ca,"San Francisco, CA",2026-12,Marina,75,5,48,73.6,1,3.3,18
@@ -24,7 +24,7 @@ san-francisco-ca,"San Francisco, CA",2026-12,Chinatown,42,4,19,42.2,-2,1.8,18
 san-francisco-ca,"San Francisco, CA",2026-12,Noe Valley,42,0,30,46.9,-10,1.8,18
 san-francisco-ca,"San Francisco, CA",2026-12,Outer Richmond,42,3,33,49.0,-14,1.8,18
 san-francisco-ca,"San Francisco, CA",2026-12,Potrero Hill,42,1,36,47.1,-11,1.8,18
-san-francisco-ca,"San Francisco, CA",2026-12,Bernal Heights,38,10,37,48.1,-21,1.7,18
+san-francisco-ca,"San Francisco, CA",2026-12,Bernal Heights,38,10,38,48.2,-20,1.7,18
 san-francisco-ca,"San Francisco, CA",2026-12,Excelsior,32,6,35,39.3,-17,1.4,18
 san-francisco-ca,"San Francisco, CA",2026-12,Haight Ashbury,31,3,21,33.9,-10,1.4,18
 san-francisco-ca,"San Francisco, CA",2026-12,North Beach,30,5,32,32.7,-9,1.3,18
@@ -150,9 +150,9 @@ montgomery-county-md,"Montgomery County, MD",2026-12,Germantown,161,20,164,177.4
 montgomery-county-md,"Montgomery County, MD",2026-12,Montgomery Village,155,21,169,193.2,-20,12.1,11
 montgomery-county-md,"Montgomery County, MD",2026-12,Takoma Park,30,2,34,36.8,-18,2.4,11
 colorado-springs-co,"Colorado Springs, CO",2026-12,Stetson Hills division,345,66,341,318.2,8,27.4,14
-colorado-springs-co,"Colorado Springs, CO",2026-12,Gold Hill division,327,78,352,334.6,-2,26.0,14
-colorado-springs-co,"Colorado Springs, CO",2026-12,Sand Creek division,317,64,331,331.4,-4,25.2,14
-colorado-springs-co,"Colorado Springs, CO",2026-12,Falcon division,268,35,297,266.0,1,21.3,14
+colorado-springs-co,"Colorado Springs, CO",2026-12,Gold Hill division,328,78,355,334.8,-2,26.1,14
+colorado-springs-co,"Colorado Springs, CO",2026-12,Sand Creek division,317,64,330,331.3,-4,25.2,14
+colorado-springs-co,"Colorado Springs, CO",2026-12,Falcon division,269,35,298,266.2,1,21.4,14
 cincinnati-oh,"Cincinnati, OH",2026-12,Westwood,130,13,132,115.7,12,12.9,24
 cincinnati-oh,"Cincinnati, OH",2026-12,Downtown,73,4,104,78.8,-7,7.3,24
 cincinnati-oh,"Cincinnati, OH",2026-12,Over-the-Rhine,70,6,83,69.8,0,7.0,24
@@ -193,7 +193,7 @@ cincinnati-oh,"Cincinnati, OH",2026-12,Pleasant Ridge,7,2,10,9.5,-30,0.7,24
 cincinnati-oh,"Cincinnati, OH",2026-12,Riverside_Sedamsville,4,0,2,5.8,-34,0.4,24
 atlanta-ga,"Atlanta, GA",2026-12,Zone 5,313,52,263,305.2,3,20.8,8
 atlanta-ga,"Atlanta, GA",2026-12,Zone 6,265,36,249,287.2,-8,17.6,8
-atlanta-ga,"Atlanta, GA",2026-12,Zone 1,250,79,239,244.0,2,16.6,8
+atlanta-ga,"Atlanta, GA",2026-12,Zone 1,250,78,238,243.9,2,16.6,8
 atlanta-ga,"Atlanta, GA",2026-12,Zone 2,221,25,210,220.5,0,14.7,8
 atlanta-ga,"Atlanta, GA",2026-12,Zone 3,217,56,211,218.5,-1,14.4,8
 atlanta-ga,"Atlanta, GA",2026-12,Zone 4,211,63,168,223.2,-6,14.0,8
@@ -212,14 +212,14 @@ minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 5,372,59,419,425.0,-13,21.0,9
 minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 1,338,56,318,346.8,-2,19.1,9
 minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 2,300,26,225,339.8,-12,16.9,9
 minneapolis-mn,"Minneapolis, MN",2026-12,Precinct 4,291,84,270,323.8,-10,16.4,9
-detroit-mi,"Detroit, MI",2026-12,Precinct 3,376,70,403,374.6,0,14.1,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 8,314,78,311,337.2,-7,11.8,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 9,305,95,305,314.1,-3,11.4,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 12,275,62,302,300.7,-8,10.3,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 10,246,79,270,253.4,-3,9.2,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 6,242,68,268,254.2,-5,9.1,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 2,227,69,220,243.7,-7,8.5,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 11,194,62,207,211.6,-8,7.3,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 7,182,36,196,195.0,-7,6.8,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 3,375,71,404,374.5,0,14.0,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 8,315,78,313,337.3,-7,11.8,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 9,306,95,307,314.2,-3,11.5,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 12,276,63,303,300.8,-8,10.3,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 10,247,79,270,253.5,-3,9.2,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 6,242,68,268,254.3,-5,9.1,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 2,227,68,220,243.6,-7,8.5,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 11,194,62,209,211.7,-8,7.3,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 7,183,36,196,195.2,-6,6.8,8
 detroit-mi,"Detroit, MI",2026-12,Precinct 5,168,52,181,181.8,-7,6.3,8
-detroit-mi,"Detroit, MI",2026-12,Precinct 4,139,32,147,132.9,4,5.2,8
+detroit-mi,"Detroit, MI",2026-12,Precinct 4,139,32,148,133.0,5,5.2,8

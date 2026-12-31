@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:19Z",
+ "updated": "2026-12-31T18:55Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-12",
@@ -80,7 +80,7 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-31T15:19Z"
+   "collected": "2026-12-31T18:55Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-20",
@@ -156,47 +156,47 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-31T15:19Z"
+   "collected": "2026-12-31T18:55Z"
   },
   "colorado-springs-co": {
-   "data_through": "2026-12-28",
+   "data_through": "2026-12-29",
    "latest_day": {
-    "date": "2026-12-28",
-    "summonses": 12
+    "date": "2026-12-29",
+    "summonses": 31
    },
    "week": {
-    "start": "2026-12-22",
-    "end": "2026-12-28",
-    "summonses": 105
-   },
-   "previous_week": {
-    "start": "2026-12-15",
-    "end": "2026-12-21",
+    "start": "2026-12-23",
+    "end": "2026-12-29",
     "summonses": 125
    },
-   "change_pct": -16.0,
+   "previous_week": {
+    "start": "2026-12-16",
+    "end": "2026-12-22",
+    "summonses": 111
+   },
+   "change_pct": 12.6,
    "offenses": {
-    "Trespass": 21,
-    "Shoplifting": 19,
+    "Trespass": 26,
+    "Shoplifting": 18,
+    "Camping Prohibited - Public Property": 14,
+    "Possession of Drug Paraphernalia": 11,
     "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 7,
-    "Possession of Drug Paraphernalia": 7,
     "Interference with Public Official": 5,
-    "Open burning prohibited": 4,
-    "Everything else": 42
+    "Everything else": 44
    },
    "typical_fine": null,
    "top_areas": [
     {
      "area": "Gold Hill division",
-     "summonses": 39
-    },
-    {
-     "area": "Falcon division",
-     "summonses": 20
+     "summonses": 50
     },
     {
      "area": "Sand Creek division",
-     "summonses": 17
+     "summonses": 22
+    },
+    {
+     "area": "Falcon division",
+     "summonses": 21
     },
     {
      "area": "Stetson Hills division",
@@ -205,35 +205,35 @@
    ],
    "latest_summonses": [
     {
-     "time": "2026-12-28T23:51",
-     "offense": "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)",
-     "area": "Falcon division"
+     "time": "2026-12-29T21:26",
+     "offense": "Trespass",
+     "area": "Gold Hill division"
     },
     {
-     "time": "2026-12-28T22:20",
-     "offense": "2nd Degree Criminal Tampering",
+     "time": "2026-12-29T20:50",
+     "offense": "Shoplifting",
      "area": "Sand Creek division"
     },
     {
-     "time": "2026-12-28T18:00",
-     "offense": "Theft - < $300 Shoplifting",
-     "area": "Stetson Hills division"
+     "time": "2026-12-29T18:36",
+     "offense": "Trespass",
+     "area": "Gold Hill division"
     },
     {
-     "time": "2026-12-28T13:05",
+     "time": "2026-12-29T17:47",
+     "offense": "Trespass",
+     "area": "Gold Hill division"
+    },
+    {
+     "time": "2026-12-29T17:28",
      "offense": "Shoplifting",
-     "area": "Gold Hill division"
-    },
-    {
-     "time": "2026-12-28T12:25",
-     "offense": "Unlawful to throw stones or missiles",
-     "area": "Gold Hill division"
+     "area": "Sand Creek division"
     }
    ],
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-31T15:19Z"
+   "collected": "2026-12-31T18:55Z"
   }
  }
 }

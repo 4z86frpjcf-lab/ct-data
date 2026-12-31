@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:23Z",
+ "updated": "2026-12-31T18:59Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -8,7 +8,7 @@
   },
   {
    "file": "crime-by-area-monthly.csv",
-   "rows": 8841,
+   "rows": 8836,
    "description": "Serious and violent crimes by month for each police district, precinct or neighborhood (last 3 years)"
   },
   {
@@ -24,32 +24,32 @@
   },
   {
    "file": "../crimes-daily.csv",
-   "rows": 6672,
+   "rows": 6752,
    "description": "Reported crimes by city, day and crime group"
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1660,
+   "rows": 1670,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 3186,
+   "rows": 3195,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1620,
+   "rows": 1632,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {
    "file": "../frisk-daily.csv",
-   "rows": 705,
+   "rows": 710,
    "description": "Stop-and-frisk stops by city, day and outcome"
   },
   {
    "file": "../summonses-daily.csv",
-   "rows": 164,
+   "rows": 165,
    "description": "Summonses and citations by city, day and type"
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "file": "../shootings-log.csv",
-   "rows": 437,
+   "rows": 483,
    "description": "Murders and shootings log"
   },
   {

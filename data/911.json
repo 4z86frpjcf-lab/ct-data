@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:15Z",
+ "updated": "2026-12-31T18:50Z",
  "categories": [
   "Violence or threats",
   "Theft or break-in",
@@ -67,68 +67,68 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, Call Data",
    "source_url": "https://data.seattle.gov/d/33kz-ixgy",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "phoenix-az": {
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-23",
    "latest_day": {
-    "date": "2026-12-22",
-    "calls": 1408
+    "date": "2026-12-23",
+    "calls": 1356
    },
    "week": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "calls": 10181
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "calls": 10020
    },
    "previous_week": {
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "calls": 10403
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "calls": 10462
    },
-   "change_pct": -2.1,
+   "change_pct": -4.2,
    "by_type": {
-    "Violence or threats": 1977,
-    "Theft or break-in": 1040,
-    "Disturbance": 2361,
-    "Traffic": 1528,
-    "Other": 3275
+    "Violence or threats": 1947,
+    "Theft or break-in": 1010,
+    "Disturbance": 2295,
+    "Traffic": 1495,
+    "Other": 3273
    },
    "latest_calls": [
     {
-     "time": "2026-12-22T23:58",
-     "type": "Suspicious person",
-     "category": "Disturbance",
-     "area": "28XX E Grovers Av"
-    },
-    {
-     "time": "2026-12-22T23:58",
-     "type": "Fight",
-     "category": "Violence or threats",
-     "area": "61XX E Carnation Cr"
-    },
-    {
-     "time": "2026-12-22T23:58",
+     "time": "2026-12-23T23:58",
      "type": "Burglary alarm",
      "category": "Other",
-     "area": "122XX N 58th St"
+     "area": "52XX E Carolina Dr"
     },
     {
-     "time": "2026-12-22T23:57",
+     "time": "2026-12-23T23:55",
+     "type": "Unwanted guest",
+     "category": "Disturbance",
+     "area": "48XX N 19th Av"
+    },
+    {
+     "time": "2026-12-23T23:53",
      "type": "Trespassing",
      "category": "Disturbance",
-     "area": "42XX W Cactus Rd"
+     "area": "35XX W Union Hills Dr"
     },
     {
-     "time": "2026-12-22T23:52",
-     "type": "Loud party disturbance",
+     "time": "2026-12-23T23:49",
+     "type": "Loud noise disturbance",
      "category": "Disturbance",
-     "area": "76XX W Mitchell Dr"
+     "area": "63XX W Osborn Rd"
+    },
+    {
+     "time": "2026-12-23T23:45",
+     "type": "Burglary residential",
+     "category": "Theft or break-in",
+     "area": "1XX W Mcdowell Rd"
     }
    ],
    "name": "Phoenix, AZ",
    "source": "Phoenix Police Department, Calls for Service",
    "source_url": "https://www.phoenixopendata.com/dataset/calls-for-service",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "san-francisco-ca": {
    "data_through": "2026-12-30",
@@ -189,7 +189,7 @@
    "name": "San Francisco, CA",
    "source": "SF Dept. of Emergency Management, Dispatched Calls for Service (Closed)",
    "source_url": "https://data.sf.gov/d/2zdj-bwza",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "baltimore-md": {
    "data_through": "2026-12-30",
@@ -250,7 +250,7 @@
    "name": "Baltimore, MD",
    "source": "Baltimore Police, 911 Calls for Service",
    "source_url": "https://data.baltimorecity.gov/",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "new-orleans-la": {
    "data_through": "2026-12-30",
@@ -311,7 +311,7 @@
    "name": "New Orleans, LA",
    "source": "New Orleans Police Department, Calls for Service",
    "source_url": "https://data.nola.gov/d/es9j-6y5d",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "los-angeles-ca": {
    "data_through": "2026-12-25",
@@ -372,68 +372,68 @@
    "name": "Los Angeles, CA",
    "source": "Los Angeles Police Department, Calls for Service",
    "source_url": "https://data.lacity.org/d/xjgu-z4ju",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "cincinnati-oh": {
-   "data_through": "2026-12-29",
+   "data_through": "2026-12-30",
    "latest_day": {
-    "date": "2026-12-29",
-    "calls": 403
+    "date": "2026-12-30",
+    "calls": 413
    },
    "week": {
-    "start": "2026-12-23",
-    "end": "2026-12-29",
-    "calls": 2839
+    "start": "2026-12-24",
+    "end": "2026-12-30",
+    "calls": 2812
    },
    "previous_week": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "calls": 3009
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "calls": 3033
    },
-   "change_pct": -5.6,
+   "change_pct": -7.3,
    "by_type": {
-    "Violence or threats": 542,
-    "Theft or break-in": 215,
-    "Disturbance": 506,
-    "Traffic": 199,
-    "Other": 1377
+    "Violence or threats": 548,
+    "Theft or break-in": 208,
+    "Disturbance": 516,
+    "Traffic": 180,
+    "Other": 1360
    },
    "latest_calls": [
     {
-     "time": "2026-12-29T23:57",
-     "type": "911 Open Line",
-     "category": "Other",
-     "area": "Over-the-Rhine"
-    },
-    {
-     "time": "2026-12-29T23:52",
-     "type": "Suspicious Other",
-     "category": "Disturbance",
-     "area": "Millvale"
-    },
-    {
-     "time": "2026-12-29T23:44",
-     "type": "Shots Fired",
-     "category": "Violence or threats",
-     "area": "East Price Hill"
-    },
-    {
-     "time": "2026-12-29T23:44",
-     "type": "Unknown Vehicle Accident",
+     "time": "2026-12-30T23:56",
+     "type": "Parking",
      "category": "Traffic",
-     "area": "Mt. Washington"
+     "area": "Northside"
     },
     {
-     "time": "2026-12-29T23:38",
-     "type": "Emotional Distress - General",
+     "time": "2026-12-30T23:48",
+     "type": "Law Alarm - General",
      "category": "Other",
-     "area": "West Price Hill"
+     "area": "Oakley"
+    },
+    {
+     "time": "2026-12-30T23:42",
+     "type": "Trespassing",
+     "category": "Disturbance",
+     "area": "Westwood"
+    },
+    {
+     "time": "2026-12-30T23:40",
+     "type": "Disorderly Conduct",
+     "category": "Disturbance",
+     "area": "Westwood"
+    },
+    {
+     "time": "2026-12-30T23:38",
+     "type": "Vandalism",
+     "category": "Other",
+     "area": "Carthage"
     }
    ],
    "name": "Cincinnati, OH",
    "source": "Cincinnati Police Department, Calls for Service",
    "source_url": "https://data.cincinnati-oh.gov/d/y8vb-stgi",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "kansas-city-mo": {
    "data_through": "2026-12-04",
@@ -494,7 +494,7 @@
    "name": "Kansas City, MO",
    "source": "Kansas City Police Department, 911 Calls for Service",
    "source_url": "https://data.kcmo.org/d/4cef-rqti",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   },
   "montgomery-county-md": {
    "data_through": "2026-12-30",
@@ -555,7 +555,7 @@
    "name": "Montgomery County, MD",
    "source": "Montgomery County Police, Dispatched Incidents",
    "source_url": "https://data.montgomerycountymd.gov/d/98cc-bc7d",
-   "collected": "2026-12-31T15:15Z"
+   "collected": "2026-12-31T18:50Z"
   }
  }
 }
