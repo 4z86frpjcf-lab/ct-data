@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T19:45Z",
+ "updated": "2026-12-31T15:21Z",
  "log": {
-  "since": "2025-12-30",
+  "since": "2025-12-31",
   "events_12m": 135,
   "cases_12m": 120,
   "companies_12m": 38,
@@ -2078,7 +2078,7 @@
    }
   ],
   "total_logged": 135,
-  "pending_review": 0,
+  "pending_review": 53,
   "last_review": "2026-12-30T19:45Z",
   "categories": [
    "Fraud",

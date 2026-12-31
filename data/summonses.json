@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:19Z",
+ "updated": "2026-12-31T15:19Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-12",
@@ -10,36 +10,36 @@
    "week": {
     "start": "2026-12-06",
     "end": "2026-12-12",
-    "summonses": 760
+    "summonses": 768
    },
    "previous_week": {
     "start": "2026-11-29",
     "end": "2026-12-05",
     "summonses": 1317
    },
-   "change_pct": -42.3,
+   "change_pct": -41.7,
    "offenses": {
-    "Open container consumption of alcohol on streets": 312,
-    "Public urination": 95,
-    "Not recorded": 60,
+    "Open container consumption of alcohol on streets": 313,
+    "Public urination": 94,
+    "Not recorded": 64,
     "Unlawful bicycle riding on sidewalk": 36,
     "Right of way - failure to yield, physical injury": 28,
     "Unlicensed general vendor including cont d unlicensed activity": 25,
-    "Everything else": 204
+    "Everything else": 208
    },
    "typical_fine": 50,
    "top_areas": [
     {
      "area": "Brooklyn",
-     "summonses": 236
+     "summonses": 237
     },
     {
      "area": "Manhattan",
-     "summonses": 215
+     "summonses": 223
     },
     {
      "area": "Queens",
-     "summonses": 165
+     "summonses": 164
     },
     {
      "area": "Bronx",
@@ -53,12 +53,12 @@
    "latest_summonses": [
     {
      "time": "2026-12-12T23:53",
-     "offense": "Open container consumption of alcohol on streets",
+     "offense": "Littering",
      "area": "Bronx"
     },
     {
      "time": "2026-12-12T23:53",
-     "offense": "Littering",
+     "offense": "Open container consumption of alcohol on streets",
      "area": "Bronx"
     },
     {
@@ -80,7 +80,7 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-30T15:19Z"
+   "collected": "2026-12-31T15:19Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-20",
@@ -156,51 +156,51 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-30T15:19Z"
+   "collected": "2026-12-31T15:19Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-28",
    "latest_day": {
     "date": "2026-12-28",
-    "summonses": 11
+    "summonses": 12
    },
    "week": {
     "start": "2026-12-22",
     "end": "2026-12-28",
-    "summonses": 101
+    "summonses": 105
    },
    "previous_week": {
     "start": "2026-12-15",
     "end": "2026-12-21",
-    "summonses": 121
+    "summonses": 125
    },
-   "change_pct": -16.5,
+   "change_pct": -16.0,
    "offenses": {
-    "Trespass": 23,
+    "Trespass": 21,
     "Shoplifting": 19,
+    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 7,
     "Possession of Drug Paraphernalia": 7,
-    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 6,
     "Interference with Public Official": 5,
     "Open burning prohibited": 4,
-    "Everything else": 37
+    "Everything else": 42
    },
    "typical_fine": null,
    "top_areas": [
     {
      "area": "Gold Hill division",
-     "summonses": 38
+     "summonses": 39
     },
     {
      "area": "Falcon division",
-     "summonses": 19
+     "summonses": 20
     },
     {
      "area": "Sand Creek division",
-     "summonses": 16
+     "summonses": 17
     },
     {
      "area": "Stetson Hills division",
-     "summonses": 13
+     "summonses": 14
     }
    ],
    "latest_summonses": [
@@ -233,7 +233,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-30T15:19Z"
+   "collected": "2026-12-31T15:19Z"
   }
  }
 }

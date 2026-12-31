@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:25Z",
+ "updated": "2026-12-31T15:23Z",
  "header": [
   "tracker",
   "city",
@@ -13,6 +13,7 @@
  "files": [
   "2026-11-23_arrests_austin-tx.enc",
   "2026-12-14_arrests_chicago-il.enc",
+  "2026-12-21_arrests_chicago-il.enc",
   "2026-12-21_arrests_dallas-tx.enc",
   "2026-12-21_frisk_seattle-wa.enc"
  ]

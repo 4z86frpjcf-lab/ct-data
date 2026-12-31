@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:20Z",
+ "updated": "2026-12-31T15:19Z",
  "outcomes": [
   "Guilty at trial",
   "Not guilty at trial",
@@ -46,7 +46,7 @@
    "name": "San Francisco, CA",
    "source": "San Francisco District Attorney's Office, Case Resolutions",
    "source_url": "https://data.sf.gov/d/ynfy-z5kt",
-   "collected": "2026-12-30T15:20Z"
+   "collected": "2026-12-31T15:19Z"
   },
   "philadelphia-pa": {
    "data_through": "2026-10-30",
@@ -80,7 +80,7 @@
     "Drug Possession": 33,
     "Uncategorized Offenses": 30,
     "Theft": 28,
-    "Retail Theft": 25,
+    "Auto Theft": 25,
     "Everything else": 244
    },
    "top_areas": [
@@ -108,7 +108,7 @@
    "name": "Philadelphia, PA",
    "source": "Philadelphia District Attorney's Office, Public Data Dashboard (case outcomes)",
    "source_url": "https://data.philadao.com/",
-   "collected": "2026-12-30T15:20Z"
+   "collected": "2026-12-31T15:19Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:25Z",
+ "updated": "2026-12-31T15:23Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -19,32 +19,32 @@
   {
    "file": "race-weekly.csv",
    "locked": true,
-   "weeks": 4,
+   "weeks": 5,
    "description": "Race of people arrested, stopped or frisked, by city and week (Monday to Sunday), as recorded by police. Builds up week by week."
   },
   {
    "file": "../crimes-daily.csv",
-   "rows": 6528,
+   "rows": 6672,
    "description": "Reported crimes by city, day and crime group"
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1630,
+   "rows": 1660,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 3150,
+   "rows": 3186,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1584,
+   "rows": 1620,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {
    "file": "../frisk-daily.csv",
-   "rows": 695,
+   "rows": 705,
    "description": "Stop-and-frisk stops by city, day and outcome"
   },
   {
@@ -64,22 +64,22 @@
   },
   {
    "file": "../shootings-log.csv",
-   "rows": 329,
+   "rows": 437,
    "description": "Murders and shootings log"
   },
   {
    "file": "../escapes-log.csv",
-   "rows": 5,
+   "rows": 8,
    "description": "Escapes from prisons, jails and police custody"
   },
   {
    "file": "../sports-log.csv",
-   "rows": 58,
+   "rows": 61,
    "description": "Crime in sports: arrests, charges, pleas and sentences"
   },
   {
    "file": "../corporate-log.csv",
-   "rows": 133,
+   "rows": 135,
    "description": "Corporate crime: criminal cases against companies and executives"
   }
  ]
