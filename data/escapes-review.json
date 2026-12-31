@@ -998,5 +998,40 @@
     "decision": "rejected",
     "reason": "outside the US (France)",
     "at": "2026-12-30T18:49Z"
+  },
+  "460220cdb337": {
+    "decision": "rejected",
+    "reason": "outside the US (Turkey)",
+    "at": "2026-12-31T18:55Z"
+  },
+  "20ba7ac63dc7": {
+    "decision": "rejected",
+    "reason": "not an escape from custody (people escaped a vehicle before a train crash)",
+    "at": "2026-12-31T18:55Z"
+  },
+  "5ffd2be8e56e": {
+    "decision": "duplicate",
+    "incident_id": "2026-CA-001",
+    "at": "2026-12-31T18:55Z"
+  },
+  "fa267e2ccfdc": {
+    "decision": "rejected",
+    "reason": "not an escape from custody (entertainment)",
+    "at": "2026-12-31T18:55Z"
+  },
+  "7a9b6ad39873": {
+    "decision": "duplicate",
+    "incident_id": "2026-CA-001",
+    "at": "2026-12-31T18:55Z"
+  },
+  "214f79ee4079": {
+    "decision": "rejected",
+    "reason": "not an escape from custody (missing child)",
+    "at": "2026-12-31T18:55Z"
+  },
+  "e31789b31032": {
+    "decision": "duplicate",
+    "incident_id": "2026-LA-001",
+    "at": "2026-12-31T18:55Z"
   }
 }
