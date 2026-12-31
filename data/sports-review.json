@@ -2130,5 +2130,345 @@
   "at": "2026-12-30T19:09Z",
   "decision": "rejected",
   "reason": "not a sport-related crime"
+ },
+ "news-b1bb78fd3bc4": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "duplicate",
+  "case": "softball-brawl-sugar-land"
+ },
+ "news-b08ddde3fc5c": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-13ec34e2d2a4": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-0de8d17a4e03": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "feature on earlier Longview school case; no new court step, not abuse by coach"
+ },
+ "news-3ed9806eec47": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "sentencing filing in already-logged plea case (NBA info/poker); no new court step"
+ },
+ "news-dca2a3ed2115": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-8db5ee0d70ed": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-351b921add47": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-90efdcd6e14e": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-854a0eca16a5": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-ce576b61722a": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-b8b3ad1969d0": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-a59a49e9c99c": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-80e0e853d709": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-0a2d4b12d5ff": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-021df5d16268": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-99e92653affc": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-b41a62a80e48": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-472697f210b0": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-ca6e161d9570": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "outside the United States"
+ },
+ "news-4fa8a4fee365": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-30e05ad11ba9": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-0a1300688696": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-d155b6e14925": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "Nov 2025 MLB pitch-fixing indictment, before tracker period; case already logged at trial conviction"
+ },
+ "news-465524b80659": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "sentencing filing in already-logged plea case (NBA info/poker); no new court step"
+ },
+ "news-bf3b966c425a": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "roundup article; no new court step"
+ },
+ "news-5bd32feee947": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-b72ae72a805b": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-de2e0e26ab06": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-78fb9d8899a6": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-aecc90cb3be3": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-eee56badf2dd": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "sentencing filing in already-logged plea case (NBA info/poker); no new court step"
+ },
+ "news-7cee48d1c1a4": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "sentencing filing in already-logged plea case (NBA info/poker); no new court step"
+ },
+ "news-63f33f38b033": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-eefa96b8b220": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "trampoline park brawl, not a sporting event"
+ },
+ "news-5383936b629b": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "sentencing filing in already-logged plea case (NBA info/poker); no new court step"
+ },
+ "news-3c9d5429d58b": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "duplicate",
+  "case": "ncaa-cba-fix"
+ },
+ "news-77ba97bdabbe": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "prosecutors sentencing request in already-logged plea case; sentencing not yet held"
+ },
+ "news-bd202d4f50cb": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-b9d3f9e0907d": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-b132eb284112": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-efda0a4c04db": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-fbf25291fc6f": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-61d3e701e7fe": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-ae350478f4fc": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-841ac43ee690": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-9d120a172771": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-6c4004259512": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-4e9873f71f83": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-4d3e85ef8904": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-e4f148209f17": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "teacher abuse case, not a coach or sporting event"
+ },
+ "news-ca4035977e23": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-cc221c5a94a0": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-ed5cbe98cf00": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-a3095883fe5b": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-24ce4e4aecf6": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-eed0421fc144": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-7cbb033d136a": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-9815d0bdb3fb": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-bb94b0fb703b": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "Soldier Field fan assault; suspects sought, no one charged"
+ },
+ "news-9e799017a12e": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "Soldier Field fan assault; suspects sought, no one charged"
+ },
+ "news-b5b46e8f96b7": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-ab6c89385e58": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-1dc7fee47422": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-f9e8c3332dbf": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-8368d3d7e12a": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "teacher abuse case, not a coach or sporting event"
+ },
+ "news-b565ac0da656": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "not a sport-related crime"
+ },
+ "news-399fbb3832e0": {
+  "at": "2026-12-31T19:08Z",
+  "decision": "rejected",
+  "reason": "teacher abuse case, not a coach or sporting event"
  }
 }

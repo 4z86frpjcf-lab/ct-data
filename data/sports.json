@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:56Z",
+ "updated": "2026-12-31T19:09Z",
  "log": {
   "since": "2025-12-31",
   "events_12m": 61,
@@ -1054,8 +1054,8 @@
    }
   ],
   "total_logged": 61,
-  "pending_review": 68,
-  "last_review": "2026-12-30T19:09Z",
+  "pending_review": 0,
+  "last_review": "2026-12-31T19:08Z",
   "categories": [
    "Betting and game-fixing",
    "Doping and drug trafficking",
