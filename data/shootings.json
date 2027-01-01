@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T18:42Z",
+ "updated": "2027-01-01T14:59Z",
  "last_7_days": {
-  "since": "2026-12-24",
-  "incidents": 325,
-  "killed": 198,
-  "injured": 236
+  "since": "2026-12-25",
+  "incidents": 275,
+  "killed": 177,
+  "injured": 196
  },
  "last_30_days": {
-  "since": "2026-12-01",
+  "since": "2026-12-02",
   "incidents": 483,
   "killed": 287,
   "injured": 351
@@ -267,7 +267,7 @@
   }
  ],
  "total_logged": 483,
- "pending_review": 330,
+ "pending_review": 958,
  "last_review": "2026-12-31T18:55Z",
  "log_started": "2026-12-21"
 }

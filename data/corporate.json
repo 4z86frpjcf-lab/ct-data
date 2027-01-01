@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T19:38Z",
+ "updated": "2027-01-01T15:39Z",
  "log": {
-  "since": "2025-12-31",
+  "since": "2026-01-01",
   "events_12m": 135,
   "cases_12m": 120,
   "companies_12m": 38,
@@ -62,15 +62,6 @@
    "Virginia": 3
   },
   "by_month": {
-   "2026-01": {
-    "Fraud": 7,
-    "Money laundering": 0,
-    "Environmental crime": 1,
-    "Safety crimes": 3,
-    "Bribery and corruption": 0,
-    "Price-fixing and bid-rigging": 0,
-    "Sanctions, export and customs": 0
-   },
    "2026-02": {
     "Fraud": 5,
     "Money laundering": 1,
@@ -169,10 +160,18 @@
     "Bribery and corruption": 2,
     "Price-fixing and bid-rigging": 1,
     "Sanctions, export and customs": 2
+   },
+   "2027-01": {
+    "Fraud": 0,
+    "Money laundering": 0,
+    "Environmental crime": 0,
+    "Safety crimes": 0,
+    "Bribery and corruption": 0,
+    "Price-fixing and bid-rigging": 0,
+    "Sanctions, export and customs": 0
    }
   },
   "penalties_by_month": {
-   "2026-01": 7548507,
    "2026-02": 31900000,
    "2026-03": 25402615,
    "2026-04": 5340425786,
@@ -183,7 +182,8 @@
    "2026-09": 96730425,
    "2026-10": 31149587,
    "2026-11": 6850000,
-   "2026-12": 1114845916
+   "2026-12": 1114845916,
+   "2027-01": 0
   },
   "latest_all": [
    {
@@ -2078,7 +2078,7 @@
    }
   ],
   "total_logged": 135,
-  "pending_review": 0,
+  "pending_review": 36,
   "last_review": "2026-12-31T19:38Z",
   "categories": [
    "Fraud",

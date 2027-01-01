@@ -209,6 +209,11 @@ baltimore-md,2026-12-30,Other,608
 baltimore-md,2026-12-30,Theft or break-in,92
 baltimore-md,2026-12-30,Traffic,102
 baltimore-md,2026-12-30,Violence or threats,91
+baltimore-md,2026-12-31,Disturbance,29
+baltimore-md,2026-12-31,Other,66
+baltimore-md,2026-12-31,Theft or break-in,5
+baltimore-md,2026-12-31,Traffic,5
+baltimore-md,2026-12-31,Violence or threats,14
 cincinnati-oh,2026-11-19,Disturbance,83
 cincinnati-oh,2026-11-19,Other,234
 cincinnati-oh,2026-11-19,Theft or break-in,27
@@ -814,7 +819,7 @@ montgomery-county-md,2026-12-14,Other,146
 montgomery-county-md,2026-12-14,Theft or break-in,60
 montgomery-county-md,2026-12-14,Traffic,133
 montgomery-county-md,2026-12-14,Violence or threats,53
-montgomery-county-md,2026-12-15,Disturbance,88
+montgomery-county-md,2026-12-15,Disturbance,87
 montgomery-county-md,2026-12-15,Other,164
 montgomery-county-md,2026-12-15,Theft or break-in,81
 montgomery-county-md,2026-12-15,Traffic,94
@@ -894,6 +899,11 @@ montgomery-county-md,2026-12-30,Other,159
 montgomery-county-md,2026-12-30,Theft or break-in,73
 montgomery-county-md,2026-12-30,Traffic,79
 montgomery-county-md,2026-12-30,Violence or threats,50
+montgomery-county-md,2026-12-31,Disturbance,90
+montgomery-county-md,2026-12-31,Other,168
+montgomery-county-md,2026-12-31,Theft or break-in,58
+montgomery-county-md,2026-12-31,Traffic,68
+montgomery-county-md,2026-12-31,Violence or threats,55
 new-orleans-la,2026-11-19,Disturbance,105
 new-orleans-la,2026-11-19,Other,331
 new-orleans-la,2026-11-19,Theft or break-in,44
@@ -1094,11 +1104,16 @@ new-orleans-la,2026-12-29,Other,258
 new-orleans-la,2026-12-29,Theft or break-in,45
 new-orleans-la,2026-12-29,Traffic,57
 new-orleans-la,2026-12-29,Violence or threats,70
-new-orleans-la,2026-12-30,Disturbance,92
-new-orleans-la,2026-12-30,Other,275
-new-orleans-la,2026-12-30,Theft or break-in,49
+new-orleans-la,2026-12-30,Disturbance,93
+new-orleans-la,2026-12-30,Other,279
+new-orleans-la,2026-12-30,Theft or break-in,52
 new-orleans-la,2026-12-30,Traffic,70
-new-orleans-la,2026-12-30,Violence or threats,74
+new-orleans-la,2026-12-30,Violence or threats,77
+new-orleans-la,2026-12-31,Disturbance,139
+new-orleans-la,2026-12-31,Other,270
+new-orleans-la,2026-12-31,Theft or break-in,43
+new-orleans-la,2026-12-31,Traffic,78
+new-orleans-la,2026-12-31,Violence or threats,81
 phoenix-az,2026-11-19,Disturbance,290
 phoenix-az,2026-11-19,Other,470
 phoenix-az,2026-11-19,Theft or break-in,169
@@ -1479,11 +1494,16 @@ san-francisco-ca,2026-12-29,Other,202
 san-francisco-ca,2026-12-29,Theft or break-in,47
 san-francisco-ca,2026-12-29,Traffic,30
 san-francisco-ca,2026-12-29,Violence or threats,116
-san-francisco-ca,2026-12-30,Disturbance,148
-san-francisco-ca,2026-12-30,Other,192
-san-francisco-ca,2026-12-30,Theft or break-in,42
-san-francisco-ca,2026-12-30,Traffic,19
-san-francisco-ca,2026-12-30,Violence or threats,125
+san-francisco-ca,2026-12-30,Disturbance,161
+san-francisco-ca,2026-12-30,Other,198
+san-francisco-ca,2026-12-30,Theft or break-in,44
+san-francisco-ca,2026-12-30,Traffic,26
+san-francisco-ca,2026-12-30,Violence or threats,130
+san-francisco-ca,2026-12-31,Disturbance,131
+san-francisco-ca,2026-12-31,Other,182
+san-francisco-ca,2026-12-31,Theft or break-in,45
+san-francisco-ca,2026-12-31,Traffic,20
+san-francisco-ca,2026-12-31,Violence or threats,159
 seattle-wa,2026-11-19,Disturbance,200
 seattle-wa,2026-11-19,Other,218
 seattle-wa,2026-11-19,Theft or break-in,84
@@ -1669,3 +1689,18 @@ seattle-wa,2026-12-25,Other,147
 seattle-wa,2026-12-25,Theft or break-in,48
 seattle-wa,2026-12-25,Traffic,30
 seattle-wa,2026-12-25,Violence or threats,51
+seattle-wa,2026-12-26,Disturbance,165
+seattle-wa,2026-12-26,Other,175
+seattle-wa,2026-12-26,Theft or break-in,75
+seattle-wa,2026-12-26,Traffic,59
+seattle-wa,2026-12-26,Violence or threats,56
+seattle-wa,2026-12-27,Disturbance,199
+seattle-wa,2026-12-27,Other,165
+seattle-wa,2026-12-27,Theft or break-in,53
+seattle-wa,2026-12-27,Traffic,52
+seattle-wa,2026-12-27,Violence or threats,44
+seattle-wa,2026-12-28,Disturbance,225
+seattle-wa,2026-12-28,Other,188
+seattle-wa,2026-12-28,Theft or break-in,98
+seattle-wa,2026-12-28,Traffic,97
+seattle-wa,2026-12-28,Violence or threats,58

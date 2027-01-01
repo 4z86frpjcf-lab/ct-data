@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-31T18:55Z",
+ "updated": "2027-01-01T15:32Z",
  "cities": {
   "new-york-ny": {
-   "data_through": "2026-12-12",
+   "data_through": "2026-12-13",
    "latest_day": {
-    "date": "2026-12-12",
-    "summonses": 114
+    "date": "2026-12-13",
+    "summonses": 188
    },
    "week": {
-    "start": "2026-12-06",
-    "end": "2026-12-12",
-    "summonses": 768
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "summonses": 1071
    },
    "previous_week": {
-    "start": "2026-11-29",
-    "end": "2026-12-05",
-    "summonses": 1317
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "summonses": 1423
    },
-   "change_pct": -41.7,
+   "change_pct": -24.7,
    "offenses": {
-    "Open container consumption of alcohol on streets": 313,
-    "Public urination": 94,
-    "Not recorded": 64,
-    "Unlawful bicycle riding on sidewalk": 36,
-    "Right of way - failure to yield, physical injury": 28,
-    "Unlicensed general vendor including cont d unlicensed activity": 25,
-    "Everything else": 208
+    "Open container consumption of alcohol on streets": 448,
+    "Not recorded": 103,
+    "Public urination": 83,
+    "Right of way - failure to yield, physical injury": 44,
+    "Unlawful bicycle riding on sidewalk": 41,
+    "Unlicensed general vendor including cont d unlicensed activity": 34,
+    "Everything else": 318
    },
-   "typical_fine": 50,
+   "typical_fine": 25,
    "top_areas": [
     {
-     "area": "Brooklyn",
-     "summonses": 237
-    },
-    {
      "area": "Manhattan",
-     "summonses": 223
+     "summonses": 526
     },
     {
      "area": "Queens",
-     "summonses": 164
+     "summonses": 209
+    },
+    {
+     "area": "Brooklyn",
+     "summonses": 195
     },
     {
      "area": "Bronx",
@@ -47,40 +47,40 @@
     },
     {
      "area": "Staten Island",
-     "summonses": 26
+     "summonses": 22
     }
    ],
    "latest_summonses": [
     {
-     "time": "2026-12-12T23:53",
-     "offense": "Littering",
-     "area": "Bronx"
-    },
-    {
-     "time": "2026-12-12T23:53",
+     "time": "2026-12-13T23:40",
      "offense": "Open container consumption of alcohol on streets",
-     "area": "Bronx"
+     "area": "Queens"
     },
     {
-     "time": "2026-12-12T23:46",
+     "time": "2026-12-13T23:40",
      "offense": "Open container consumption of alcohol on streets",
-     "area": "Bronx"
+     "area": "Queens"
     },
     {
-     "time": "2026-12-12T23:20",
+     "time": "2026-12-13T23:29",
      "offense": "Open container consumption of alcohol on streets",
      "area": "Brooklyn"
     },
     {
-     "time": "2026-12-12T23:04",
-     "offense": "Open container consumption of alcohol on streets",
-     "area": "Bronx"
+     "time": "2026-12-13T23:20",
+     "offense": "Public urination",
+     "area": "Queens"
+    },
+    {
+     "time": "2026-12-13T23:11",
+     "offense": "Idling of motor vehicle engine more than three minutes 1st off",
+     "area": "Brooklyn"
     }
    ],
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2026-12-31T18:55Z"
+   "collected": "2027-01-01T15:32Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-20",
@@ -156,7 +156,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2026-12-31T18:55Z"
+   "collected": "2027-01-01T15:32Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-29",
@@ -176,13 +176,13 @@
    },
    "change_pct": 12.6,
    "offenses": {
-    "Trespass": 26,
+    "Trespass": 24,
     "Shoplifting": 18,
     "Camping Prohibited - Public Property": 14,
-    "Possession of Drug Paraphernalia": 11,
-    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 7,
-    "Interference with Public Official": 5,
-    "Everything else": 44
+    "Possession of Drug Paraphernalia": 10,
+    "3rd Degree Criminal Trespass": 6,
+    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 5,
+    "Everything else": 48
    },
    "typical_fine": null,
    "top_areas": [
@@ -233,7 +233,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2026-12-31T18:55Z"
+   "collected": "2027-01-01T15:32Z"
   }
  }
 }
