@@ -2470,5 +2470,200 @@
   "at": "2026-12-31T19:08Z",
   "decision": "rejected",
   "reason": "teacher abuse case, not a coach or sporting event"
+ },
+ "news-1f4941f825eb": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "home-invasion shooting, not connected with sport"
+ },
+ "news-3753d82f066d": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "traffic/child endangerment case, not connected with sport"
+ },
+ "news-cf076640a226": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "vehicular homicide, not connected with sport"
+ },
+ "news-de3de2058fff": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "obituary, no court step"
+ },
+ "news-1e1124001c02": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "outside the US (Philippines drug seizures)"
+ },
+ "news-516e6c8036fd": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "police called on a parent at a toddler soccer game; no one charged"
+ },
+ "news-203ec8b7d1c1": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "band booster embezzlement, not an athletic program"
+ },
+ "news-1e27cb1420cf": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "teacher abuse case, not a coach or sporting event"
+ },
+ "news-30852092bb1c": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "teacher abuse case, not a coach or sporting event"
+ },
+ "news-94b329601092": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "teacher abuse case, not a coach or sporting event"
+ },
+ "news-0666945aee64": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "teacher abuse case, not a coach or sporting event"
+ },
+ "news-9436dc3fcb65": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "outside the US (Australian NBL), team discipline only"
+ },
+ "news-c42e5701fd0e": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "calls for arrest after bowl-game brawl; no one charged"
+ },
+ "news-8cf84b7fff78": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "wrestling anecdote, not a current criminal case"
+ },
+ "doj-cda61679-d17": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "office awards announcement, not a new court step"
+ },
+ "news-d6cb545ac4fc": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "homicide, not connected with sport"
+ },
+ "news-bc2d5855b606": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "theme-park incident, not connected with sport"
+ },
+ "news-03c44a603273": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "health-program fraud, not connected with sport"
+ },
+ "news-fb539ce972a2": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "player named in an investigation, not charged"
+ },
+ "news-54276a905abd": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "outside the US (Greece)"
+ },
+ "news-bc5f16e4611e": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "athlete's speeding arrest, unrelated to sport"
+ },
+ "news-43125d87e92d": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "civil lawsuit against a musician, not sport"
+ },
+ "news-4b00eadf40e0": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "stable owner charged with abusing a child living on the property, not a rider or student; no sporting event"
+ },
+ "news-663b3f9315e6": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "CSAM case, not connected with sport"
+ },
+ "news-9b2b62d1d23f": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "logged",
+  "case": "youth-football-kick-fort-myers"
+ },
+ "news-41bc65abd409": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "former teacher/football coach charged over a student; source does not say the victim was his athlete or student and no sporting event"
+ },
+ "news-47d10028f4a5": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "court filing detail in an already logged case, no new court step"
+ },
+ "news-c75e23c6b655": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "CSAM possession, not connected with sport"
+ },
+ "news-bf0746b249e5": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "sentencing recommendation only, not a sentencing; illegal poker case"
+ },
+ "news-2d515c3146c7": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "nursing-home embezzlement, not sport"
+ },
+ "news-467489f68a2e": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "PTO embezzlement, not an athletic program"
+ },
+ "news-1ac02e7f2e63": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "fire department embezzlement arraignment, not sport"
+ },
+ "news-6037579ed369": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "child abuse case, not connected with sport"
+ },
+ "news-2ef278d0b37f": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "legal explainer page, no case"
+ },
+ "news-7d9d2df224e4": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "medical billing article, no case"
+ },
+ "news-5888d7c8eabe": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "mayor's embezzlement, not sport"
+ },
+ "news-a43136ccb503": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "rejected",
+  "reason": "mayor's embezzlement, not sport"
+ },
+ "news-52e626f64767": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "duplicate",
+  "case": "lewiston-football-coach"
+ },
+ "news-a26cfe0d915f": {
+  "at": "2027-01-01T19:08Z",
+  "decision": "duplicate",
+  "case": "gym-coach-upper-arlington"
  }
 }

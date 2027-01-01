@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T15:37Z",
+ "updated": "2027-01-01T19:08Z",
  "log": {
   "since": "2026-01-01",
-  "events_12m": 61,
-  "cases_12m": 42,
-  "people_charged_12m": 78,
+  "events_12m": 62,
+  "cases_12m": 43,
+  "people_charged_12m": 79,
   "events_30d": 16,
   "by_category": {
    "Betting and game-fixing": 16,
    "Doping and drug trafficking": 6,
    "Fraud and corruption": 17,
-   "Violence at games": 4,
+   "Violence at games": 5,
    "Abuse in sport": 18
   },
   "by_stage": {
-   "Arrested or charged": 24,
+   "Arrested or charged": 25,
    "Pleaded guilty": 19,
    "Convicted at trial": 4,
    "Sentenced": 14
@@ -23,7 +23,7 @@
    "Professional": 16,
    "College": 9,
    "High school": 8,
-   "Youth": 20,
+   "Youth": 21,
    "Amateur or other": 1,
    "Not specific": 7
   },
@@ -31,9 +31,9 @@
    "Basketball": 19,
    "Multiple": 5,
    "Gymnastics": 5,
+   "Football": 5,
    "Softball": 4,
    "Bodybuilding and fitness": 4,
-   "Football": 4,
    "Youth sports club": 3,
    "Motocross": 2,
    "Sports betting": 2,
@@ -41,7 +41,7 @@
   },
   "by_state": {
    "Pennsylvania": 10,
-   "Florida": 6,
+   "Florida": 7,
    "New York": 6,
    "Maryland": 5,
    "Texas": 5,
@@ -77,7 +77,7 @@
     "Betting and game-fixing": 0,
     "Doping and drug trafficking": 1,
     "Fraud and corruption": 0,
-    "Violence at games": 0,
+    "Violence at games": 1,
     "Abuse in sport": 2
    },
    "2026-06": {
@@ -813,6 +813,18 @@
     "source_url": "https://www.justice.gov/usao-edmo/pr/former-basketball-coach-sentenced-90-months-prison-sending-sexually-explicit-photos"
    },
    {
+    "date": "2026-05-02",
+    "stage": "Arrested or charged",
+    "category": "Violence at games",
+    "sport": "Football",
+    "level": "Youth",
+    "state": "Florida",
+    "place": "Fort Myers",
+    "people": "1",
+    "summary": "A parent watching a youth football game was arrested on child abuse and resisting charges after allegedly kicking a 13-year-old player from the opposing team.",
+    "source_url": "https://abcnews.com/US/florida-woman-arrested-allegedly-kicking-child-youth-football/story?id=132668377"
+   },
+   {
     "date": "2026-04-28",
     "stage": "Arrested or charged",
     "category": "Fraud and corruption",
@@ -1053,9 +1065,9 @@
     "source_url": "https://www.justice.gov/usao-mdfl/pr/sports-agent-indicted-embezzling-hundreds-thousands-dollars-clients"
    }
   ],
-  "total_logged": 61,
-  "pending_review": 39,
-  "last_review": "2026-12-31T19:08Z",
+  "total_logged": 62,
+  "pending_review": 0,
+  "last_review": "2027-01-01T19:08Z",
   "categories": [
    "Betting and game-fixing",
    "Doping and drug trafficking",
