@@ -33733,5 +33733,4795 @@
 "decision": "rejected",
 "reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
 "at": "2026-12-31T18:55Z"
+},
+"c60d3691f7f2": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"d5790d671c39": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"a36e60fe39d6": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"77c8812b5a17": {
+"decision": "confirmed",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"ea1092cf7e99": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"fd84ad8e2da8": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"b5f6ed1e65bf": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"8665ee32a71b": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0484",
+"at": "2027-01-01T19:05Z"
+},
+"2c69af7d4349": {
+"decision": "confirmed",
+"incident_id": "2026-PA-S0485",
+"at": "2027-01-01T19:05Z"
+},
+"35a67848b970": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0485",
+"at": "2027-01-01T19:05Z"
+},
+"6c7c6dca54c8": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0486",
+"at": "2027-01-01T19:05Z"
+},
+"1e2140f20989": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0487",
+"at": "2027-01-01T19:05Z"
+},
+"cc076fdc6e30": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0487",
+"at": "2027-01-01T19:05Z"
+},
+"ecbcdc9279d7": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0488",
+"at": "2027-01-01T19:05Z"
+},
+"c892918cbe6b": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0488",
+"at": "2027-01-01T19:05Z"
+},
+"d97792de57d7": {
+"decision": "confirmed",
+"incident_id": "2026-MD-S0489",
+"at": "2027-01-01T19:05Z"
+},
+"a747ae3b0282": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0490",
+"at": "2027-01-01T19:05Z"
+},
+"76b6320e3125": {
+"decision": "confirmed",
+"incident_id": "2026-LA-S0490",
+"at": "2027-01-01T19:05Z"
+},
+"53a54746771e": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0490",
+"at": "2027-01-01T19:05Z"
+},
+"6f2856a8235f": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0490",
+"at": "2027-01-01T19:05Z"
+},
+"aefbac93eab5": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0490",
+"at": "2027-01-01T19:05Z"
+},
+"23d793781240": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"d242b42fba54": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"43a42c8b7db3": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"1f21eae189b9": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"28fd333479cf": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"7f1acfa73ef8": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"fa685250ee1a": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"6c35463c3696": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"911c19ba425f": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"0ba25e78af7f": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"4c6112b3e012": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"c27aae55f304": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"93bc1ee74485": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"7923790b6e00": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"91a28cd60fe9": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0491",
+"at": "2027-01-01T19:05Z"
+},
+"dd8d6a26b4b5": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0492",
+"at": "2027-01-01T19:05Z"
+},
+"815cec7b1d92": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0492",
+"at": "2027-01-01T19:05Z"
+},
+"44dc4532d50b": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0493",
+"at": "2027-01-01T19:05Z"
+},
+"c7d1d93dcf6d": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0494",
+"at": "2027-01-01T19:05Z"
+},
+"c97164490dc4": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0494",
+"at": "2027-01-01T19:05Z"
+},
+"638a8a83e45d": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"93341b00bd78": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"a9a22e11ff42": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"e6985cb310ae": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"d117a0e98725": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"feea2ecb8aee": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"e1743e5e4244": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"1ba9eaf5fb85": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"1c87a42f58f3": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0495",
+"at": "2027-01-01T19:05Z"
+},
+"25dca34fced3": {
+"decision": "duplicate",
+"incident_id": "2026-NJ-S0496",
+"at": "2027-01-01T19:05Z"
+},
+"c78e8d4994f4": {
+"decision": "duplicate",
+"incident_id": "2026-NJ-S0496",
+"at": "2027-01-01T19:05Z"
+},
+"01d4d35ddc24": {
+"decision": "confirmed",
+"incident_id": "2026-NJ-S0496",
+"at": "2027-01-01T19:05Z"
+},
+"201d0fa53b22": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0497",
+"at": "2027-01-01T19:05Z"
+},
+"afc6cb7f53aa": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0497",
+"at": "2027-01-01T19:05Z"
+},
+"e0ebce86c672": {
+"decision": "confirmed",
+"incident_id": "2026-DC-S0498",
+"at": "2027-01-01T19:05Z"
+},
+"e69ee7d23b3a": {
+"decision": "duplicate",
+"incident_id": "2026-DC-S0498",
+"at": "2027-01-01T19:05Z"
+},
+"cd0a1162d276": {
+"decision": "confirmed",
+"incident_id": "2026-CA-S0499",
+"at": "2027-01-01T19:05Z"
+},
+"ab8f09147f7e": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0500",
+"at": "2027-01-01T19:05Z"
+},
+"0f81593ca9a7": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0500",
+"at": "2027-01-01T19:05Z"
+},
+"fef11d214ea8": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0500",
+"at": "2027-01-01T19:05Z"
+},
+"174a02d68589": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0500",
+"at": "2027-01-01T19:05Z"
+},
+"1f90a52b073c": {
+"decision": "confirmed",
+"incident_id": "2026-WI-S0501",
+"at": "2027-01-01T19:05Z"
+},
+"d18ebfde239c": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"067a8e605168": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"768456ef8444": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"a41da32d52cb": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"74859a7add1a": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"d436719177af": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"4e0e3a12344e": {
+"decision": "confirmed",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"8e198ecbefcb": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"ada61b866ef3": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0502",
+"at": "2027-01-01T19:05Z"
+},
+"38e6807a2d89": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0503",
+"at": "2027-01-01T19:05Z"
+},
+"edc1e2030850": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0503",
+"at": "2027-01-01T19:05Z"
+},
+"bdc6a86458cc": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0503",
+"at": "2027-01-01T19:05Z"
+},
+"aad5a10a142d": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0503",
+"at": "2027-01-01T19:05Z"
+},
+"6d495970e9bf": {
+"decision": "confirmed",
+"incident_id": "2026-OH-S0503",
+"at": "2027-01-01T19:05Z"
+},
+"7322d1d063c5": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0504",
+"at": "2027-01-01T19:05Z"
+},
+"b19256cdbcf1": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0505",
+"at": "2027-01-01T19:05Z"
+},
+"b36f1572800b": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0505",
+"at": "2027-01-01T19:05Z"
+},
+"2d2ec111280d": {
+"decision": "confirmed",
+"incident_id": "2026-IL-S0505",
+"at": "2027-01-01T19:05Z"
+},
+"a759c5e6cf7a": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0505",
+"at": "2027-01-01T19:05Z"
+},
+"6d013d3a1263": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0506",
+"at": "2027-01-01T19:05Z"
+},
+"ae469ac3118c": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0506",
+"at": "2027-01-01T19:05Z"
+},
+"edd86184928c": {
+"decision": "confirmed",
+"incident_id": "2026-NC-S0506",
+"at": "2027-01-01T19:05Z"
+},
+"da343324014c": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0506",
+"at": "2027-01-01T19:05Z"
+},
+"d837e310d869": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"6542dbb516ae": {
+"decision": "confirmed",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"279c72948255": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"8aa5cbeecd6b": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"6d02a7eea395": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"5e7c2f1fa498": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"b99204dc216f": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"59a459fa8790": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"81430d7d5845": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0507",
+"at": "2027-01-01T19:05Z"
+},
+"a98e5b018285": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0508",
+"at": "2027-01-01T19:05Z"
+},
+"a194313056a6": {
+"decision": "confirmed",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"f56d49581021": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"258484b4635c": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"82b4b834e2bf": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"33d639eb498a": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"1376458603a3": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"87ce79173b26": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"b55b71b749ce": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"6d27e1402a30": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"b9e669dfc763": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"9847cd5a2717": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0509",
+"at": "2027-01-01T19:05Z"
+},
+"9364e03f35bf": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0510",
+"at": "2027-01-01T19:05Z"
+},
+"2906744d8376": {
+"decision": "confirmed",
+"incident_id": "2026-NY-S0510",
+"at": "2027-01-01T19:05Z"
+},
+"9bc4a9a1dcbb": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0510",
+"at": "2027-01-01T19:05Z"
+},
+"be07b0c3ce3c": {
+"decision": "confirmed",
+"incident_id": "2027-MO-S0511",
+"at": "2027-01-01T19:05Z"
+},
+"ac35e0b9ac41": {
+"decision": "duplicate",
+"incident_id": "2027-MO-S0511",
+"at": "2027-01-01T19:05Z"
+},
+"12ecb0005f13": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"6bfa8880eef9": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"2e14f67155d7": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"176c0b6ba385": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"e95fa3072e84": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"639b9f59573a": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"75392e7fd226": {
+"decision": "confirmed",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"8a1320fe52ab": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"6d63ff989111": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"90299d3d3ade": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0512",
+"at": "2027-01-01T19:05Z"
+},
+"7fd5d50bfa24": {
+"decision": "duplicate",
+"incident_id": "2027-GA-S0513",
+"at": "2027-01-01T19:05Z"
+},
+"278bd791dfa9": {
+"decision": "confirmed",
+"incident_id": "2027-GA-S0513",
+"at": "2027-01-01T19:05Z"
+},
+"b0cd37130bf3": {
+"decision": "confirmed",
+"incident_id": "2027-OH-S0514",
+"at": "2027-01-01T19:05Z"
+},
+"4bb2a4dceef2": {
+"decision": "duplicate",
+"incident_id": "2027-OH-S0514",
+"at": "2027-01-01T19:05Z"
+},
+"287f580e229a": {
+"decision": "duplicate",
+"incident_id": "2027-OH-S0514",
+"at": "2027-01-01T19:05Z"
+},
+"3b18987b381e": {
+"decision": "duplicate",
+"incident_id": "2027-OH-S0514",
+"at": "2027-01-01T19:05Z"
+},
+"0e60c8cda1e4": {
+"decision": "duplicate",
+"incident_id": "2027-OH-S0514",
+"at": "2027-01-01T19:05Z"
+},
+"4445d7a550cd": {
+"decision": "duplicate",
+"incident_id": "2027-MA-S0515",
+"at": "2027-01-01T19:05Z"
+},
+"7de817e36f24": {
+"decision": "duplicate",
+"incident_id": "2027-MA-S0515",
+"at": "2027-01-01T19:05Z"
+},
+"deefb49f3868": {
+"decision": "duplicate",
+"incident_id": "2027-MA-S0515",
+"at": "2027-01-01T19:05Z"
+},
+"92e59520a1c9": {
+"decision": "duplicate",
+"incident_id": "2027-MA-S0515",
+"at": "2027-01-01T19:05Z"
+},
+"08c35b9c1833": {
+"decision": "confirmed",
+"incident_id": "2027-MA-S0515",
+"at": "2027-01-01T19:05Z"
+},
+"9ace399653da": {
+"decision": "confirmed",
+"incident_id": "2027-IL-S0516",
+"at": "2027-01-01T19:05Z"
+},
+"935c6bf36711": {
+"decision": "duplicate",
+"incident_id": "2027-IL-S0516",
+"at": "2027-01-01T19:05Z"
+},
+"a7ee19b12910": {
+"decision": "duplicate",
+"incident_id": "2027-NY-S0517",
+"at": "2027-01-01T19:05Z"
+},
+"c2a71950055d": {
+"decision": "confirmed",
+"incident_id": "2027-NY-S0517",
+"at": "2027-01-01T19:05Z"
+},
+"ae2ba9878d20": {
+"decision": "duplicate",
+"incident_id": "2027-NY-S0517",
+"at": "2027-01-01T19:05Z"
+},
+"c1a76632c2e4": {
+"decision": "duplicate",
+"incident_id": "2027-LA-S0518",
+"at": "2027-01-01T19:05Z"
+},
+"401afb76fe30": {
+"decision": "duplicate",
+"incident_id": "2027-LA-S0518",
+"at": "2027-01-01T19:05Z"
+},
+"605cc309a06e": {
+"decision": "confirmed",
+"incident_id": "2027-LA-S0518",
+"at": "2027-01-01T19:05Z"
+},
+"a6abeeeb3e82": {
+"decision": "confirmed",
+"incident_id": "2027-TX-S0519",
+"at": "2027-01-01T19:05Z"
+},
+"264b8a9ed221": {
+"decision": "duplicate",
+"incident_id": "2027-IN-S0520",
+"at": "2027-01-01T19:05Z"
+},
+"c54f98ba6f7a": {
+"decision": "confirmed",
+"incident_id": "2027-IN-S0520",
+"at": "2027-01-01T19:05Z"
+},
+"62d332f01ff0": {
+"decision": "duplicate",
+"incident_id": "2027-IN-S0520",
+"at": "2027-01-01T19:05Z"
+},
+"8ba3bf637eb8": {
+"decision": "duplicate",
+"incident_id": "2027-IN-S0520",
+"at": "2027-01-01T19:05Z"
+},
+"5b82ccda4681": {
+"decision": "duplicate",
+"incident_id": "2027-IN-S0520",
+"at": "2027-01-01T19:05Z"
+},
+"75fdfb8b491e": {
+"decision": "duplicate",
+"incident_id": "2027-IN-S0520",
+"at": "2027-01-01T19:05Z"
+},
+"479894f3e198": {
+"decision": "duplicate",
+"incident_id": "2027-IN-S0520",
+"at": "2027-01-01T19:05Z"
+},
+"22eda3d1499e": {
+"decision": "confirmed",
+"incident_id": "2027-AZ-S0521",
+"at": "2027-01-01T19:05Z"
+},
+"22bbc1ad4cef": {
+"decision": "duplicate",
+"incident_id": "2027-AZ-S0521",
+"at": "2027-01-01T19:05Z"
+},
+"b2c22e94ee79": {
+"decision": "duplicate",
+"incident_id": "2027-AZ-S0521",
+"at": "2027-01-01T19:05Z"
+},
+"433ada6c7e3b": {
+"decision": "duplicate",
+"incident_id": "2027-MN-S0522",
+"at": "2027-01-01T19:05Z"
+},
+"43b8057e7218": {
+"decision": "duplicate",
+"incident_id": "2027-MN-S0522",
+"at": "2027-01-01T19:05Z"
+},
+"7a40cca5884c": {
+"decision": "confirmed",
+"incident_id": "2027-MN-S0522",
+"at": "2027-01-01T19:05Z"
+},
+"7f7b6a40cce3": {
+"decision": "confirmed",
+"incident_id": "2027-TX-S0523",
+"at": "2027-01-01T19:05Z"
+},
+"6fd987289ddd": {
+"decision": "duplicate",
+"incident_id": "2027-TX-S0523",
+"at": "2027-01-01T19:05Z"
+},
+"974dfbf5c9a5": {
+"decision": "duplicate",
+"incident_id": "2027-TX-S0523",
+"at": "2027-01-01T19:05Z"
+},
+"77b4fcb14b5f": {
+"decision": "confirmed",
+"incident_id": "2027-TX-S0524",
+"at": "2027-01-01T19:05Z"
+},
+"cd4aceae7b4a": {
+"decision": "duplicate",
+"incident_id": "2027-TX-S0525",
+"at": "2027-01-01T19:05Z"
+},
+"b2ba3eb4f773": {
+"decision": "confirmed",
+"incident_id": "2027-TX-S0525",
+"at": "2027-01-01T19:05Z"
+},
+"50f5ab4b09bc": {
+"decision": "duplicate",
+"incident_id": "2027-TX-S0525",
+"at": "2027-01-01T19:05Z"
+},
+"ff0e69addf5d": {
+"decision": "duplicate",
+"incident_id": "2027-TX-S0525",
+"at": "2027-01-01T19:05Z"
+},
+"af8bb9ae9f1b": {
+"decision": "duplicate",
+"incident_id": "2027-TX-S0525",
+"at": "2027-01-01T19:05Z"
+},
+"a80b636fee1e": {
+"decision": "duplicate",
+"incident_id": "2027-IN-S0526",
+"at": "2027-01-01T19:05Z"
+},
+"a82ba31b776a": {
+"decision": "confirmed",
+"incident_id": "2027-IN-S0526",
+"at": "2027-01-01T19:05Z"
+},
+"024ac6d9ed68": {
+"decision": "confirmed",
+"incident_id": "2027-TN-S0527",
+"at": "2027-01-01T19:05Z"
+},
+"641681fe5de8": {
+"decision": "confirmed",
+"incident_id": "2027-OH-S0528",
+"at": "2027-01-01T19:05Z"
+},
+"0feef02c01df": {
+"decision": "duplicate",
+"incident_id": "2027-OH-S0528",
+"at": "2027-01-01T19:05Z"
+},
+"65f87e3d7991": {
+"decision": "duplicate",
+"incident_id": "2027-OH-S0528",
+"at": "2027-01-01T19:05Z"
+},
+"ba507162fd48": {
+"decision": "confirmed",
+"incident_id": "2027-MO-S0529",
+"at": "2027-01-01T19:05Z"
+},
+"adc2c8058a7a": {
+"decision": "duplicate",
+"incident_id": "2027-AZ-S0530",
+"at": "2027-01-01T19:05Z"
+},
+"def234a78f4b": {
+"decision": "confirmed",
+"incident_id": "2027-AZ-S0530",
+"at": "2027-01-01T19:05Z"
+},
+"78214683b9fe": {
+"decision": "duplicate",
+"incident_id": "2027-CA-S0531",
+"at": "2027-01-01T19:05Z"
+},
+"2a96ee415224": {
+"decision": "confirmed",
+"incident_id": "2027-CA-S0531",
+"at": "2027-01-01T19:05Z"
+},
+"f3ce66b5a143": {
+"decision": "confirmed",
+"incident_id": "2027-KY-S0532",
+"at": "2027-01-01T19:05Z"
+},
+"9f07e1ce2b8c": {
+"decision": "confirmed",
+"incident_id": "2027-NY-S0533",
+"at": "2027-01-01T19:05Z"
+},
+"4a155e240cf3": {
+"decision": "duplicate",
+"incident_id": "2027-NY-S0533",
+"at": "2027-01-01T19:05Z"
+},
+"8a4ba29e4522": {
+"decision": "duplicate",
+"incident_id": "2027-NY-S0533",
+"at": "2027-01-01T19:05Z"
+},
+"2826c755906e": {
+"decision": "confirmed",
+"incident_id": "2027-AZ-S0534",
+"at": "2027-01-01T19:05Z"
+},
+"413d3add04a7": {
+"decision": "confirmed",
+"incident_id": "2027-TX-S0535",
+"at": "2027-01-01T19:05Z"
+},
+"75e8921454a2": {
+"decision": "duplicate",
+"incident_id": "2027-CO-S0536",
+"at": "2027-01-01T19:05Z"
+},
+"ea95b75f3433": {
+"decision": "duplicate",
+"incident_id": "2027-CO-S0536",
+"at": "2027-01-01T19:05Z"
+},
+"2141f637bd5b": {
+"decision": "duplicate",
+"incident_id": "2027-CO-S0536",
+"at": "2027-01-01T19:05Z"
+},
+"568ce1b712be": {
+"decision": "confirmed",
+"incident_id": "2027-CO-S0536",
+"at": "2027-01-01T19:05Z"
+},
+"ca70ca4cdbb0": {
+"decision": "duplicate",
+"incident_id": "2027-CO-S0536",
+"at": "2027-01-01T19:05Z"
+},
+"9964b25785d7": {
+"decision": "confirmed",
+"incident_id": "2027-IL-S0537",
+"at": "2027-01-01T19:05Z"
+},
+"fb5f28faa7df": {
+"decision": "duplicate",
+"incident_id": "2027-IL-S0537",
+"at": "2027-01-01T19:05Z"
+},
+"2d6ba3e0d06f": {
+"decision": "confirmed",
+"incident_id": "2027-PA-S0538",
+"at": "2027-01-01T19:05Z"
+},
+"276feb7fa17c": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0538",
+"at": "2027-01-01T19:05Z"
+},
+"0ef88dbdaf78": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0538",
+"at": "2027-01-01T19:05Z"
+},
+"7e3b1b3e87ea": {
+"decision": "confirmed",
+"incident_id": "2027-WA-S0539",
+"at": "2027-01-01T19:05Z"
+},
+"a298754d03dc": {
+"decision": "confirmed",
+"incident_id": "2027-GA-S0540",
+"at": "2027-01-01T19:05Z"
+},
+"f9b3b9f15890": {
+"decision": "confirmed",
+"incident_id": "2027-PA-S0541",
+"at": "2027-01-01T19:05Z"
+},
+"4240192f6b46": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0541",
+"at": "2027-01-01T19:05Z"
+},
+"5ed52d22424f": {
+"decision": "confirmed",
+"incident_id": "2027-TN-S0542",
+"at": "2027-01-01T19:05Z"
+},
+"5a64f45ef9ce": {
+"decision": "duplicate",
+"incident_id": "2027-TN-S0542",
+"at": "2027-01-01T19:05Z"
+},
+"97df3d1ce695": {
+"decision": "confirmed",
+"incident_id": "2027-TN-S0543",
+"at": "2027-01-01T19:05Z"
+},
+"42d110befa31": {
+"decision": "duplicate",
+"incident_id": "2027-FL-S0544",
+"at": "2027-01-01T19:05Z"
+},
+"7d6b35dcaca2": {
+"decision": "confirmed",
+"incident_id": "2027-FL-S0544",
+"at": "2027-01-01T19:05Z"
+},
+"302ffdac29f9": {
+"decision": "duplicate",
+"incident_id": "2027-MD-S0545",
+"at": "2027-01-01T19:05Z"
+},
+"de23bfd0dcbf": {
+"decision": "duplicate",
+"incident_id": "2027-MD-S0545",
+"at": "2027-01-01T19:05Z"
+},
+"abd71fc4f9e0": {
+"decision": "duplicate",
+"incident_id": "2027-MD-S0545",
+"at": "2027-01-01T19:05Z"
+},
+"560a111b6466": {
+"decision": "duplicate",
+"incident_id": "2027-MD-S0545",
+"at": "2027-01-01T19:05Z"
+},
+"7b3a8578bd69": {
+"decision": "duplicate",
+"incident_id": "2027-MD-S0545",
+"at": "2027-01-01T19:05Z"
+},
+"f61844931877": {
+"decision": "duplicate",
+"incident_id": "2027-MD-S0545",
+"at": "2027-01-01T19:05Z"
+},
+"1afc4422125e": {
+"decision": "confirmed",
+"incident_id": "2027-MD-S0545",
+"at": "2027-01-01T19:05Z"
+},
+"e5e92a94bfb6": {
+"decision": "duplicate",
+"incident_id": "2027-CT-S0546",
+"at": "2027-01-01T19:05Z"
+},
+"223e1e2735b1": {
+"decision": "duplicate",
+"incident_id": "2027-CT-S0546",
+"at": "2027-01-01T19:05Z"
+},
+"a61d3804adea": {
+"decision": "duplicate",
+"incident_id": "2027-CT-S0546",
+"at": "2027-01-01T19:05Z"
+},
+"cdd265f9fd3a": {
+"decision": "duplicate",
+"incident_id": "2027-CT-S0546",
+"at": "2027-01-01T19:05Z"
+},
+"d0ef73af3a6d": {
+"decision": "duplicate",
+"incident_id": "2027-CT-S0546",
+"at": "2027-01-01T19:05Z"
+},
+"0d98dc81ddf5": {
+"decision": "duplicate",
+"incident_id": "2027-CT-S0546",
+"at": "2027-01-01T19:05Z"
+},
+"bc29b85df5d0": {
+"decision": "confirmed",
+"incident_id": "2027-CT-S0546",
+"at": "2027-01-01T19:05Z"
+},
+"e1e0b2b4f3d3": {
+"decision": "confirmed",
+"incident_id": "2027-NE-S0547",
+"at": "2027-01-01T19:05Z"
+},
+"11212cc75117": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0548",
+"at": "2027-01-01T19:05Z"
+},
+"9b1a222f4d53": {
+"decision": "confirmed",
+"incident_id": "2027-PA-S0548",
+"at": "2027-01-01T19:05Z"
+},
+"b2453a8ca2b8": {
+"decision": "duplicate",
+"incident_id": "2027-NJ-S0549",
+"at": "2027-01-01T19:05Z"
+},
+"117dabaaad9f": {
+"decision": "duplicate",
+"incident_id": "2027-NJ-S0549",
+"at": "2027-01-01T19:05Z"
+},
+"ed8f4a64ba2a": {
+"decision": "confirmed",
+"incident_id": "2027-NJ-S0549",
+"at": "2027-01-01T19:05Z"
+},
+"718f486e4e27": {
+"decision": "duplicate",
+"incident_id": "2027-NJ-S0549",
+"at": "2027-01-01T19:05Z"
+},
+"bcaeaaa2aee4": {
+"decision": "confirmed",
+"incident_id": "2027-WI-S0550",
+"at": "2027-01-01T19:05Z"
+},
+"6440db05ae8e": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"092c448890db": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"02ca15e3a3e9": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"c3015650e07d": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"39a619e0b121": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"d4fefcfa19cf": {
+"decision": "confirmed",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"192fb3a37f71": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"d9b6916bc918": {
+"decision": "duplicate",
+"incident_id": "2027-PA-S0551",
+"at": "2027-01-01T19:05Z"
+},
+"814d5b0ddc2a": {
+"decision": "confirmed",
+"incident_id": "2027-MA-S0552",
+"at": "2027-01-01T19:05Z"
+},
+"99c165177d25": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"735445748ac9": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"cbaade99d5ba": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"422d7697e770": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1850ffcd7a93": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"40e058d4dad2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"385de160831f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e4b81b1bd39f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4433ac5cd30e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"456cee2e9728": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"6c41771005c2": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"c9f5b2f59162": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"efb70648a863": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"fb0b7b18a71d": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"8d8d27424a61": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"ee1b569eec8b": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0454",
+"at": "2027-01-01T19:05Z"
+},
+"452ff8833139": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"134d2795ed3c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6030b0c648dc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4f81926a229c": {
+"decision": "duplicate",
+"incident_id": "2026-AR-S0446",
+"at": "2027-01-01T19:05Z"
+},
+"3ed9fed12740": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1ad10c2d114b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fe8ce0f1011c": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0443",
+"at": "2027-01-01T19:05Z"
+},
+"82d382a8f296": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e68b57a38f85": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"228a70ddef25": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"62e38091bb4a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1ddc2c73c37e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3fd84bcb1a5d": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"069f1e31353e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cf3bf8c6082f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1b26040352bf": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"1fef3afbd50f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"31a8d8ad6412": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"71ace547115e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"59d434590185": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5b27709df16d": {
+"decision": "duplicate",
+"incident_id": "2026-HI-S0408",
+"at": "2027-01-01T19:05Z"
+},
+"f4dd54e51d87": {
+"decision": "duplicate",
+"incident_id": "2026-HI-S0408",
+"at": "2027-01-01T19:05Z"
+},
+"f4fdb091f961": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"601b529aa28f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"df0934bea922": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d762d8fba164": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"91ad28450821": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4105ba040a19": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8bc2f3e3903e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"54a10d0a7168": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0376",
+"at": "2027-01-01T19:05Z"
+},
+"6a8f0d6c4280": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7c9bb977ac9f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ee90b5009ef6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d0c179131d37": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e61d6ec8e68a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"24b2be960cc2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9d3326269f4e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4b2457d26e64": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"4b48d6fa779f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c8dcea20810c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"814708971826": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"a1044c8e3ac7": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"44ebcb50893b": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"6deedb8612d1": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"0455d15c24df": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7e4acb857cfc": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"7726df95194c": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0414",
+"at": "2027-01-01T19:05Z"
+},
+"e5085b260524": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0414",
+"at": "2027-01-01T19:05Z"
+},
+"0e9888aed54d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"37e1b1666036": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2616af47e0d9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"464aeff552d7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a2ccccf7af36": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"43c204f216e0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"98d1bb93c12e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"20d80b4580fc": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0468",
+"at": "2027-01-01T19:05Z"
+},
+"02d7a5501f26": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"721b707300d5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5a8ed7ad6735": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"63f4350eaa6b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fea786cc5112": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a0a5a1213660": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7fe9dd731935": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7a7e33a8a04e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7fada3f3cbed": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"5e9342a53dac": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ea76f2963095": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b02f802c38c8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"98eb6d29a448": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"043527906b2b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f88b220e7c8c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"52fb181d0fa0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d9c7b0f586c8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ed8bae77cda4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"be014374b522": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"77af8f67e0f9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1bed1494c880": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"23f01b3fe6e5": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"0d11825e04cf": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d6979b373661": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"57aa65724421": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1c8c2002658a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5feccf24341f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"aaba53c7b9de": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e691dcd5e9d6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4f3deb6d8735": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"43cae4a22535": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"de66bffb4bb1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5e4030dc25f4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f08a063f0d98": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4bc2eb27c39d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"705f3ed8a439": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2d5356f1191c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7eb4c674b89f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"436c227b1e75": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c783210a6c32": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5c403b53c6b5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"daa8bfe45b89": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0461",
+"at": "2027-01-01T19:05Z"
+},
+"ddb83cdd4ee6": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0461",
+"at": "2027-01-01T19:05Z"
+},
+"8c6d93a781b6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"883035e43cad": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0c74b6261efe": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2fcb68aaea67": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"14af3e57d92f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"367587a4291c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"48aca7205290": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"9919484616b9": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"76ef6ab0d6de": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ed09bdf57c83": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5868252e7a0f": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0461",
+"at": "2027-01-01T19:05Z"
+},
+"3b27741123d5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7deefea8e3eb": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0478",
+"at": "2027-01-01T19:05Z"
+},
+"dd0cb6ffc305": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"38cbd3bd8b23": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b71bf9030f11": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0699b34a0a4b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"641cda198ed1": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"691533be4c79": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0269",
+"at": "2027-01-01T19:05Z"
+},
+"166febc8b73f": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0269",
+"at": "2027-01-01T19:05Z"
+},
+"59ab5cfaa376": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c268c5ddb8b1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a7ada1a30ea3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b82d54448b7d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0ef961230394": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1f426781a725": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2587317736e0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"879d26a7010c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5ffe8e3da19b": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"ec28e9c63937": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"685cc4e9fb24": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"328c2652707c": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"053b4bede254": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6e1c932cc593": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0464",
+"at": "2027-01-01T19:05Z"
+},
+"110bf5994020": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4d8b33a7ed98": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"010992690b3b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6bd53038cbb8": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0472",
+"at": "2027-01-01T19:05Z"
+},
+"bd3e77e13f20": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ae57175c7235": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"d8e9cc277af8": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"8ae30bfed6b6": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"a20e5e16e6f9": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"c51dc8232242": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"8704adc35546": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"a5e3062d64be": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"7d6fc2150002": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7beb88ba7d2a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0c257f2a45a2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1cfcc803e4cd": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0419",
+"at": "2027-01-01T19:05Z"
+},
+"93fa370a5a6f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"73b584bb8d8a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8a8122a9728e": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0470",
+"at": "2027-01-01T19:05Z"
+},
+"b875767c2297": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0334",
+"at": "2027-01-01T19:05Z"
+},
+"d3cb5f544ec7": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0334",
+"at": "2027-01-01T19:05Z"
+},
+"9e26b0cf4677": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9b2cdb8cce48": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0470",
+"at": "2027-01-01T19:05Z"
+},
+"e1981990a232": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"36a4f23d744d": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"9b30d07f593e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ca33b86e7396": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0331",
+"at": "2027-01-01T19:05Z"
+},
+"b2ae297cf578": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e881b3427683": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7a33f4cb9fc3": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0178",
+"at": "2027-01-01T19:05Z"
+},
+"4d9c5ab0a632": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0178",
+"at": "2027-01-01T19:05Z"
+},
+"465e823ac132": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f30ca26c8959": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8fe5c1716487": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2a114f62acbc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"716335852986": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5f1254fa2f67": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9b753433cf18": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cb13b4b26aa4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"849e873e44d1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4f1f9c05cf09": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"90051fb48f98": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6cc0853b6229": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fb4acf059499": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"95ea0b9e2f73": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"89df7db1e80a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ff7752597e76": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6cbea2df439d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a77ac24eeffe": {
+"decision": "duplicate",
+"incident_id": "2026-MI-S0178",
+"at": "2027-01-01T19:05Z"
+},
+"f900350af59d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f5605296344e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9e64d9383182": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6aabc7fe93e7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c7b800a92302": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"946f2e32c7e9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"69a0b9856889": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0ed5da24b248": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0470",
+"at": "2027-01-01T19:05Z"
+},
+"7789306b78c0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6fb7f2cfb061": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5162c0a0e7a0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4c25cbc9144c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"48da2c1c03ae": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d423ac3798e5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2f9221251029": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"14f82004a406": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3d0065a7c387": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"99e08e6866cb": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9e53fcf81651": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4f86e524ae14": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f8ef24e7eda6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"95dbc397f340": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7e9836c5e8d3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1dd36704e4a2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c358f14b2dca": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0093",
+"at": "2027-01-01T19:05Z"
+},
+"4628d3be2f1b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"998110c97988": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cefd391665fc": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0347",
+"at": "2027-01-01T19:05Z"
+},
+"1453fe56ad9e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"adad3415d42c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"293155124e79": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e66694f112ec": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5800f35bee07": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"06224c00ea7d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7caeb1138bca": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f5abf32a7f85": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9a42592bde13": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"94c68b0218b6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c0222aa5870a": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"cc808ee81035": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c13da87b7a41": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f786a1a363b4": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0396",
+"at": "2027-01-01T19:05Z"
+},
+"c9d633f1c964": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d88594aa1e54": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c36696cefc61": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8b3a799e0a62": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"88fe28dbb51e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c37de657b5c9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d1d5d873d865": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0dbcdfcde6f0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ac345a7c513f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b1b93263074d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d59242a7c95b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8067fab62c33": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6c26ed6d867e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0a50b10c5768": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b3c2a75b45a2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"98297b8c383c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"58500a110198": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a01d5d1c5416": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9600182d90fa": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fb95eaed9fe5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f5c16eb9711d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7fc7a1af58fc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"21d63f797de2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a53b1fc2ed4a": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0464",
+"at": "2027-01-01T19:05Z"
+},
+"ddccd55a8cf4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a3fb25bd10b5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e7389d40e5b9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fa003d5dd32f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"26f9d693a5ab": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5374296b8f35": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"27f857a171f3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4a2d7d8ea648": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"86aa89c3ef83": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bdab9e75edaf": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f1425309a3f1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a8cf7531ccd3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8d1863d17e9f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e70aa7de1ae5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"400c6ddc2c88": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fe589403a53e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0d42184460cc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"28e271c5e31a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b4e638990e4b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d352b5064e57": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"209f9e54c9e2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a91ca625a699": {
+"decision": "duplicate",
+"incident_id": "2026-IN-S0419",
+"at": "2027-01-01T19:05Z"
+},
+"b5543547ab42": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"9e8af788ef6c": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0365",
+"at": "2027-01-01T19:05Z"
+},
+"bbf558e66a49": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"1ec0cf46013c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"30b6f59d6da7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"340e554bef81": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"adb6161e7d64": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"51caa61eb9e6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f6baf5f80e1f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5b975ad8beba": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"38356f62e19d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d74ec7c56081": {
+"decision": "duplicate",
+"incident_id": "2026-AR-S0446",
+"at": "2027-01-01T19:05Z"
+},
+"9d085e864770": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d6997b6443f8": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0468",
+"at": "2027-01-01T19:05Z"
+},
+"086ed97a9b71": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0468",
+"at": "2027-01-01T19:05Z"
+},
+"07d35f60509f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e098b0fd2561": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e5ab7f56b9f5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"be5df454b5c9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c99a269b10b7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"dc8cabd16ab6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"01dc7430b799": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"39837bfcb481": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"21b651712a65": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1306ffc228a2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d5d82948a307": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"903cc4047284": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2bdf8e1bf4a2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4d97c6a52a5d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e69f4fe3c7d7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d64bc070718f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"11602556289d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"06eccc492bda": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d10f942a0d48": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0367",
+"at": "2027-01-01T19:05Z"
+},
+"bfbdf0005660": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8f69487f835b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"70f20d8c1b63": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0dd88bcc0e43": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"985099262a3c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"88ea9bdb7980": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0b8277498da7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fb9da3682d0d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bcdf44f4a0a0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e4a0d5a62408": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0330",
+"at": "2027-01-01T19:05Z"
+},
+"c6f01f10567c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b79a4f5b6195": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"339dc05ffed1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4f08b32d456c": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0450",
+"at": "2027-01-01T19:05Z"
+},
+"9eb29750ed95": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c4534898a74a": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0220",
+"at": "2027-01-01T19:05Z"
+},
+"0e705a750df6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4e7e17d3d3d9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"97e0863d2426": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3256078a7f80": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f1d4c567e861": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"39f4257d5a54": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bf3683480fbe": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6f8162b2e4ca": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"baf1c7206699": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0330",
+"at": "2027-01-01T19:05Z"
+},
+"eb8819a84006": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0450",
+"at": "2027-01-01T19:05Z"
+},
+"d7a676435aac": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0450",
+"at": "2027-01-01T19:05Z"
+},
+"34325beedb22": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0220",
+"at": "2027-01-01T19:05Z"
+},
+"16178cce321c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d9201d3abb98": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"3eaa12723cfa": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"1b85aad01f9f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b52ef2514a90": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cf6b71173252": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c9c7766eca68": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"58c90bc48196": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8ffba82befc5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"32dfec5c3202": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e1b56ab5a7da": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e83421577a10": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1c5283f8eaa4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cbc32f2caeae": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f352aeb46eea": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"749ac304fe7e": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0315",
+"at": "2027-01-01T19:05Z"
+},
+"b8935749feb5": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0315",
+"at": "2027-01-01T19:05Z"
+},
+"8136fba3ae35": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"7948933c99af": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"679e9bf8e9e4": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"028c6ba5b1c3": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"8b436889760e": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0473",
+"at": "2027-01-01T19:05Z"
+},
+"1803d7195039": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"aec1db5c9ff1": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"96996f959623": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"eab264753722": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"94fab426a286": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"16105098bfc4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c0d60cf88438": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d73e370b96c2": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0315",
+"at": "2027-01-01T19:05Z"
+},
+"ce1fa3ffc2c1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d81213f45c2c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e48f324cc2dd": {
+"decision": "duplicate",
+"incident_id": "2026-IL-S0457",
+"at": "2027-01-01T19:05Z"
+},
+"e48ed87870cd": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4f4d428f9d4f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b29684f9bcdf": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0471",
+"at": "2027-01-01T19:05Z"
+},
+"50ff780e2526": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0462",
+"at": "2027-01-01T19:05Z"
+},
+"538cd1c9c8dc": {
+"decision": "duplicate",
+"incident_id": "2026-OR-S0439",
+"at": "2027-01-01T19:05Z"
+},
+"80764d4f7ca9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fc9f880ac413": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0462",
+"at": "2027-01-01T19:05Z"
+},
+"f1ef1e7fa086": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0462",
+"at": "2027-01-01T19:05Z"
+},
+"27c581306d5a": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0471",
+"at": "2027-01-01T19:05Z"
+},
+"4323e50954e2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8d8b12238726": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"02eed821b817": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e8bc2f955058": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"38a84c5d38a2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"62927414a699": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b8c0266ce5df": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"65e13253ec8e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bb7ea2cbe3b8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2538106cc20b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"05ef6ac31987": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9445697f238a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6bc4606c7c92": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d85a228390b3": {
+"decision": "duplicate",
+"incident_id": "2026-SC-S0330",
+"at": "2027-01-01T19:05Z"
+},
+"b4037b2e6d52": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"189f789ed018": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6a7242b7aaf7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d5c9ee386507": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"da3676e0dcc1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6a52ddcee5c9": {
+"decision": "duplicate",
+"incident_id": "2026-HI-S0408",
+"at": "2027-01-01T19:05Z"
+},
+"0c649c6df6fa": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"de3da570ae4e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6423fc4c0bae": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f2aab45e1f48": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2edef8eddb2e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7357bbdfb703": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"25e82d865ddc": {
+"decision": "duplicate",
+"incident_id": "2026-WI-S0482",
+"at": "2027-01-01T19:05Z"
+},
+"25885d330fa2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e00bbd2764c5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8cc0119d4794": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e39bb23f3c69": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ed5f6043eb13": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1930b48f3704": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"24192e2aa18e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5ed8fd8b7ef5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"dd9b377c69f5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a0db5109e100": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a6abe12a5f8e": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"eef32f4c5eaa": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"449345b065ce": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"a6d81dd51b30": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"7e6bd3b8ec3c": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"5ba48362b139": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"346fdd0d263e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8afeaf2f8d2e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"82d62c4c4c8f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"733e640a88d9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f93faeee39c2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"76d173af9411": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5e6bfc70cf7d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"727c21c77f82": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"80719657df0b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"aed82041568e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0e57efc7bc6a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ab26a1a5447b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b5eb465f4b30": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"42048c43fd00": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"aaf68afbed72": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f30c79e48a0e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"58d5a3a3f3d8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a279758ded47": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"76f4c10583d4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"22a4bb8aad54": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"962852df07f7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"afbfd157791b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e21ce16ec48a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0d143e2a929c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"50e6ebab83eb": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"aa23ca1da181": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"eb75a5005d03": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0471",
+"at": "2027-01-01T19:05Z"
+},
+"98c1866dda58": {
+"decision": "duplicate",
+"incident_id": "2026-LA-S0471",
+"at": "2027-01-01T19:05Z"
+},
+"09fd2be8b03b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bced4d90ef84": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ec4206ba4257": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6c6e55c6a1f4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c0b9ef69fcfc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7a4a969a72cc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d8ebe32a5a49": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"611c88559a7f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8327773597ad": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f74d49b6e20d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"367a2e113db3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"350842fff1df": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"392eba7927fb": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"94667ed22a10": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f3650b5edfa6": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"6538d7815a83": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"63ca1c88925e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"04e360923a69": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c1ebc12121c9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3d2b015627ec": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4f36ae664bc8": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0349",
+"at": "2027-01-01T19:05Z"
+},
+"41def2a3fc54": {
+"decision": "duplicate",
+"incident_id": "2026-TX-S0349",
+"at": "2027-01-01T19:05Z"
+},
+"bfa9b6682f81": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2c15982697de": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fea885bf6970": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d866c1d9bd38": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4252015a121a": {
+"decision": "duplicate",
+"incident_id": "2026-OK-S0402",
+"at": "2027-01-01T19:05Z"
+},
+"e45c3fa780e3": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0220",
+"at": "2027-01-01T19:05Z"
+},
+"d561076e6c25": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0220",
+"at": "2027-01-01T19:05Z"
+},
+"9f712923b428": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c13731a46051": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"10cf2045d787": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4346d2d0881c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0bff0b844fa5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"59b9560a1e0a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1cdd6e8e2db3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"609a7eb9252d": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0468",
+"at": "2027-01-01T19:05Z"
+},
+"4d130f89f826": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8cbb958de1d9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cf076640a226": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"03f9968986f9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f041d71f144c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4a08bc17f82b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"52a67443fc00": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fb696789799a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e3ea833c5e6c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6477223cadb3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3c3e5fc8e10e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ffb711dd334c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6bd2acd61fc3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2c301059c319": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5c3a1fef1449": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d7bbbf729633": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9245d05757f9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a1ee46e227ff": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"061c26cce7e1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"36fba041f1e9": {
+"decision": "duplicate",
+"incident_id": "2026-MD-S0461",
+"at": "2027-01-01T19:05Z"
+},
+"ab785bf78d57": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0376",
+"at": "2027-01-01T19:05Z"
+},
+"a3efc350b636": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"344dca97a9c6": {
+"decision": "duplicate",
+"incident_id": "2026-PA-S0459",
+"at": "2027-01-01T19:05Z"
+},
+"6b00c58a33b1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"13d797c73126": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d8073f312cce": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ea176550a0a7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f52ba1372123": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"eaa26414701b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d693c58dbffe": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"135b9ba66a3c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2a737aeec075": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7c45b2e5657c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a08231940fec": {
+"decision": "duplicate",
+"incident_id": "2026-GA-S0479",
+"at": "2027-01-01T19:05Z"
+},
+"c5a382c9cf03": {
+"decision": "duplicate",
+"incident_id": "2026-MO-S0468",
+"at": "2027-01-01T19:05Z"
+},
+"fc4963f8bce1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9344dacf828c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"db68e1139d81": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3063e11d036a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"88768fad1431": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3c995cdfac4e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"af7e0da63bbe": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"205f9f8fe786": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ad11d43c0440": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3ac72eb42977": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"60c7040961da": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"858ed7c79a38": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"368d87dec948": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"59a885271be9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3e59c83d2c96": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0476",
+"at": "2027-01-01T19:05Z"
+},
+"67118c7a7066": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"04a5c077c70d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a024c6ab6ad8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0b880dfd5385": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2b9c147734d9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"00b5f9024b94": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d96af617c2bc": {
+"decision": "duplicate",
+"incident_id": "2026-NY-S0463",
+"at": "2027-01-01T19:05Z"
+},
+"764bb8f3d086": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e11ed6bca7bc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5c4f9823e671": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"16783e6c973e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3199f54be027": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"58776ac69145": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"002624fe1fc3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"06ebe9b9695c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2b7107b6de52": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a82eec58b2dd": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1dfd577a18fc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b3298a9af084": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3358b575e560": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"12d15d851da0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d7cb41dcae7e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cff3d01476bb": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0478",
+"at": "2027-01-01T19:05Z"
+},
+"51d4ddad986f": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"b6de5102de93": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"003c4012ded8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1f70454df12b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a661efd97f0b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0aeba1812614": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e2bf73d348d3": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e3fae558675e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"25d158829857": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"92989a4af359": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1f990beaea0d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e3daeb9ce099": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fb43a98ce501": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0334",
+"at": "2027-01-01T19:05Z"
+},
+"1c2b8a92ed2e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"71800d5ea119": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6abc4183fc9e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1e8035927d6d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"1111b7f5a75e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"39e7a0659511": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0478",
+"at": "2027-01-01T19:05Z"
+},
+"464889f955ad": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2766bd78582b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"26c379b7a905": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4e866406aa56": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ff042523c33f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9a02bd95ac25": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4e3dc516cb00": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6bca0a0d19db": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"72efc65f7756": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0448",
+"at": "2027-01-01T19:05Z"
+},
+"bb22ca09359e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"241ef5f703c1": {
+"decision": "duplicate",
+"incident_id": "2026-MS-S0220",
+"at": "2027-01-01T19:05Z"
+},
+"cc28ce975a0d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6a9fe07068fc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5e4c719d3b40": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e97c24b0270b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a0c31db6276c": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"6419d6b30f97": {
+"decision": "duplicate",
+"incident_id": "2026-HI-S0408",
+"at": "2027-01-01T19:05Z"
+},
+"ab001992aab8": {
+"decision": "duplicate",
+"incident_id": "2026-HI-S0408",
+"at": "2027-01-01T19:05Z"
+},
+"bb0a6a6a04ba": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"899569d11a71": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f134bde9cac8": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"a3c1623825a9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e7bab37e8476": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d6e222913790": {
+"decision": "duplicate",
+"incident_id": "2026-AZ-S0448",
+"at": "2027-01-01T19:05Z"
+},
+"710f109fa935": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"2a9e70cb2ce2": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"653f147e30b5": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"4e9b737ea54c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"87137a9627df": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"63ec3487edf2": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"7369e42d1e5d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9ffad7e37d7e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d1033beac316": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"ff7da935adf5": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"40e645881c08": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"b76b05a3ce9c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"28397f0c891c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9412e1a2d641": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"dbad3de8dec8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a22184b26ede": {
+"decision": "duplicate",
+"incident_id": "2026-DE-S0477",
+"at": "2027-01-01T19:05Z"
+},
+"ab6a0e431afa": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9c8062971c52": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"938573524ac6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2f36480d4488": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"39a119ff0040": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"dbbbe2992ef0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a9fa4c3a7f1a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"438614af46ad": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"66613ad2ab4d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2dc96c3ae258": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3fd8cead2157": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"fc8f55d8450b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3facf6d8df1a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"47468d414f6e": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d6e0f4cdb290": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a7a3de4d653c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"871ffacf8551": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d3555285af09": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6ed663d67b88": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ae5af3d04b45": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"7d4f6eed9db7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"00664c56bfe9": {
+"decision": "duplicate",
+"incident_id": "2026-DE-S0477",
+"at": "2027-01-01T19:05Z"
+},
+"4343bbbeb33a": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0376",
+"at": "2027-01-01T19:05Z"
+},
+"dd8ce0e36d89": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a61d9f97e377": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"67fc772bd4d8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"01e56cd1a49a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"cccabee7a793": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a5946fa42dff": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e20777c2c049": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"67e2b76ec415": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"39f1d8ab131b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"89d57c86f8b9": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"97700f4aff93": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e6379b4d0fa7": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a97f4153e621": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bb61a70c07f4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b1ef971a8547": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4eff6a615ca4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2916a8f7896b": {
+"decision": "duplicate",
+"incident_id": "2026-CA-S0442",
+"at": "2027-01-01T19:05Z"
+},
+"fcd6b0ebe01b": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"97cfd639e8be": {
+"decision": "duplicate",
+"incident_id": "2026-OH-S0372",
+"at": "2027-01-01T19:05Z"
+},
+"9a11e3f3d696": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"a55f40d766fc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5749e32db459": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bacbf18a0aec": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"63364039f788": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"faead13d08fd": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"5f02dadf81ad": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8bc13ba90feb": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"584915597603": {
+"decision": "duplicate",
+"incident_id": "2026-NC-S0465",
+"at": "2027-01-01T19:05Z"
+},
+"83e78325343d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"386a54aec294": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3bf2e602ec80": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"8dfa4a0151a1": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"2ffdbcae1f12": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4b4b08b8f9f9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bee77cf07be2": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f1b166f723c8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"bba8b31b8010": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"868acbba67ff": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"decddc8662b8": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e7527bff9f6c": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"9fb63f2871ca": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0fd6091c8559": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"21cc1152cb93": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"29922dfb3e1a": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"23e9a0f3ab49": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"3cebea52aa7d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"4eccdb12c74d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d69bb18410bd": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"fb789537167d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"5ee63ddb7c16": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0b0440bf8da5": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"e6d3b2f5e6da": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"00c51850c9fc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6955adfe79c4": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"104ee8c814ff": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"42e2e7df5e85": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0417",
+"at": "2027-01-01T19:05Z"
+},
+"8aa853784e9a": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"b197f09a5540": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0469",
+"at": "2027-01-01T19:05Z"
+},
+"fc34de3ddb82": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"0f2b2ecce53b": {
+"decision": "duplicate",
+"incident_id": "2026-TN-S0432",
+"at": "2027-01-01T19:05Z"
+},
+"eb28796f83b0": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"d2ddd7f2c3cf": {
+"decision": "duplicate",
+"incident_id": "2026-FL-S0456",
+"at": "2027-01-01T19:05Z"
+},
+"95017eeb18f6": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"de037beb23db": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"906917165877": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"978bb4b0860d": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"113ff4eeb5dc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"6a84eba777fc": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"72716351661f": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"b8c11ecb17db": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"f0ad49a07337": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"ed52c2c861e9": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
+},
+"c3a9a3fb8235": {
+"decision": "rejected",
+"reason": "not a new U.S. incident to log (follow-up/older case, foreign, sports/figurative, no injuries, or location/method unclear)",
+"at": "2027-01-01T19:05Z"
 }
 }

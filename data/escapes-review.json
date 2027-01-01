@@ -1033,5 +1033,50 @@
     "decision": "duplicate",
     "incident_id": "2026-LA-001",
     "at": "2026-12-31T18:55Z"
+  },
+  "52a7822d0e92": {
+    "decision": "confirmed",
+    "incident_id": "2026-IN-001",
+    "at": "2027-01-01T19:05Z"
+  },
+  "76d0218f21f0": {
+    "decision": "duplicate",
+    "incident_id": "2026-IN-001",
+    "at": "2027-01-01T19:05Z"
+  },
+  "cb481cd675ae": {
+    "decision": "rejected",
+    "reason": "foreign (Philippines)",
+    "at": "2027-01-01T19:05Z"
+  },
+  "c24f5c953cfc": {
+    "decision": "rejected",
+    "reason": "foreign (Philippines)",
+    "at": "2027-01-01T19:05Z"
+  },
+  "b69dad371242": {
+    "decision": "rejected",
+    "reason": "not an escape (appeal of sentence, Tanzania)",
+    "at": "2027-01-01T19:05Z"
+  },
+  "23a955be0375": {
+    "decision": "rejected",
+    "reason": "foreign (India)",
+    "at": "2027-01-01T19:05Z"
+  },
+  "1742464970f8": {
+    "decision": "rejected",
+    "reason": "foreign (India)",
+    "at": "2027-01-01T19:05Z"
+  },
+  "4c860c3d6f16": {
+    "decision": "rejected",
+    "reason": "foreign (Australian outlet; not a U.S. escape)",
+    "at": "2027-01-01T19:05Z"
+  },
+  "891a630d042b": {
+    "decision": "rejected",
+    "reason": "hospital escape but state/location not identifiable from headline and article unreachable",
+    "at": "2027-01-01T19:05Z"
   }
 }
