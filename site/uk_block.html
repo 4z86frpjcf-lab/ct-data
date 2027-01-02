@@ -57,7 +57,7 @@
 <section class="card" aria-labelledby="uk-h-out">
 <div class="kicker">What happened next</div>
 <h2 id="uk-h-out">Outcomes recorded this month</h2>
-<p class="note">Every crime is given an outcome as the case moves on, from "no suspect identified" to a court result. These are the outcomes police recorded during the month, for crimes reported then or earlier.</p>
+<p class="note">Every crime is given an outcome by the police as the case moves on, from "no suspect identified" to a charge. These are the outcomes police recorded during the month, for crimes reported then or earlier.</p>
 <div class="stats">
 <div class="stat"><div>Outcomes recorded</div><div id="uk-o-tot">–</div></div>
 <div class="stat"><div>Court results</div><div id="uk-o-court">–</div></div>
@@ -105,13 +105,13 @@
 
 <section class="card about">
 <h2>About the U.K. figures</h2>
-<p>These figures come from the police forces of England, Wales and Northern Ireland, published each month on data.police.uk, and from police.uk's 999 answering times. Forces publish about two months after the month ends, so the latest figures are always a couple of months old. Police Scotland publishes its figures separately, so Scotland is not covered yet, except for 999 calls. Greater Manchester Police does not publish to data.police.uk, and forces sometimes publish a month late; when that happens we show that force's latest month and say so.</p>
+<p>These figures come from the police forces of England, Wales and Northern Ireland, published each month on data.police.uk. Forces publish about two months after the month ends, so the latest figures are always a couple of months old. Police Scotland publishes its figures separately, so Scotland is not covered yet. Greater Manchester Police does not publish to data.police.uk, and forces sometimes publish a month late; when that happens we show that force's latest month and say so.</p>
 <dl>
 <dt>Crimes</dt><dd>Crimes reported to and recorded by police, in the fourteen groups the police use. Violence and sexual offences are one group, from common assault to murder. Cities are council areas (London is the 32 boroughs and the City of London).</dd>
 <dt>Anti-social behaviour</dt><dd>Nuisance, rowdy or inconsiderate behaviour reported to police. It is not a crime, so we show it separately.</dd>
-<dt>Outcomes</dt><dd>What has happened to a crime so far: a suspect charged, a court result, a caution or other out-of-court action, or no further action. Court results come from the Ministry of Justice, and not every case can be matched to its court result.</dd>
+<dt>Outcomes</dt><dd>What the police have recorded for a crime so far: a suspect charged or summonsed to court, a caution or other out-of-court action, no prosecution, or no suspect identified. Court results used to be added from the Ministry of Justice, but have not been supplied since June 2019, so this page stops at the charge.</dd>
 <dt>Stop and search</dt><dd>Police can search people and vehicles when they have reasonable grounds to suspect someone is carrying drugs, weapons or stolen goods. Under section 60, a senior officer can allow searches without suspicion in an area for a limited time. Figures are for the whole force area. Northern Ireland does not publish stop and search to this source.</dd>
-<dt>999 and 101</dt><dd>999 is the emergency number and 101 the non-emergency number. The answering times measure how long a 999 call waited, once connected, before the police answered. The national target is for 90% of calls to be answered within 10 seconds.</dd>
+<dt>999 and 101</dt><dd>999 is the emergency number and 101 the non-emergency number. Police.uk publishes how quickly each force answers 999 calls (the target is 90% within 10 seconds); we plan to add these figures here.</dd>
 </dl>
 <p>Locations in the police data are moved to the nearest of a set of anonymous map points before publication. We publish only counts: no names, addresses or individual records.</p>
 </section>
@@ -158,7 +158,7 @@ g('uk-c-areas-w').style.display=Object.keys(areas).length?'':'none';bars('uk-c-a
 var o=all?O.national:O.cities[id];
 if(o){g('uk-o-tot').textContent=fmt(o.total);var ct2=0;Object.keys(o.court||{}).forEach(function(k){ct2+=o.court[k]});g('uk-o-court').textContent=fmt(ct2);g('uk-o-conv').textContent=o.conviction_rate==null?'–':pc(o.conviction_rate);
 bars('uk-o-groups',o.groups);var cp=O.court_results_published!==false&&Object.keys(o.court||{}).length;g('uk-o-courtb').parentNode.style.display=cp?'':'none';g('uk-o-court').parentNode.style.display=cp?'':'none';g('uk-o-conv').parentNode.style.display=cp?'':'none';if(cp)bars('uk-o-courtb',o.court);g('uk-o-prison-w').style.display=o.prison_by_crime&&Object.keys(o.prison_by_crime).length?'':'none';if(o.prison_by_crime)bars('uk-o-prison',o.prison_by_crime)}
-var st=c.status_so_far;var cpn=(O.court_results_published===false)?'Court results (convictions, sentences, acquittals) were not included in the police data published for '+mon(O.month,true)+'. ':'';g('uk-o-status').textContent=cpn+(o&&o.behind_national?'Outcomes shown are for '+mon(o.month,true)+'. ':'')+(st&&st['No suspect identified']!=null?'Of the crimes reported in '+mon(C.month,true)+', '+pc(st['No suspect identified'])+' had been closed with no suspect identified by the time the figures were published, and '+pc(st['Still under investigation']||0)+' were still under investigation.':'');
+var st=c.status_so_far;var cpn=(O.court_results_published===false)?'What happened in court after a charge (convictions, sentences, acquittals) is not in this data: the Ministry of Justice has not supplied court results to it since 2019. ':'';g('uk-o-status').textContent=cpn+(o&&o.behind_national?'Outcomes shown are for '+mon(o.month,true)+'. ':'')+(st&&st['No suspect identified']!=null?'Of the crimes reported in '+mon(C.month,true)+', '+pc(st['No suspect identified'])+' had been closed with no suspect identified by the time the figures were published, and '+pc(st['Still under investigation']||0)+' were still under investigation.':'');
 var s=all?S.national:S.cities[id];
 if(s){g('uk-h-ss').parentNode.style.display='';g('uk-s-tot').textContent=fmt(s.total);g('uk-s-arr').textContent=pc(s.arrest_rate);g('uk-s-find').textContent=pc(s.find_rate);
 bars('uk-s-obj',s.by_object);bars('uk-s-pow',s.by_power);bars('uk-s-out',s.by_outcome);trend('uk-s-trend',s.trend.months,s.trend.searches,'Stop and searches each month in '+place);

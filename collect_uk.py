@@ -45,7 +45,7 @@ P999_CSV_PATTERN = ("https://www.police.uk/contentassets/069a2c11fcb444bbbeb519f
 P999_PAGES = [P999_PAGE,
               "https://www.police.uk/pu/your-area/police-scotland/performance/999-data-performance/"]
 
-SCHEMA = 2  # bump when the layout of the output files changes, to rebuild once
+SCHEMA = 3  # bump when the layout of the output files changes, to rebuild once
 ASB = "Anti-social behaviour"
 CATEGORIES = ["Violence and sexual offences", "Robbery", "Burglary", "Vehicle crime", "Theft from the person",
               "Shoplifting", "Bicycle theft", "Other theft", "Criminal damage and arson", "Drugs",
@@ -130,15 +130,15 @@ OUTCOME_GROUP = {
     "Offender given a drugs possession warning": "Dealt with out of court",
     "Local resolution": "Dealt with out of court",
     "Investigation complete; no suspect identified": "No suspect identified",
-    "Unable to prosecute suspect": "Suspect found, no prosecution",
-    "Formal action is not in the public interest": "Suspect found, no prosecution",
-    "Further action is not in the public interest": "Suspect found, no prosecution",
-    "Further investigation is not in the public interest": "No suspect identified",
+    "Unable to prosecute suspect": "No prosecution",
+    "Formal action is not in the public interest": "No prosecution",
+    "Further action is not in the public interest": "No prosecution",
+    "Further investigation is not in the public interest": "No prosecution",
     "Action to be taken by another organisation": "Passed to another organisation",
     "Under investigation": "Still under investigation",
     "Status update unavailable": "Still under investigation",
 }
-GROUP_ORDER = ["Charged or summonsed", "Court result", "Dealt with out of court", "Suspect found, no prosecution",
+GROUP_ORDER = ["Charged or summonsed", "Court result", "Dealt with out of court", "No prosecution",
                "No suspect identified", "Passed to another organisation", "Still under investigation", "Other"]
 COURT = {
     "Offender sent to prison": "Sent to prison",
@@ -630,7 +630,7 @@ def collect_police(arc, month):
         if s:
             stops["forces"][f] = s
     for c in CITIES:
-        have = [m for m in months13 if any(ss[(f, m)]["n"] for f in c["forces"])]
+        have = [m for m in months13 if ss[(c["forces"][0], m)]["n"]]  # the city's main force must have published
         s = summarize(c["forces"], c["name"], have[-1]) if have else None
         if s:
             s["note"] = ("Whole force area" if c["prefixes"] else None)
@@ -835,7 +835,11 @@ def main():
     force = os.environ.get("UK_FORCE") == "1" or "--force" in sys.argv
     failures = 0
     try:
-        run_999()
+        # police.uk refuses automated downloads from GitHub (HTTP 403), so 999 runs only when a file is given.
+        if os.environ.get("UK_999_CSV"):
+            run_999()
+        else:
+            print("999: skipped (police.uk refuses automated downloads; set UK_999_CSV to a file or URL)")
     except Exception as e:
         failures += 1
         print(f"999 failed: {e!r}")

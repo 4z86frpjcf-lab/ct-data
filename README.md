@@ -118,7 +118,7 @@ U.S. files stay in `data/`; each new country gets its own folder (`data/gb/`, la
   last 13 months.
 - `stops.json`: stop and search by force (whole force area), power used, object, result, arrest and find
   rates. Ethnicity is not read. PSNI does not publish stop and search here.
-- `999.json`: police.uk 999 answering times by force (all U.K. forces, including Police Scotland), from
+- `999.json` (not collected yet: police.uk answers GitHub with HTTP 403): 999 answering times by force, from
   the CSV linked on the "999 data performance" page. The parser prints the CSV header in the log; if
   police.uk changes the layout, adjust `collect_999`.
 - Page block: `site/uk_block.html` (paste into a Squarespace code block).
