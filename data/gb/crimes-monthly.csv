@@ -1,0 +1,127 @@
+month,city,crime_type,crimes
+2026-10,birmingham,Anti-social behaviour,368
+2026-10,birmingham,Bicycle theft,83
+2026-10,birmingham,Burglary,619
+2026-10,birmingham,Criminal damage and arson,944
+2026-10,birmingham,Drugs,439
+2026-10,birmingham,Other crime,204
+2026-10,birmingham,Other theft,797
+2026-10,birmingham,Possession of weapons,319
+2026-10,birmingham,Public order,798
+2026-10,birmingham,Robbery,266
+2026-10,birmingham,Shoplifting,1236
+2026-10,birmingham,Theft from the person,189
+2026-10,birmingham,Vehicle crime,1117
+2026-10,birmingham,Violence and sexual offences,5301
+2026-10,bristol,Anti-social behaviour,906
+2026-10,bristol,Bicycle theft,169
+2026-10,bristol,Burglary,253
+2026-10,bristol,Criminal damage and arson,339
+2026-10,bristol,Drugs,113
+2026-10,bristol,Other crime,74
+2026-10,bristol,Other theft,438
+2026-10,bristol,Possession of weapons,47
+2026-10,bristol,Public order,287
+2026-10,bristol,Robbery,146
+2026-10,bristol,Shoplifting,940
+2026-10,bristol,Theft from the person,62
+2026-10,bristol,Vehicle crime,459
+2026-10,bristol,Violence and sexual offences,1856
+2026-10,leeds,Anti-social behaviour,1064
+2026-10,leeds,Bicycle theft,54
+2026-10,leeds,Burglary,445
+2026-10,leeds,Criminal damage and arson,680
+2026-10,leeds,Drugs,314
+2026-10,leeds,Other crime,280
+2026-10,leeds,Other theft,545
+2026-10,leeds,Possession of weapons,81
+2026-10,leeds,Public order,606
+2026-10,leeds,Robbery,167
+2026-10,leeds,Shoplifting,1074
+2026-10,leeds,Theft from the person,67
+2026-10,leeds,Vehicle crime,552
+2026-10,leeds,Violence and sexual offences,2972
+2026-10,leicester,Anti-social behaviour,507
+2026-10,leicester,Bicycle theft,72
+2026-10,leicester,Burglary,156
+2026-10,leicester,Criminal damage and arson,322
+2026-10,leicester,Drugs,135
+2026-10,leicester,Other crime,81
+2026-10,leicester,Other theft,252
+2026-10,leicester,Possession of weapons,34
+2026-10,leicester,Public order,391
+2026-10,leicester,Robbery,48
+2026-10,leicester,Shoplifting,400
+2026-10,leicester,Theft from the person,55
+2026-10,leicester,Vehicle crime,223
+2026-10,leicester,Violence and sexual offences,1401
+2026-10,liverpool,Anti-social behaviour,914
+2026-10,liverpool,Bicycle theft,48
+2026-10,liverpool,Burglary,105
+2026-10,liverpool,Criminal damage and arson,425
+2026-10,liverpool,Drugs,595
+2026-10,liverpool,Other crime,119
+2026-10,liverpool,Other theft,355
+2026-10,liverpool,Possession of weapons,54
+2026-10,liverpool,Public order,467
+2026-10,liverpool,Robbery,63
+2026-10,liverpool,Shoplifting,404
+2026-10,liverpool,Theft from the person,42
+2026-10,liverpool,Vehicle crime,182
+2026-10,liverpool,Violence and sexual offences,2207
+2026-10,london,Anti-social behaviour,16976
+2026-10,london,Bicycle theft,1375
+2026-10,london,Burglary,4150
+2026-10,london,Criminal damage and arson,232
+2026-10,london,Drugs,4071
+2026-10,london,Other crime,1257
+2026-10,london,Other theft,8674
+2026-10,london,Possession of weapons,634
+2026-10,london,Public order,4835
+2026-10,london,Robbery,2311
+2026-10,london,Shoplifting,9560
+2026-10,london,Theft from the person,5414
+2026-10,london,Vehicle crime,7053
+2026-10,london,Violence and sexual offences,23234
+2026-10,newcastle,Anti-social behaviour,810
+2026-10,newcastle,Bicycle theft,57
+2026-10,newcastle,Burglary,225
+2026-10,newcastle,Criminal damage and arson,247
+2026-10,newcastle,Drugs,54
+2026-10,newcastle,Other crime,94
+2026-10,newcastle,Other theft,229
+2026-10,newcastle,Possession of weapons,20
+2026-10,newcastle,Public order,220
+2026-10,newcastle,Robbery,80
+2026-10,newcastle,Shoplifting,629
+2026-10,newcastle,Theft from the person,38
+2026-10,newcastle,Vehicle crime,252
+2026-10,newcastle,Violence and sexual offences,937
+2026-10,northern-ireland,Anti-social behaviour,4274
+2026-10,northern-ireland,Bicycle theft,32
+2026-10,northern-ireland,Burglary,205
+2026-10,northern-ireland,Criminal damage and arson,1239
+2026-10,northern-ireland,Drugs,691
+2026-10,northern-ireland,Other crime,261
+2026-10,northern-ireland,Other theft,557
+2026-10,northern-ireland,Possession of weapons,119
+2026-10,northern-ireland,Public order,369
+2026-10,northern-ireland,Robbery,48
+2026-10,northern-ireland,Shoplifting,734
+2026-10,northern-ireland,Theft from the person,24
+2026-10,northern-ireland,Vehicle crime,245
+2026-10,northern-ireland,Violence and sexual offences,3685
+2026-10,sheffield,Anti-social behaviour,992
+2026-10,sheffield,Bicycle theft,32
+2026-10,sheffield,Burglary,224
+2026-10,sheffield,Criminal damage and arson,439
+2026-10,sheffield,Drugs,150
+2026-10,sheffield,Other crime,121
+2026-10,sheffield,Other theft,307
+2026-10,sheffield,Possession of weapons,68
+2026-10,sheffield,Public order,373
+2026-10,sheffield,Robbery,82
+2026-10,sheffield,Shoplifting,785
+2026-10,sheffield,Theft from the person,45
+2026-10,sheffield,Vehicle crime,385
+2026-10,sheffield,Violence and sexual offences,1866

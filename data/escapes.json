@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:36Z",
+ "updated": "2027-01-02T10:27Z",
  "california": {
   "report_url": "https://www.cdcr.ca.gov/research/wp-content/uploads/sites/174/2026/12/Incident_Report_Public_d2611.pdf",
   "months": [
@@ -199,12 +199,12 @@
   }
  },
  "news": {
-  "since": "2026-12-02",
-  "incidents_30d": 6,
-  "people_30d": 8,
-  "recaptured_30d": 4,
+  "since": "2026-12-03",
+  "incidents_30d": 7,
+  "people_30d": 9,
+  "recaptured_30d": 5,
   "by_custody": {
-   "State or federal prison": 2,
+   "State or federal prison": 3,
    "County jail": 2,
    "Police custody": 1,
    "Juvenile facility": 1
@@ -214,9 +214,20 @@
    "California": 1,
    "Louisiana": 1,
    "Ohio": 1,
-   "Idaho": 1
+   "Idaho": 1,
+   "Indiana": 1
   },
   "latest": [
+   {
+    "escape_date": "2026-12-31",
+    "state": "Indiana",
+    "place": "Indiana (facility not named)",
+    "custody": "State or federal prison",
+    "number_escaped": "1",
+    "recaptured": "yes",
+    "summary": "Inmate who escaped an Indiana prison was apprehended in Missouri",
+    "source_url": "https://news.google.com/rss/articles/CBMikBBBVV95cUxQQzk1Y0RWbnUzR210dUgydUlDN1FaYkJzWEtoLWRRa0JDT2hjUnNzLVBtb2QyVENEZmhlejF1aUUtd0VBQmYyNVh4SXBoWDVWOTB5bzVMUkRRVWppZ2lvRkRIbndSaU02Z205R2FVbVhRVE00S2d4MU4tN3Fid2FScDBQbG9jRFdQbURUTU1teDVzbkdFdjFMT0VzOUVhLVA1b3kwSUxOcnlNVFZGQWNsak0wd1o1aWdRUmVheWRRbjlWTGcwc1FEdXFaUGc4S3BxRmR4TTlUNFhWOEdXVFJOY0tQalhabnhDaTZEbU9WcXZpM0diNUp1bGhaTnNQUnQ5U2drOU5qV2JLVGp0Z21KczNWc295NUstVm5uVVl4WGFBQkdLU25LNDhobXBWWURMdXZYcUZOeFNuSFRnWUwydTZNOWgtbkpSenVaMHFIUVhiYl9FT3hlNVV3LXZCZ3NUU0pIZGcwM0NfM0c4T0VOZmFUeFRockpZM0pfN0Z3QTB0NGNpQV9BQWZOWlZQOExSSVMwY0dxY21URmIxTjd1OExHOEJDZUFpMW9EUm9FaXQyQUdqOGE5YThBMlp2bXlmSmsyTlhsVGFmM203QzVLT1NpaTdGVUxjVUctVjdXeE9SdEpCTE44TVlSZnJrZ0ZDZGJZdjVlTXN1UGlnNXFpbnBvN0pWTXBBZm1Rb25sZkJMQjg0RUdYMWdoYUxnOEhnekpVTVVtZDRRTWdCZ2E5TnJlUG5YQjl1TTBJWDZRcVg4b285b3BwNENRcUFHSWozU2JnNGMtZ3BveDUxWlZ2SHhvNHJVNGMtZHU5dy04UzV0WXVpcUZPVXdlNVQ0elc0RGFzZ1pHbGZiVHpzOFZHc0hibTJOQzRCQnMyN1N0eWZudUtSWnVUQkFqM3g0a2RyVUk0dHg4T1EteW5rU2ExdkJOcHlTVzhGNDc0MGVNb2tKc1dUWEJSdEtmbDE4X0R2UVZOR0MtUGY0MFVzNUhHSU1PcWItd2tPQ0JWRklzZE8ycFZYT0twcXVSTnNwd1NPUWxkNHQ2bUc5ZHpmWW1rZnA0alU1VlpPQ0otZ1NNSnliZk1mcE1PMlNCQ3NQUjFDbGhwazRiR1dWdkZpMlR4Zy1hOS1ET3JKQUwxWThfYm81RW1xX25vbkFLSXliXzc4X0JMX3F1cHBvYUxneWhvRy00eER1SndLdHpYYzRCanNGWmV2b1k2cjVTV0lqOFhVV3R0Q3dLWVdqZS1XY2hCaGVNaW5JdE9ndzFmeWRLb0oyUHZNcW5zNVR4NDIwR0FVbFprNTVyQk1XRHRFT1Y5MnZwcF90bDdxano5V0hIZy15TmR4aDhZODNaVjl0eTMzcGh0Z2J3c19YdzlHenYzU1dkOUp5ak0xZTRUOEVfVlhTb2stLTZ1bktCVUN2UWZfVjBOakNucW9VY0pya0J0VE9MRWI3a0V5ZzY5aXFQYjFwNVAyeFBwelY3MWRDNzd3WWdteG5hX3BDSVdyT3BfQXRNa20zY3BDWU1uZzVoVTFramFCWkJRUDlOazZZNmxwdUZ1V1NwY0pJN2V4NkVXb251V21IYmQ0cG50UlZQTzVkTnYxaktTSVhrZnNDYXpBU2tBYVJNSnE1bl9LRlZJcHlPM2dHLVFXUTljbUdtYjFYYVM0b0FOQmVuT2JEVS1nVVZsa2pTMXN3UHl2bFQwUTF5RENlZlVvdGhrLXQ4ZVVpX0hrNG5VRWF1NWJpRV9CejRPNDVBTEk2TC1aOWYtQi1jekFZVHZLeWJoMVNYbUc0bllidDlQZHczQVZYZklaSXN4cHVRcFl1U2EzTERJRDlHbk11X3VFcTJLbFRINmJCa2stZlVzZEZtWERFRjRZOEtxUDBNYXQwX3NvNmtub0JLYk1nRWxNampHdmNFcG10bERON1J6VjY1dTF4djNMWnJmaEJMbmhrN3owUWlrUURQMGx0SWdIUWl0WjUtTENFWEFvalM1UkdmZ19MeTlSbXQxS25XN3UwRERYNURfOXZJTzB0ckJrZmZHNk1MSl9tM2NJTVNiaHB6SUM2Q20xWGFvVzExbk9hWDJHSW4yQkpGdzk3cW1MZXVqbXBLNHR5U0tiOWZqY2huV0YwWmk5TFAwanpHQmtwZ1dLN1FpQTQwUU5DSkRqTWFnV21SSDVoaWJ1T2pyUlJFR0hEcy1qQUl2VFZxVEZINHFoQVpIWThuZmo3aS05UDFBUVp4VmsyTzVKUTF2b3d1VVY3VVc2M1JzUURvbDdDZWdPN1hoUGhGN1hhcWUxaVg5aTRsSW04Ty1yVVRPQ2dqUlU3enNKamxGYXRWd3BXcW83WVkyWXp4dW9xQUZaUG1xTHJKc3dXeGxPVkV3ckx2dlNSelpldmFyTzNPcnRPd0JvcE1ESFZFcEZMc0dKMnlxMUE1Zk9CODBLbmpuS3lTRjhmWDVrZk9hNEZSZnA2YU4zQ0c2Uld2YV9JNGVCSHVTemJpamhseV9JMkxKUkUwa1ZEOV8tdFNKWGpRX2hGS2tObkJlYzhZdTJkYmFFMjlIa0x6TS1TTklKZ0tSSlQ1Q2VpME93M013MDZPcEU0Yzg4ZWNCTGRhNVcwZnBmLWFteE1ndUgxSUZQWGdwNFNEM2cxOGZVNFJ1ZFJXSHllVHZFLTllRWhXT2dWOV92bHJOYm1pQVN0MWg0dEwyZ0JfR0I1dnJBRWkzWGpsQ1l5R3ExbGJkSzRKR2x1U0k1VnFEZ2dBR3Q?oc=5"
+   },
    {
     "escape_date": "2026-12-29",
     "state": "Ohio",
@@ -286,20 +297,10 @@
     "recaptured": "yes",
     "summary": "Prisoner drove off in a corrections transport vehicle during a food stop on the way back from a medical appointment",
     "source_url": "https://www.wsbtv.com/news/new-mexico/ZZL7R25SYM5LBAUX6NRE7WRVGU/"
-   },
-   {
-    "escape_date": "2026-10-25",
-    "state": "Tennessee",
-    "place": "Tiptonville",
-    "custody": "State or federal prison",
-    "number_escaped": "1",
-    "recaptured": "unknown",
-    "summary": "Inmate serving a life sentence for murder breached the perimeter fence of Northwest Correctional Complex and fled in a stolen truck later found in Illinois",
-    "source_url": "https://abc7.com/story/convicted-murderer-escapes-tennessee-prison-authorities/19981623/"
    }
   ],
-  "total_logged": 8,
-  "pending_review": 9,
-  "last_review": "2026-12-31T18:55Z"
+  "total_logged": 9,
+  "pending_review": 7,
+  "last_review": "2027-01-01T19:05Z"
  }
 }

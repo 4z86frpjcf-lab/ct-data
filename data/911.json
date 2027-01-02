@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:23Z",
+ "updated": "2027-01-02T10:19Z",
  "categories": [
   "Violence or threats",
   "Theft or break-in",
@@ -9,65 +9,65 @@
  ],
  "cities": {
   "seattle-wa": {
-   "data_through": "2026-12-28",
+   "data_through": "2026-12-29",
    "latest_day": {
-    "date": "2026-12-28",
-    "calls": 666
+    "date": "2026-12-29",
+    "calls": 646
    },
    "week": {
-    "start": "2026-12-22",
-    "end": "2026-12-28",
-    "calls": 4000
+    "start": "2026-12-23",
+    "end": "2026-12-29",
+    "calls": 3995
    },
    "previous_week": {
-    "start": "2026-12-15",
-    "end": "2026-12-21",
-    "calls": 4876
+    "start": "2026-12-16",
+    "end": "2026-12-22",
+    "calls": 4889
    },
-   "change_pct": -18.0,
+   "change_pct": -18.3,
    "by_type": {
-    "Violence or threats": 374,
-    "Theft or break-in": 509,
-    "Disturbance": 1349,
-    "Traffic": 521,
-    "Other": 1247
+    "Violence or threats": 363,
+    "Theft or break-in": 522,
+    "Disturbance": 1384,
+    "Traffic": 514,
+    "Other": 1212
    },
    "latest_calls": [
     {
-     "time": "2026-12-28T23:56",
-     "type": "Traffic - mv collision investigation",
-     "category": "Traffic",
-     "area": "Capitol Hill"
+     "time": "2026-12-29T23:58",
+     "type": "Automobiles - auto theft & recovery",
+     "category": "Theft or break-in",
+     "area": "Northgate"
     },
     {
-     "time": "2026-12-28T23:56",
-     "type": "Assist other agency - city agency",
+     "time": "2026-12-29T23:57",
+     "type": "Ccr only - assist the public",
      "category": "Other",
-     "area": "Slu/Cascade"
+     "area": "Downtown Commercial"
     },
     {
-     "time": "2026-12-28T23:50",
+     "time": "2026-12-29T23:56",
+     "type": "Shots heard - delay",
+     "category": "Violence or threats",
+     "area": "Highland Park"
+    },
+    {
+     "time": "2026-12-29T23:55",
+     "type": "Ccr only - assist the public",
+     "category": "Other",
+     "area": "Sodo"
+    },
+    {
+     "time": "2026-12-29T23:55",
      "type": "Assist public - other (non-specified)",
      "category": "Other",
-     "area": "Pioneer Square"
-    },
-    {
-     "time": "2026-12-28T23:40",
-     "type": "Suspicious circum. - suspicious person",
-     "category": "Disturbance",
-     "area": "First Hill"
-    },
-    {
-     "time": "2026-12-28T23:38",
-     "type": "Assaults, other",
-     "category": "Violence or threats",
-     "area": "Fremont"
+     "area": "Capitol Hill"
     }
    ],
    "name": "Seattle, WA",
    "source": "Seattle Police Department, Call Data",
    "source_url": "https://data.seattle.gov/d/33kz-ixgy",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   },
   "phoenix-az": {
    "data_through": "2026-12-23",
@@ -190,7 +190,7 @@
    "name": "San Francisco, CA",
    "source": "SF Dept. of Emergency Management, Dispatched Calls for Service (Closed)",
    "source_url": "https://data.sf.gov/d/2zdj-bwza",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   },
   "baltimore-md": {
    "data_through": "2026-12-31",
@@ -251,68 +251,68 @@
    "name": "Baltimore, MD",
    "source": "Baltimore Police, 911 Calls for Service",
    "source_url": "https://data.baltimorecity.gov/",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   },
   "new-orleans-la": {
-   "data_through": "2026-12-31",
+   "data_through": "2027-01-01",
    "latest_day": {
-    "date": "2026-12-31",
-    "calls": 611
+    "date": "2027-01-01",
+    "calls": 630
    },
    "week": {
-    "start": "2026-12-25",
-    "end": "2026-12-31",
-    "calls": 3569
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "calls": 3757
    },
    "previous_week": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "calls": 2798
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "calls": 3240
    },
-   "change_pct": 27.6,
+   "change_pct": 16.0,
    "by_type": {
-    "Violence or threats": 491,
-    "Theft or break-in": 287,
-    "Disturbance": 687,
-    "Traffic": 436,
-    "Other": 1668
+    "Violence or threats": 526,
+    "Theft or break-in": 301,
+    "Disturbance": 758,
+    "Traffic": 480,
+    "Other": 1692
    },
    "latest_calls": [
     {
-     "time": "2026-12-31T23:59",
-     "type": "Suspicious person",
-     "category": "Disturbance",
-     "area": "Police District 3"
-    },
-    {
-     "time": "2026-12-31T23:58",
-     "type": "Hold up alarm",
+     "time": "2027-01-01T23:55",
+     "type": "Complaint other",
      "category": "Other",
-     "area": "Police District 3"
+     "area": "Police District 8"
     },
     {
-     "time": "2026-12-31T23:58",
-     "type": "Area check",
+     "time": "2027-01-01T23:43",
+     "type": "Complaint other",
      "category": "Other",
-     "area": "Police District 5"
+     "area": "Police District 8"
     },
     {
-     "time": "2026-12-31T23:55",
-     "type": "Fireworks",
+     "time": "2027-01-01T23:43",
+     "type": "Complaint other",
+     "category": "Other",
+     "area": "Police District 8"
+    },
+    {
+     "time": "2027-01-01T23:42",
+     "type": "Disturbance (other)",
      "category": "Disturbance",
+     "area": "Police District 7"
+    },
+    {
+     "time": "2027-01-01T23:39",
+     "type": "Complaint other",
+     "category": "Other",
      "area": "Police District 2"
-    },
-    {
-     "time": "2026-12-31T23:55",
-     "type": "Fireworks",
-     "category": "Disturbance",
-     "area": "Police District 4"
     }
    ],
    "name": "New Orleans, LA",
    "source": "New Orleans Police Department, Calls for Service",
    "source_url": "https://data.nola.gov/d/es9j-6y5d",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   },
   "los-angeles-ca": {
    "data_through": "2026-12-25",
@@ -373,68 +373,68 @@
    "name": "Los Angeles, CA",
    "source": "Los Angeles Police Department, Calls for Service",
    "source_url": "https://data.lacity.org/d/xjgu-z4ju",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   },
   "cincinnati-oh": {
-   "data_through": "2026-12-30",
+   "data_through": "2026-12-31",
    "latest_day": {
-    "date": "2026-12-30",
-    "calls": 413
+    "date": "2026-12-31",
+    "calls": 501
    },
    "week": {
-    "start": "2026-12-24",
-    "end": "2026-12-30",
-    "calls": 2812
+    "start": "2026-12-25",
+    "end": "2026-12-31",
+    "calls": 2897
    },
    "previous_week": {
-    "start": "2026-12-17",
-    "end": "2026-12-23",
-    "calls": 3033
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "calls": 3035
    },
-   "change_pct": -7.3,
+   "change_pct": -4.5,
    "by_type": {
-    "Violence or threats": 548,
-    "Theft or break-in": 208,
-    "Disturbance": 516,
-    "Traffic": 180,
-    "Other": 1360
+    "Violence or threats": 614,
+    "Theft or break-in": 211,
+    "Disturbance": 522,
+    "Traffic": 188,
+    "Other": 1362
    },
    "latest_calls": [
     {
-     "time": "2026-12-30T23:56",
-     "type": "Parking",
-     "category": "Traffic",
-     "area": "Northside"
+     "time": "2026-12-31T23:59",
+     "type": "Shots Fired",
+     "category": "Violence or threats",
+     "area": "Spring Grove Village"
     },
     {
-     "time": "2026-12-30T23:48",
-     "type": "Law Alarm - General",
-     "category": "Other",
-     "area": "Oakley"
+     "time": "2026-12-31T23:59",
+     "type": "Shots Fired",
+     "category": "Violence or threats",
+     "area": "Winton Hills"
     },
     {
-     "time": "2026-12-30T23:42",
-     "type": "Trespassing",
-     "category": "Disturbance",
-     "area": "Westwood"
+     "time": "2026-12-31T23:59",
+     "type": "Shots Fired",
+     "category": "Violence or threats",
+     "area": "West Price Hill"
     },
     {
-     "time": "2026-12-30T23:40",
-     "type": "Disorderly Conduct",
-     "category": "Disturbance",
-     "area": "Westwood"
+     "time": "2026-12-31T23:59",
+     "type": "Shots Fired",
+     "category": "Violence or threats",
+     "area": "Avondale"
     },
     {
-     "time": "2026-12-30T23:38",
-     "type": "Vandalism",
-     "category": "Other",
-     "area": "Carthage"
+     "time": "2026-12-31T23:59",
+     "type": "Shots Fired",
+     "category": "Violence or threats",
+     "area": "South Cumminsville"
     }
    ],
    "name": "Cincinnati, OH",
    "source": "Cincinnati Police Department, Calls for Service",
    "source_url": "https://data.cincinnati-oh.gov/d/y8vb-stgi",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   },
   "kansas-city-mo": {
    "data_through": "2026-12-04",
@@ -445,7 +445,7 @@
    "week": {
     "start": "2026-11-28",
     "end": "2026-12-04",
-    "calls": 3220
+    "calls": 2740
    },
    "previous_week": {
     "start": "2026-11-21",
@@ -454,11 +454,11 @@
    },
    "change_pct": null,
    "by_type": {
-    "Violence or threats": 200,
-    "Theft or break-in": 8,
-    "Disturbance": 1552,
-    "Traffic": 357,
-    "Other": 1103
+    "Violence or threats": 160,
+    "Theft or break-in": 7,
+    "Disturbance": 1306,
+    "Traffic": 310,
+    "Other": 957
    },
    "latest_calls": [
     {
@@ -495,68 +495,68 @@
    "name": "Kansas City, MO",
    "source": "Kansas City Police Department, 911 Calls for Service",
    "source_url": "https://data.kcmo.org/d/4cef-rqti",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   },
   "montgomery-county-md": {
-   "data_through": "2026-12-31",
+   "data_through": "2027-01-01",
    "latest_day": {
-    "date": "2026-12-31",
-    "calls": 439
+    "date": "2027-01-01",
+    "calls": 495
    },
    "week": {
-    "start": "2026-12-25",
-    "end": "2026-12-31",
-    "calls": 3006
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "calls": 3119
    },
    "previous_week": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
-    "calls": 3367
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "calls": 3238
    },
-   "change_pct": -10.7,
+   "change_pct": -3.7,
    "by_type": {
-    "Violence or threats": 381,
-    "Theft or break-in": 369,
-    "Disturbance": 624,
-    "Traffic": 540,
-    "Other": 1092
+    "Violence or threats": 394,
+    "Theft or break-in": 387,
+    "Disturbance": 684,
+    "Traffic": 541,
+    "Other": 1113
    },
    "latest_calls": [
     {
-     "time": "2026-12-31T23:58",
-     "type": "Fireworks - fireworks - other complaints",
+     "time": "2027-01-01T23:55",
+     "type": "Disturbance/nuisance",
      "category": "Disturbance",
-     "area": "District 6"
+     "area": "District 3"
     },
     {
-     "time": "2026-12-31T23:57",
-     "type": "Noise - noise - other complaints",
+     "time": "2027-01-01T23:49",
+     "type": "Trespassing/unwanted",
      "category": "Disturbance",
      "area": "District 1"
     },
     {
-     "time": "2026-12-31T23:56",
-     "type": "Suspicious circ, persons, vehicle",
-     "category": "Disturbance",
-     "area": "District 2"
+     "time": "2027-01-01T23:42",
+     "type": "Burglary",
+     "category": "Theft or break-in",
+     "area": "District 6"
     },
     {
-     "time": "2026-12-31T23:54",
-     "type": "Suspicious circ, persons, vehicle",
-     "category": "Disturbance",
-     "area": "District 2"
-    },
-    {
-     "time": "2026-12-31T23:50",
-     "type": "Parking offense",
+     "time": "2027-01-01T23:37",
+     "type": "Traffic violation",
      "category": "Traffic",
-     "area": "District 5"
+     "area": "District 6"
+    },
+    {
+     "time": "2027-01-01T23:19",
+     "type": "Traffic/transportation incident",
+     "category": "Traffic",
+     "area": "District 6"
     }
    ],
    "name": "Montgomery County, MD",
    "source": "Montgomery County Police, Dispatched Incidents",
    "source_url": "https://data.montgomerycountymd.gov/d/98cc-bc7d",
-   "collected": "2027-01-01T15:23Z"
+   "collected": "2027-01-02T10:19Z"
   }
  }
 }

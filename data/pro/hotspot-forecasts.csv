@@ -1,41 +1,41 @@
 city,city_name,forecast_month,area,forecast_serious,forecast_violent,last_month,avg_last_12,vs_avg_pct,share_pct,typical_error_pct
-seattle-wa,"Seattle, WA",2027-01,North precinct,1061,98,834,1008.8,5,32.2,5
-seattle-wa,"Seattle, WA",2027-01,West precinct,929,130,894,896.8,4,28.2,5
-seattle-wa,"Seattle, WA",2027-01,East precinct,622,89,490,616.0,1,18.9,5
-seattle-wa,"Seattle, WA",2027-01,South precinct,371,65,382,432.2,-14,11.3,5
-seattle-wa,"Seattle, WA",2027-01,Southwest precinct,309,29,327,309.1,0,9.4,5
-san-francisco-ca,"San Francisco, CA",2027-01,South of Market,303,41,260,313.8,-3,14.8,17
-san-francisco-ca,"San Francisco, CA",2027-01,Mission,222,40,217,246.2,-10,10.8,17
-san-francisco-ca,"San Francisco, CA",2027-01,Tenderloin,193,46,180,217.2,-11,9.4,17
-san-francisco-ca,"San Francisco, CA",2027-01,Financial District/South Beach,135,15,116,144.9,-7,6.6,17
-san-francisco-ca,"San Francisco, CA",2027-01,Bayview Hunters Point,105,17,92,134.2,-22,5.1,17
+seattle-wa,"Seattle, WA",2027-01,North precinct,1065,100,851,1010.2,5,32.2,5
+seattle-wa,"Seattle, WA",2027-01,West precinct,933,131,915,898.5,4,28.2,5
+seattle-wa,"Seattle, WA",2027-01,East precinct,624,89,500,616.8,1,18.9,5
+seattle-wa,"Seattle, WA",2027-01,South precinct,374,66,394,433.2,-14,11.3,5
+seattle-wa,"Seattle, WA",2027-01,Southwest precinct,311,29,333,309.7,0,9.4,5
+san-francisco-ca,"San Francisco, CA",2027-01,South of Market,305,42,270,314.7,-3,14.7,17
+san-francisco-ca,"San Francisco, CA",2027-01,Mission,224,40,226,247.0,-9,10.8,17
+san-francisco-ca,"San Francisco, CA",2027-01,Tenderloin,194,46,186,217.7,-11,9.4,17
+san-francisco-ca,"San Francisco, CA",2027-01,Financial District/South Beach,136,15,118,145.1,-6,6.6,17
+san-francisco-ca,"San Francisco, CA",2027-01,Bayview Hunters Point,107,17,105,135.3,-21,5.2,17
 san-francisco-ca,"San Francisco, CA",2027-01,Pacific Heights,76,3,53,72.9,5,3.7,17
-san-francisco-ca,"San Francisco, CA",2027-01,Nob Hill,72,12,48,68.8,4,3.5,17
+san-francisco-ca,"San Francisco, CA",2027-01,Nob Hill,72,12,50,69.0,4,3.5,17
 san-francisco-ca,"San Francisco, CA",2027-01,Lakeshore,66,4,70,66.1,-1,3.2,17
-san-francisco-ca,"San Francisco, CA",2027-01,Marina,61,4,72,72.4,-15,3.0,17
-san-francisco-ca,"San Francisco, CA",2027-01,Western Addition,59,11,55,71.8,-18,2.9,17
-san-francisco-ca,"San Francisco, CA",2027-01,Castro/Upper Market,58,10,49,73.9,-21,2.8,17
-san-francisco-ca,"San Francisco, CA",2027-01,Hayes Valley,52,4,36,62.0,-17,2.5,17
+san-francisco-ca,"San Francisco, CA",2027-01,Marina,62,5,76,72.8,-14,3.0,17
+san-francisco-ca,"San Francisco, CA",2027-01,Western Addition,60,11,57,72.0,-17,2.9,17
+san-francisco-ca,"San Francisco, CA",2027-01,Castro/Upper Market,59,10,52,74.2,-21,2.8,17
+san-francisco-ca,"San Francisco, CA",2027-01,Hayes Valley,52,4,38,62.2,-16,2.5,17
 san-francisco-ca,"San Francisco, CA",2027-01,Sunset/Parkside,49,3,38,57.2,-14,2.4,17
-san-francisco-ca,"San Francisco, CA",2027-01,Outer Richmond,44,2,35,47.9,-8,2.1,17
-san-francisco-ca,"San Francisco, CA",2027-01,Potrero Hill,39,1,37,46.9,-17,1.9,17
-san-francisco-ca,"San Francisco, CA",2027-01,Noe Valley,38,0,39,44.8,-15,1.9,17
+san-francisco-ca,"San Francisco, CA",2027-01,Outer Richmond,44,2,36,48.0,-8,2.1,17
+san-francisco-ca,"San Francisco, CA",2027-01,Potrero Hill,40,1,40,47.2,-16,1.9,17
+san-francisco-ca,"San Francisco, CA",2027-01,Noe Valley,38,0,39,44.8,-15,1.8,17
+san-francisco-ca,"San Francisco, CA",2027-01,Mission Bay,37,8,47,46.7,-21,1.8,17
 san-francisco-ca,"San Francisco, CA",2027-01,West of Twin Peaks,37,4,37,46.3,-20,1.8,17
-san-francisco-ca,"San Francisco, CA",2027-01,Mission Bay,36,8,46,46.6,-22,1.8,17
-san-francisco-ca,"San Francisco, CA",2027-01,Russian Hill,36,2,37,39.1,-9,1.8,17
-san-francisco-ca,"San Francisco, CA",2027-01,Bernal Heights,34,4,40,47.2,-29,1.7,17
+san-francisco-ca,"San Francisco, CA",2027-01,Russian Hill,36,2,39,39.2,-8,1.7,17
+san-francisco-ca,"San Francisco, CA",2027-01,Bernal Heights,34,4,40,47.2,-29,1.6,17
+san-francisco-ca,"San Francisco, CA",2027-01,Chinatown,33,4,28,38.9,-16,1.6,17
 san-francisco-ca,"San Francisco, CA",2027-01,Excelsior,33,6,43,39.7,-17,1.6,17
-san-francisco-ca,"San Francisco, CA",2027-01,Chinatown,32,4,26,38.8,-17,1.6,17
 san-francisco-ca,"San Francisco, CA",2027-01,Portola,31,5,22,31.4,-3,1.5,17
 san-francisco-ca,"San Francisco, CA",2027-01,Haight Ashbury,28,4,27,33.1,-16,1.4,17
-san-francisco-ca,"San Francisco, CA",2027-01,Inner Sunset,28,4,25,27.4,2,1.4,17
-san-francisco-ca,"San Francisco, CA",2027-01,Inner Richmond,27,1,35,26.0,4,1.3,17
-san-francisco-ca,"San Francisco, CA",2027-01,Lone Mountain/USF,26,2,29,32.7,-21,1.3,17
-san-francisco-ca,"San Francisco, CA",2027-01,North Beach,24,6,33,31.8,-24,1.2,17
-san-francisco-ca,"San Francisco, CA",2027-01,Outer Mission,19,5,14,23.4,-18,0.9,17
-san-francisco-ca,"San Francisco, CA",2027-01,Golden Gate Park,18,1,13,17.0,6,0.9,17
+san-francisco-ca,"San Francisco, CA",2027-01,Inner Richmond,28,1,37,26.2,5,1.4,17
+san-francisco-ca,"San Francisco, CA",2027-01,Inner Sunset,28,4,26,27.5,2,1.4,17
+san-francisco-ca,"San Francisco, CA",2027-01,Lone Mountain/USF,26,2,30,32.8,-20,1.3,17
+san-francisco-ca,"San Francisco, CA",2027-01,North Beach,25,6,37,32.2,-23,1.2,17
+san-francisco-ca,"San Francisco, CA",2027-01,Outer Mission,20,5,15,23.5,-17,1.0,17
+san-francisco-ca,"San Francisco, CA",2027-01,Golden Gate Park,18,1,14,17.1,7,0.9,17
 san-francisco-ca,"San Francisco, CA",2027-01,Oceanview/Merced/Ingleside,16,2,19,19.5,-18,0.8,17
-san-francisco-ca,"San Francisco, CA",2027-01,Presidio Heights,16,0,18,20.3,-21,0.8,17
+san-francisco-ca,"San Francisco, CA",2027-01,Presidio Heights,16,0,20,20.5,-20,0.8,17
 san-francisco-ca,"San Francisco, CA",2027-01,Visitacion Valley,14,3,9,16.4,-15,0.7,17
 san-francisco-ca,"San Francisco, CA",2027-01,Japantown,9,1,5,11.8,-24,0.4,17
 san-francisco-ca,"San Francisco, CA",2027-01,Glen Park,8,1,7,10.1,-23,0.4,17
@@ -62,13 +62,13 @@ philadelphia-pa,"Philadelphia, PA",2027-01,District 1,142,12,144,152.8,-7,2.4,8
 philadelphia-pa,"Philadelphia, PA",2027-01,District 7,138,8,151,154.7,-11,2.4,8
 philadelphia-pa,"Philadelphia, PA",2027-01,District 5,79,4,111,95.6,-17,1.4,8
 philadelphia-pa,"Philadelphia, PA",2027-01,District 77,39,0,38,47.9,-19,0.7,8
-dallas-tx,"Dallas, TX",2027-01,Northwest division,496,27,427,537.5,-8,17.4,12
-dallas-tx,"Dallas, TX",2027-01,Central division,477,21,345,529.6,-10,16.8,12
-dallas-tx,"Dallas, TX",2027-01,Northeast division,452,24,392,535.0,-16,15.9,12
-dallas-tx,"Dallas, TX",2027-01,Southwest division,429,40,432,475.9,-10,15.1,12
-dallas-tx,"Dallas, TX",2027-01,North Central division,348,14,337,371.8,-6,12.2,12
-dallas-tx,"Dallas, TX",2027-01,Southeast division,294,41,207,335.7,-12,10.3,12
-dallas-tx,"Dallas, TX",2027-01,South Central division,272,39,271,317.5,-14,9.6,12
+dallas-tx,"Dallas, TX",2027-01,Northwest division,501,27,450,539.4,-7,17.5,12
+dallas-tx,"Dallas, TX",2027-01,Central division,480,21,362,531.0,-10,16.8,12
+dallas-tx,"Dallas, TX",2027-01,Northeast division,454,24,404,536.0,-15,15.9,12
+dallas-tx,"Dallas, TX",2027-01,Southwest division,430,41,436,476.3,-10,15.0,12
+dallas-tx,"Dallas, TX",2027-01,North Central division,351,14,352,373.2,-6,12.3,12
+dallas-tx,"Dallas, TX",2027-01,Southeast division,296,41,214,336.2,-12,10.3,12
+dallas-tx,"Dallas, TX",2027-01,South Central division,273,40,279,318.2,-14,9.5,12
 dallas-tx,"Dallas, TX",2027-01,Cbd division,75,6,68,99.6,-25,2.6,12
 austin-tx,"Austin, TX",2027-01,Council district 9,413,33,268,418.8,-1,18.0,10
 austin-tx,"Austin, TX",2027-01,Council district 3,376,41,297,398.5,-6,16.4,10
@@ -149,10 +149,10 @@ montgomery-county-md,"Montgomery County, MD",2027-01,Bethesda,180,15,154,207.2,-
 montgomery-county-md,"Montgomery County, MD",2027-01,Montgomery Village,174,27,150,193.3,-10,13.7,12
 montgomery-county-md,"Montgomery County, MD",2027-01,Germantown,142,19,124,172.1,-17,11.2,12
 montgomery-county-md,"Montgomery County, MD",2027-01,Takoma Park,29,3,38,36.7,-22,2.3,12
-colorado-springs-co,"Colorado Springs, CO",2027-01,Gold Hill division,326,67,276,335.4,-3,27.0,12
-colorado-springs-co,"Colorado Springs, CO",2027-01,Stetson Hills division,306,60,306,317.7,-4,25.4,12
-colorado-springs-co,"Colorado Springs, CO",2027-01,Sand Creek division,303,66,219,326.2,-7,25.1,12
-colorado-springs-co,"Colorado Springs, CO",2027-01,Falcon division,272,33,221,265.2,3,22.5,12
+colorado-springs-co,"Colorado Springs, CO",2027-01,Gold Hill division,328,67,284,336.2,-2,26.9,11
+colorado-springs-co,"Colorado Springs, CO",2027-01,Stetson Hills division,309,60,318,318.8,-3,25.4,11
+colorado-springs-co,"Colorado Springs, CO",2027-01,Sand Creek division,305,66,229,327.1,-7,25.0,11
+colorado-springs-co,"Colorado Springs, CO",2027-01,Falcon division,276,33,237,266.6,3,22.7,11
 cincinnati-oh,"Cincinnati, OH",2027-01,Westwood,94,9,88,110.9,-15,10.5,23
 cincinnati-oh,"Cincinnati, OH",2027-01,CUF,65,3,49,67.5,-4,7.2,23
 cincinnati-oh,"Cincinnati, OH",2027-01,Downtown,64,4,51,78.0,-18,7.1,23
@@ -192,12 +192,12 @@ cincinnati-oh,"Cincinnati, OH",2027-01,North Fairmount,6,2,6,5.8,9,0.7,23
 cincinnati-oh,"Cincinnati, OH",2027-01,Riverside_Sedamsville,5,0,5,5.8,-6,0.6,23
 cincinnati-oh,"Cincinnati, OH",2027-01,Roll Hill,5,0,6,7.8,-31,0.6,23
 atlanta-ga,"Atlanta, GA",2027-01,Zone 5,256,53,263,294.7,-13,19.6,9
-atlanta-ga,"Atlanta, GA",2027-01,Zone 6,225,33,237,281.8,-20,17.3,9
-atlanta-ga,"Atlanta, GA",2027-01,Zone 3,213,64,192,218.8,-3,16.3,9
-atlanta-ga,"Atlanta, GA",2027-01,Zone 1,212,65,251,240.0,-12,16.3,9
-atlanta-ga,"Atlanta, GA",2027-01,Zone 2,185,20,201,215.8,-14,14.2,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone 6,225,33,238,281.8,-20,17.3,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone 3,213,64,192,218.9,-3,16.3,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone 1,212,65,253,240.2,-12,16.3,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone 2,185,20,203,215.9,-14,14.2,9
 atlanta-ga,"Atlanta, GA",2027-01,Zone 4,180,50,192,217.5,-17,13.8,9
-atlanta-ga,"Atlanta, GA",2027-01,Zone Airport,32,1,41,40.2,-21,2.5,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone Airport,32,1,42,40.3,-21,2.5,9
 baltimore-md,"Baltimore, MD",2027-01,Southeast district,438,67,324,437.2,0,18.1,11
 baltimore-md,"Baltimore, MD",2027-01,Central district,313,73,293,366.8,-15,13.0,11
 baltimore-md,"Baltimore, MD",2027-01,Northern district,305,54,225,309.9,-2,12.6,11

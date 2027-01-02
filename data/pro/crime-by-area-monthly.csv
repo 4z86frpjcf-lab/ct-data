@@ -170,15 +170,15 @@ seattle-wa,2026-10,South precinct,429,58
 seattle-wa,2026-10,Southwest precinct,318,33
 seattle-wa,2026-10,West precinct,965,133
 seattle-wa,2026-11,East precinct,652,104
-seattle-wa,2026-11,North precinct,1006,99
+seattle-wa,2026-11,North precinct,1005,99
 seattle-wa,2026-11,South precinct,442,92
-seattle-wa,2026-11,Southwest precinct,304,29
+seattle-wa,2026-11,Southwest precinct,305,29
 seattle-wa,2026-11,West precinct,919,124
-seattle-wa,2026-12,East precinct,490,62
-seattle-wa,2026-12,North precinct,834,82
-seattle-wa,2026-12,South precinct,382,70
-seattle-wa,2026-12,Southwest precinct,327,30
-seattle-wa,2026-12,West precinct,894,115
+seattle-wa,2026-12,East precinct,500,63
+seattle-wa,2026-12,North precinct,851,89
+seattle-wa,2026-12,South precinct,394,76
+seattle-wa,2026-12,Southwest precinct,333,31
+seattle-wa,2026-12,West precinct,915,119
 san-francisco-ca,2024-01,Bayview Hunters Point,214,32
 san-francisco-ca,2024-01,Bernal Heights,123,13
 san-francisco-ca,2024-01,Castro/Upper Market,91,6
@@ -1595,46 +1595,46 @@ san-francisco-ca,2026-11,Twin Peaks,5,0
 san-francisco-ca,2026-11,Visitacion Valley,15,2
 san-francisco-ca,2026-11,West of Twin Peaks,35,0
 san-francisco-ca,2026-11,Western Addition,56,7
-san-francisco-ca,2026-12,Bayview Hunters Point,92,20
+san-francisco-ca,2026-12,Bayview Hunters Point,105,22
 san-francisco-ca,2026-12,Bernal Heights,40,8
-san-francisco-ca,2026-12,Castro/Upper Market,49,5
-san-francisco-ca,2026-12,Chinatown,26,4
+san-francisco-ca,2026-12,Castro/Upper Market,52,5
+san-francisco-ca,2026-12,Chinatown,28,5
 san-francisco-ca,2026-12,Excelsior,43,11
-san-francisco-ca,2026-12,Financial District/South Beach,116,18
+san-francisco-ca,2026-12,Financial District/South Beach,118,18
 san-francisco-ca,2026-12,Glen Park,7,1
-san-francisco-ca,2026-12,Golden Gate Park,13,2
+san-francisco-ca,2026-12,Golden Gate Park,14,2
 san-francisco-ca,2026-12,Haight Ashbury,27,9
-san-francisco-ca,2026-12,Hayes Valley,36,1
-san-francisco-ca,2026-12,Inner Richmond,35,1
-san-francisco-ca,2026-12,Inner Sunset,25,0
+san-francisco-ca,2026-12,Hayes Valley,38,2
+san-francisco-ca,2026-12,Inner Richmond,37,1
+san-francisco-ca,2026-12,Inner Sunset,26,0
 san-francisco-ca,2026-12,Japantown,5,0
 san-francisco-ca,2026-12,Lakeshore,70,9
 san-francisco-ca,2026-12,Lincoln Park,1,0
-san-francisco-ca,2026-12,Lone Mountain/USF,29,0
-san-francisco-ca,2026-12,Marina,72,5
+san-francisco-ca,2026-12,Lone Mountain/USF,30,0
+san-francisco-ca,2026-12,Marina,76,7
 san-francisco-ca,2026-12,McLaren Park,1,1
-san-francisco-ca,2026-12,Mission,217,39
-san-francisco-ca,2026-12,Mission Bay,46,7
-san-francisco-ca,2026-12,Nob Hill,48,6
+san-francisco-ca,2026-12,Mission,226,40
+san-francisco-ca,2026-12,Mission Bay,47,7
+san-francisco-ca,2026-12,Nob Hill,50,6
 san-francisco-ca,2026-12,Noe Valley,39,1
-san-francisco-ca,2026-12,North Beach,33,7
+san-francisco-ca,2026-12,North Beach,37,7
 san-francisco-ca,2026-12,Oceanview/Merced/Ingleside,19,3
-san-francisco-ca,2026-12,Outer Mission,14,2
-san-francisco-ca,2026-12,Outer Richmond,35,5
+san-francisco-ca,2026-12,Outer Mission,15,2
+san-francisco-ca,2026-12,Outer Richmond,36,6
 san-francisco-ca,2026-12,Pacific Heights,53,0
 san-francisco-ca,2026-12,Portola,22,3
-san-francisco-ca,2026-12,Potrero Hill,37,2
-san-francisco-ca,2026-12,Presidio Heights,18,0
-san-francisco-ca,2026-12,Russian Hill,37,2
+san-francisco-ca,2026-12,Potrero Hill,40,2
+san-francisco-ca,2026-12,Presidio Heights,20,1
+san-francisco-ca,2026-12,Russian Hill,39,2
 san-francisco-ca,2026-12,Seacliff,3,0
-san-francisco-ca,2026-12,South of Market,260,36
+san-francisco-ca,2026-12,South of Market,270,41
 san-francisco-ca,2026-12,Sunset/Parkside,38,1
-san-francisco-ca,2026-12,Tenderloin,180,43
+san-francisco-ca,2026-12,Tenderloin,186,45
 san-francisco-ca,2026-12,Treasure Island,6,1
 san-francisco-ca,2026-12,Twin Peaks,9,0
 san-francisco-ca,2026-12,Visitacion Valley,9,2
 san-francisco-ca,2026-12,West of Twin Peaks,37,3
-san-francisco-ca,2026-12,Western Addition,55,6
+san-francisco-ca,2026-12,Western Addition,57,6
 philadelphia-pa,2024-01,District 1,139,15
 philadelphia-pa,2024-01,District 12,332,56
 philadelphia-pa,2024-01,District 14,359,50
@@ -2655,10 +2655,10 @@ dallas-tx,2026-08,Southeast division,322,54
 dallas-tx,2026-08,Southwest division,483,35
 dallas-tx,2026-09,Cbd division,60,2
 dallas-tx,2026-09,Central division,503,30
-dallas-tx,2026-09,North Central division,329,18
+dallas-tx,2026-09,North Central division,331,18
 dallas-tx,2026-09,Northeast division,459,26
 dallas-tx,2026-09,Northwest division,471,26
-dallas-tx,2026-09,South Central division,308,52
+dallas-tx,2026-09,South Central division,309,52
 dallas-tx,2026-09,Southeast division,319,45
 dallas-tx,2026-09,Southwest division,432,36
 dallas-tx,2026-10,Cbd division,118,10
@@ -2676,15 +2676,15 @@ dallas-tx,2026-11,Northeast division,428,31
 dallas-tx,2026-11,Northwest division,476,36
 dallas-tx,2026-11,South Central division,312,55
 dallas-tx,2026-11,Southeast division,273,40
-dallas-tx,2026-11,Southwest division,450,34
+dallas-tx,2026-11,Southwest division,451,34
 dallas-tx,2026-12,Cbd division,68,4
-dallas-tx,2026-12,Central division,345,28
-dallas-tx,2026-12,North Central division,337,17
-dallas-tx,2026-12,Northeast division,392,22
-dallas-tx,2026-12,Northwest division,427,26
-dallas-tx,2026-12,South Central division,271,33
-dallas-tx,2026-12,Southeast division,207,29
-dallas-tx,2026-12,Southwest division,432,47
+dallas-tx,2026-12,Central division,362,30
+dallas-tx,2026-12,North Central division,352,17
+dallas-tx,2026-12,Northeast division,404,22
+dallas-tx,2026-12,Northwest division,450,26
+dallas-tx,2026-12,South Central division,279,35
+dallas-tx,2026-12,Southeast division,214,29
+dallas-tx,2026-12,Southwest division,436,49
 austin-tx,2024-01,Council district 1,302,42
 austin-tx,2024-01,Council district 10,189,13
 austin-tx,2024-01,Council district 2,322,38
@@ -5628,19 +5628,19 @@ colorado-springs-co,2026-08,Stetson Hills division,349,68
 colorado-springs-co,2026-09,Falcon division,297,40
 colorado-springs-co,2026-09,Gold Hill division,349,79
 colorado-springs-co,2026-09,Sand Creek division,399,83
-colorado-springs-co,2026-09,Stetson Hills division,397,71
+colorado-springs-co,2026-09,Stetson Hills division,398,71
 colorado-springs-co,2026-10,Falcon division,290,28
 colorado-springs-co,2026-10,Gold Hill division,390,82
 colorado-springs-co,2026-10,Sand Creek division,398,77
 colorado-springs-co,2026-10,Stetson Hills division,380,72
-colorado-springs-co,2026-11,Falcon division,298,26
-colorado-springs-co,2026-11,Gold Hill division,355,74
-colorado-springs-co,2026-11,Sand Creek division,330,64
+colorado-springs-co,2026-11,Falcon division,299,26
+colorado-springs-co,2026-11,Gold Hill division,356,74
+colorado-springs-co,2026-11,Sand Creek division,331,64
 colorado-springs-co,2026-11,Stetson Hills division,341,57
-colorado-springs-co,2026-12,Falcon division,221,21
-colorado-springs-co,2026-12,Gold Hill division,276,43
-colorado-springs-co,2026-12,Sand Creek division,219,39
-colorado-springs-co,2026-12,Stetson Hills division,306,41
+colorado-springs-co,2026-12,Falcon division,237,21
+colorado-springs-co,2026-12,Gold Hill division,284,43
+colorado-springs-co,2026-12,Sand Creek division,229,42
+colorado-springs-co,2026-12,Stetson Hills division,318,42
 cincinnati-oh,2024-01,Avondale,36,6
 cincinnati-oh,2024-01,Bond Hill,11,0
 cincinnati-oh,2024-01,CUF,46,7
@@ -7656,24 +7656,24 @@ atlanta-ga,2026-10,Zone 6,270,36
 atlanta-ga,2026-10,Zone Airport,30,2
 atlanta-ga,2026-11,Zone 1,238,65
 atlanta-ga,2026-11,Zone 2,210,20
-atlanta-ga,2026-11,Zone 3,211,61
+atlanta-ga,2026-11,Zone 3,212,61
 atlanta-ga,2026-11,Zone 4,168,53
 atlanta-ga,2026-11,Zone 5,263,33
 atlanta-ga,2026-11,Zone 6,249,29
 atlanta-ga,2026-11,Zone Airport,37,1
-atlanta-ga,2026-12,Zone 1,251,65
-atlanta-ga,2026-12,Zone 2,201,21
+atlanta-ga,2026-12,Zone 1,253,64
+atlanta-ga,2026-12,Zone 2,203,22
 atlanta-ga,2026-12,Zone 3,192,59
 atlanta-ga,2026-12,Zone 4,192,55
 atlanta-ga,2026-12,Zone 5,263,36
-atlanta-ga,2026-12,Zone 6,237,32
-atlanta-ga,2026-12,Zone Airport,41,1
-atlanta-ga,2027-01,Zone 1,8,4
-atlanta-ga,2027-01,Zone 2,2,0
-atlanta-ga,2027-01,Zone 3,1,1
-atlanta-ga,2027-01,Zone 4,3,0
-atlanta-ga,2027-01,Zone 5,3,1
-atlanta-ga,2027-01,Zone 6,1,0
+atlanta-ga,2026-12,Zone 6,238,33
+atlanta-ga,2026-12,Zone Airport,42,1
+atlanta-ga,2027-01,Zone 1,15,5
+atlanta-ga,2027-01,Zone 2,12,4
+atlanta-ga,2027-01,Zone 3,7,4
+atlanta-ga,2027-01,Zone 4,4,1
+atlanta-ga,2027-01,Zone 5,10,1
+atlanta-ga,2027-01,Zone 6,9,1
 baltimore-md,2024-01,Central district,397,79
 baltimore-md,2024-01,Eastern district,227,60
 baltimore-md,2024-01,Northeast district,376,83

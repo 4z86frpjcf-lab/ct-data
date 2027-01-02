@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:32Z",
+ "updated": "2027-01-02T10:27Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-13",
@@ -80,7 +80,7 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2027-01-01T15:32Z"
+   "collected": "2027-01-02T10:27Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-20",
@@ -156,7 +156,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2027-01-01T15:32Z"
+   "collected": "2027-01-02T10:27Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-29",
@@ -176,13 +176,13 @@
    },
    "change_pct": 12.6,
    "offenses": {
-    "Trespass": 24,
+    "Trespass": 25,
     "Shoplifting": 18,
     "Camping Prohibited - Public Property": 14,
-    "Possession of Drug Paraphernalia": 10,
-    "3rd Degree Criminal Trespass": 6,
-    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 5,
-    "Everything else": 48
+    "Possession of Drug Paraphernalia": 7,
+    "Unlawful Possess 4g or less Schedule I or II; Any quantity Schedule III, IV, V (except Flunitrazepam; Ketamine; GHB; Cathinones)": 7,
+    "Interference with Public Official": 5,
+    "Everything else": 49
    },
    "typical_fine": null,
    "top_areas": [
@@ -233,7 +233,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2027-01-01T15:32Z"
+   "collected": "2027-01-02T10:27Z"
   }
  }
 }

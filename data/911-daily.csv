@@ -420,10 +420,15 @@ cincinnati-oh,2026-12-29,Theft or break-in,30
 cincinnati-oh,2026-12-29,Traffic,38
 cincinnati-oh,2026-12-29,Violence or threats,80
 cincinnati-oh,2026-12-30,Disturbance,73
-cincinnati-oh,2026-12-30,Other,210
+cincinnati-oh,2026-12-30,Other,212
 cincinnati-oh,2026-12-30,Theft or break-in,32
 cincinnati-oh,2026-12-30,Traffic,23
 cincinnati-oh,2026-12-30,Violence or threats,75
+cincinnati-oh,2026-12-31,Disturbance,86
+cincinnati-oh,2026-12-31,Other,213
+cincinnati-oh,2026-12-31,Theft or break-in,35
+cincinnati-oh,2026-12-31,Traffic,29
+cincinnati-oh,2026-12-31,Violence or threats,138
 kansas-city-mo,2026-11-19,Disturbance,199
 kansas-city-mo,2026-11-19,Other,146
 kansas-city-mo,2026-11-19,Theft or break-in,3
@@ -904,6 +909,11 @@ montgomery-county-md,2026-12-31,Other,168
 montgomery-county-md,2026-12-31,Theft or break-in,58
 montgomery-county-md,2026-12-31,Traffic,68
 montgomery-county-md,2026-12-31,Violence or threats,55
+montgomery-county-md,2027-01-01,Disturbance,154
+montgomery-county-md,2027-01-01,Other,161
+montgomery-county-md,2027-01-01,Theft or break-in,45
+montgomery-county-md,2027-01-01,Traffic,47
+montgomery-county-md,2027-01-01,Violence or threats,88
 new-orleans-la,2026-11-19,Disturbance,105
 new-orleans-la,2026-11-19,Other,331
 new-orleans-la,2026-11-19,Theft or break-in,44
@@ -1114,6 +1124,11 @@ new-orleans-la,2026-12-31,Other,270
 new-orleans-la,2026-12-31,Theft or break-in,43
 new-orleans-la,2026-12-31,Traffic,78
 new-orleans-la,2026-12-31,Violence or threats,81
+new-orleans-la,2027-01-01,Disturbance,167
+new-orleans-la,2027-01-01,Other,241
+new-orleans-la,2027-01-01,Theft or break-in,35
+new-orleans-la,2027-01-01,Traffic,93
+new-orleans-la,2027-01-01,Violence or threats,94
 phoenix-az,2026-11-19,Disturbance,290
 phoenix-az,2026-11-19,Other,470
 phoenix-az,2026-11-19,Theft or break-in,169
@@ -1704,3 +1719,8 @@ seattle-wa,2026-12-28,Other,188
 seattle-wa,2026-12-28,Theft or break-in,98
 seattle-wa,2026-12-28,Traffic,97
 seattle-wa,2026-12-28,Violence or threats,58
+seattle-wa,2026-12-29,Disturbance,237
+seattle-wa,2026-12-29,Other,167
+seattle-wa,2026-12-29,Theft or break-in,92
+seattle-wa,2026-12-29,Traffic,99
+seattle-wa,2026-12-29,Violence or threats,51

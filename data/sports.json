@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T19:08Z",
+ "updated": "2027-01-02T10:28Z",
  "log": {
-  "since": "2026-01-01",
+  "since": "2026-01-02",
   "events_12m": 62,
   "cases_12m": 43,
   "people_charged_12m": 79,
-  "events_30d": 16,
+  "events_30d": 15,
   "by_category": {
    "Betting and game-fixing": 16,
    "Doping and drug trafficking": 6,
@@ -1066,7 +1066,7 @@
    }
   ],
   "total_logged": 62,
-  "pending_review": 0,
+  "pending_review": 27,
   "last_review": "2027-01-01T19:08Z",
   "categories": [
    "Betting and game-fixing",

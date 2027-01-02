@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:41Z",
+ "updated": "2027-01-02T10:37Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -24,27 +24,27 @@
   },
   {
    "file": "../crimes-daily.csv",
-   "rows": 6792,
+   "rows": 6824,
    "description": "Reported crimes by city, day and crime group"
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1705,
+   "rows": 1725,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 3222,
+   "rows": 3240,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1668,
+   "rows": 1680,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {
    "file": "../frisk-daily.csv",
-   "rows": 710,
+   "rows": 715,
    "description": "Stop-and-frisk stops by city, day and outcome"
   },
   {
@@ -64,17 +64,17 @@
   },
   {
    "file": "../shootings-log.csv",
-   "rows": 483,
+   "rows": 552,
    "description": "Murders and shootings log"
   },
   {
    "file": "../escapes-log.csv",
-   "rows": 8,
+   "rows": 9,
    "description": "Escapes from prisons, jails and police custody"
   },
   {
    "file": "../sports-log.csv",
-   "rows": 61,
+   "rows": 62,
    "description": "Crime in sports: arrests, charges, pleas and sentences"
   },
   {
