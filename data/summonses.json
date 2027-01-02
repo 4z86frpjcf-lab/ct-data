@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:02Z",
+ "updated": "2027-01-02T15:02Z",
  "cities": {
   "new-york-ny": {
    "data_through": "2026-12-13",
@@ -80,7 +80,7 @@
    "name": "New York, NY",
    "source": "NYC Office of Administrative Trials and Hearings, Hearings Division Case Status (NYPD summonses)",
    "source_url": "https://data.cityofnewyork.us/d/jz4z-kudi",
-   "collected": "2027-01-02T11:02Z"
+   "collected": "2027-01-02T15:02Z"
   },
   "seattle-wa": {
    "data_through": "2026-12-20",
@@ -156,7 +156,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Arrest Data (summons or citation)",
    "source_url": "https://cos-data.seattle.gov/d/9bjs-7a7w",
-   "collected": "2027-01-02T11:02Z"
+   "collected": "2027-01-02T15:02Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-29",
@@ -233,7 +233,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police Department, Ticket and Citation Data (criminal tickets)",
    "source_url": "https://policedata.coloradosprings.gov/d/a4wa-a9rs",
-   "collected": "2027-01-02T11:02Z"
+   "collected": "2027-01-02T15:02Z"
   }
  }
 }

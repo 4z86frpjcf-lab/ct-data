@@ -214,6 +214,11 @@ baltimore-md,2026-12-31,Other,66
 baltimore-md,2026-12-31,Theft or break-in,5
 baltimore-md,2026-12-31,Traffic,5
 baltimore-md,2026-12-31,Violence or threats,14
+baltimore-md,2027-01-01,Disturbance,394
+baltimore-md,2027-01-01,Other,801
+baltimore-md,2027-01-01,Theft or break-in,114
+baltimore-md,2027-01-01,Traffic,138
+baltimore-md,2027-01-01,Violence or threats,167
 cincinnati-oh,2026-11-19,Disturbance,83
 cincinnati-oh,2026-11-19,Other,234
 cincinnati-oh,2026-11-19,Theft or break-in,27
@@ -425,10 +430,15 @@ cincinnati-oh,2026-12-30,Theft or break-in,32
 cincinnati-oh,2026-12-30,Traffic,23
 cincinnati-oh,2026-12-30,Violence or threats,75
 cincinnati-oh,2026-12-31,Disturbance,86
-cincinnati-oh,2026-12-31,Other,213
-cincinnati-oh,2026-12-31,Theft or break-in,35
+cincinnati-oh,2026-12-31,Other,214
+cincinnati-oh,2026-12-31,Theft or break-in,36
 cincinnati-oh,2026-12-31,Traffic,29
 cincinnati-oh,2026-12-31,Violence or threats,138
+cincinnati-oh,2027-01-01,Disturbance,86
+cincinnati-oh,2027-01-01,Other,210
+cincinnati-oh,2027-01-01,Theft or break-in,42
+cincinnati-oh,2027-01-01,Traffic,39
+cincinnati-oh,2027-01-01,Violence or threats,279
 kansas-city-mo,2026-11-19,Disturbance,199
 kansas-city-mo,2026-11-19,Other,146
 kansas-city-mo,2026-11-19,Theft or break-in,3
@@ -909,11 +919,11 @@ montgomery-county-md,2026-12-31,Other,168
 montgomery-county-md,2026-12-31,Theft or break-in,58
 montgomery-county-md,2026-12-31,Traffic,68
 montgomery-county-md,2026-12-31,Violence or threats,55
-montgomery-county-md,2027-01-01,Disturbance,154
+montgomery-county-md,2027-01-01,Disturbance,155
 montgomery-county-md,2027-01-01,Other,161
-montgomery-county-md,2027-01-01,Theft or break-in,45
+montgomery-county-md,2027-01-01,Theft or break-in,46
 montgomery-county-md,2027-01-01,Traffic,47
-montgomery-county-md,2027-01-01,Violence or threats,88
+montgomery-county-md,2027-01-01,Violence or threats,90
 new-orleans-la,2026-11-19,Disturbance,105
 new-orleans-la,2026-11-19,Other,331
 new-orleans-la,2026-11-19,Theft or break-in,44
@@ -1519,11 +1529,16 @@ san-francisco-ca,2026-12-30,Other,198
 san-francisco-ca,2026-12-30,Theft or break-in,44
 san-francisco-ca,2026-12-30,Traffic,26
 san-francisco-ca,2026-12-30,Violence or threats,130
-san-francisco-ca,2026-12-31,Disturbance,131
-san-francisco-ca,2026-12-31,Other,182
-san-francisco-ca,2026-12-31,Theft or break-in,45
-san-francisco-ca,2026-12-31,Traffic,20
-san-francisco-ca,2026-12-31,Violence or threats,159
+san-francisco-ca,2026-12-31,Disturbance,143
+san-francisco-ca,2026-12-31,Other,192
+san-francisco-ca,2026-12-31,Theft or break-in,51
+san-francisco-ca,2026-12-31,Traffic,23
+san-francisco-ca,2026-12-31,Violence or threats,175
+san-francisco-ca,2027-01-01,Disturbance,134
+san-francisco-ca,2027-01-01,Other,234
+san-francisco-ca,2027-01-01,Theft or break-in,62
+san-francisco-ca,2027-01-01,Traffic,28
+san-francisco-ca,2027-01-01,Violence or threats,217
 seattle-wa,2026-11-19,Disturbance,200
 seattle-wa,2026-11-19,Other,218
 seattle-wa,2026-11-19,Theft or break-in,84

@@ -62,14 +62,14 @@ philadelphia-pa,"Philadelphia, PA",2027-01,District 1,142,12,144,152.8,-7,2.4,8
 philadelphia-pa,"Philadelphia, PA",2027-01,District 7,138,8,151,154.7,-11,2.4,8
 philadelphia-pa,"Philadelphia, PA",2027-01,District 5,79,4,111,95.6,-17,1.4,8
 philadelphia-pa,"Philadelphia, PA",2027-01,District 77,39,0,38,47.9,-19,0.7,8
-dallas-tx,"Dallas, TX",2027-01,Northwest division,501,27,450,539.4,-7,17.5,12
-dallas-tx,"Dallas, TX",2027-01,Central division,480,21,362,531.0,-10,16.8,12
-dallas-tx,"Dallas, TX",2027-01,Northeast division,454,24,404,536.0,-15,15.9,12
-dallas-tx,"Dallas, TX",2027-01,Southwest division,430,41,436,476.3,-10,15.0,12
-dallas-tx,"Dallas, TX",2027-01,North Central division,351,14,352,373.2,-6,12.3,12
-dallas-tx,"Dallas, TX",2027-01,Southeast division,296,41,214,336.2,-12,10.3,12
-dallas-tx,"Dallas, TX",2027-01,South Central division,273,40,279,318.2,-14,9.5,12
-dallas-tx,"Dallas, TX",2027-01,Cbd division,75,6,68,99.6,-25,2.6,12
+dallas-tx,"Dallas, TX",2027-01,Northwest division,503,28,458,540.2,-7,17.5,12
+dallas-tx,"Dallas, TX",2027-01,Central division,481,21,367,531.3,-9,16.7,12
+dallas-tx,"Dallas, TX",2027-01,Northeast division,456,25,410,536.7,-15,15.9,12
+dallas-tx,"Dallas, TX",2027-01,Southwest division,432,41,445,477.2,-9,15.0,12
+dallas-tx,"Dallas, TX",2027-01,North Central division,353,14,361,373.8,-6,12.3,12
+dallas-tx,"Dallas, TX",2027-01,Southeast division,297,42,219,336.8,-12,10.3,12
+dallas-tx,"Dallas, TX",2027-01,South Central division,275,40,284,318.8,-14,9.6,12
+dallas-tx,"Dallas, TX",2027-01,Cbd division,77,6,78,100.5,-23,2.7,12
 austin-tx,"Austin, TX",2027-01,Council district 9,413,33,268,418.8,-1,18.0,10
 austin-tx,"Austin, TX",2027-01,Council district 3,376,41,297,398.5,-6,16.4,10
 austin-tx,"Austin, TX",2027-01,Council district 7,280,25,253,283.8,-1,12.2,10
@@ -80,36 +80,36 @@ austin-tx,"Austin, TX",2027-01,Council district 5,160,15,102,183.0,-13,7.0,10
 austin-tx,"Austin, TX",2027-01,Council district 10,129,7,94,142.8,-9,5.6,10
 austin-tx,"Austin, TX",2027-01,Council district 6,111,9,82,125.8,-12,4.8,10
 austin-tx,"Austin, TX",2027-01,Council district 8,105,7,91,123.1,-15,4.6,10
-chicago-il,"Chicago, IL",2027-01,District 12,558,76,412,637.8,-13,7.5,7
-chicago-il,"Chicago, IL",2027-01,District 18,533,55,407,581.4,-8,7.2,7
-chicago-il,"Chicago, IL",2027-01,District 8,474,95,416,510.1,-7,6.4,7
-chicago-il,"Chicago, IL",2027-01,District 1,462,57,401,529.9,-13,6.2,7
-chicago-il,"Chicago, IL",2027-01,District 19,431,40,342,554.6,-22,5.8,7
-chicago-il,"Chicago, IL",2027-01,District 2,415,73,326,471.8,-12,5.6,7
-chicago-il,"Chicago, IL",2027-01,District 6,414,117,327,442.4,-6,5.6,7
-chicago-il,"Chicago, IL",2027-01,District 3,387,117,311,437.4,-11,5.2,7
-chicago-il,"Chicago, IL",2027-01,District 9,382,83,357,411.8,-7,5.2,7
-chicago-il,"Chicago, IL",2027-01,District 4,374,102,308,436.4,-14,5.0,7
-chicago-il,"Chicago, IL",2027-01,District 25,357,68,293,425.8,-16,4.8,7
-chicago-il,"Chicago, IL",2027-01,District 14,356,31,278,388.7,-8,4.8,7
-chicago-il,"Chicago, IL",2027-01,District 11,319,94,262,369.6,-14,4.3,7
-chicago-il,"Chicago, IL",2027-01,District 7,249,80,197,293.8,-15,3.4,7
-chicago-il,"Chicago, IL",2027-01,District 10,234,61,179,263.0,-11,3.2,7
-chicago-il,"Chicago, IL",2027-01,District 17,232,29,178,257.5,-10,3.1,7
-chicago-il,"Chicago, IL",2027-01,District 16,227,25,160,246.3,-8,3.1,7
-chicago-il,"Chicago, IL",2027-01,District 5,220,60,174,273.6,-20,3.0,7
-chicago-il,"Chicago, IL",2027-01,District 15,212,76,220,243.6,-13,2.9,7
-chicago-il,"Chicago, IL",2027-01,District 24,210,42,173,235.3,-11,2.8,7
-chicago-il,"Chicago, IL",2027-01,District 22,190,47,156,219.8,-13,2.6,7
-chicago-il,"Chicago, IL",2027-01,District 20,156,28,137,184.1,-15,2.1,7
+chicago-il,"Chicago, IL",2027-01,District 12,560,77,423,638.8,-12,7.5,7
+chicago-il,"Chicago, IL",2027-01,District 18,537,56,425,582.9,-8,7.2,7
+chicago-il,"Chicago, IL",2027-01,District 8,477,96,432,511.4,-7,6.4,7
+chicago-il,"Chicago, IL",2027-01,District 1,465,58,419,531.4,-12,6.2,7
+chicago-il,"Chicago, IL",2027-01,District 19,433,40,352,555.4,-22,5.8,7
+chicago-il,"Chicago, IL",2027-01,District 2,417,73,338,472.8,-12,5.6,7
+chicago-il,"Chicago, IL",2027-01,District 6,417,118,341,443.6,-6,5.6,7
+chicago-il,"Chicago, IL",2027-01,District 3,390,118,323,438.5,-11,5.2,7
+chicago-il,"Chicago, IL",2027-01,District 9,385,84,372,413.1,-7,5.2,7
+chicago-il,"Chicago, IL",2027-01,District 4,376,102,317,437.2,-14,5.0,7
+chicago-il,"Chicago, IL",2027-01,District 25,360,68,304,426.8,-16,4.8,7
+chicago-il,"Chicago, IL",2027-01,District 14,358,31,288,389.5,-8,4.8,7
+chicago-il,"Chicago, IL",2027-01,District 11,321,95,275,370.7,-13,4.3,7
+chicago-il,"Chicago, IL",2027-01,District 7,251,80,205,294.4,-15,3.4,7
+chicago-il,"Chicago, IL",2027-01,District 10,235,62,186,263.6,-11,3.2,7
+chicago-il,"Chicago, IL",2027-01,District 17,234,30,186,258.2,-10,3.1,7
+chicago-il,"Chicago, IL",2027-01,District 16,228,25,165,246.8,-8,3.1,7
+chicago-il,"Chicago, IL",2027-01,District 5,221,60,180,274.1,-19,3.0,7
+chicago-il,"Chicago, IL",2027-01,District 15,214,76,227,244.2,-13,2.9,7
+chicago-il,"Chicago, IL",2027-01,District 24,211,42,177,235.7,-10,2.8,7
+chicago-il,"Chicago, IL",2027-01,District 22,192,47,162,220.3,-13,2.6,7
+chicago-il,"Chicago, IL",2027-01,District 20,158,28,144,184.7,-15,2.1,7
 chicago-il,"Chicago, IL",2027-01,District 61,19,18,7,17.6,10,0.3,7
-denver-co,"Denver, CO",2027-01,District 3,569,54,491,612.9,-7,23.8,9
-denver-co,"Denver, CO",2027-01,District 6,440,52,368,435.4,1,18.4,9
-denver-co,"Denver, CO",2027-01,District 2,414,45,324,449.2,-8,17.3,9
-denver-co,"Denver, CO",2027-01,District 1,396,35,358,409.6,-3,16.6,9
-denver-co,"Denver, CO",2027-01,District 5,314,31,297,360.8,-13,13.1,9
-denver-co,"Denver, CO",2027-01,District 4,219,27,208,245.6,-11,9.2,9
-denver-co,"Denver, CO",2027-01,District 7,38,0,34,43.9,-13,1.6,9
+denver-co,"Denver, CO",2027-01,District 3,570,54,497,613.3,-7,23.8,9
+denver-co,"Denver, CO",2027-01,District 6,443,52,379,436.3,1,18.5,9
+denver-co,"Denver, CO",2027-01,District 2,416,46,334,449.9,-7,17.3,9
+denver-co,"Denver, CO",2027-01,District 1,396,35,359,409.7,-3,16.5,9
+denver-co,"Denver, CO",2027-01,District 5,316,31,304,361.3,-13,13.2,9
+denver-co,"Denver, CO",2027-01,District 4,219,27,206,245.4,-11,9.1,9
+denver-co,"Denver, CO",2027-01,District 7,39,0,35,44.0,-12,1.6,9
 los-angeles-ca,"Los Angeles, CA",2027-01,Central area,652,175,185,712.8,-9,9.4,16
 los-angeles-ca,"Los Angeles, CA",2027-01,Southwest area,439,137,142,483.9,-9,6.3,16
 los-angeles-ca,"Los Angeles, CA",2027-01,Newton area,405,131,111,445.8,-9,5.8,16
@@ -137,11 +137,11 @@ kansas-city-mo,"Kansas City, MO",2027-01,Metro patrol,301,87,239,340.1,-11,19.2,
 kansas-city-mo,"Kansas City, MO",2027-01,South patrol,209,53,176,209.0,0,13.3,9
 kansas-city-mo,"Kansas City, MO",2027-01,Shoal Creek patrol,120,18,98,148.0,-19,7.7,9
 kansas-city-mo,"Kansas City, MO",2027-01,North patrol,112,16,85,147.7,-24,7.1,9
-baton-rouge-la,"Baton Rouge, LA",2027-01,District 1,233,59,210,249.5,-7,25.8,10
-baton-rouge-la,"Baton Rouge, LA",2027-01,District 4,231,54,206,246.8,-6,25.6,10
-baton-rouge-la,"Baton Rouge, LA",2027-01,District 3,224,41,176,254.6,-12,24.8,10
-baton-rouge-la,"Baton Rouge, LA",2027-01,District 2,200,27,158,211.7,-6,22.2,10
-baton-rouge-la,"Baton Rouge, LA",2027-01,District 5,14,2,13,22.8,-40,1.6,10
+baton-rouge-la,"Baton Rouge, LA",2027-01,District 1,235,59,219,250.3,-6,25.6,9
+baton-rouge-la,"Baton Rouge, LA",2027-01,District 4,234,54,220,247.9,-6,25.5,9
+baton-rouge-la,"Baton Rouge, LA",2027-01,District 3,227,41,192,255.8,-11,24.7,9
+baton-rouge-la,"Baton Rouge, LA",2027-01,District 2,208,28,189,215.1,-3,22.7,9
+baton-rouge-la,"Baton Rouge, LA",2027-01,District 5,14,2,15,23.0,-38,1.5,9
 montgomery-county-md,"Montgomery County, MD",2027-01,Silver Spring,319,23,233,348.0,-8,25.1,12
 montgomery-county-md,"Montgomery County, MD",2027-01,Wheaton,245,23,206,244.8,0,19.3,12
 montgomery-county-md,"Montgomery County, MD",2027-01,Rockville,181,17,139,174.8,4,14.2,12
@@ -191,11 +191,11 @@ cincinnati-oh,"Cincinnati, OH",2027-01,Madisonville,6,1,8,11.6,-47,0.7,23
 cincinnati-oh,"Cincinnati, OH",2027-01,North Fairmount,6,2,6,5.8,9,0.7,23
 cincinnati-oh,"Cincinnati, OH",2027-01,Riverside_Sedamsville,5,0,5,5.8,-6,0.6,23
 cincinnati-oh,"Cincinnati, OH",2027-01,Roll Hill,5,0,6,7.8,-31,0.6,23
-atlanta-ga,"Atlanta, GA",2027-01,Zone 5,256,53,263,294.7,-13,19.6,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone 5,256,53,262,294.6,-13,19.6,9
 atlanta-ga,"Atlanta, GA",2027-01,Zone 6,225,33,238,281.8,-20,17.3,9
 atlanta-ga,"Atlanta, GA",2027-01,Zone 3,213,64,192,218.9,-3,16.3,9
-atlanta-ga,"Atlanta, GA",2027-01,Zone 1,212,65,253,240.2,-12,16.3,9
-atlanta-ga,"Atlanta, GA",2027-01,Zone 2,185,20,203,215.9,-14,14.2,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone 1,212,65,252,240.1,-12,16.3,9
+atlanta-ga,"Atlanta, GA",2027-01,Zone 2,186,20,205,216.1,-14,14.3,9
 atlanta-ga,"Atlanta, GA",2027-01,Zone 4,180,50,192,217.5,-17,13.8,9
 atlanta-ga,"Atlanta, GA",2027-01,Zone Airport,32,1,42,40.3,-21,2.5,9
 baltimore-md,"Baltimore, MD",2027-01,Southeast district,438,67,324,437.2,0,18.1,11
@@ -207,19 +207,19 @@ baltimore-md,"Baltimore, MD",2027-01,Western district,228,80,190,259.7,-12,9.4,1
 baltimore-md,"Baltimore, MD",2027-01,Northeast district,221,46,192,231.6,-4,9.2,11
 baltimore-md,"Baltimore, MD",2027-01,Eastern district,214,57,196,227.8,-6,8.9,11
 baltimore-md,"Baltimore, MD",2027-01,Southwest district,195,48,165,210.7,-7,8.1,11
-minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 3,462,70,359,550.6,-16,26.6,13
-minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 5,373,57,300,422.5,-12,21.5,13
-minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 2,319,26,218,334.2,-5,18.4,13
-minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 1,311,56,261,342.9,-9,17.9,13
-minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 4,273,72,243,321.2,-15,15.7,13
-detroit-mi,"Detroit, MI",2027-01,Precinct 3,371,70,346,377.5,-2,14.6,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 8,317,87,331,339.7,-7,12.4,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 9,267,93,301,313.6,-15,10.5,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 12,252,59,301,305.9,-18,9.9,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 6,242,72,220,253.9,-5,9.5,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 10,236,69,255,256.6,-8,9.3,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 2,204,65,216,243.8,-16,8.0,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 11,194,64,192,215.3,-10,7.6,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 7,185,43,176,196.3,-6,7.3,8
+minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 3,465,71,372,551.7,-16,26.6,13
+minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 5,375,58,308,423.2,-11,21.5,13
+minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 2,319,26,221,334.4,-5,18.3,13
+minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 1,313,56,268,343.5,-9,17.9,13
+minneapolis-mn,"Minneapolis, MN",2027-01,Precinct 4,274,72,249,321.8,-15,15.7,13
+detroit-mi,"Detroit, MI",2027-01,Precinct 3,371,71,348,377.7,-2,14.5,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 8,317,87,335,340.0,-7,12.4,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 9,268,93,303,313.8,-15,10.5,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 12,253,59,305,306.3,-17,9.9,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 6,243,72,222,254.1,-5,9.5,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 10,237,69,258,256.8,-8,9.3,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 2,205,65,220,244.2,-16,8.0,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 11,194,64,195,215.6,-10,7.6,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 7,186,43,178,196.5,-5,7.3,8
 detroit-mi,"Detroit, MI",2027-01,Precinct 5,153,50,171,181.6,-16,6.0,8
-detroit-mi,"Detroit, MI",2027-01,Precinct 4,127,31,125,132.7,-4,5.0,8
+detroit-mi,"Detroit, MI",2027-01,Precinct 4,127,31,126,132.8,-4,5.0,8

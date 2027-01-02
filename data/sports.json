@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:03Z",
+ "updated": "2027-01-02T15:03Z",
  "log": {
   "since": "2026-01-02",
   "events_12m": 62,
@@ -1066,7 +1066,7 @@
    }
   ],
   "total_logged": 62,
-  "pending_review": 27,
+  "pending_review": 33,
   "last_review": "2027-01-01T19:08Z",
   "categories": [
    "Betting and game-fixing",

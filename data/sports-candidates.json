@@ -1,5 +1,35 @@
 [
  {
+  "id": "news-e23cd43a03ab",
+  "kind": "News",
+  "title": "\u2018Males are not welcome\u2019: Restaurant accused of sexism after allegedly charging men $60 more on New Year\u2019s Eve - New York Post",
+  "source": "New York Post",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3JSbk9jTlVqbjE2V0MtVDN6YUZkNXFqdU9DMG91VDN5c2FxWDhOQjZ1aGEwcFc0RUJpVmdfbWhWVWg3UXRkemFpN0tHVUR6aWg1eGIwQ1JLaURLaWZ5YVJGWFlacXlEV3dvMkhnM3JMWDFvbmRyQUNfMmhqalp6anlEbjJlWWlJT0pwVHh4LUNzLVNsVTNOSlFVdGloNms?oc=5",
+  "published": "2027-01-02",
+  "found": "2027-01-02T15:03Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-c31e059cda21",
+  "kind": "News",
+  "title": "Exclusive | Ex-GOP aide accused of faking \u2018Trump whore\u2019 attack covers gnarly scars with massive snake tattoo - New York Post",
+  "source": "New York Post",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0ZWd0d4bVhwVmpjSFp2dklUREtDTHhoTTBSSTU0YWZfOExUYkJZRHNUcG9DNnFZMkt6LTA2UjNsT2FyX1RObFR0WW9ZTmpYdzVIWk5sSGVfcFEwOEYzaURxMTZsZFN6RVJtbmVDVDUtcW56QU43QzZYSmFXLXhqd2xVaXF3SFg0MXNnOGRlY0VSM1Y1SmtWaA?oc=5",
+  "published": "2027-01-02",
+  "found": "2027-01-02T15:03Z",
+  "query": "\"sports betting\" charged"
+ },
+ {
+  "id": "news-4458018f0cd4",
+  "kind": "News",
+  "title": "Woman arrested, charged after victim sexually assaulted in downtown Toronto (Soso Adam) - Reddit",
+  "source": "Reddit",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2FneWtudHRmdjFzQ1JNMUNWczNMOUhGbnFzVHNmTy1jaVpqbUJLVDNJMzVYWjhVYnNVRlJCSHdISTI2Rkl6akgwSXhJNlo2SGZDRXhEbmhKeHI1ZDEyQ1pPYkJ5V2tuSFlxamFQc2NFQVRMdW8xZVRFTy1pWk44VmQ3akM5RUJZeXVvc2xqR3NfSmZGXzd6WTFEVlhBdlg4NFRv?oc=5",
+  "published": "2027-01-02",
+  "found": "2027-01-02T15:03Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
   "id": "news-88c1b9aed4f7",
   "kind": "News",
   "title": "Vandal arrested after hurling paint at Vincent van Gogh\u2019s iconic \u2018Starry Night\u2019 in bizarre anti-Israel stunt at MoMA - New York Post",
@@ -48,6 +78,16 @@
   "published": "2027-01-02",
   "found": "2027-01-02T10:28Z",
   "query": "\"illegal gambling\" sports arrested"
+ },
+ {
+  "id": "news-6026fcbea153",
+  "kind": "News",
+  "title": "WSU Assistant Coach Arrested On Drug Charges - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYlJwdFVZc2tpam1YRkdFaGNhd1RLNXh4dWd3Y2xrRUFybExVQ05pN2tOU2Z3dHN5dktoNkM3ZWp4RTIta1ZMT3dRT2Q0UERXYUFZYm8wal9jcVZIS3BIeDV1RzF0SW9tVEs4bXpJbTlYdEtCSnZ2c2V4dkRwemswaHFRYjhlU1ZvT2Nxay01T2NCQjFQS002THFvclo5X2pMTGpmaFpNQTFsMGNmWDRkcUpfQVJnUEU?oc=5",
+  "published": "2027-01-01",
+  "found": "2027-01-02T15:03Z",
+  "query": "coach arrested \"sexual abuse\""
  },
  {
   "id": "news-53c9c842e89f",
@@ -328,6 +368,26 @@
   "published": "2027-01-01",
   "found": "2027-01-01T15:37Z",
   "query": "fans arrested brawl game"
+ },
+ {
+  "id": "news-b95e8735be2b",
+  "kind": "News",
+  "title": "Texas man charged after nearly 100 videos, photos of child sexual abuse found on phone, DOJ says - FOX 7 Austin",
+  "source": "FOX 7 Austin",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTVDcWNzNkhNV0ZjR1UwX201aUhyaGRnVHhpdV9NeS1TbzJJbUVLdUtJd1pSeEdoMDNudGxraGZxY0c5STVNOGRUV2hFXzVFbG54ZXlEYzBHekZBbHRES0g0SDNnRGRzLXJ3ZzNWSElVeDhSb3ozNXFKc0I0Y2xMNWJ0b25UV0dWZktjZlI2NXdlXzN1dFdDMnhNVlBTZXpRWGNkTUgwYU1lZHlzQng1akNTZEVwZENYODVPN9IBwgFBVV95cUxNbHVYaTdRYWp5WDJEbG05VXFSQTFoTGpTdFJMdzFBNzZEZ0V5Mi03UFhJOFVKNlJCTXI5MnlnTDlUR1pWOHRDbGdlZzlLZUwta0lvUzNQSkc3VG5NaUJCRnZJYmJvUUhWM3J1UVdKUTNzeEpSUHNnNFNUMVBnVHdRc3NXUHlONXZlaTBMM3VHMGpEcmpTUm9EQ05oVFJYblFGZGJEcV9UZXlkMVEwZHowdi1DcDducXVTVUVmRmVKeDgxUQ?oc=5",
+  "published": "2026-12-31",
+  "found": "2027-01-02T15:03Z",
+  "query": "coach arrested \"sexual abuse\""
+ },
+ {
+  "id": "news-98c977f5ff81",
+  "kind": "News",
+  "title": "12 Lincolnshire sex offenders who faced justice in 2026 - including police inspector, solicitor and a teacher - Grimsby Live",
+  "source": "Grimsby Live",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWmh0STNvOGM1alpONl9mNXpfc05hTEFVR0ZKWlo4ZTM0SnBqZHNMcnpZNVNBd00zYXV6MFI3YWhuODlUdFNRc00yRjByLXhrNzlNX2pQUUg1T1V6TUxkWVBmT1F3X01wQTZvdElNc1A3enRaLVdXVzZVeTF0TFJodXlPZ0trLU5hVDRPUDZWbEtkRW56eXFHTNIBngFBVV95cUxOOHBYZGw4bUpIdFppakczaUtlUnpqM1JFdGhYLXVXNWJuc0NjYUtmYXNlb0dMM3lDcThMbXZLaHdBbjkyemwtRjNtOHFHX2tHbWh5S3lSc2RTbTFEVnRjNVdXQXo0dzhjTWl5RWtVMHlrN1RwM2FpY09hUFZLVjBFV1Vmd25XNlZ6N0NKSlIxMjRpUmVQSUVSRnJKZXJqdw?oc=5",
+  "published": "2026-12-31",
+  "found": "2027-01-02T15:03Z",
+  "query": "coach arrested \"sexual abuse\""
  },
  {
   "id": "news-cfd4ca93e602",

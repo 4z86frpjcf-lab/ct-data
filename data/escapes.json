@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:02Z",
+ "updated": "2027-01-02T15:02Z",
  "california": {
   "report_url": "https://www.cdcr.ca.gov/research/wp-content/uploads/sites/174/2026/12/Incident_Report_Public_d2611.pdf",
   "months": [
@@ -300,7 +300,7 @@
    }
   ],
   "total_logged": 9,
-  "pending_review": 8,
+  "pending_review": 12,
   "last_review": "2027-01-01T19:05Z"
  }
 }

@@ -379,10 +379,10 @@ dallas-tx,"Dallas, TX",2026-05,3486,291,3195,6198,Aggravated assault=174;Burglar
 dallas-tx,"Dallas, TX",2026-06,3412,246,3166,6040,Aggravated assault=146;Burglary=387;Murder=4;Rape and sexual assault=0;Robbery=96;Theft=2081;Vehicle theft=698
 dallas-tx,"Dallas, TX",2026-07,3440,270,3170,6350,Aggravated assault=160;Burglary=359;Murder=2;Rape and sexual assault=0;Robbery=108;Theft=2187;Vehicle theft=624
 dallas-tx,"Dallas, TX",2026-08,3355,277,3078,6376,Aggravated assault=150;Burglary=349;Murder=7;Rape and sexual assault=0;Robbery=120;Theft=2132;Vehicle theft=597
-dallas-tx,"Dallas, TX",2026-09,2884,235,2649,5938,Aggravated assault=145;Burglary=300;Murder=1;Rape and sexual assault=0;Robbery=89;Theft=1794;Vehicle theft=555
-dallas-tx,"Dallas, TX",2026-10,3112,273,2839,5839,Aggravated assault=167;Burglary=324;Murder=5;Rape and sexual assault=0;Robbery=101;Theft=1972;Vehicle theft=543
-dallas-tx,"Dallas, TX",2026-11,2794,241,2553,5532,Aggravated assault=135;Burglary=317;Murder=5;Rape and sexual assault=0;Robbery=101;Theft=1781;Vehicle theft=455
-dallas-tx,"Dallas, TX",2026-12,2569,212,2357,5016,Aggravated assault=121;Burglary=306;Murder=4;Rape and sexual assault=0;Robbery=87;Theft=1586;Vehicle theft=465
+dallas-tx,"Dallas, TX",2026-09,2887,240,2647,5946,Aggravated assault=146;Burglary=300;Murder=1;Rape and sexual assault=0;Robbery=93;Theft=1793;Vehicle theft=554
+dallas-tx,"Dallas, TX",2026-10,3111,272,2839,5828,Aggravated assault=167;Burglary=324;Murder=5;Rape and sexual assault=0;Robbery=100;Theft=1972;Vehicle theft=543
+dallas-tx,"Dallas, TX",2026-11,2797,241,2556,5526,Aggravated assault=135;Burglary=317;Murder=5;Rape and sexual assault=0;Robbery=101;Theft=1783;Vehicle theft=456
+dallas-tx,"Dallas, TX",2026-12,2623,220,2403,5130,Aggravated assault=127;Burglary=311;Murder=4;Rape and sexual assault=0;Robbery=89;Theft=1614;Vehicle theft=478
 austin-tx,"Austin, TX",2019-01,3201,297,2904,5074,Aggravated assault=156;Burglary=322;Murder=2;Rape and sexual assault=58;Robbery=81;Theft=2386;Vehicle theft=196
 austin-tx,"Austin, TX",2019-02,2968,295,2673,4642,Aggravated assault=171;Burglary=302;Murder=1;Rape and sexual assault=46;Robbery=77;Theft=2169;Vehicle theft=202
 austin-tx,"Austin, TX",2019-03,3275,295,2980,5389,Aggravated assault=166;Burglary=347;Murder=4;Rape and sexual assault=53;Robbery=72;Theft=2415;Vehicle theft=218
@@ -571,10 +571,10 @@ chicago-il,"Chicago, IL",2026-05,9726,1877,7849,11493,Aggravated assault=1258;Bu
 chicago-il,"Chicago, IL",2026-06,9139,1861,7278,11001,Aggravated assault=1237;Burglary=540;Murder=41;Rape and sexual assault=173;Robbery=410;Theft=5114;Vehicle theft=1624
 chicago-il,"Chicago, IL",2026-07,9392,2011,7381,11991,Aggravated assault=1348;Burglary=542;Murder=39;Rape and sexual assault=171;Robbery=453;Theft=5115;Vehicle theft=1724
 chicago-il,"Chicago, IL",2026-08,9462,2009,7453,11534,Aggravated assault=1280;Burglary=549;Murder=37;Rape and sexual assault=162;Robbery=530;Theft=5295;Vehicle theft=1609
-chicago-il,"Chicago, IL",2026-09,8912,1862,7050,11178,Aggravated assault=1219;Burglary=548;Murder=30;Rape and sexual assault=191;Robbery=422;Theft=5020;Vehicle theft=1482
-chicago-il,"Chicago, IL",2026-10,8921,1829,7092,11410,Aggravated assault=1194;Burglary=645;Murder=33;Rape and sexual assault=192;Robbery=410;Theft=4978;Vehicle theft=1469
-chicago-il,"Chicago, IL",2026-11,8246,1600,6646,9663,Aggravated assault=1040;Burglary=526;Murder=25;Rape and sexual assault=153;Robbery=382;Theft=4724;Vehicle theft=1396
-chicago-il,"Chicago, IL",2026-12,6021,1211,4810,6745,Aggravated assault=775;Burglary=385;Murder=28;Rape and sexual assault=90;Robbery=318;Theft=3449;Vehicle theft=976
+chicago-il,"Chicago, IL",2026-09,8913,1862,7051,11180,Aggravated assault=1219;Burglary=548;Murder=30;Rape and sexual assault=191;Robbery=422;Theft=5021;Vehicle theft=1482
+chicago-il,"Chicago, IL",2026-10,8923,1829,7094,11411,Aggravated assault=1194;Burglary=645;Murder=33;Rape and sexual assault=192;Robbery=410;Theft=4979;Vehicle theft=1470
+chicago-il,"Chicago, IL",2026-11,8250,1600,6650,9666,Aggravated assault=1040;Burglary=526;Murder=25;Rape and sexual assault=153;Robbery=382;Theft=4727;Vehicle theft=1397
+chicago-il,"Chicago, IL",2026-12,6248,1255,4993,6971,Aggravated assault=800;Burglary=398;Murder=30;Rape and sexual assault=92;Robbery=333;Theft=3575;Vehicle theft=1020
 denver-co,"Denver, CO",2021-01,3313,282,3031,1784,Aggravated assault=190;Burglary=436;Murder=8;Rape and sexual assault=0;Robbery=84;Theft=1688;Vehicle theft=907
 denver-co,"Denver, CO",2021-02,2982,214,2768,1594,Aggravated assault=141;Burglary=435;Murder=5;Rape and sexual assault=0;Robbery=68;Theft=1502;Vehicle theft=831
 denver-co,"Denver, CO",2021-03,3364,234,3130,1764,Aggravated assault=155;Burglary=436;Murder=7;Rape and sexual assault=0;Robbery=72;Theft=1790;Vehicle theft=904
@@ -643,10 +643,10 @@ denver-co,"Denver, CO",2026-05,2664,263,2401,2484,Aggravated assault=190;Burglar
 denver-co,"Denver, CO",2026-06,2793,317,2476,2609,Aggravated assault=230;Burglary=363;Murder=3;Rape and sexual assault=0;Robbery=84;Theft=1727;Vehicle theft=386
 denver-co,"Denver, CO",2026-07,2844,322,2522,2682,Aggravated assault=205;Burglary=378;Murder=10;Rape and sexual assault=0;Robbery=107;Theft=1757;Vehicle theft=387
 denver-co,"Denver, CO",2026-08,2708,289,2419,2758,Aggravated assault=213;Burglary=345;Murder=3;Rape and sexual assault=0;Robbery=73;Theft=1763;Vehicle theft=311
-denver-co,"Denver, CO",2026-09,2724,296,2428,2508,Aggravated assault=217;Burglary=344;Murder=3;Rape and sexual assault=0;Robbery=76;Theft=1753;Vehicle theft=331
+denver-co,"Denver, CO",2026-09,2724,296,2428,2507,Aggravated assault=217;Burglary=344;Murder=3;Rape and sexual assault=0;Robbery=76;Theft=1753;Vehicle theft=331
 denver-co,"Denver, CO",2026-10,2482,273,2209,2491,Aggravated assault=190;Burglary=325;Murder=3;Rape and sexual assault=0;Robbery=80;Theft=1559;Vehicle theft=325
-denver-co,"Denver, CO",2026-11,2346,237,2109,2104,Aggravated assault=166;Burglary=313;Murder=3;Rape and sexual assault=0;Robbery=68;Theft=1469;Vehicle theft=327
-denver-co,"Denver, CO",2026-12,2081,212,1869,1953,Aggravated assault=151;Burglary=284;Murder=2;Rape and sexual assault=0;Robbery=59;Theft=1332;Vehicle theft=253
+denver-co,"Denver, CO",2026-11,2344,237,2107,2104,Aggravated assault=166;Burglary=313;Murder=3;Rape and sexual assault=0;Robbery=68;Theft=1468;Vehicle theft=326
+denver-co,"Denver, CO",2026-12,2115,217,1898,2044,Aggravated assault=156;Burglary=288;Murder=2;Rape and sexual assault=0;Robbery=59;Theft=1354;Vehicle theft=256
 los-angeles-ca,"Los Angeles, CA",2024-05,4387,2057,2330,5602,Aggravated assault=1207;Burglary=995;Murder=13;Rape and sexual assault=213;Robbery=624;Theft=1250;Vehicle theft=85
 los-angeles-ca,"Los Angeles, CA",2024-06,5038,2464,2574,6613,Aggravated assault=1508;Burglary=1136;Murder=29;Rape and sexual assault=252;Robbery=675;Theft=1337;Vehicle theft=101
 los-angeles-ca,"Los Angeles, CA",2024-07,5069,2481,2588,6876,Aggravated assault=1503;Burglary=1066;Murder=21;Rape and sexual assault=253;Robbery=704;Theft=1408;Vehicle theft=114
@@ -759,10 +759,10 @@ baton-rouge-la,"Baton Rouge, LA",2026-05,1117,243,874,1826,Aggravated assault=18
 baton-rouge-la,"Baton Rouge, LA",2026-06,1028,204,824,1742,Aggravated assault=145;Burglary=146;Murder=10;Rape and sexual assault=23;Robbery=26;Theft=572;Vehicle theft=106
 baton-rouge-la,"Baton Rouge, LA",2026-07,1025,224,801,1879,Aggravated assault=169;Burglary=134;Murder=2;Rape and sexual assault=21;Robbery=32;Theft=553;Vehicle theft=114
 baton-rouge-la,"Baton Rouge, LA",2026-08,1080,232,848,1741,Aggravated assault=159;Burglary=159;Murder=5;Rape and sexual assault=32;Robbery=36;Theft=571;Vehicle theft=118
-baton-rouge-la,"Baton Rouge, LA",2026-09,1105,208,897,1718,Aggravated assault=151;Burglary=163;Murder=2;Rape and sexual assault=20;Robbery=35;Theft=582;Vehicle theft=152
-baton-rouge-la,"Baton Rouge, LA",2026-10,967,206,761,1618,Aggravated assault=134;Burglary=151;Murder=8;Rape and sexual assault=25;Robbery=39;Theft=511;Vehicle theft=99
-baton-rouge-la,"Baton Rouge, LA",2026-11,957,159,798,1506,Aggravated assault=114;Burglary=145;Murder=2;Rape and sexual assault=16;Robbery=27;Theft=558;Vehicle theft=95
-baton-rouge-la,"Baton Rouge, LA",2026-12,767,154,613,1216,Aggravated assault=111;Burglary=114;Murder=1;Rape and sexual assault=16;Robbery=26;Theft=420;Vehicle theft=79
+baton-rouge-la,"Baton Rouge, LA",2026-09,1105,207,898,1720,Aggravated assault=150;Burglary=163;Murder=2;Rape and sexual assault=20;Robbery=35;Theft=583;Vehicle theft=152
+baton-rouge-la,"Baton Rouge, LA",2026-10,975,207,768,1622,Aggravated assault=134;Burglary=152;Murder=8;Rape and sexual assault=25;Robbery=40;Theft=516;Vehicle theft=100
+baton-rouge-la,"Baton Rouge, LA",2026-11,958,159,799,1512,Aggravated assault=114;Burglary=146;Murder=2;Rape and sexual assault=16;Robbery=27;Theft=559;Vehicle theft=94
+baton-rouge-la,"Baton Rouge, LA",2026-12,840,163,677,1328,Aggravated assault=116;Burglary=120;Murder=1;Rape and sexual assault=18;Robbery=28;Theft=467;Vehicle theft=90
 montgomery-county-md,"Montgomery County, MD",2019-01,1264,169,1095,2788,Aggravated assault=43;Burglary=109;Murder=2;Rape and sexual assault=68;Robbery=56;Theft=921;Vehicle theft=65
 montgomery-county-md,"Montgomery County, MD",2019-02,1045,134,911,2755,Aggravated assault=36;Burglary=85;Murder=0;Rape and sexual assault=51;Robbery=47;Theft=776;Vehicle theft=50
 montgomery-county-md,"Montgomery County, MD",2019-03,1258,146,1112,3280,Aggravated assault=55;Burglary=102;Murder=0;Rape and sexual assault=39;Robbery=52;Theft=939;Vehicle theft=71
@@ -1110,7 +1110,7 @@ atlanta-ga,"Atlanta, GA",2026-08,1639,355,1284,2904,Aggravated assault=271;Burgl
 atlanta-ga,"Atlanta, GA",2026-09,1595,318,1277,2868,Aggravated assault=223;Burglary=130;Murder=13;Rape and sexual assault=34;Robbery=48;Theft=957;Vehicle theft=190
 atlanta-ga,"Atlanta, GA",2026-10,1554,289,1265,2903,Aggravated assault=211;Burglary=122;Murder=7;Rape and sexual assault=33;Robbery=38;Theft=936;Vehicle theft=207
 atlanta-ga,"Atlanta, GA",2026-11,1378,262,1116,2539,Aggravated assault=196;Burglary=100;Murder=7;Rape and sexual assault=25;Robbery=34;Theft=860;Vehicle theft=156
-atlanta-ga,"Atlanta, GA",2026-12,1390,270,1120,2422,Aggravated assault=191;Burglary=100;Murder=6;Rape and sexual assault=27;Robbery=46;Theft=880;Vehicle theft=140
+atlanta-ga,"Atlanta, GA",2026-12,1390,270,1120,2426,Aggravated assault=191;Burglary=100;Murder=6;Rape and sexual assault=27;Robbery=46;Theft=880;Vehicle theft=140
 baltimore-md,"Baltimore, MD",2022-01,2076,703,1373,1374,Aggravated assault=374;Burglary=300;Murder=31;Rape and sexual assault=43;Robbery=255;Theft=754;Vehicle theft=319
 baltimore-md,"Baltimore, MD",2022-02,1782,649,1133,1298,Aggravated assault=361;Burglary=239;Murder=18;Rape and sexual assault=39;Robbery=231;Theft=680;Vehicle theft=214
 baltimore-md,"Baltimore, MD",2022-03,2144,771,1373,1521,Aggravated assault=423;Burglary=277;Murder=26;Rape and sexual assault=48;Robbery=274;Theft=872;Vehicle theft=224
@@ -1263,10 +1263,10 @@ minneapolis-mn,"Minneapolis, MN",2026-05,2318,379,1939,2436,Aggravated assault=2
 minneapolis-mn,"Minneapolis, MN",2026-06,2144,400,1744,2166,Aggravated assault=229;Burglary=224;Murder=5;Rape and sexual assault=83;Robbery=83;Theft=1143;Vehicle theft=377
 minneapolis-mn,"Minneapolis, MN",2026-07,2306,415,1891,2548,Aggravated assault=249;Burglary=219;Murder=4;Rape and sexual assault=80;Robbery=82;Theft=1249;Vehicle theft=423
 minneapolis-mn,"Minneapolis, MN",2026-08,2384,359,2025,2664,Aggravated assault=209;Burglary=272;Murder=2;Rape and sexual assault=58;Robbery=90;Theft=1322;Vehicle theft=431
-minneapolis-mn,"Minneapolis, MN",2026-09,2076,361,1715,2084,Aggravated assault=215;Burglary=240;Murder=4;Rape and sexual assault=59;Robbery=83;Theft=1150;Vehicle theft=325
-minneapolis-mn,"Minneapolis, MN",2026-10,1931,342,1589,1973,Aggravated assault=206;Burglary=216;Murder=4;Rape and sexual assault=60;Robbery=72;Theft=1058;Vehicle theft=315
+minneapolis-mn,"Minneapolis, MN",2026-09,2076,361,1715,2085,Aggravated assault=215;Burglary=240;Murder=4;Rape and sexual assault=59;Robbery=83;Theft=1150;Vehicle theft=325
+minneapolis-mn,"Minneapolis, MN",2026-10,1931,342,1589,1974,Aggravated assault=206;Burglary=216;Murder=4;Rape and sexual assault=60;Robbery=72;Theft=1058;Vehicle theft=315
 minneapolis-mn,"Minneapolis, MN",2026-11,1725,300,1425,1857,Aggravated assault=182;Burglary=161;Murder=0;Rape and sexual assault=55;Robbery=63;Theft=966;Vehicle theft=298
-minneapolis-mn,"Minneapolis, MN",2026-12,1391,239,1152,1447,Aggravated assault=142;Burglary=145;Murder=2;Rape and sexual assault=47;Robbery=48;Theft=800;Vehicle theft=207
+minneapolis-mn,"Minneapolis, MN",2026-12,1430,261,1169,1505,Aggravated assault=148;Burglary=145;Murder=2;Rape and sexual assault=53;Robbery=58;Theft=806;Vehicle theft=218
 detroit-mi,"Detroit, MI",2019-01,2714,778,1936,3276,Aggravated assault=516;Burglary=572;Murder=16;Rape and sexual assault=81;Robbery=165;Theft=899;Vehicle theft=465
 detroit-mi,"Detroit, MI",2019-02,2398,668,1730,3081,Aggravated assault=455;Burglary=511;Murder=12;Rape and sexual assault=62;Robbery=139;Theft=799;Vehicle theft=420
 detroit-mi,"Detroit, MI",2019-03,2768,738,2030,3856,Aggravated assault=496;Burglary=503;Murder=18;Rape and sexual assault=71;Robbery=153;Theft=1031;Vehicle theft=496
@@ -1360,6 +1360,6 @@ detroit-mi,"Detroit, MI",2026-06,3064,940,2124,4554,Aggravated assault=777;Burgl
 detroit-mi,"Detroit, MI",2026-07,3181,932,2249,4740,Aggravated assault=753;Burglary=443;Murder=19;Rape and sexual assault=51;Robbery=109;Theft=1232;Vehicle theft=574
 detroit-mi,"Detroit, MI",2026-08,3192,948,2244,4623,Aggravated assault=748;Burglary=475;Murder=13;Rape and sexual assault=65;Robbery=122;Theft=1176;Vehicle theft=593
 detroit-mi,"Detroit, MI",2026-09,2970,809,2161,4257,Aggravated assault=652;Burglary=478;Murder=11;Rape and sexual assault=46;Robbery=100;Theft=1166;Vehicle theft=517
-detroit-mi,"Detroit, MI",2026-10,3184,805,2379,4441,Aggravated assault=651;Burglary=518;Murder=15;Rape and sexual assault=51;Robbery=88;Theft=1339;Vehicle theft=522
-detroit-mi,"Detroit, MI",2026-11,2825,751,2074,4044,Aggravated assault=581;Burglary=432;Murder=15;Rape and sexual assault=48;Robbery=107;Theft=1144;Vehicle theft=498
-detroit-mi,"Detroit, MI",2026-12,2634,677,1957,3704,Aggravated assault=539;Burglary=437;Murder=12;Rape and sexual assault=32;Robbery=94;Theft=1061;Vehicle theft=459
+detroit-mi,"Detroit, MI",2026-10,3186,805,2381,4441,Aggravated assault=651;Burglary=518;Murder=15;Rape and sexual assault=51;Robbery=88;Theft=1341;Vehicle theft=522
+detroit-mi,"Detroit, MI",2026-11,2825,751,2074,4045,Aggravated assault=581;Burglary=432;Murder=15;Rape and sexual assault=48;Robbery=107;Theft=1144;Vehicle theft=498
+detroit-mi,"Detroit, MI",2026-12,2661,685,1976,3749,Aggravated assault=546;Burglary=440;Murder=13;Rape and sexual assault=32;Robbery=94;Theft=1072;Vehicle theft=464

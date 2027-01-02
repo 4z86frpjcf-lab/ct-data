@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:11Z",
+ "updated": "2027-01-02T15:11Z",
  "files": [
   {
    "file": "crime-history-monthly.csv",
@@ -8,7 +8,7 @@
   },
   {
    "file": "crime-by-area-monthly.csv",
-   "rows": 8613,
+   "rows": 8629,
    "description": "Serious and violent crimes by month for each police district, precinct or neighborhood (last 3 years)"
   },
   {
@@ -24,27 +24,27 @@
   },
   {
    "file": "../crimes-daily.csv",
-   "rows": 6824,
+   "rows": 6832,
    "description": "Reported crimes by city, day and crime group"
   },
   {
    "file": "../911-daily.csv",
-   "rows": 1730,
+   "rows": 1745,
    "description": "911 calls by city, day and call type"
   },
   {
    "file": "../arrests-daily.csv",
-   "rows": 3240,
+   "rows": 3258,
    "description": "Arrests by city, day and charge group"
   },
   {
    "file": "../stops-daily.csv",
-   "rows": 1686,
+   "rows": 1716,
    "description": "Traffic and pedestrian stops by city, day and outcome"
   },
   {
    "file": "../frisk-daily.csv",
-   "rows": 715,
+   "rows": 725,
    "description": "Stop-and-frisk stops by city, day and outcome"
   },
   {

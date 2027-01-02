@@ -1,5 +1,35 @@
 [
  {
+  "id": "news-67b4c4677228",
+  "kind": "News",
+  "title": "US charges 18 in bank fraud case tied to nearly 3,000 identities - Hacked.com",
+  "source": "Hacked.com",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PeWY3Y01WcGJuZ0tkLWt5SGNFM0t3S3hVR3FPREQySlFVejBDNjdyZ3RkVHBPcFBkUzdYVmFoalZTbG5zaW9hckpkeUtZWjk4QVhtT3lybVBjQUdEOXJjYjdlTng2UmQ5NUZUWmVXNU05SkdZNHlVZVlB?oc=5",
+  "published": "2027-01-02",
+  "found": "2027-01-02T15:05Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-039f7869b00f",
+  "kind": "News",
+  "title": "Georgian National Pleads Guilty in Nearly $3 Billion Medicare Fraud Scheme - WCBM",
+  "source": "WCBM",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0xDLTJWaXRTQ1hhRHdIaG83WEFKOWI0YXdpS2pqSi1FeDJSQnZJcFdNN0xGRnlRak9HMEYyNnYtaHExSUZSdG52MERhU3NvMk1QTnNpVlNkTG41My00emw0QVNubnZyN05HQm5Ua2F1WUcxN2ljVkRfb2x2dmpqNHlQRDBIRXhrQWVlVmYyYXltblVXT1l5dG9zcWRzNzQyd1lnQ1J2RUtwdktCWVE?oc=5",
+  "published": "2027-01-02",
+  "found": "2027-01-02T15:05Z",
+  "query": "company \"pleaded guilty\" fraud"
+ },
+ {
+  "id": "news-9b7369144654",
+  "kind": "News",
+  "title": "Man pleads guilty to offences following incidents involving concrete blocks and bricks on A30 in Cornwall - Cornwall's Rewind Radio",
+  "source": "Cornwall's Rewind Radio",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNkdxaE5fcUp1eDFCNXplS3BlWFBHQ25uNjJuSFNsWlNCWDR4NHkyTVMwTHE4dnlaNU9wUGlMV0NDNFhFTlROTXFocFByRHN2Mk9QNnh6aW9RZjltaGw1WFlCS1VYOTNPMU9wSnJvLW1wYjUycGFBNFF2VkJ0aWNzYlNzcFdrZVV2a01JX3ItemFjU0JHTHl5ajBSTF8xUGpGZjY5X2l1SXBjc2haVDhFM3BOcFdsQVNMWEZ1X3JNVzAwN2pXbHlhT2NYOXV0dWFMb3NfbmRwNDhrdVpBX1hz?oc=5",
+  "published": "2027-01-02",
+  "found": "2027-01-02T15:05Z",
+  "query": "company \"pleads guilty\""
+ },
+ {
   "id": "news-15d3cd1ab20e",
   "kind": "News",
   "title": "Georgian National Pleads Guilty in Nearly $3 Billion Medicare Fraud Scheme - Townhall",
@@ -198,6 +228,16 @@
   "published": "2027-01-01",
   "found": "2027-01-01T15:39Z",
   "query": "CEO sentenced fraud company"
+ },
+ {
+  "id": "news-983fa669586a",
+  "kind": "News",
+  "title": "Vance Bookkeeper Sentenced to Nine and a Half Years for $10 Million Embezzlement - NewsBreak: Local News & Alerts",
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUEx6bU8yRk9nTC01enN6UXlPZlJhcnhDYWhlbDdmaUNpZV9YQVF3TzJYeHRtYWMtMElpSUtpQW85eS10ZEFQUkNZSGRUWWpDeHlMSnB4VUxHMXhjaDdtbGh4YVFFNUtsUERvNlNzUmpmUXpGVl84dXhzRVNRSmg2b0d2LVVlN2VlWGYzM2xzRGMtV21TekJ0NGNIblNDRHlRNkVGa1RPaWFvX3NmV3laRml0Q3phQzUyX05wTkpCYW9rSXVMSWdaZ2RTejB1YlVlSE5TaFhhenFrUQ?oc=5",
+  "published": "2026-12-31",
+  "found": "2027-01-02T15:05Z",
+  "query": "company \"pleaded guilty\" fraud"
  },
  {
   "id": "news-e2fa909b48b8",
@@ -458,6 +498,16 @@
   "published": "2026-12-31",
   "found": "2026-12-31T15:21Z",
   "query": "company indicted manslaughter"
+ },
+ {
+  "id": "news-fe1f881982b7",
+  "kind": "News",
+  "title": "Elizabeth Holmes' bid to clear name 'repackaged' failed arguments - prosecutor - 1News",
+  "source": "1News",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSkJSU082WGVEX2ttam9oRVhWcGw4WjYzR3M1ZUdYS2JpRTgtUFR6ZzFscHZPVWcwdTRYenpNN052R2JZYXF4VnBzZlh0RF8yUHhUb2N5YTJxT3ozWVItYkZmNXJpLWFCeUhoZko0NWxHTnZMZE04Szl3eUE4YWdGY2VfZVFnbklEVGUtR2RWaktfdDFkTW5IWV80TDIwVmRZXzZON0xaQU5jZkVJZFE?oc=5",
+  "published": "2026-12-30",
+  "found": "2027-01-02T15:05Z",
+  "query": "CEO sentenced fraud company"
  },
  {
   "id": "news-4a3b97e5037c",
