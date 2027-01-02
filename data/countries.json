@@ -1,0 +1,43 @@
+{
+  "about": "Index of countries on Crimetracker Live. The home page's country chooser reads this file. Each country's tracker files live under data_path. Terms gives the local word for things the site talks about, so pages can use each country's own language.",
+  "countries": [
+    {
+      "code": "us",
+      "name": "United States",
+      "status": "live",
+      "data_path": "data/",
+      "coverage": "Selected cities, plus national case logs",
+      "units": {"region": "State", "police": "Police department", "area": "Precinct or district"},
+      "terms": {
+        "emergency_number": "911",
+        "non_emergency_number": "311 in some cities",
+        "calls": "911 calls",
+        "street_stops": "Stop and frisk",
+        "vehicle_stops": "Traffic stops",
+        "tickets": "Summonses",
+        "prosecutor": "District attorney",
+        "currency": "USD"
+      },
+      "trackers": ["crimes", "911", "arrests", "stops", "frisk", "summonses", "verdicts", "sentences", "shootings", "escapes", "sports", "corporate"]
+    },
+    {
+      "code": "gb",
+      "name": "United Kingdom",
+      "status": "preview",
+      "data_path": "data/gb/",
+      "coverage": "England, Wales and Northern Ireland (Scotland to follow)",
+      "units": {"region": "Nation", "police": "Police force", "area": "Borough or council area"},
+      "terms": {
+        "emergency_number": "999",
+        "non_emergency_number": "101",
+        "calls": "999 calls",
+        "street_stops": "Stop and search",
+        "prosecutor": "Crown Prosecution Service (Public Prosecution Service in Northern Ireland)",
+        "antisocial": "Anti-social behaviour",
+        "currency": "GBP"
+      },
+      "trackers": ["crimes", "outcomes", "stops", "999"],
+      "update_rhythm": "Monthly, about two months behind"
+    }
+  ]
+}

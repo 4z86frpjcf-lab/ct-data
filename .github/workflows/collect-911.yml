@@ -82,6 +82,11 @@ jobs:
         run: python collect_corporate.py
         continue-on-error: true
 
+      - name: United Kingdom (monthly police data and 999)
+        run: python collect_uk.py
+        timeout-minutes: 20
+        continue-on-error: true
+
       - name: Weekly Crime Report
         run: python make_weekly.py
         continue-on-error: true

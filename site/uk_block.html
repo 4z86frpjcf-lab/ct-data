@@ -1,0 +1,177 @@
+<div class="ctl" id="ctl-uk">
+<style>
+#ctl-uk .page{display:flex;flex-direction:column;gap:20px;padding:24px 0 48px}
+#ctl-uk .crumb{font-size:14px;color:#475569}
+#ctl-uk .pills{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+#ctl-uk .pill{flex:none;min-height:42px;padding:0 14px;border-radius:999px;border:1px solid #CBD5E1;background:#fff;color:#475569;display:inline-flex;align-items:center;font-size:15px;white-space:nowrap;cursor:pointer;font-family:inherit}
+#ctl-uk .pill.on{background:#0F172A;color:#fff;border-color:#0F172A;font-weight:700}
+#ctl-uk h1{font-size:40px;line-height:1.15}
+#ctl-uk h2{font-size:22px}
+#ctl-uk .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;align-items:start}
+#ctl-uk .grid>.card{display:flex;flex-direction:column;gap:14px;min-width:0}
+#ctl-uk .kicker{font-size:12px;font-weight:700;letter-spacing:.06em;color:#475569;text-transform:uppercase}
+#ctl-uk .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#ctl-uk .stat{background:#F1F5F9;border-radius:10px;padding:10px}
+#ctl-uk .stat div:first-child{font-size:12px;color:#475569}
+#ctl-uk .stat div:last-child{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+#ctl-uk .up{color:#B91C1C}#ctl-uk .down{color:#15803D}
+#ctl-uk .bars div.b{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(40px,1fr) 64px;gap:10px;align-items:center;padding:6px 0;border-top:1px solid #E2E8F0;font-size:15px}
+#ctl-uk .bar{height:10px;border-radius:5px;background:#E2E8F0;overflow:hidden}
+#ctl-uk .bar i{display:block;height:100%;background:#0F172A}
+#ctl-uk .bars .n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+#ctl-uk .note{font-size:13px;color:#475569;margin:0;line-height:1.5}
+#ctl-uk .chart{width:100%;height:auto;display:block}
+#ctl-uk table{width:100%;border-collapse:collapse;font-size:14px}
+#ctl-uk th,#ctl-uk td{padding:7px 6px;border-top:1px solid #E2E8F0;text-align:right;font-variant-numeric:tabular-nums}
+#ctl-uk th:first-child,#ctl-uk td:first-child{text-align:left}
+#ctl-uk th{font-size:12px;color:#475569;font-weight:700}
+#ctl-uk .scroll{max-height:420px;overflow:auto}
+#ctl-uk .about{font-size:15px;line-height:1.6;color:#334155}
+#ctl-uk .about p+p,#ctl-uk .about dl{margin-top:10px}
+#ctl-uk .about dt{font-weight:700;color:#0F172A;margin-top:8px}
+#ctl-uk .about dd{margin:0}
+#ctl-uk .pill:focus-visible,#ctl-uk a:focus-visible{outline:3px solid #1D4ED8;outline-offset:2px}
+@media (max-width:640px){#ctl-uk h1{font-size:30px}#ctl-uk .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="bleed" style="background:#F4F6F9"><div class="wrap"><div class="page">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <strong style="color:#0F172A">United Kingdom</strong></nav>
+<div class="pills" id="uk-pills" role="tablist" aria-label="Choose a place"></div>
+<div><h1 id="uk-title">Crime in the United Kingdom</h1><p class="muted" id="uk-sub">Loading…</p></div>
+
+<div class="grid">
+<section class="card" aria-labelledby="uk-h-crime">
+<div class="kicker">Reported crime</div>
+<h2 id="uk-h-crime">Crimes recorded by police</h2>
+<div class="stats">
+<div class="stat"><div>Crimes</div><div id="uk-c-tot">–</div></div>
+<div class="stat"><div>vs month before</div><div id="uk-c-mom">–</div></div>
+<div class="stat"><div>vs a year before</div><div id="uk-c-yoy">–</div></div>
+</div>
+<div><strong style="font-size:15px">Kind of crime</strong><div class="bars" id="uk-c-cat"></div></div>
+<p class="note" id="uk-c-asb"></p>
+<div><strong style="font-size:15px">Last 13 months</strong><div id="uk-c-trend"></div></div>
+<div id="uk-c-areas-w"><strong style="font-size:15px" id="uk-c-areas-h">By area</strong><div class="bars" id="uk-c-areas"></div></div>
+</section>
+
+<section class="card" aria-labelledby="uk-h-out">
+<div class="kicker">What happened next</div>
+<h2 id="uk-h-out">Outcomes recorded this month</h2>
+<p class="note">Every crime is given an outcome as the case moves on, from "no suspect identified" to a court result. These are the outcomes police recorded during the month, for crimes reported then or earlier.</p>
+<div class="stats">
+<div class="stat"><div>Outcomes recorded</div><div id="uk-o-tot">–</div></div>
+<div class="stat"><div>Court results</div><div id="uk-o-court">–</div></div>
+<div class="stat"><div>Convicted in court</div><div id="uk-o-conv">–</div></div>
+</div>
+<div><strong style="font-size:15px">Outcome</strong><div class="bars" id="uk-o-groups"></div></div>
+<div><strong style="font-size:15px">Court results and sentences</strong><div class="bars" id="uk-o-courtb"></div></div>
+<div id="uk-o-prison-w"><strong style="font-size:15px">Sent to prison, by kind of crime</strong><div class="bars" id="uk-o-prison"></div></div>
+<p class="note" id="uk-o-status"></p>
+</section>
+
+<section class="card" aria-labelledby="uk-h-ss">
+<div class="kicker">Stop and search</div>
+<h2 id="uk-h-ss">Police stop and search</h2>
+<div class="stats">
+<div class="stat"><div>Searches</div><div id="uk-s-tot">–</div></div>
+<div class="stat"><div>Led to arrest</div><div id="uk-s-arr">–</div></div>
+<div class="stat"><div>Found what they looked for</div><div id="uk-s-find">–</div></div>
+</div>
+<div><strong style="font-size:15px">Looking for</strong><div class="bars" id="uk-s-obj"></div></div>
+<div><strong style="font-size:15px">Power used</strong><div class="bars" id="uk-s-pow"></div></div>
+<div><strong style="font-size:15px">Result</strong><div class="bars" id="uk-s-out"></div></div>
+<div><strong style="font-size:15px">Last 13 months</strong><div id="uk-s-trend"></div></div>
+<p class="note" id="uk-s-note"></p>
+</section>
+
+<section class="card" aria-labelledby="uk-h-999">
+<div class="kicker">999 calls</div>
+<h2 id="uk-h-999">How fast police answer 999</h2>
+<div class="stats">
+<div class="stat"><div>999 calls</div><div id="uk-9-calls">–</div></div>
+<div class="stat"><div>Answered in under 10 seconds</div><div id="uk-9-u10">–</div></div>
+<div class="stat"><div>Waited over a minute</div><div id="uk-9-o60">–</div></div>
+</div>
+<p class="note" id="uk-9-note"></p>
+<div class="scroll"><table id="uk-9-table"><thead><tr><th scope="col">Police force</th><th scope="col">Calls</th><th scope="col">Under 10 s</th><th scope="col">Over 60 s</th></tr></thead><tbody></tbody></table></div>
+</section>
+</div>
+
+<section class="card" id="uk-forces-w" style="display:flex;flex-direction:column;gap:10px">
+<h2>Police forces</h2>
+<p class="note">Crimes recorded by each force in the month, not counting anti-social behaviour</p>
+<div class="scroll"><table id="uk-forces"><thead><tr><th scope="col">Police force</th><th scope="col">Nation</th><th scope="col">Crimes</th><th scope="col">vs month before</th><th scope="col">vs a year before</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="card about">
+<h2>About the U.K. figures</h2>
+<p>These figures come from the police forces of England, Wales and Northern Ireland, published each month on data.police.uk, and from police.uk's 999 answering times. Forces publish about two months after the month ends, so the latest figures are always a couple of months old. Police Scotland publishes its figures separately, so Scotland is not covered yet, except for 999 calls.</p>
+<dl>
+<dt>Crimes</dt><dd>Crimes reported to and recorded by police, in the fourteen groups the police use. Violence and sexual offences are one group, from common assault to murder. Cities are council areas (London is the 32 boroughs and the City of London).</dd>
+<dt>Anti-social behaviour</dt><dd>Nuisance, rowdy or inconsiderate behaviour reported to police. It is not a crime, so we show it separately.</dd>
+<dt>Outcomes</dt><dd>What has happened to a crime so far: a suspect charged, a court result, a caution or other out-of-court action, or no further action. Court results come from the Ministry of Justice, and not every case can be matched to its court result.</dd>
+<dt>Stop and search</dt><dd>Police can search people and vehicles when they have reasonable grounds to suspect someone is carrying drugs, weapons or stolen goods. Under section 60, a senior officer can allow searches without suspicion in an area for a limited time. Figures are for the whole force area. Northern Ireland does not publish stop and search to this source.</dd>
+<dt>999 and 101</dt><dd>999 is the emergency number and 101 the non-emergency number. The answering times measure how long a 999 call waited, once connected, before the police answered. The national target is for 90% of calls to be answered within 10 seconds.</dd>
+</dl>
+<p>Locations in the police data are moved to the nearest of a set of anonymous map points before publication. We publish only counts: no names, addresses or individual records.</p>
+</section>
+</div></div></div>
+<script>
+(function(){
+var B='https://raw.githubusercontent.com/4z86frpjcf-lab/ct-data/main/data/gb/';
+var C=null,O=null,S=null,N=null,cur='all';
+function g(i){return document.getElementById(i)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(n){return n==null?'–':Number(n).toLocaleString('en-GB')}
+function pc(n){return n==null?'–':(Math.round(n*10)/10)+'%'}
+function chg(el,n){var e=g(el);if(n==null){e.textContent='–';e.className='';return}e.textContent=(n>0?'+':'')+(Math.round(n*10)/10)+'%';e.className=n>0?'up':(n<0?'down':'')}
+function mon(m,long){return new Date(m+'-15T12:00:00').toLocaleDateString('en-GB',long?{month:'long',year:'numeric'}:{month:'short'})}
+function bars(el,obj,max){var ks=Object.keys(obj||{}).filter(function(k){return obj[k]>0});var w=g(el);if(!ks.length){w.innerHTML='<div class="note">No figures for this month</div>';return}
+if(max)ks=ks.slice(0,max);var mx=Math.max.apply(null,ks.map(function(k){return obj[k]}));
+w.innerHTML=ks.map(function(k){return '<div class="b"><div>'+esc(k)+'</div><div class="bar"><i style="width:'+(obj[k]*100/mx)+'%"></i></div><div class="n">'+fmt(obj[k])+'</div></div>'}).join('')}
+function trend(el,months,vals,label){var e=g(el);if(!months||!vals||!vals.length){e.innerHTML='';return}var mx=Math.max(1,Math.max.apply(null,vals.map(function(v){return v||0})));
+var W=640,H=180,L=8,R=8,T=18,Bt=24,bw=(W-L-R)/months.length;var s='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(label)+'">';
+months.forEach(function(m,i){var v=vals[i]||0,h=(H-T-Bt)*v/mx,x=L+i*bw+bw*.15,w=bw*.7,y=H-Bt-h;var last=i==months.length-1;
+s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+(last?'#0F172A':'#94A3B8')+'"><title>'+mon(m,true)+': '+fmt(v)+'</title></rect>';
+s+='<text x="'+(x+w/2)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="#475569">'+mon(m)+'</text>';if(last)s+='<text x="'+(x+w/2)+'" y="'+(y-4)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">'+fmt(v)+'</text>'});
+e.innerHTML=s+'</svg>'}
+function key(s){return String(s||'').toLowerCase().replace(/&/g,'and').replace(/\b(police|service|constabulary|the|of)\b/g,'').replace(/[^a-z]/g,'')}
+function nine(forceNames){if(!N||!N.forces){g('uk-9-note').textContent='999 figures are not available yet.';return}
+var fs=N.forces,names=Object.keys(fs),pick=null;
+if(forceNames){var ks=forceNames.map(key);var m=names.filter(function(n){return ks.indexOf(key(n))>=0});if(m.length){var t=0,u=0,o=0;m.forEach(function(n){var f=fs[n];t+=f.calls;u+=f.calls*(f.under_10s_pct||0)/100;o+=f.calls*(f.over_60s_pct||0)/100});pick={calls:t,u:t?u*100/t:null,o:t?o*100/t:null,name:m.join(' and ')}}}
+if(!pick){pick={calls:N.national.calls,u:N.national.under_10s_pct,o:N.national.over_60s_pct,name:'all U.K. police forces, including Police Scotland'}}
+g('uk-9-calls').textContent=fmt(pick.calls);g('uk-9-u10').textContent=pc(pick.u);g('uk-9-o60').textContent=pc(pick.o);
+g('uk-9-note').textContent='Calls answered by '+pick.name+' in '+mon(N.month,true)+'. Target: 90% answered within 10 seconds.';
+var rows=names.map(function(n){return[n,fs[n]]}).sort(function(a,b){return(b[1].under_10s_pct||0)-(a[1].under_10s_pct||0)});
+g('uk-9-table').tBodies[0].innerHTML=rows.map(function(r){var hl=forceNames&&forceNames.map(key).indexOf(key(r[0]))>=0;return '<tr'+(hl?' style="background:#F1F5F9;font-weight:700"':'')+'><td>'+esc(r[0])+'</td><td>'+fmt(r[1].calls)+'</td><td>'+pc(r[1].under_10s_pct)+'</td><td>'+pc(r[1].over_60s_pct)+'</td></tr>'}).join('')}
+function show(id){cur=id;var all=id==='all';
+[].forEach.call(g('uk-pills').children,function(p){var on=p.getAttribute('data-id')===id;p.className='pill'+(on?' on':'');p.setAttribute('aria-selected',on)});
+var c=all?C.national:C.cities[id];var place=all?'England, Wales and Northern Ireland':c.name;
+g('uk-title').textContent='Crime in '+place;
+g('uk-sub').textContent=mon(C.month,true)+' · police data is published monthly, about two months behind'+(all?'':' · '+(c.forces||[]).join(', '));
+g('uk-c-tot').textContent=fmt(c.total);chg('uk-c-mom',c.change_pct);chg('uk-c-yoy',c.yoy_pct);
+bars('uk-c-cat',c.categories);g('uk-c-asb').textContent=c.asb?'Also reported: '+fmt(c.asb)+' incidents of anti-social behaviour, which is not a crime and is not counted above.':'';
+if(all){g('uk-c-trend').parentNode.style.display='none'}else{g('uk-c-trend').parentNode.style.display='';trend('uk-c-trend',c.trend.months,c.trend.crimes,'Crimes recorded each month in '+place)}
+var areas={};(c.areas||[]).forEach(function(a){areas[a.area]=a.crimes});
+if(all){var ct={};Object.keys(C.cities).forEach(function(k){ct[C.cities[k].name]=C.cities[k].total});areas=ct;g('uk-c-areas-h').textContent='Cities on this site'}else{g('uk-c-areas-h').textContent=id==='london'?'Boroughs':'By area'}
+g('uk-c-areas-w').style.display=Object.keys(areas).length?'':'none';bars('uk-c-areas',areas,all?null:12);
+var o=all?O.national:O.cities[id];
+if(o){g('uk-o-tot').textContent=fmt(o.total);var ct2=0;Object.keys(o.court||{}).forEach(function(k){ct2+=o.court[k]});g('uk-o-court').textContent=fmt(ct2);g('uk-o-conv').textContent=o.conviction_rate==null?'–':pc(o.conviction_rate);
+bars('uk-o-groups',o.groups);bars('uk-o-courtb',o.court);g('uk-o-prison-w').style.display=o.prison_by_crime&&Object.keys(o.prison_by_crime).length?'':'none';if(o.prison_by_crime)bars('uk-o-prison',o.prison_by_crime)}
+var st=c.status_so_far;g('uk-o-status').textContent=st&&st['No suspect identified']!=null?'Of the crimes reported in '+mon(C.month,true)+', '+pc(st['No suspect identified'])+' had been closed with no suspect identified by the time the figures were published, and '+pc(st['Still under investigation']||0)+' were still under investigation.':'';
+var s=all?S.national:S.cities[id];
+if(s){g('uk-h-ss').parentNode.style.display='';g('uk-s-tot').textContent=fmt(s.total);g('uk-s-arr').textContent=pc(s.arrest_rate);g('uk-s-find').textContent=pc(s.find_rate);
+bars('uk-s-obj',s.by_object);bars('uk-s-pow',s.by_power);bars('uk-s-out',s.by_outcome);trend('uk-s-trend',s.trend.months,s.trend.searches,'Stop and searches each month in '+place);
+g('uk-s-note').textContent=(s.note?'Figures are for the whole '+(s.forces||[]).join(' and ')+' area. ':'')+'"Found what they looked for" is the share of searches where the result was linked to the object of the search.'}
+else{g('uk-h-ss').parentNode.style.display='none'}
+nine(all?null:(c.forces||[]));
+g('uk-forces-w').style.display=all?'':'none'}
+function pills(){var h='<button class="pill" role="tab" data-id="all">All</button>';Object.keys(C.cities).forEach(function(k){h+='<button class="pill" role="tab" data-id="'+esc(k)+'">'+esc(C.cities[k].name)+'</button>'});g('uk-pills').innerHTML=h;
+[].forEach.call(g('uk-pills').children,function(p){p.onclick=function(){show(p.getAttribute('data-id'));try{history.replaceState(null,'','#'+p.getAttribute('data-id'))}catch(e){}}})}
+function forces(){var fs=C.forces||{};var ks=Object.keys(fs).sort(function(a,b){return fs[b].total-fs[a].total});
+g('uk-forces').tBodies[0].innerHTML=ks.map(function(k){var f=fs[k];function cc(n){return n==null?'–':'<span class="'+(n>0?'up':n<0?'down':'')+'">'+(n>0?'+':'')+n+'%</span>'}return '<tr><td>'+esc(f.name)+'</td><td>'+esc(f.nation||'Great Britain (railways)')+'</td><td>'+fmt(f.total)+'</td><td>'+cc(f.change_pct)+'</td><td>'+cc(f.yoy_pct)+'</td></tr>'}).join('')}
+function j(f){return fetch(B+f+'?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()})}
+Promise.all([j('crimes.json'),j('outcomes.json'),j('stops.json'),j('999.json').catch(function(){return null})]).then(function(r){C=r[0];O=r[1];S=r[2];N=r[3];
+pills();forces();var h=(location.hash||'').slice(1);show(h&&C.cities[h]?h:'all')}).catch(function(){g('uk-sub').textContent='These figures could not be loaded just now. Please try again later.'});
+})();
+</script>
+</div>

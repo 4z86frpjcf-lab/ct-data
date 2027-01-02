@@ -98,3 +98,28 @@ Each day Claude reviews candidates not yet in `data/shootings-review.json`:
   `{candidate_id: {"decision": "confirmed|duplicate|rejected", "incident_id"?, "reason"?, "at"}}`.
 
 `data/shootings.json` summarizes the log for the site. It is a sample of news coverage, not a full count.
+
+## United Kingdom (collect_uk.py -> data/gb/)
+
+First country outside the U.S. `data/countries.json` lists the countries (for the future "choose your
+country" home page), where each one's files live, and its local terms (999/101, stop and search, etc.).
+U.S. files stay in `data/`; each new country gets its own folder (`data/gb/`, later `data/ca/`, ...).
+
+- Source: data.police.uk (43 forces of England and Wales, British Transport Police, Police Service of
+  Northern Ireland; Open Government Licence). Monthly, about two months behind. The collector checks
+  `api/crimes-street-dates` daily and reads the monthly archive (`data/archive/latest.zip`) only when a new
+  month appears, fetching just the files it needs with HTTP range requests (it downloads the whole archive
+  if range requests fail). `UK_FORCE=1` rebuilds anyway.
+- `crimes.json`: crimes by city, force and nation; anti-social behaviour kept separate (it is not a crime).
+  Cities are council areas matched on the LSOA name ("Birmingham 045B"); London = Metropolitan + City of
+  London forces, by borough; Northern Ireland as a whole.
+- `outcomes.json`: outcomes recorded in the month (charged, court results and sentences, out-of-court,
+  no suspect identified...), conviction rate, and prison sentences by crime type where the crime is in the
+  last 13 months.
+- `stops.json`: stop and search by force (whole force area), power used, object, result, arrest and find
+  rates. Ethnicity is not read. PSNI does not publish stop and search here.
+- `999.json`: police.uk 999 answering times by force (all U.K. forces, including Police Scotland), from
+  the CSV linked on the "999 data performance" page. The parser prints the CSV header in the log; if
+  police.uk changes the layout, adjust `collect_999`.
+- Page block: `site/uk_block.html` (paste into a Squarespace code block).
+- Scotland (Police Scotland / Scottish Government statistics) is not covered yet.
