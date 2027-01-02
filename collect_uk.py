@@ -40,9 +40,12 @@ UA = {"User-Agent": "Crimetracker Live data collector (crimetracker.live, Read-M
 API = "https://data.police.uk/api/"
 ARCHIVE = "https://data.police.uk/data/archive/latest.zip"
 P999_PAGE = "https://www.police.uk/pu/your-area/metropolitan-police-service/performance/999-data-performance/"
+P999_CSV_PATTERN = ("https://www.police.uk/contentassets/069a2c11fcb444bbbeb519f69875577e/999-data/"
+                    "{year}/{month}/999-data-from-apr-25.csv")
 P999_PAGES = [P999_PAGE,
               "https://www.police.uk/pu/your-area/police-scotland/performance/999-data-performance/"]
 
+SCHEMA = 2  # bump when the layout of the output files changes, to rebuild once
 ASB = "Anti-social behaviour"
 CATEGORIES = ["Violence and sexual offences", "Robbery", "Burglary", "Vehicle crime", "Theft from the person",
               "Shoplifting", "Bicycle theft", "Other theft", "Criminal damage and arson", "Drugs",
@@ -438,78 +441,113 @@ def collect_police(arc, month):
                         if c["prefixes"] is None and c["id"] == "london" and area:
                             d["areas"][area] += 1
                         d["status"][outcome_group(r.get("Last outcome category"))] += 1
-    for f, ms in force_tot.items():
-        n = nation(f)
-        if n:
-            for m in (month, prev, ly):
-                nation_tot[n][m] += ms[m]
+    present = set(arc.forces(month, "street"))
+    unknown = present - set(FORCES)
+    if unknown:
+        print(f"note: forces in the archive we have no name for: {sorted(unknown)}")
+    missing = [f for f in FORCES if f not in present]
+    if missing:
+        print(f"note: no street-level crime for {month} from: {missing}")
 
-    def total(m):
-        return sum(force_tot[f][m] for f in force_tot)
+    def like_for_like(keys, a, b):
+        """Change from month b to month a, counting only forces with figures in both months."""
+        both = [f for f in keys if force_tot[f][a] and force_tot[f][b]]
+        x = sum(force_tot[f][a] for f in both)
+        y = sum(force_tot[f][b] for f in both)
+        return pct(x, y) if y else None
 
-    nat = {"name": "England, Wales and Northern Ireland", "total": total(month), "previous": total(prev),
-           "change_pct": pct(total(month), total(prev)), "last_year": total(ly),
-           "yoy_pct": pct(total(month), total(ly)) if total(ly) else None,
-           "asb": sum(force_asb[f][month] for f in force_asb),
-           "categories": ordered(nat_cat, CATEGORIES), "categories_previous": ordered(nat_cat_prev, CATEGORIES)}
+    def area_block(keys, name):
+        keys = [f for f in keys if force_tot[f][month] or force_tot[f][prev]]
+        return {"name": name, "total": sum(force_tot[f][month] for f in keys),
+                "change_pct": like_for_like(keys, month, prev), "yoy_pct": like_for_like(keys, month, ly),
+                "asb": sum(force_asb[f][month] for f in keys),
+                "forces_missing": [FORCES.get(f, f) for f in keys if not force_tot[f][month]]}
+
+    nat = area_block(list(force_tot), "England, Wales and Northern Ireland")
+    nat["categories"] = ordered(nat_cat, CATEGORIES)
+    nat["categories_previous"] = ordered(nat_cat_prev, CATEGORIES)
+    nat["forces_not_published"] = [FORCES[f] for f in missing]
+    nations = {}
+    for n in ("England", "Wales", "Northern Ireland"):
+        keys = [f for f in force_tot if nation(f) == n]
+        if keys:
+            nations[n] = area_block(keys, n)
     forces = {}
-    for f in sorted(force_tot):
-        ms = force_tot[f]
-        forces[f] = {"name": FORCES.get(f, f.replace("-", " ").title()), "nation": nation(f),
-                     "total": ms[month], "previous": ms[prev], "change_pct": pct(ms[month], ms[prev]),
-                     "yoy_pct": pct(ms[month], ms[ly]) if ms[ly] else None, "asb": force_asb[f][month]}
-    nations = {n: {"total": ms[month], "previous": ms[prev], "change_pct": pct(ms[month], ms[prev]),
-                   "yoy_pct": pct(ms[month], ms[ly]) if ms[ly] else None} for n, ms in nation_tot.items()}
+    for f in FORCES:
+        ms = force_tot.get(f, Counter())
+        forces[f] = {"name": FORCES[f], "nation": nation(f),
+                     "total": ms[month] or None, "previous": ms[prev] or None,
+                     "change_pct": pct(ms[month], ms[prev]) if ms[month] and ms[prev] else None,
+                     "yoy_pct": pct(ms[month], ms[ly]) if ms[month] and ms[ly] else None,
+                     "asb": force_asb[f][month] or None,
+                     "published": bool(ms[month])}
 
     cities = {}
+    not_published = {}
     for c in CITIES:
         d = city[c["id"]]
-        if not d["months"][month]:
-            print(f"{c['name']}: no crimes found for {month} (check the LSOA name prefix)")
+        have = [m for m in months13 if d["months"][m]]
+        if not have:
+            not_published[c["id"]] = {"name": c["name"], "forces": [FORCES.get(f, f) for f in c["forces"]],
+                                      "note": "This force does not publish to data.police.uk."}
+            print(f"{c['name']}: no crimes found in the last 13 months")
             continue
+        cm = have[-1]
+        cp, cly = month_add(cm, -1), month_add(cm, -12)
+        if cm != month:
+            print(f"{c['name']}: latest month with figures is {cm}")
         st_total = sum(d["status"].values())
         cities[c["id"]] = {
             "name": c["name"], "forces": [FORCES.get(f, f) for f in c["forces"]],
-            "month": month, "data_through": month_end(month),
-            "total": d["months"][month], "asb": d["asb"][month],
-            "previous_month": {"month": prev, "total": d["months"][prev]},
-            "change_pct": pct(d["months"][month], d["months"][prev]),
-            "last_year": {"month": ly, "total": d["months"][ly]},
-            "yoy_pct": pct(d["months"][month], d["months"][ly]) if d["months"][ly] else None,
-            "categories": ordered(d["cat"][month], CATEGORIES),
-            "categories_previous": ordered(d["cat"][prev], CATEGORIES),
-            "trend": {"months": months13, "crimes": [d["months"][m] for m in months13],
-                      "asb": [d["asb"][m] for m in months13]},
-            "areas": [{"area": a, "crimes": n} for a, n in d["areas"].most_common()],
-            "status_so_far": {k: share(d["status"][k], st_total) for k in GROUP_ORDER if d["status"].get(k)},
+            "month": cm, "data_through": month_end(cm), "behind_national": cm != month,
+            "total": d["months"][cm], "asb": d["asb"][cm],
+            "previous_month": {"month": cp, "total": d["months"][cp] or None},
+            "change_pct": pct(d["months"][cm], d["months"][cp]) if d["months"][cp] else None,
+            "last_year": {"month": cly, "total": d["months"][cly] or None},
+            "yoy_pct": pct(d["months"][cm], d["months"][cly]) if d["months"][cly] else None,
+            "categories": ordered(d["cat"][cm], CATEGORIES),
+            "categories_previous": ordered(d["cat"][cp], CATEGORIES),
+            "trend": {"months": months13, "crimes": [d["months"][m] or None for m in months13],
+                      "asb": [d["asb"][m] or None for m in months13]},
+            "areas": [{"area": a, "crimes": n} for a, n in d["areas"].most_common()] if cm == month else [],
+            "status_so_far": ({k: share(d["status"][k], st_total) for k in GROUP_ORDER if d["status"].get(k)}
+                              if cm == month else {}),
             "source": "data.police.uk, street-level crime",
             "source_url": "https://data.police.uk/data/",
             "collected": collected,
         }
-    crimes = {"updated": collected, "country": "gb", "month": month, "data_through": month_end(month),
-              "categories": CATEGORIES, "national": nat, "nations": nations, "forces": forces, "cities": cities}
+    crimes = {"updated": collected, "schema": SCHEMA, "country": "gb", "month": month, "data_through": month_end(month),
+              "categories": CATEGORIES, "national": nat, "nations": nations, "forces": forces, "cities": cities,
+              "not_published": not_published}
 
-    # ---- outcomes recorded in the latest month
-    nat_o, nat_c = Counter(), Counter()
-    co = {c["id"]: {"g": Counter(), "c": Counter(), "prison": Counter()} for c in CITIES}
-    for f in arc.forces(month, "outcomes"):
-        cs = [c for c in CITIES if f in c["forces"]]
-        for r in arc.rows(month, f, "outcomes"):
-            o = (r.get("Outcome type") or "").strip()
-            g = outcome_group(o)
-            nat_o[g] += 1
-            if o in COURT:
-                nat_c[COURT[o]] += 1
-            for c in cs:
-                if city_of(c, r.get("LSOA name")) is None:
-                    continue
-                d = co[c["id"]]
-                d["g"][g] += 1
-                if o in COURT:
-                    d["c"][COURT[o]] += 1
-                    if COURT[o] == "Sent to prison":
-                        t = crime_type.get((r.get("Crime ID") or "")[:20], "Crime reported over a year earlier")
-                        d["prison"][t] += 1
+    # ---- outcomes recorded in the latest month (a city falls back to the month before if its force is late)
+    nat_o, nat_c, raw = Counter(), Counter(), Counter()
+    co = {(c["id"], m): {"g": Counter(), "c": Counter(), "prison": Counter()} for c in CITIES for m in (month, prev)}
+    city_force_set = {f for c in CITIES for f in c["forces"]}
+    for m in (month, prev):
+        for f in arc.forces(m, "outcomes"):
+            if m == prev and f not in city_force_set:
+                continue
+            cs = [c for c in CITIES if f in c["forces"]]
+            for r in arc.rows(m, f, "outcomes"):
+                o = (r.get("Outcome type") or "").strip()
+                g = outcome_group(o)
+                if m == month:
+                    raw[o] += 1
+                    nat_o[g] += 1
+                    if o in COURT:
+                        nat_c[COURT[o]] += 1
+                for c in cs:
+                    if city_of(c, r.get("LSOA name")) is None:
+                        continue
+                    d = co[(c["id"], m)]
+                    d["g"][g] += 1
+                    if o in COURT:
+                        d["c"][COURT[o]] += 1
+                        if COURT[o] == "Sent to prison":
+                            t = crime_type.get((r.get("Crime ID") or "")[:20], "Crime reported over a year earlier")
+                            d["prison"][t] += 1
+    print("outcome types recorded in", month, dict(raw.most_common(40)))
 
     def court_block(cc):
         conv = sum(cc[k] for k in CONVICTED)
@@ -519,73 +557,81 @@ def collect_police(arc, month):
 
     outcomes = {"updated": collected, "country": "gb", "month": month, "data_through": month_end(month),
                 "groups": GROUP_ORDER, "court_order": COURT_ORDER,
+                "court_results_published": bool(sum(nat_c.values())),
                 "national": {"name": nat["name"], "total": sum(nat_o.values()),
                              "groups": ordered(nat_o, GROUP_ORDER), **court_block(nat_c)},
                 "cities": {}}
     for c in CITIES:
-        d = co[c["id"]]
-        if not sum(d["g"].values()):
-            continue
-        outcomes["cities"][c["id"]] = {
-            "name": c["name"], "month": month, "data_through": month_end(month), "total": sum(d["g"].values()),
-            "groups": ordered(d["g"], GROUP_ORDER), **court_block(d["c"]),
-            "prison_by_crime": ordered(d["prison"]),
-            "source": "data.police.uk, outcomes", "source_url": "https://data.police.uk/data/",
-            "collected": collected}
+        for m in (month, prev):
+            d = co[(c["id"], m)]
+            if sum(d["g"].values()):
+                outcomes["cities"][c["id"]] = {
+                    "name": c["name"], "month": m, "data_through": month_end(m), "behind_national": m != month,
+                    "total": sum(d["g"].values()), "groups": ordered(d["g"], GROUP_ORDER), **court_block(d["c"]),
+                    "prison_by_crime": ordered(d["prison"]),
+                    "source": "data.police.uk, outcomes", "source_url": "https://data.police.uk/data/",
+                    "collected": collected}
+                break
 
-    # ---- stop and search: every force, latest and previous month; 13-month trend for all
+    # ---- stop and search: every force, 13 months
     def blank():
-        return {"n": Counter(), "obj": Counter(), "out": Counter(), "pow": Counter(), "found": 0, "linked": 0,
+        return {"n": 0, "obj": Counter(), "out": Counter(), "pow": Counter(), "found": 0, "linked": 0,
                 "type": Counter()}
 
     ss = defaultdict(blank)
-    trend = defaultdict(Counter)
     for m in months13:
         for f in arc.forces(m, "stop-and-search"):
             for r in arc.rows(m, f, "stop-and-search"):
-                trend[f][m] += 1
-                if m not in (month, prev):
-                    continue
                 d = ss[(f, m)]
-                d["n"]["all"] += 1
-                if m == month:
-                    d["obj"][OBJECT_LABEL.get((r.get("Object of search") or "").strip(),
-                                              "Not recorded" if not r.get("Object of search") else "Other")] += 1
-                    d["out"][search_outcome(r.get("Outcome"))] += 1
-                    d["pow"][power(r.get("Legislation"))] += 1
-                    d["type"][(r.get("Type") or "Not recorded").strip()] += 1
-                    lk = (r.get("Outcome linked to object of search") or "").strip().lower()
-                    if lk in ("true", "false"):
-                        d["linked"] += 1
-                        d["found"] += lk == "true"
+                d["n"] += 1
+                d["obj"][OBJECT_LABEL.get((r.get("Object of search") or "").strip(),
+                                          "Not recorded" if not r.get("Object of search") else "Other")] += 1
+                d["out"][search_outcome(r.get("Outcome"))] += 1
+                d["pow"][power(r.get("Legislation"))] += 1
+                d["type"][(r.get("Type") or "Not recorded").strip()] += 1
+                lk = (r.get("Outcome linked to object of search") or "").strip().lower()
+                if lk in ("true", "false"):
+                    d["linked"] += 1
+                    d["found"] += lk == "true"
 
-    def summarize(keys, name):
-        cur = [ss[(f, month)] for f in keys]
-        n = sum(d["n"]["all"] for d in cur)
-        p = sum(ss[(f, prev)]["n"]["all"] for f in keys)
+    def summarize(keys, name, m):
+        keys = [f for f in keys if ss[(f, m)]["n"]]
+        cur = [ss[(f, m)] for f in keys]
+        n = sum(d["n"] for d in cur)
         if not n:
             return None
+        pm = month_add(m, -1)
+        both = [f for f in keys if ss[(f, pm)]["n"]]
+        a, b = sum(ss[(f, m)]["n"] for f in both), sum(ss[(f, pm)]["n"] for f in both)
         add = lambda k: sum((d[k] for d in cur), Counter())
         out = add("out")
         found, linked = sum(d["found"] for d in cur), sum(d["linked"] for d in cur)
-        return {"name": name, "month": month, "data_through": month_end(month), "total": n, "previous": p,
-                "change_pct": pct(n, p), "arrests": out["Arrest"], "arrest_rate": share(out["Arrest"], n),
+        return {"name": name, "month": m, "data_through": month_end(m), "behind_national": m != month,
+                "total": n, "change_pct": pct(a, b) if b else None,
+                "arrests": out["Arrest"], "arrest_rate": share(out["Arrest"], n),
                 "no_further_action_pct": share(out["No further action"], n),
                 "find_rate": share(found, linked),
                 "by_object": ordered(add("obj")), "by_outcome": ordered(out), "by_power": ordered(add("pow")),
                 "by_type": ordered(add("type")),
-                "trend": {"months": months13, "searches": [sum(trend[f][m] for f in keys) for m in months13]}}
+                "trend": {"months": months13, "searches": [sum(ss[(f, mm)]["n"] for f in keys) or None
+                                                           for mm in months13]}}
 
-    all_forces = sorted({f for (f, m) in ss if m == month})
+    ss_forces = sorted({f for (f, m) in ss})
+    now_forces = [f for f in ss_forces if ss[(f, month)]["n"]]
+    nat_ss = summarize(now_forces, "England and Wales", month)
+    if nat_ss:
+        nat_ss["forces_missing"] = [FORCES.get(f, f) for f in FORCES
+                                    if f not in now_forces and f != "northern-ireland"]
     stops = {"updated": collected, "country": "gb", "month": month, "data_through": month_end(month),
-             "national": summarize(all_forces, "England and Wales (and British Transport Police)"),
-             "forces": {}, "cities": {}}
-    for f in all_forces:
-        s = summarize([f], FORCES.get(f, f))
+             "national": nat_ss, "forces": {}, "cities": {}}
+    for f in ss_forces:
+        have = [m for m in months13 if ss[(f, m)]["n"]]
+        s = summarize([f], FORCES.get(f, f), have[-1]) if have else None
         if s:
             stops["forces"][f] = s
     for c in CITIES:
-        s = summarize(c["forces"], c["name"])
+        have = [m for m in months13 if any(ss[(f, m)]["n"] for f in c["forces"])]
+        s = summarize(c["forces"], c["name"], have[-1]) if have else None
         if s:
             s["note"] = ("Whole force area" if c["prefixes"] else None)
             s["forces"] = [FORCES.get(f, f) for f in c["forces"]]
@@ -627,6 +673,19 @@ def find_999_csv():
         if links:
             l = links[0].replace("&amp;", "&")
             return l if l.startswith("http") else "https://www.police.uk" + l
+    # The page refuses some automated requests; try the file's published address pattern instead.
+    today = dt.date.today()
+    names = ["january", "february", "march", "april", "may", "june", "july", "august", "september",
+             "october", "november", "december"]
+    for k in range(0, 5):
+        m = month_add(today.strftime("%Y-%m"), -k)
+        url = (P999_CSV_PATTERN.format(year=m[:4], month=names[int(m[5:]) - 1]))
+        try:
+            with http(url, method="HEAD") as r:
+                if r.status == 200:
+                    return url
+        except Exception as e:
+            print(f"999: {url}: {e}")
     return None
 
 
@@ -789,6 +848,8 @@ def main():
             latest = max(d["date"] for d in dates)
         except Exception as e:
             print(f"crimes-street-dates failed ({e!r}); will look inside the archive")
+    if old.get("schema") != SCHEMA:
+        force = True  # the file layout changed: rebuild once
     if latest and old.get("month") == latest and not force:
         print(f"police data: already have {latest}; nothing to do")
         return failures

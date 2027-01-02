@@ -36,6 +36,7 @@
 <div class="bleed" style="background:#F4F6F9"><div class="wrap"><div class="page">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <strong style="color:#0F172A">United Kingdom</strong></nav>
 <div class="pills" id="uk-pills" role="tablist" aria-label="Choose a place"></div>
+<p class="note" id="uk-np"></p>
 <div><h1 id="uk-title">Crime in the United Kingdom</h1><p class="muted" id="uk-sub">Loading…</p></div>
 
 <div class="grid">
@@ -104,7 +105,7 @@
 
 <section class="card about">
 <h2>About the U.K. figures</h2>
-<p>These figures come from the police forces of England, Wales and Northern Ireland, published each month on data.police.uk, and from police.uk's 999 answering times. Forces publish about two months after the month ends, so the latest figures are always a couple of months old. Police Scotland publishes its figures separately, so Scotland is not covered yet, except for 999 calls.</p>
+<p>These figures come from the police forces of England, Wales and Northern Ireland, published each month on data.police.uk, and from police.uk's 999 answering times. Forces publish about two months after the month ends, so the latest figures are always a couple of months old. Police Scotland publishes its figures separately, so Scotland is not covered yet, except for 999 calls. Greater Manchester Police does not publish to data.police.uk, and forces sometimes publish a month late; when that happens we show that force's latest month and say so.</p>
 <dl>
 <dt>Crimes</dt><dd>Crimes reported to and recorded by police, in the fourteen groups the police use. Violence and sexual offences are one group, from common assault to murder. Cities are council areas (London is the 32 boroughs and the City of London).</dd>
 <dt>Anti-social behaviour</dt><dd>Nuisance, rowdy or inconsiderate behaviour reported to police. It is not a crime, so we show it separately.</dd>
@@ -135,7 +136,7 @@ s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+(last?
 s+='<text x="'+(x+w/2)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="#475569">'+mon(m)+'</text>';if(last)s+='<text x="'+(x+w/2)+'" y="'+(y-4)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">'+fmt(v)+'</text>'});
 e.innerHTML=s+'</svg>'}
 function key(s){return String(s||'').toLowerCase().replace(/&/g,'and').replace(/\b(police|service|constabulary|the|of)\b/g,'').replace(/[^a-z]/g,'')}
-function nine(forceNames){if(!N||!N.forces){g('uk-9-note').textContent='999 figures are not available yet.';return}
+function nine(forceNames){if(!N||!N.forces){g('uk-h-999').parentNode.style.display='none';return}g('uk-h-999').parentNode.style.display='';
 var fs=N.forces,names=Object.keys(fs),pick=null;
 if(forceNames){var ks=forceNames.map(key);var m=names.filter(function(n){return ks.indexOf(key(n))>=0});if(m.length){var t=0,u=0,o=0;m.forEach(function(n){var f=fs[n];t+=f.calls;u+=f.calls*(f.under_10s_pct||0)/100;o+=f.calls*(f.over_60s_pct||0)/100});pick={calls:t,u:t?u*100/t:null,o:t?o*100/t:null,name:m.join(' and ')}}}
 if(!pick){pick={calls:N.national.calls,u:N.national.under_10s_pct,o:N.national.over_60s_pct,name:'all U.K. police forces, including Police Scotland'}}
@@ -147,31 +148,31 @@ function show(id){cur=id;var all=id==='all';
 [].forEach.call(g('uk-pills').children,function(p){var on=p.getAttribute('data-id')===id;p.className='pill'+(on?' on':'');p.setAttribute('aria-selected',on)});
 var c=all?C.national:C.cities[id];var place=all?'England, Wales and Northern Ireland':c.name;
 g('uk-title').textContent='Crime in '+place;
-g('uk-sub').textContent=mon(C.month,true)+' · police data is published monthly, about two months behind'+(all?'':' · '+(c.forces||[]).join(', '));
+var cm=all?C.month:c.month;g('uk-sub').textContent=mon(cm,true)+' · police data is published monthly, about two months behind'+(all?'':' · '+(c.forces||[]).join(', '))+(c.behind_national?' · '+mon(C.month,true)+' not yet published by this force':'');
 g('uk-c-tot').textContent=fmt(c.total);chg('uk-c-mom',c.change_pct);chg('uk-c-yoy',c.yoy_pct);
-bars('uk-c-cat',c.categories);g('uk-c-asb').textContent=c.asb?'Also reported: '+fmt(c.asb)+' incidents of anti-social behaviour, which is not a crime and is not counted above.':'';
+bars('uk-c-cat',c.categories);var miss=all&&c.forces_missing&&c.forces_missing.length?' Not yet published for '+mon(C.month,true)+': '+c.forces_missing.join(', ')+'. Changes compare only forces with figures for both months.':'';g('uk-c-asb').textContent=(c.asb?'Also reported: '+fmt(c.asb)+' incidents of anti-social behaviour, which is not a crime and is not counted above.':'')+miss;
 if(all){g('uk-c-trend').parentNode.style.display='none'}else{g('uk-c-trend').parentNode.style.display='';trend('uk-c-trend',c.trend.months,c.trend.crimes,'Crimes recorded each month in '+place)}
 var areas={};(c.areas||[]).forEach(function(a){areas[a.area]=a.crimes});
 if(all){var ct={};Object.keys(C.cities).forEach(function(k){ct[C.cities[k].name]=C.cities[k].total});areas=ct;g('uk-c-areas-h').textContent='Cities on this site'}else{g('uk-c-areas-h').textContent=id==='london'?'Boroughs':'By area'}
 g('uk-c-areas-w').style.display=Object.keys(areas).length?'':'none';bars('uk-c-areas',areas,all?null:12);
 var o=all?O.national:O.cities[id];
 if(o){g('uk-o-tot').textContent=fmt(o.total);var ct2=0;Object.keys(o.court||{}).forEach(function(k){ct2+=o.court[k]});g('uk-o-court').textContent=fmt(ct2);g('uk-o-conv').textContent=o.conviction_rate==null?'–':pc(o.conviction_rate);
-bars('uk-o-groups',o.groups);bars('uk-o-courtb',o.court);g('uk-o-prison-w').style.display=o.prison_by_crime&&Object.keys(o.prison_by_crime).length?'':'none';if(o.prison_by_crime)bars('uk-o-prison',o.prison_by_crime)}
-var st=c.status_so_far;g('uk-o-status').textContent=st&&st['No suspect identified']!=null?'Of the crimes reported in '+mon(C.month,true)+', '+pc(st['No suspect identified'])+' had been closed with no suspect identified by the time the figures were published, and '+pc(st['Still under investigation']||0)+' were still under investigation.':'';
+bars('uk-o-groups',o.groups);var cp=O.court_results_published!==false&&Object.keys(o.court||{}).length;g('uk-o-courtb').parentNode.style.display=cp?'':'none';g('uk-o-court').parentNode.style.display=cp?'':'none';g('uk-o-conv').parentNode.style.display=cp?'':'none';if(cp)bars('uk-o-courtb',o.court);g('uk-o-prison-w').style.display=o.prison_by_crime&&Object.keys(o.prison_by_crime).length?'':'none';if(o.prison_by_crime)bars('uk-o-prison',o.prison_by_crime)}
+var st=c.status_so_far;var cpn=(O.court_results_published===false)?'Court results (convictions, sentences, acquittals) were not included in the police data published for '+mon(O.month,true)+'. ':'';g('uk-o-status').textContent=cpn+(o&&o.behind_national?'Outcomes shown are for '+mon(o.month,true)+'. ':'')+(st&&st['No suspect identified']!=null?'Of the crimes reported in '+mon(C.month,true)+', '+pc(st['No suspect identified'])+' had been closed with no suspect identified by the time the figures were published, and '+pc(st['Still under investigation']||0)+' were still under investigation.':'');
 var s=all?S.national:S.cities[id];
 if(s){g('uk-h-ss').parentNode.style.display='';g('uk-s-tot').textContent=fmt(s.total);g('uk-s-arr').textContent=pc(s.arrest_rate);g('uk-s-find').textContent=pc(s.find_rate);
 bars('uk-s-obj',s.by_object);bars('uk-s-pow',s.by_power);bars('uk-s-out',s.by_outcome);trend('uk-s-trend',s.trend.months,s.trend.searches,'Stop and searches each month in '+place);
-g('uk-s-note').textContent=(s.note?'Figures are for the whole '+(s.forces||[]).join(' and ')+' area. ':'')+'"Found what they looked for" is the share of searches where the result was linked to the object of the search.'}
+g('uk-s-note').textContent=(s.behind_national?'Latest stop and search figures from this force are for '+mon(s.month,true)+'. ':'')+(all&&s.forces_missing&&s.forces_missing.length?s.forces_missing.length+' forces had not yet published stop and search for '+mon(S.month,true)+'. ':'')+(s.note?'Figures are for the whole '+(s.forces||[]).join(' and ')+' area. ':'')+'"Found what they looked for" is the share of searches where the result was linked to the object of the search.'}
 else{g('uk-h-ss').parentNode.style.display='none'}
 nine(all?null:(c.forces||[]));
 g('uk-forces-w').style.display=all?'':'none'}
 function pills(){var h='<button class="pill" role="tab" data-id="all">All</button>';Object.keys(C.cities).forEach(function(k){h+='<button class="pill" role="tab" data-id="'+esc(k)+'">'+esc(C.cities[k].name)+'</button>'});g('uk-pills').innerHTML=h;
 [].forEach.call(g('uk-pills').children,function(p){p.onclick=function(){show(p.getAttribute('data-id'));try{history.replaceState(null,'','#'+p.getAttribute('data-id'))}catch(e){}}})}
-function forces(){var fs=C.forces||{};var ks=Object.keys(fs).sort(function(a,b){return fs[b].total-fs[a].total});
-g('uk-forces').tBodies[0].innerHTML=ks.map(function(k){var f=fs[k];function cc(n){return n==null?'–':'<span class="'+(n>0?'up':n<0?'down':'')+'">'+(n>0?'+':'')+n+'%</span>'}return '<tr><td>'+esc(f.name)+'</td><td>'+esc(f.nation||'Great Britain (railways)')+'</td><td>'+fmt(f.total)+'</td><td>'+cc(f.change_pct)+'</td><td>'+cc(f.yoy_pct)+'</td></tr>'}).join('')}
+function forces(){var fs=C.forces||{};var ks=Object.keys(fs).sort(function(a,b){return(fs[b].total||0)-(fs[a].total||0)});
+g('uk-forces').tBodies[0].innerHTML=ks.map(function(k){var f=fs[k];function cc(n){return n==null?'–':'<span class="'+(n>0?'up':n<0?'down':'')+'">'+(n>0?'+':'')+n+'%</span>'}if(!f.total)return '<tr><td>'+esc(f.name)+'</td><td>'+esc(f.nation||'Great Britain (railways)')+'</td><td colspan="3" style="color:#64748B">Not published for this month</td></tr>';return '<tr><td>'+esc(f.name)+'</td><td>'+esc(f.nation||'Great Britain (railways)')+'</td><td>'+fmt(f.total)+'</td><td>'+cc(f.change_pct)+'</td><td>'+cc(f.yoy_pct)+'</td></tr>'}).join('')}
 function j(f){return fetch(B+f+'?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()})}
 Promise.all([j('crimes.json'),j('outcomes.json'),j('stops.json'),j('999.json').catch(function(){return null})]).then(function(r){C=r[0];O=r[1];S=r[2];N=r[3];
-pills();forces();var h=(location.hash||'').slice(1);show(h&&C.cities[h]?h:'all')}).catch(function(){g('uk-sub').textContent='These figures could not be loaded just now. Please try again later.'});
+pills();forces();var np=C.not_published||{};g('uk-np').textContent=Object.keys(np).map(function(k){return np[k].name+' is not shown: '+np[k].forces.join(', ')+' does not publish its figures to data.police.uk.'}).join(' ');var h=(location.hash||'').slice(1);show(h&&C.cities[h]?h:'all')}).catch(function(){g('uk-sub').textContent='These figures could not be loaded just now. Please try again later.'});
 })();
 </script>
 </div>
