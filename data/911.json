@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:19Z",
+ "updated": "2027-01-02T10:53Z",
  "categories": [
   "Violence or threats",
   "Theft or break-in",
@@ -67,69 +67,68 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, Call Data",
    "source_url": "https://data.seattle.gov/d/33kz-ixgy",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   },
   "phoenix-az": {
-   "data_through": "2026-12-23",
+   "data_through": "2026-12-24",
    "latest_day": {
-    "date": "2026-12-23",
-    "calls": 1356
+    "date": "2026-12-24",
+    "calls": 1361
    },
    "week": {
-    "start": "2026-12-17",
-    "end": "2026-12-23",
-    "calls": 10020
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "calls": 9989
    },
    "previous_week": {
-    "start": "2026-12-10",
-    "end": "2026-12-16",
-    "calls": 10462
+    "start": "2026-12-11",
+    "end": "2026-12-17",
+    "calls": 10379
    },
-   "change_pct": -4.2,
+   "change_pct": -3.8,
    "by_type": {
-    "Violence or threats": 1947,
-    "Theft or break-in": 1010,
-    "Disturbance": 2295,
-    "Traffic": 1495,
-    "Other": 3273
+    "Violence or threats": 1955,
+    "Theft or break-in": 1006,
+    "Disturbance": 2332,
+    "Traffic": 1405,
+    "Other": 3291
    },
    "latest_calls": [
     {
-     "time": "2026-12-23T23:58",
+     "time": "2026-12-24T23:59",
      "type": "Burglary alarm",
      "category": "Other",
-     "area": "52XX E Carolina Dr"
+     "area": "21XX S 90th Gl"
     },
     {
-     "time": "2026-12-23T23:55",
-     "type": "Unwanted guest",
-     "category": "Disturbance",
-     "area": "48XX N 19th Av"
-    },
-    {
-     "time": "2026-12-23T23:53",
-     "type": "Trespassing",
-     "category": "Disturbance",
-     "area": "35XX W Union Hills Dr"
-    },
-    {
-     "time": "2026-12-23T23:49",
+     "time": "2026-12-24T23:57",
      "type": "Loud noise disturbance",
      "category": "Disturbance",
-     "area": "63XX W Osborn Rd"
+     "area": "158XX N 32nd St"
     },
     {
-     "time": "2026-12-23T23:45",
-     "type": "Burglary residential",
-     "category": "Theft or break-in",
-     "area": "1XX W Mcdowell Rd"
+     "time": "2026-12-24T23:57",
+     "type": "Loud noise disturbance",
+     "category": "Disturbance",
+     "area": "38XX N 30th St"
+    },
+    {
+     "time": "2026-12-24T23:55",
+     "type": "Burglary alarm",
+     "category": "Other",
+     "area": "54XX E Alan La"
+    },
+    {
+     "time": "2026-12-24T23:55",
+     "type": "Aggravated assault",
+     "category": "Violence or threats",
+     "area": "88XX W Indian School Rd"
     }
    ],
    "name": "Phoenix, AZ",
    "source": "Phoenix Police Department, Calls for Service",
    "source_url": "https://www.phoenixopendata.com/dataset/calls-for-service",
-   "collected": "2026-12-31T18:50Z",
-   "stale": true
+   "collected": "2027-01-02T10:53Z"
   },
   "san-francisco-ca": {
    "data_through": "2026-12-31",
@@ -190,7 +189,7 @@
    "name": "San Francisco, CA",
    "source": "SF Dept. of Emergency Management, Dispatched Calls for Service (Closed)",
    "source_url": "https://data.sf.gov/d/2zdj-bwza",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   },
   "baltimore-md": {
    "data_through": "2026-12-31",
@@ -251,7 +250,7 @@
    "name": "Baltimore, MD",
    "source": "Baltimore Police, 911 Calls for Service",
    "source_url": "https://data.baltimorecity.gov/",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   },
   "new-orleans-la": {
    "data_through": "2027-01-01",
@@ -312,7 +311,7 @@
    "name": "New Orleans, LA",
    "source": "New Orleans Police Department, Calls for Service",
    "source_url": "https://data.nola.gov/d/es9j-6y5d",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   },
   "los-angeles-ca": {
    "data_through": "2026-12-25",
@@ -373,7 +372,7 @@
    "name": "Los Angeles, CA",
    "source": "Los Angeles Police Department, Calls for Service",
    "source_url": "https://data.lacity.org/d/xjgu-z4ju",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   },
   "cincinnati-oh": {
    "data_through": "2026-12-31",
@@ -434,7 +433,7 @@
    "name": "Cincinnati, OH",
    "source": "Cincinnati Police Department, Calls for Service",
    "source_url": "https://data.cincinnati-oh.gov/d/y8vb-stgi",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   },
   "kansas-city-mo": {
    "data_through": "2026-12-04",
@@ -495,7 +494,7 @@
    "name": "Kansas City, MO",
    "source": "Kansas City Police Department, 911 Calls for Service",
    "source_url": "https://data.kcmo.org/d/4cef-rqti",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   },
   "montgomery-county-md": {
    "data_through": "2027-01-01",
@@ -556,7 +555,7 @@
    "name": "Montgomery County, MD",
    "source": "Montgomery County Police, Dispatched Incidents",
    "source_url": "https://data.montgomerycountymd.gov/d/98cc-bc7d",
-   "collected": "2027-01-02T10:19Z"
+   "collected": "2027-01-02T10:53Z"
   }
  }
 }

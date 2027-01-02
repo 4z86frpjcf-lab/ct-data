@@ -5484,19 +5484,24 @@ montgomery-county-md,2026-10,Silver Spring,343,30
 montgomery-county-md,2026-10,Takoma Park,30,4
 montgomery-county-md,2026-10,Wheaton,221,39
 montgomery-county-md,2026-11,Bethesda,177,12
-montgomery-county-md,2026-11,Germantown,164,21
+montgomery-county-md,2026-11,Germantown,165,21
 montgomery-county-md,2026-11,Montgomery Village,169,27
 montgomery-county-md,2026-11,Rockville,177,20
 montgomery-county-md,2026-11,Silver Spring,343,33
 montgomery-county-md,2026-11,Takoma Park,34,3
 montgomery-county-md,2026-11,Wheaton,283,26
-montgomery-county-md,2026-12,Bethesda,154,9
-montgomery-county-md,2026-12,Germantown,124,16
-montgomery-county-md,2026-12,Montgomery Village,150,27
-montgomery-county-md,2026-12,Rockville,136,18
-montgomery-county-md,2026-12,Silver Spring,227,17
+montgomery-county-md,2026-12,Bethesda,158,9
+montgomery-county-md,2026-12,Germantown,125,16
+montgomery-county-md,2026-12,Montgomery Village,152,27
+montgomery-county-md,2026-12,Rockville,139,18
+montgomery-county-md,2026-12,Silver Spring,233,17
 montgomery-county-md,2026-12,Takoma Park,38,4
-montgomery-county-md,2026-12,Wheaton,204,22
+montgomery-county-md,2026-12,Wheaton,206,22
+montgomery-county-md,2027-01,Bethesda,1,0
+montgomery-county-md,2027-01,Montgomery Village,1,0
+montgomery-county-md,2027-01,Silver Spring,2,1
+montgomery-county-md,2027-01,Takoma Park,1,0
+montgomery-county-md,2027-01,Wheaton,2,1
 colorado-springs-co,2024-01,Falcon division,266,40
 colorado-springs-co,2024-01,Gold Hill division,358,69
 colorado-springs-co,2024-01,Sand Creek division,454,93
@@ -7671,7 +7676,7 @@ atlanta-ga,2026-12,Zone Airport,42,1
 atlanta-ga,2027-01,Zone 1,15,5
 atlanta-ga,2027-01,Zone 2,12,4
 atlanta-ga,2027-01,Zone 3,7,4
-atlanta-ga,2027-01,Zone 4,4,1
+atlanta-ga,2027-01,Zone 4,6,3
 atlanta-ga,2027-01,Zone 5,10,1
 atlanta-ga,2027-01,Zone 6,9,1
 baltimore-md,2024-01,Central district,397,79

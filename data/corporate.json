@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:29Z",
+ "updated": "2027-01-02T11:05Z",
  "log": {
   "since": "2026-01-02",
   "events_12m": 135,
@@ -2078,7 +2078,7 @@
    }
   ],
   "total_logged": 135,
-  "pending_review": 21,
+  "pending_review": 23,
   "last_review": "2027-01-01T14:45Z",
   "categories": [
    "Fraud",

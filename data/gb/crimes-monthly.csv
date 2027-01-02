@@ -1,4 +1,32 @@
 month,city,crime_type,crimes
+2026-09,cardiff,Anti-social behaviour,489
+2026-09,cardiff,Bicycle theft,68
+2026-09,cardiff,Burglary,117
+2026-09,cardiff,Criminal damage and arson,251
+2026-09,cardiff,Drugs,103
+2026-09,cardiff,Other crime,62
+2026-09,cardiff,Other theft,170
+2026-09,cardiff,Possession of weapons,33
+2026-09,cardiff,Public order,403
+2026-09,cardiff,Robbery,47
+2026-09,cardiff,Shoplifting,483
+2026-09,cardiff,Theft from the person,34
+2026-09,cardiff,Vehicle crime,389
+2026-09,cardiff,Violence and sexual offences,1080
+2026-09,nottingham,Anti-social behaviour,621
+2026-09,nottingham,Bicycle theft,41
+2026-09,nottingham,Burglary,147
+2026-09,nottingham,Criminal damage and arson,289
+2026-09,nottingham,Drugs,170
+2026-09,nottingham,Other crime,126
+2026-09,nottingham,Other theft,308
+2026-09,nottingham,Possession of weapons,76
+2026-09,nottingham,Public order,313
+2026-09,nottingham,Robbery,105
+2026-09,nottingham,Shoplifting,574
+2026-09,nottingham,Theft from the person,68
+2026-09,nottingham,Vehicle crime,205
+2026-09,nottingham,Violence and sexual offences,1510
 2026-10,birmingham,Anti-social behaviour,368
 2026-10,birmingham,Bicycle theft,83
 2026-10,birmingham,Burglary,619

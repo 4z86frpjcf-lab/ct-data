@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:15Z",
+ "updated": "2027-01-02T10:43Z",
  "groups": [
   "Murder",
   "Rape and sexual assault",
@@ -147,7 +147,7 @@
    "name": "Seattle, WA",
    "source": "Seattle Police Department, SPD Crime Data",
    "source_url": "https://data.seattle.gov/d/tazs-3rd5",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "san-francisco-ca": {
    "data_through": "2026-12-24",
@@ -280,7 +280,7 @@
    "name": "San Francisco, CA",
    "source": "San Francisco Police Department, Police Incident Reports",
    "source_url": "https://data.sf.gov/d/wg3w-h783",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "philadelphia-pa": {
    "data_through": "2026-12-30",
@@ -413,7 +413,7 @@
    "name": "Philadelphia, PA",
    "source": "Philadelphia Police Department, Crime Incidents",
    "source_url": "https://opendataphilly.org/datasets/crime-incidents/",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "dallas-tx": {
    "data_through": "2026-12-28",
@@ -548,7 +548,7 @@
    "name": "Dallas, TX",
    "source": "Dallas Police Department, Police Incidents",
    "source_url": "https://www.dallasopendata.com/d/qv6i-rri7",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "austin-tx": {
    "data_through": "2026-12-20",
@@ -681,7 +681,7 @@
    "name": "Austin, TX",
    "source": "Austin Police Department, Crime Reports",
    "source_url": "https://data.austintexas.gov/d/fdj4-gpfu",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "chicago-il": {
    "data_through": "2026-12-23",
@@ -814,7 +814,7 @@
    "name": "Chicago, IL",
    "source": "Chicago Police Department, Crimes - 2001 to Present",
    "source_url": "https://data.cityofchicago.org/d/ijzp-q8t2",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "denver-co": {
    "data_through": "2026-12-29",
@@ -949,7 +949,7 @@
    "name": "Denver, CO",
    "source": "Denver Police Department, Crime",
    "source_url": "https://opendata-geospatialdenver.hub.arcgis.com/datasets/geospatialDenver::crime",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "los-angeles-ca": {
    "data_through": "2026-12-11",
@@ -1082,7 +1082,7 @@
    "name": "Los Angeles, CA",
    "source": "Los Angeles Police Department, NIBRS Offenses",
    "source_url": "https://data.lacity.org/d/k7nn-b2ep",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "kansas-city-mo": {
    "data_through": "2026-12-22",
@@ -1215,7 +1215,7 @@
    "name": "Kansas City, MO",
    "source": "Kansas City Police Department, KCPD Crime Data",
    "source_url": "https://data.kcmo.org/d/f7wj-ckmw",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "baton-rouge-la": {
    "data_through": "2026-12-23",
@@ -1348,32 +1348,32 @@
    "name": "Baton Rouge, LA",
    "source": "Baton Rouge Police Department, Crime Incidents",
    "source_url": "https://data.brla.gov/d/pbin-pcm7",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "montgomery-county-md": {
    "data_through": "2026-12-23",
    "week": {
     "start": "2026-12-17",
     "end": "2026-12-23",
-    "serious": 219,
+    "serious": 222,
     "violent": 27,
-    "property": 192,
-    "other": 430
+    "property": 195,
+    "other": 441
    },
    "previous_week": {
     "start": "2026-12-10",
     "end": "2026-12-16",
-    "serious": 268
+    "serious": 270
    },
-   "change_pct": -18.3,
+   "change_pct": -17.8,
    "groups": {
     "Murder": 0,
     "Rape and sexual assault": 9,
     "Robbery": 10,
     "Aggravated assault": 8,
     "Burglary": 11,
-    "Theft": 149,
-    "Vehicle theft": 32
+    "Theft": 150,
+    "Vehicle theft": 34
    },
    "groups_previous": {
     "Murder": 0,
@@ -1381,7 +1381,7 @@
     "Robbery": 7,
     "Aggravated assault": 11,
     "Burglary": 16,
-    "Theft": 189,
+    "Theft": 191,
     "Vehicle theft": 41
    },
    "trend": {
@@ -1391,30 +1391,30 @@
      52,
      41,
      51,
-     50,
+     51,
      55,
      42,
      46,
      53,
      45,
      29,
-     60,
+     61,
      39,
      41,
      59,
      39,
      35,
      29,
-     37,
-     32,
+     38,
+     33,
      37,
      26,
      35,
+     26,
      25,
-     25,
-     34,
+     35,
      36,
-     38
+     39
     ]
    },
    "top_areas": [
@@ -1424,7 +1424,7 @@
     },
     {
      "area": "Silver Spring",
-     "crimes": 38
+     "crimes": 41
     },
     {
      "area": "Montgomery Village",
@@ -1481,7 +1481,7 @@
    "name": "Montgomery County, MD",
    "source": "Montgomery County Police, Crime",
    "source_url": "https://data.montgomerycountymd.gov/d/icn6-v9z3",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "colorado-springs-co": {
    "data_through": "2026-12-23",
@@ -1610,7 +1610,7 @@
    "name": "Colorado Springs, CO",
    "source": "Colorado Springs Police, Crime Level Data",
    "source_url": "https://policedata.coloradosprings.gov/d/bc88-hemr",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "cincinnati-oh": {
    "data_through": "2026-12-24",
@@ -1743,7 +1743,7 @@
    "name": "Cincinnati, OH",
    "source": "Cincinnati Police Department, Reported Crime",
    "source_url": "https://data.cincinnati-oh.gov/d/t9kw-3jfx",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "atlanta-ga": {
    "data_through": "2027-01-01",
@@ -1753,7 +1753,7 @@
     "serious": 255,
     "violent": 63,
     "property": 192,
-    "other": 502
+    "other": 503
    },
    "previous_week": {
     "start": "2026-12-19",
@@ -1876,7 +1876,7 @@
    "name": "Atlanta, GA",
    "source": "Atlanta Police Department, Crime Data",
    "source_url": "https://opendata.atlantapd.org/",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "baltimore-md": {
    "data_through": "2026-12-27",
@@ -2009,7 +2009,7 @@
    "name": "Baltimore, MD",
    "source": "Baltimore Police Department, NIBRS Group A Crime Data",
    "source_url": "https://data.baltimorecity.gov/",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "minneapolis-mn": {
    "data_through": "2026-12-22",
@@ -2142,7 +2142,7 @@
    "name": "Minneapolis, MN",
    "source": "Minneapolis Police Department, Crime Data",
    "source_url": "https://opendata.minneapolismn.gov/",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   },
   "detroit-mi": {
    "data_through": "2026-12-29",
@@ -2275,7 +2275,7 @@
    "name": "Detroit, MI",
    "source": "Detroit Police Department, RMS Crime Incidents",
    "source_url": "https://data.detroitmi.gov/",
-   "collected": "2027-01-02T10:15Z"
+   "collected": "2027-01-02T10:43Z"
   }
  }
 }
